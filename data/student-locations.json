@@ -465,5 +465,131 @@
     "edition": 3,
     "role": "Product manager",
     "industry": "Logistica trasporti"
+  },
+  {
+    "city": "Pescara",
+    "region": "",
+    "lat": 42.47194,
+    "lng": 14.206623,
+    "edition": 4,
+    "role": "Product Manager",
+    "industry": "Urban Security"
+  },
+  {
+    "city": "Berna",
+    "region": "",
+    "lat": 46.948715,
+    "lng": 7.443638,
+    "edition": 4,
+    "role": "Project Manager",
+    "industry": "Smart Mobility"
+  },
+  {
+    "city": "Milano",
+    "region": "",
+    "lat": 45.463945,
+    "lng": 9.188558,
+    "edition": 4,
+    "role": "Product Manager",
+    "industry": "Event Tech"
+  },
+  {
+    "city": "Assago",
+    "region": "",
+    "lat": 45.405304,
+    "lng": 9.131545,
+    "edition": 4,
+    "role": "Product Manager",
+    "industry": "E-commerce"
+  },
+  {
+    "city": "Firenze",
+    "region": "",
+    "lat": 43.771484,
+    "lng": 11.256129,
+    "edition": 4,
+    "role": "Product Manager",
+    "industry": "Government"
+  },
+  {
+    "city": "Torino",
+    "region": "",
+    "lat": 45.072838,
+    "lng": 7.681933,
+    "edition": 4,
+    "role": "Product design manager",
+    "industry": "Fintech"
+  },
+  {
+    "city": "Cotignola",
+    "region": "",
+    "lat": 44.382942,
+    "lng": 11.942005,
+    "edition": 4,
+    "role": "Titolare",
+    "industry": "Machinery"
+  },
+  {
+    "city": "Firenze",
+    "region": "",
+    "lat": 43.771484,
+    "lng": 11.256129,
+    "edition": 4,
+    "role": "Product Owner",
+    "industry": "Smart Mobility & Traffic Management"
+  },
+  {
+    "city": "Lucca",
+    "region": "",
+    "lat": 43.84385,
+    "lng": 10.504121,
+    "edition": 4,
+    "role": "Engineering Manager",
+    "industry": "Fintech"
+  },
+  {
+    "city": "Milano",
+    "region": "",
+    "lat": 45.463945,
+    "lng": 9.188558,
+    "edition": 4,
+    "role": "COO",
+    "industry": "Fintech"
+  },
+  {
+    "city": "Roma",
+    "region": "",
+    "lat": 41.899986,
+    "lng": 12.476713,
+    "edition": 4,
+    "role": "Developer",
+    "industry": "IT"
+  },
+  {
+    "city": "Bologna",
+    "region": "",
+    "lat": 44.495735,
+    "lng": 11.344672,
+    "edition": 4,
+    "role": "Co-founder",
+    "industry": "Cleantech"
+  },
+  {
+    "city": "Ravenna",
+    "region": "",
+    "lat": 44.417713,
+    "lng": 12.198749,
+    "edition": 4,
+    "role": "Product Manager",
+    "industry": "Pubblica Amministrazione"
+  },
+  {
+    "city": "Torino",
+    "region": "",
+    "lat": 45.072838,
+    "lng": 7.681933,
+    "edition": 4,
+    "role": "innovation manager",
+    "industry": "events"
   }
 ]

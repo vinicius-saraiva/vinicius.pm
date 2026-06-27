@@ -228,10 +228,10 @@ export default function Home() {
               </h2>
               <ul className="text-sm text-text-muted leading-relaxed mb-6 space-y-1 marker:text-accent list-disc list-inside">
                 <li>Hands-on training where product people build real products with AI.</li>
-                <li>60+ professionals trained across 3 editions at Product Heroes.</li>
+                <li>80+ professionals trained across 4 editions at Product Heroes.</li>
               </ul>
               <span className="font-mono text-[12px] text-accent tracking-[0.03em]">
-                View masterclass &rarr;
+                View bootcamp &rarr;
               </span>
             </Link>
           </div>

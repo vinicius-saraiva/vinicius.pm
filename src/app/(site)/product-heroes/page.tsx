@@ -110,8 +110,8 @@ const TESTIMONIALS = [
 ];
 
 const STATS = [
-  { value: "60+", label: "Professionals trained" },
-  { value: "3", label: "Seasons" },
+  { value: "80+", label: "Professionals trained" },
+  { value: "4", label: "Seasons" },
   { value: "5", label: "Modules (4h each)" },
   { value: "100%", label: "Online" },
 ];
@@ -207,7 +207,7 @@ export default function ProductHeroes() {
                 PRODUCT HEROES
               </span>
               <span className="font-mono text-[11px] tracking-[0.08em] text-text-dim">
-                MASTERCLASS
+                BOOTCAMP
               </span>
             </div>
 
@@ -217,7 +217,7 @@ export default function ProductHeroes() {
             </h1>
 
             <p className="text-lg text-text-muted leading-relaxed max-w-[520px]">
-              A hands-on masterclass where product people build a real product
+              A hands-on bootcamp where product people build a real product
               from scratch &mdash; with AI, without writing code. Running
               at{" "}
               <a
