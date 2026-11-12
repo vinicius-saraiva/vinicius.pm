@@ -116,11 +116,9 @@ const STATS = [
   { value: "100%", label: "Online" },
 ];
 
-const TICKER_COMPANIES = [
-  "Beko Europe", "AXA Italia", "PagoPA", "Fiscozen", "Everli", "Eurospin",
-  "Mooney", "Lokalise", "ShopFully", "Italiaonline", "Intento", "BizAway",
-  "Trainect", "Thales Alenia Space", "MUGO", "Dynamo", "Opyn", "Stayforlong",
-  "The Data Appeal Company", "OpenEconomics", "HyWork", "Synthesia",
+const FEATURED_COMPANIES = [
+  "AXA Italia", "Thales Alenia Space", "Synthesia", "PagoPA",
+  "Beko Europe", "Lokalise", "Fiscozen", "Mooney",
 ];
 
 const TOOLS = [
@@ -320,31 +318,19 @@ export default function ProductHeroes() {
         </div>
 
         <div
-          className="border-t border-border-strong border-b border-b-border py-6 overflow-hidden relative"
+          className="border-t border-border-strong border-b border-b-border py-8"
           style={{
             opacity: is("students") ? 1 : 0,
             transition: "opacity 0.6s ease 0.1s",
           }}
         >
-          <div className="ticker-track flex gap-10 font-mono text-[13px] text-text-dim tracking-[0.02em] whitespace-nowrap pl-10">
-            {[...TICKER_COMPANIES, ...TICKER_COMPANIES].map((name, i) => (
-              <span key={i} className="flex items-center gap-2 shrink-0">
-                <span
-                  className="w-1 h-1 bg-border-strong inline-block"
-                  style={{ borderRadius: 1 }}
-                />
+          <div className="max-w-[1120px] mx-auto px-6 sm:px-10 flex flex-wrap items-center justify-center gap-x-10 gap-y-4 font-heading text-base sm:text-lg font-bold text-text-dim tracking-[-0.01em]">
+            {FEATURED_COMPANIES.map((name) => (
+              <span key={name} className="whitespace-nowrap">
                 {name}
               </span>
             ))}
           </div>
-          <div
-            className="absolute left-0 top-0 bottom-0 w-20 pointer-events-none"
-            style={{ background: "linear-gradient(90deg, var(--bg), transparent)" }}
-          />
-          <div
-            className="absolute right-0 top-0 bottom-0 w-20 pointer-events-none"
-            style={{ background: "linear-gradient(-90deg, var(--bg), transparent)" }}
-          />
         </div>
         <div
           className={cx}
