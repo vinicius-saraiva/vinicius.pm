@@ -1,0 +1,376 @@
+[
+ {
+  "id": "estabilidade-d001",
+  "module": "estabilidade",
+  "lesson": "estabilidade-01-flutuabilidade",
+  "type": "tf",
+  "statement": "Ao passar do mar para a água doce de um rio, a embarcação sobe e o calado diminui.",
+  "answer": false,
+  "explanation": "Água doce é menos densa: para deslocar o mesmo peso, o casco **afunda mais**. O calado cresce cerca de 2,5%."
+ },
+ {
+  "id": "estabilidade-d002",
+  "module": "estabilidade",
+  "lesson": "estabilidade-01-flutuabilidade",
+  "type": "tf",
+  "statement": "Reserva de flutuabilidade é o volume estanque acima da linha d'água.",
+  "answer": true,
+  "explanation": "É ela que mantém o barco flutuando ao embarcar água ou peso. Toda carga adicionada consome reserva."
+ },
+ {
+  "id": "estabilidade-d003",
+  "module": "estabilidade",
+  "lesson": "estabilidade-01-flutuabilidade",
+  "type": "tf",
+  "statement": "Borda-livre é a distância vertical da quilha até a linha d'água.",
+  "answer": false,
+  "explanation": "Isso é o **calado**. Borda-livre vai da linha d'água até o convés, na borda."
+ },
+ {
+  "id": "estabilidade-d004",
+  "module": "estabilidade",
+  "lesson": "estabilidade-01-flutuabilidade",
+  "type": "numeric",
+  "prompt": "Volume da carena 4,0 m³ em água salgada (1,025 t/m³). Deslocamento?",
+  "answer": 4.1,
+  "tolerance": 0,
+  "unit": "t",
+  "explanation": "Δ = V × ρ = 4,0 × 1,025 = **4,1 t**."
+ },
+ {
+  "id": "estabilidade-d005",
+  "module": "estabilidade",
+  "lesson": "estabilidade-01-flutuabilidade",
+  "type": "numeric",
+  "prompt": "Calado no mar 2,00 m; casco de costado reto. Calado aproximado na água doce? (duas casas)",
+  "answer": 2.05,
+  "tolerance": 0.01,
+  "unit": "m",
+  "explanation": "Calado × 1,025 / 1,000 = 2,00 × 1,025 = **2,05 m** (5 cm a mais)."
+ },
+ {
+  "id": "estabilidade-d006",
+  "module": "estabilidade",
+  "lesson": "estabilidade-02-pontos-gm",
+  "type": "tf",
+  "statement": "A embarcação está em equilíbrio estável quando o metacentro M está acima do centro de gravidade G.",
+  "answer": true,
+  "explanation": "GM positivo: o binário peso-empuxo endireita. M em G: indiferente. M abaixo de G: instável."
+ },
+ {
+  "id": "estabilidade-d007",
+  "module": "estabilidade",
+  "lesson": "estabilidade-02-pontos-gm",
+  "type": "tf",
+  "statement": "Quando o barco aderna, o centro de gravidade G corre para o bordo que afunda.",
+  "answer": false,
+  "explanation": "Quem corre para o bordo que afunda é o **centro de carena B**. G só se move se algum peso mudar de lugar."
+ },
+ {
+  "id": "estabilidade-d008",
+  "module": "estabilidade",
+  "lesson": "estabilidade-02-pontos-gm",
+  "type": "tf",
+  "statement": "Uma banda causada por GM negativo se corrige passando peso para o bordo alto.",
+  "answer": false,
+  "explanation": "Isso piora: o barco cai para o outro lado. A correção é **baixar G**."
+ },
+ {
+  "id": "estabilidade-d009",
+  "module": "estabilidade",
+  "lesson": "estabilidade-02-pontos-gm",
+  "type": "numeric",
+  "prompt": "KM = 1,60 m; KG = 1,20 m. Altura metacêntrica GM?",
+  "answer": 0.4,
+  "tolerance": 0,
+  "unit": "m",
+  "explanation": "GM = KM − KG = 1,60 − 1,20 = **0,40 m**: positivo, estável."
+ },
+ {
+  "id": "estabilidade-d010",
+  "module": "estabilidade",
+  "lesson": "estabilidade-02-pontos-gm",
+  "type": "match",
+  "prompt": "Associe o ponto ao nome",
+  "pairs": [
+   [
+    "K",
+    "Quilha"
+   ],
+   [
+    "B",
+    "Centro de carena"
+   ],
+   [
+    "G",
+    "Centro de gravidade"
+   ],
+   [
+    "M",
+    "Metacentro"
+   ]
+  ],
+  "explanation": "Alturas medidas a partir de K: KB, KG, KM. GM = KM − KG."
+ },
+ {
+  "id": "estabilidade-d011",
+  "module": "estabilidade",
+  "lesson": "estabilidade-02-pontos-gm",
+  "type": "match",
+  "prompt": "Associe a posição de M ao equilíbrio",
+  "pairs": [
+   [
+    "M acima de G",
+    "Estável"
+   ],
+   [
+    "M coincide com G",
+    "Indiferente"
+   ],
+   [
+    "M abaixo de G",
+    "Instável"
+   ]
+  ],
+  "explanation": "Meta acima, barco em cima."
+ },
+ {
+  "id": "estabilidade-d012",
+  "module": "estabilidade",
+  "lesson": "estabilidade-03-curva-gz",
+  "type": "tf",
+  "statement": "Na curva de estabilidade estática, o ângulo de perda de estabilidade é onde o GZ volta a zero.",
+  "answer": true,
+  "explanation": "Além dele o barco emborca. A faixa de estabilidade vai de 0° até esse ângulo."
+ },
+ {
+  "id": "estabilidade-d013",
+  "module": "estabilidade",
+  "lesson": "estabilidade-03-curva-gz",
+  "type": "tf",
+  "statement": "Um catamarã que emborca tende a voltar sozinho à posição direita.",
+  "answer": false,
+  "explanation": "O multicasco tem enorme estabilidade inicial e fica **estável emborcado**. Quem se endireita de grandes ângulos é o veleiro de quilha."
+ },
+ {
+  "id": "estabilidade-d014",
+  "module": "estabilidade",
+  "lesson": "estabilidade-03-curva-gz",
+  "type": "numeric",
+  "prompt": "Δ = 5 t; GZ = 0,20 m. Momento de endireitamento?",
+  "answer": 1,
+  "tolerance": 0,
+  "unit": "t·m",
+  "explanation": "Momento = Δ × GZ = 5 × 0,20 = **1,0 t·m**."
+ },
+ {
+  "id": "estabilidade-d015",
+  "module": "estabilidade",
+  "lesson": "estabilidade-03-curva-gz",
+  "type": "order",
+  "prompt": "Ordene os pontos da curva de estabilidade, do menor para o maior ângulo",
+  "items": [
+   "Inclinação inicial (dá o GM)",
+   "GZ máximo",
+   "Ângulo de perda (GZ = 0)"
+  ],
+  "explanation": "A área sob a curva é a energia que o barco absorve antes de emborcar."
+ },
+ {
+  "id": "estabilidade-d016",
+  "module": "estabilidade",
+  "lesson": "estabilidade-04-pesos",
+  "type": "tf",
+  "statement": "Um peso pendurado na retranca ou num turco age como se estivesse no ponto de suspensão.",
+  "answer": true,
+  "explanation": "Por isso içar um bote pela retranca sobe G na hora e, com a retranca aberta, ainda cria banda."
+ },
+ {
+  "id": "estabilidade-d017",
+  "module": "estabilidade",
+  "lesson": "estabilidade-04-pesos",
+  "type": "tf",
+  "statement": "Consumir combustível de tanques baixos durante a viagem faz G descer.",
+  "answer": false,
+  "explanation": "Retirar peso abaixo de G afasta G desse peso: **G sobe** ao longo da viagem."
+ },
+ {
+  "id": "estabilidade-d018",
+  "module": "estabilidade",
+  "lesson": "estabilidade-04-pesos",
+  "type": "tf",
+  "statement": "Banda é a inclinação transversal temporária causada por vento, onda ou guinada.",
+  "answer": false,
+  "explanation": "Essa é o **adernamento**. Banda é a inclinação **permanente**, por pesos mal distribuídos, água a bordo ou GM negativo."
+ },
+ {
+  "id": "estabilidade-d019",
+  "module": "estabilidade",
+  "lesson": "estabilidade-04-pesos",
+  "type": "numeric",
+  "prompt": "Δ = 5,0 t. Um peso de 0,2 t é deslocado 1,5 m para boreste. Quanto G se move?",
+  "answer": 0.06,
+  "tolerance": 0,
+  "unit": "m",
+  "explanation": "GG' = w × d / Δ = 0,2 × 1,5 / 5,0 = **0,06 m** para boreste."
+ },
+ {
+  "id": "estabilidade-d020",
+  "module": "estabilidade",
+  "lesson": "estabilidade-04-pesos",
+  "type": "numeric",
+  "prompt": "Δ = 4,0 t; GM = 0,45 m. Sobem-se 0,1 t do porão para o teto, 2,0 m acima. Novo GM?",
+  "answer": 0.4,
+  "tolerance": 0,
+  "unit": "m",
+  "explanation": "GG' = 0,1 × 2,0 / 4,0 = 0,05 m para cima. GM = 0,45 − 0,05 = **0,40 m**."
+ },
+ {
+  "id": "estabilidade-d021",
+  "module": "estabilidade",
+  "lesson": "estabilidade-04-pesos",
+  "type": "numeric",
+  "prompt": "Δ = 4,0 t com KG = 1,0 m. Embarca-se 1,0 t a 2,0 m acima da quilha. Novo KG?",
+  "answer": 1.2,
+  "tolerance": 0,
+  "unit": "m",
+  "explanation": "KG = (4,0 × 1,0 + 1,0 × 2,0) / 5,0 = 6,0 / 5,0 = **1,2 m**."
+ },
+ {
+  "id": "estabilidade-d022",
+  "module": "estabilidade",
+  "lesson": "estabilidade-04-pesos",
+  "type": "match",
+  "prompt": "Associe o termo à definição",
+  "pairs": [
+   [
+    "Banda",
+    "Inclinação permanente"
+   ],
+   [
+    "Adernamento",
+    "Inclinação temporária"
+   ],
+   [
+    "Compasso",
+    "Calado AR menos calado AV"
+   ],
+   [
+    "Apopada",
+    "Calado AR maior"
+   ],
+   [
+    "Abicada",
+    "Calado AV maior"
+   ]
+  ],
+  "explanation": "Compasso (trim) é a diferença entre os calados a ré e a vante."
+ },
+ {
+  "id": "estabilidade-d023",
+  "module": "estabilidade",
+  "lesson": "estabilidade-05-superficie-livre-avarias",
+  "type": "tf",
+  "statement": "O efeito de superfície livre depende mais da quantidade de líquido no tanque do que da largura da superfície.",
+  "answer": false,
+  "explanation": "Conta a **largura** da superfície, que entra ao cubo. Um palmo d'água num porão largo pode ser pior que um tanque estreito quase vazio."
+ },
+ {
+  "id": "estabilidade-d024",
+  "module": "estabilidade",
+  "lesson": "estabilidade-05-superficie-livre-avarias",
+  "type": "tf",
+  "statement": "Manter os tanques cheios ou vazios, e não pela metade, reduz o efeito de superfície livre.",
+  "answer": true,
+  "explanation": "Também ajudam tanques divididos por anteparas longitudinais e porão seco."
+ },
+ {
+  "id": "estabilidade-d025",
+  "module": "estabilidade",
+  "lesson": "estabilidade-05-superficie-livre-avarias",
+  "type": "tf",
+  "statement": "O efeito de superfície livre equivale a uma subida virtual de G.",
+  "answer": true,
+  "explanation": "A embarcação se comporta como se G estivesse mais alto: GM menor."
+ },
+ {
+  "id": "estabilidade-d026",
+  "module": "estabilidade",
+  "lesson": "estabilidade-05-superficie-livre-avarias",
+  "type": "order",
+  "prompt": "Ordene a resposta a um alagamento",
+  "items": [
+   "Achar a entrada de água",
+   "Estancar (válvula, bujão)",
+   "Esgotar (bombas, baldes)",
+   "Pedir ajuda cedo pelo VHF"
+  ],
+  "explanation": "Peça ajuda antes de perder a energia; a bomba manual não depende da bateria."
+ },
+ {
+  "id": "estabilidade-d027",
+  "module": "estabilidade",
+  "lesson": "estabilidade-06-movimentos-carregamento",
+  "type": "tf",
+  "statement": "Embarcação dura tem GM grande e balanço rápido, curto e seco.",
+  "answer": true,
+  "explanation": "Mole: GM pequeno, balanço lento. Balanço cada vez mais lento indica estabilidade caindo."
+ },
+ {
+  "id": "estabilidade-d028",
+  "module": "estabilidade",
+  "lesson": "estabilidade-06-movimentos-carregamento",
+  "type": "tf",
+  "statement": "O balanço sincrônico se corrige mudando o rumo ou a velocidade.",
+  "answer": true,
+  "explanation": "Assim muda o período de encontro com as ondas e a ressonância acaba."
+ },
+ {
+  "id": "estabilidade-d029",
+  "module": "estabilidade",
+  "lesson": "estabilidade-06-movimentos-carregamento",
+  "type": "tf",
+  "statement": "Arfagem (caturro) é a rotação em torno do eixo longitudinal, de bordo a bordo.",
+  "answer": false,
+  "explanation": "Bordo a bordo é o **balanço** (*roll*). Arfagem é a rotação em torno do eixo **transversal**: proa e popa sobem e descem."
+ },
+ {
+  "id": "estabilidade-d030",
+  "module": "estabilidade",
+  "lesson": "estabilidade-06-movimentos-carregamento",
+  "type": "match",
+  "prompt": "Associe o movimento ao nome em inglês",
+  "pairs": [
+   [
+    "Balanço",
+    "Roll"
+   ],
+   [
+    "Arfagem",
+    "Pitch"
+   ],
+   [
+    "Guinada",
+    "Yaw"
+   ],
+   [
+    "Afundamento",
+    "Heave"
+   ],
+   [
+    "Deriva",
+    "Sway"
+   ]
+  ],
+  "explanation": "Avanço é *surge*."
+ },
+ {
+  "id": "estabilidade-d031",
+  "module": "estabilidade",
+  "lesson": "estabilidade-06-movimentos-carregamento",
+  "type": "tf",
+  "statement": "Pelo teste simplificado da MCA, boca de 3,0 m e período de balanço de 4 s indicam embarcação dura, aprovada.",
+  "answer": false,
+  "explanation": "O critério é período (s) **≤** boca (m). 4 s com 3 m de boca indica embarcação **mole**: é preciso baixar ou retirar pesos altos."
+ }
+]

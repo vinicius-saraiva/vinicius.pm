@@ -1,0 +1,487 @@
+[
+ {
+  "id": "meteorologia-d001",
+  "module": "meteorologia",
+  "lesson": "meteorologia-01-atmosfera-instrumentos",
+  "type": "tf",
+  "statement": "O barômetro aneroide, de cápsula metálica com vácuo, é o barômetro de bordo.",
+  "answer": true,
+  "explanation": "O de mercúrio é preciso mas frágil e impróprio para barco pequeno. O barógrafo é um aneroide que registra a tendência."
+ },
+ {
+  "id": "meteorologia-d002",
+  "module": "meteorologia",
+  "lesson": "meteorologia-01-atmosfera-instrumentos",
+  "type": "tf",
+  "statement": "Com o barco navegando, o anemômetro de bordo mede o vento real que o boletim informa.",
+  "answer": false,
+  "explanation": "Mede o **vento aparente**: o real combinado com o vento do próprio deslocamento. Só parado à deriva os dois praticamente coincidem."
+ },
+ {
+  "id": "meteorologia-d003",
+  "module": "meteorologia",
+  "lesson": "meteorologia-01-atmosfera-instrumentos",
+  "type": "tf",
+  "statement": "Temperatura do ar 22 °C e ponto de orvalho 21 °C indicam risco alto de névoa ou nevoeiro.",
+  "answer": true,
+  "explanation": "T − Td de 1 a 2 °C: ar quase saturado. Basta pouco resfriamento para condensar."
+ },
+ {
+  "id": "meteorologia-d004",
+  "module": "meteorologia",
+  "lesson": "meteorologia-01-atmosfera-instrumentos",
+  "type": "numeric",
+  "prompt": "Barômetro: 1015 hPa às 0900 e 1008 hPa às 1200. Quantos hPa caiu em 3 horas?",
+  "answer": 7,
+  "tolerance": 0,
+  "unit": "hPa",
+  "explanation": "1015 − 1008 = **7 hPa** em 3 h: mais de 6 hPa, queda \"muito rápida\" (Met Office). Sistema intenso se aproximando."
+ },
+ {
+  "id": "meteorologia-d005",
+  "module": "meteorologia",
+  "lesson": "meteorologia-01-atmosfera-instrumentos",
+  "type": "match",
+  "prompt": "Associe o instrumento ao que mede",
+  "pairs": [
+   [
+    "Psicrômetro",
+    "Umidade e ponto de orvalho"
+   ],
+   [
+    "Anemômetro",
+    "Velocidade do vento"
+   ],
+   [
+    "Anemoscópio",
+    "Direção do vento"
+   ],
+   [
+    "Barógrafo",
+    "Registro da pressão"
+   ],
+   [
+    "Pluviômetro",
+    "Chuva acumulada"
+   ]
+  ],
+  "explanation": "Psicrômetro: bulbo seco e bulbo úmido; a diferença, numa tabela, dá UR e Td."
+ },
+ {
+  "id": "meteorologia-d006",
+  "module": "meteorologia",
+  "lesson": "meteorologia-02-vento-circulacao",
+  "type": "tf",
+  "statement": "No Hemisfério Sul, de costas para o vento, a baixa pressão fica à esquerda.",
+  "answer": false,
+  "explanation": "Isso é a regra do Hemisfério **Norte**. No Hemisfério Sul a baixa fica à **direita** (e um pouco à frente, por causa do atrito)."
+ },
+ {
+  "id": "meteorologia-d007",
+  "module": "meteorologia",
+  "lesson": "meteorologia-02-vento-circulacao",
+  "type": "tf",
+  "statement": "No Hemisfério Sul, o vento gira no sentido horário em torno da baixa, convergindo para o centro.",
+  "answer": true,
+  "explanation": "No HS: baixa gira horário e converge; alta gira anti-horário e diverge. No HN, o contrário."
+ },
+ {
+  "id": "meteorologia-d008",
+  "module": "meteorologia",
+  "lesson": "meteorologia-02-vento-circulacao",
+  "type": "tf",
+  "statement": "A brisa terrestre (terral) sopra do mar para a terra durante o dia.",
+  "answer": false,
+  "explanation": "De dia sopra a **brisa marítima** (do mar para a terra). O terral sopra da terra para o mar, de madrugada."
+ },
+ {
+  "id": "meteorologia-d009",
+  "module": "meteorologia",
+  "lesson": "meteorologia-03-beaufort-mar",
+  "type": "tf",
+  "statement": "Marulho é a onda gerada pelo vento que sopra no próprio local.",
+  "answer": false,
+  "explanation": "Essa é a **vaga**. O marulho saiu da área geradora e viaja longe: longo, regular, de período grande."
+ },
+ {
+  "id": "meteorologia-d010",
+  "module": "meteorologia",
+  "lesson": "meteorologia-03-beaufort-mar",
+  "type": "tf",
+  "statement": "A altura da vaga depende da força do vento, da duração e da pista (fetch).",
+  "answer": true,
+  "explanation": "Enseada abrigada tem pista curta; o SW atrás de uma frente sobre centenas de milhas tem pista enorme."
+ },
+ {
+  "id": "meteorologia-d011",
+  "module": "meteorologia",
+  "lesson": "meteorologia-03-beaufort-mar",
+  "type": "numeric",
+  "prompt": "A partir de quantos nós começa a força 7 Beaufort, limiar do aviso de vento forte?",
+  "answer": 28,
+  "tolerance": 0,
+  "unit": "nós",
+  "explanation": "Força 7 = **28** a 33 nós. Limites inferiores das forças 4 a 12: 11, 17, 22, 28, 34, 41, 48, 56, 64."
+ },
+ {
+  "id": "meteorologia-d012",
+  "module": "meteorologia",
+  "lesson": "meteorologia-03-beaufort-mar",
+  "type": "numeric",
+  "prompt": "Vento de 35 nós corresponde a que força Beaufort?",
+  "answer": 8,
+  "tolerance": 0,
+  "explanation": "Força 8 = 34 a 40 nós. 35 nós cai na força **8** (muito forte)."
+ },
+ {
+  "id": "meteorologia-d013",
+  "module": "meteorologia",
+  "lesson": "meteorologia-03-beaufort-mar",
+  "type": "order",
+  "prompt": "Ordene da menor para a maior força Beaufort",
+  "items": [
+   "Calmaria",
+   "Aragem",
+   "Moderado",
+   "Fresco",
+   "Forte",
+   "Duro"
+  ],
+  "explanation": "0 calmaria, 2 aragem, 4 moderado, 5 fresco, 7 forte, 9 duro."
+ },
+ {
+  "id": "meteorologia-d014",
+  "module": "meteorologia",
+  "lesson": "meteorologia-04-nuvens",
+  "type": "tf",
+  "statement": "O nimbostrato é a nuvem que produz trovoada, granizo e rajadas violentas.",
+  "answer": false,
+  "explanation": "Isso é o **cumulonimbo** (Cb). O nimbostrato dá chuva ou chuvisco contínuo por horas."
+ },
+ {
+  "id": "meteorologia-d015",
+  "module": "meteorologia",
+  "lesson": "meteorologia-04-nuvens",
+  "type": "tf",
+  "statement": "O cirrostrato forma halo em volta do sol ou da lua.",
+  "answer": true,
+  "explanation": "Véu branco de cristais de gelo; indica umidade crescendo em altitude e chuva possível em 12 a 24 h."
+ },
+ {
+  "id": "meteorologia-d016",
+  "module": "meteorologia",
+  "lesson": "meteorologia-04-nuvens",
+  "type": "numeric",
+  "prompt": "Intervalo de 12 s entre o relâmpago e o trovão. A que distância está a trovoada?",
+  "answer": 4,
+  "tolerance": 0,
+  "unit": "km",
+  "explanation": "O som leva cerca de 3 s por quilômetro: 12 ÷ 3 = **4 km**."
+ },
+ {
+  "id": "meteorologia-d017",
+  "module": "meteorologia",
+  "lesson": "meteorologia-04-nuvens",
+  "type": "match",
+  "prompt": "Associe o gênero à família",
+  "pairs": [
+   [
+    "Cirrus",
+    "Altas"
+   ],
+   [
+    "Altocumulus",
+    "Médias"
+   ],
+   [
+    "Stratus",
+    "Baixas"
+   ],
+   [
+    "Cumulonimbus",
+    "Desenvolvimento vertical"
+   ]
+  ],
+  "explanation": "Altas: Ci, Cc, Cs. Médias: Ac, As. Baixas: St, Sc, Ns. Vertical: Cu, Cb."
+ },
+ {
+  "id": "meteorologia-d018",
+  "module": "meteorologia",
+  "lesson": "meteorologia-04-nuvens",
+  "type": "match",
+  "prompt": "Associe a nuvem ao que costuma indicar",
+  "pairs": [
+   [
+    "Cumulonimbus",
+    "Trovoada e rajadas"
+   ],
+   [
+    "Nimbostratus",
+    "Chuva contínua"
+   ],
+   [
+    "Cirrostratus",
+    "Halo no sol"
+   ],
+   [
+    "Cumulus humilis",
+    "Bom tempo"
+   ]
+  ],
+  "explanation": "Cb é a nuvem que mais ameaça embarcações pequenas."
+ },
+ {
+  "id": "meteorologia-d019",
+  "module": "meteorologia",
+  "lesson": "meteorologia-05-nevoeiros",
+  "type": "tf",
+  "statement": "O nevoeiro de advecção se forma quando ar quente e úmido se desloca sobre água mais fria.",
+  "answer": true,
+  "explanation": "É o nevoeiro típico do mar: persiste de dia e com vento moderado. Comum no Sul no inverno e na primavera."
+ },
+ {
+  "id": "meteorologia-d020",
+  "module": "meteorologia",
+  "lesson": "meteorologia-05-nevoeiros",
+  "type": "tf",
+  "statement": "O nevoeiro de radiação costuma persistir por dias, mesmo com vento moderado.",
+  "answer": false,
+  "explanation": "O de radiação nasce em noite clara e calma, sobre terra, e **dissipa** com o sol da manhã. Quem pode durar dias é o de advecção."
+ },
+ {
+  "id": "meteorologia-d021",
+  "module": "meteorologia",
+  "lesson": "meteorologia-05-nevoeiros",
+  "type": "tf",
+  "statement": "Em visibilidade restrita, embarcação de propulsão mecânica com seguimento emite um apito longo a intervalos de no máximo 2 minutos.",
+  "answer": true,
+  "explanation": "Regra 35. Parada sem seguimento: dois longos. Veleiro: um longo seguido de dois curtos."
+ },
+ {
+  "id": "meteorologia-d022",
+  "module": "meteorologia",
+  "lesson": "meteorologia-05-nevoeiros",
+  "type": "match",
+  "prompt": "Associe o nevoeiro ao modo de formação",
+  "pairs": [
+   [
+    "Advecção",
+    "Ar quente sobre água fria"
+   ],
+   [
+    "Radiação",
+    "Noite clara e calma"
+   ],
+   [
+    "Frontal",
+    "Chuva caindo em ar frio"
+   ],
+   [
+    "De vapor",
+    "Ar frio sobre água quente"
+   ]
+  ],
+  "explanation": "Nevoeiro: visibilidade abaixo de 1 km. O de vapor é raro no Brasil."
+ },
+ {
+  "id": "meteorologia-d023",
+  "module": "meteorologia",
+  "lesson": "meteorologia-06-massas-frentes",
+  "type": "tf",
+  "statement": "Os triângulos e semicírculos das frentes apontam para o lado de onde a frente vem.",
+  "answer": false,
+  "explanation": "Apontam para o lado **para onde a frente avança**. No Sul do Brasil a frente fria avança para NE."
+ },
+ {
+  "id": "meteorologia-d024",
+  "module": "meteorologia",
+  "lesson": "meteorologia-06-massas-frentes",
+  "type": "tf",
+  "statement": "No Hemisfério Sul, na passagem da frente fria, o vento ronda de N/NW para SW/S, no sentido anti-horário.",
+  "answer": true,
+  "explanation": "No Hemisfério Norte ronda de SW para NW, no sentido horário: o princípio é o mesmo, espelhado."
+ },
+ {
+  "id": "meteorologia-d025",
+  "module": "meteorologia",
+  "lesson": "meteorologia-06-massas-frentes",
+  "type": "match",
+  "prompt": "Associe a frente ao símbolo",
+  "pairs": [
+   [
+    "Fria",
+    "Triângulos"
+   ],
+   [
+    "Quente",
+    "Semicírculos"
+   ],
+   [
+    "Oclusa",
+    "Alternados do mesmo lado"
+   ],
+   [
+    "Estacionária",
+    "Alternados em lados opostos"
+   ]
+  ],
+  "explanation": "Nas cartas coloridas: fria azul, quente encarnada, oclusa roxa."
+ },
+ {
+  "id": "meteorologia-d026",
+  "module": "meteorologia",
+  "lesson": "meteorologia-06-massas-frentes",
+  "type": "order",
+  "prompt": "Ordene a passagem de uma frente fria no Sul e Sudeste",
+  "items": [
+   "NE rondando para N/NW, pressão caindo",
+   "N/NW rajado, Cb no horizonte SW",
+   "Virada brusca para SW/S, pancadas",
+   "Vento S/SE, pressão subindo, céu limpo",
+   "Vento volta para E/NE"
+  ],
+  "explanation": "Mnemônico N-N-S: Nordeste, Noroeste, Sudoeste."
+ },
+ {
+  "id": "meteorologia-d027",
+  "module": "meteorologia",
+  "lesson": "meteorologia-07-ciclones-ventos-brasil",
+  "type": "tf",
+  "statement": "Ciclones tropicais (furacões) são frequentes no Atlântico Sul.",
+  "answer": false,
+  "explanation": "São **raríssimos**: água mais fria, cisalhamento forte em altitude e ZCIT quase sem descer ao sul do equador. O Catarina (2004) foi a exceção."
+ },
+ {
+  "id": "meteorologia-d028",
+  "module": "meteorologia",
+  "lesson": "meteorologia-07-ciclones-ventos-brasil",
+  "type": "tf",
+  "statement": "A Alta Subtropical do Atlântico Sul dá o vento NE e E típico da costa do Sudeste.",
+  "answer": true,
+  "explanation": "Ela gira no sentido anti-horário; no seu lado oeste, junto à costa, o vento sopra de NE e E."
+ },
+ {
+  "id": "meteorologia-d029",
+  "module": "meteorologia",
+  "lesson": "meteorologia-08-cartas-sinoticas-satelite",
+  "type": "tf",
+  "statement": "Na barba de vento, a haste aponta para onde o vento vai.",
+  "answer": false,
+  "explanation": "A haste aponta para **de onde o vento vem**. Meia barba 5 nós, barba 10, flâmula 50."
+ },
+ {
+  "id": "meteorologia-d030",
+  "module": "meteorologia",
+  "lesson": "meteorologia-08-cartas-sinoticas-satelite",
+  "type": "tf",
+  "statement": "Na imagem infravermelha, quanto mais frio (alto) o topo da nuvem, mais branca ela aparece.",
+  "answer": true,
+  "explanation": "O IR mostra a temperatura do topo, de dia e de noite; separa nuvem alta de baixa. Nevoeiro aparece cinza no IR."
+ },
+ {
+  "id": "meteorologia-d031",
+  "module": "meteorologia",
+  "lesson": "meteorologia-08-cartas-sinoticas-satelite",
+  "type": "numeric",
+  "prompt": "Barba de vento com 2 barbas inteiras e 1 meia barba. Velocidade?",
+  "answer": 25,
+  "tolerance": 0,
+  "unit": "nós",
+  "explanation": "2 × 10 + 5 = **25 nós**."
+ },
+ {
+  "id": "meteorologia-d032",
+  "module": "meteorologia",
+  "lesson": "meteorologia-08-cartas-sinoticas-satelite",
+  "type": "numeric",
+  "prompt": "Barba de vento com 1 flâmula e 1 barba inteira. Velocidade?",
+  "answer": 60,
+  "tolerance": 0,
+  "unit": "nós",
+  "explanation": "Flâmula 50 + barba 10 = **60 nós**."
+ },
+ {
+  "id": "meteorologia-d033",
+  "module": "meteorologia",
+  "lesson": "meteorologia-08-cartas-sinoticas-satelite",
+  "type": "numeric",
+  "prompt": "Na estação da carta sinótica, a pressão aparece como `985`. Qual a pressão em hPa?",
+  "answer": 998.5,
+  "tolerance": 0,
+  "unit": "hPa",
+  "explanation": "Três algarismos com décimos, sem o 9 ou 10 inicial: 985 → **998,5 hPa** (132 seria 1013,2 hPa)."
+ },
+ {
+  "id": "meteorologia-d034",
+  "module": "meteorologia",
+  "lesson": "meteorologia-08-cartas-sinoticas-satelite",
+  "type": "order",
+  "prompt": "Ordene a estimativa do vento pelas isóbaras (Hemisfério Sul)",
+  "items": [
+   "Achar a baixa e a alta mais próximas",
+   "Pôr a baixa à direita de quem olha para onde o vento vai",
+   "Girar 10° a 20° em direção à baixa",
+   "Avaliar a força pelo espaçamento"
+  ],
+  "explanation": "Isóbaras pela metade da distância dão aproximadamente o dobro do vento, na mesma latitude."
+ },
+ {
+  "id": "meteorologia-d035",
+  "module": "meteorologia",
+  "lesson": "meteorologia-09-boletins-avisos",
+  "type": "tf",
+  "statement": "Os horários do METEOROMARINHA vêm em hora de Brasília.",
+  "answer": false,
+  "explanation": "Vêm em **UTC**. Hora de Brasília = UTC − 3."
+ },
+ {
+  "id": "meteorologia-d036",
+  "module": "meteorologia",
+  "lesson": "meteorologia-09-boletins-avisos",
+  "type": "numeric",
+  "prompt": "Aviso válido \"A PARTIR DE 281500\". A que horas de Brasília começa?",
+  "answer": 1200,
+  "tolerance": 0,
+  "pad": 4,
+  "explanation": "1500 UTC − 3 h = **1200** de Brasília, dia 28."
+ },
+ {
+  "id": "meteorologia-d037",
+  "module": "meteorologia",
+  "lesson": "meteorologia-09-boletins-avisos",
+  "type": "match",
+  "prompt": "Associe o aviso de mau tempo ao critério",
+  "pairs": [
+   [
+    "Vento forte",
+    "Força 7 ou mais"
+   ],
+   [
+    "Mar grosso",
+    "Ondas de 3 m ou mais"
+   ],
+   [
+    "Baixa visibilidade",
+    "1 km ou menos"
+   ],
+   [
+    "Ressaca",
+    "2,5 m ou mais na costa"
+   ]
+  ],
+  "explanation": "Mar grosso: em águas profundas. Critérios da NORMAM-701/DHN."
+ },
+ {
+  "id": "meteorologia-d038",
+  "module": "meteorologia",
+  "lesson": "meteorologia-09-boletins-avisos",
+  "type": "order",
+  "prompt": "Ordene as partes do METEOROMARINHA",
+  "items": [
+   "Avisos de mau tempo",
+   "Análise do tempo",
+   "Previsão do tempo"
+  ],
+  "explanation": "Parte Um avisos; Parte Dois análise sinótica; Parte Três previsão por área."
+ }
+]

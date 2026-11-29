@@ -1,0 +1,491 @@
+[
+ {
+  "id": "carta-f001",
+  "module": "carta",
+  "lesson": "carta-01-mercator",
+  "front": "Projeção das cartas náuticas brasileiras",
+  "back": "Mercator (conforme). Cartas para derrota ortodrômica: gnomônica."
+ },
+ {
+  "id": "carta-f002",
+  "module": "carta",
+  "lesson": "carta-01-mercator",
+  "front": "Loxodromia na carta de Mercator",
+  "back": "Linha reta (rumo constante)."
+ },
+ {
+  "id": "carta-f003",
+  "module": "carta",
+  "lesson": "carta-01-mercator",
+  "front": "Onde se mede distância na carta?",
+  "back": "Na escala de latitudes (bordas laterais), na altura do trecho."
+ },
+ {
+  "id": "carta-f004",
+  "module": "carta",
+  "lesson": "carta-01-mercator",
+  "front": "1 milha náutica",
+  "back": "1.852 m = 1' de latitude."
+ },
+ {
+  "id": "carta-f005",
+  "module": "carta",
+  "lesson": "carta-01-mercator",
+  "front": "Latitudes crescidas",
+  "back": "Os paralelos se afastam com a latitude; a escala de latitudes varia."
+ },
+ {
+  "id": "carta-f006",
+  "module": "carta",
+  "lesson": "carta-02-escalas",
+  "front": "Maior escala: 1:25.000 ou 1:300.000?",
+  "back": "1:25.000 (menor denominador, mais detalhe)."
+ },
+ {
+  "id": "carta-f007",
+  "module": "carta",
+  "lesson": "carta-02-escalas",
+  "front": "Cartas gerais",
+  "back": "Escala menor que 1:3.000.000."
+ },
+ {
+  "id": "carta-f008",
+  "module": "carta",
+  "lesson": "carta-02-escalas",
+  "front": "Cartas de pequenos trechos",
+  "back": "Entre 1:500.000 e 1:150.000; navegação costeira."
+ },
+ {
+  "id": "carta-f009",
+  "module": "carta",
+  "lesson": "carta-02-escalas",
+  "front": "Cartas particulares",
+  "back": "Maiores que 1:150.000: de aproximação e de porto. Planos: ≥ 1:25.000."
+ },
+ {
+  "id": "carta-f010",
+  "module": "carta",
+  "lesson": "carta-02-escalas",
+  "front": "1:50.000: 2 km medem...",
+  "back": "40 mm na carta."
+ },
+ {
+  "id": "carta-f011",
+  "module": "carta",
+  "lesson": "carta-03-coordenadas",
+  "front": "Formato de posição",
+  "back": "`23° 04,5' S  043° 12,0' W`: minutos e décimos, longitude com 3 dígitos."
+ },
+ {
+  "id": "carta-f012",
+  "module": "carta",
+  "lesson": "carta-03-coordenadas",
+  "front": "Hemisfério sul na carta",
+  "back": "A latitude cresce para baixo."
+ },
+ {
+  "id": "carta-f013",
+  "module": "carta",
+  "lesson": "carta-03-coordenadas",
+  "front": "0,1' de latitude",
+  "back": "≈ 185 m = 1 amarra."
+ },
+ {
+  "id": "carta-f014",
+  "module": "carta",
+  "lesson": "carta-03-coordenadas",
+  "front": "1' de longitude em 23° S",
+  "back": "≈ 0,92 M (cos 23°)."
+ },
+ {
+  "id": "carta-f015",
+  "module": "carta",
+  "lesson": "carta-04-titulo-datum",
+  "front": "Profundidades da carta são referidas a...",
+  "back": "Nível de redução (NR)."
+ },
+ {
+  "id": "carta-f016",
+  "module": "carta",
+  "lesson": "carta-04-titulo-datum",
+  "front": "Altitudes da carta são referidas a...",
+  "back": "Nível médio do mar."
+ },
+ {
+  "id": "carta-f017",
+  "module": "carta",
+  "lesson": "carta-04-titulo-datum",
+  "front": "Profundidade real",
+  "back": "Profundidade da carta + altura da maré."
+ },
+ {
+  "id": "carta-f018",
+  "module": "carta",
+  "lesson": "carta-04-titulo-datum",
+  "front": "Datum do GNSS",
+  "back": "WGS-84 (SIRGAS2000 coincide na prática). Carta em datum antigo traz nota de correção."
+ },
+ {
+  "id": "carta-f019",
+  "module": "carta",
+  "lesson": "carta-04-titulo-datum",
+  "front": "Aviso Permanente: como corrigir",
+  "back": "Tinta violeta; número e ano no canto esquerdo da margem inferior."
+ },
+ {
+  "id": "carta-f020",
+  "module": "carta",
+  "lesson": "carta-04-titulo-datum",
+  "front": "Aviso Temporário e Aviso-Rádio",
+  "back": "A lápis."
+ },
+ {
+  "id": "carta-f021",
+  "module": "carta",
+  "lesson": "carta-05-profundidades-fundo",
+  "front": "O que é?",
+  "back": "Sondagem: 7,4 m abaixo do NR.",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"60\" y=\"10\" width=\"200\" height=\"140\" fill=\"var(--fig-water)\" stroke=\"var(--fig-line)\" stroke-width=\"1\" rx=\"10\"/><text x=\"162\" y=\"88\" font-family=\"inherit\" font-size=\"26\" text-anchor=\"end\" fill=\"var(--fig-ink)\" font-style=\"italic\">7</text><text x=\"163\" y=\"92\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-style=\"italic\">4</text></svg>",
+   "alt": "Sondagem 7 com 4 subscrito."
+  }
+ },
+ {
+  "id": "carta-f022",
+  "module": "carta",
+  "lesson": "carta-05-profundidades-fundo",
+  "front": "O que é?",
+  "back": "Altura que descobre: 2,4 m acima do NR.",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"60\" y=\"10\" width=\"200\" height=\"140\" fill=\"var(--fig-water)\" stroke=\"var(--fig-line)\" stroke-width=\"1\" rx=\"10\"/><text x=\"162\" y=\"88\" font-family=\"inherit\" font-size=\"26\" text-anchor=\"end\" fill=\"var(--fig-ink)\" font-style=\"italic\">2</text><text x=\"163\" y=\"92\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-style=\"italic\">4</text><line x1=\"145.9\" y1=\"91\" x2=\"170\" y2=\"91\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/></svg>",
+   "alt": "Número 2 com 4 subscrito, sublinhado."
+  }
+ },
+ {
+  "id": "carta-f023",
+  "module": "carta",
+  "lesson": "carta-05-profundidades-fundo",
+  "front": "O que é?",
+  "back": "Isobatimétrica de 10 m.",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"60\" y=\"10\" width=\"200\" height=\"140\" fill=\"var(--fig-water)\" stroke=\"var(--fig-line)\" stroke-width=\"1\" rx=\"10\"/><path d=\"M70,120 Q120,40 170,80 Q220,120 250,40\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" stroke-dasharray=\"8 3\"/><text x=\"178\" y=\"102\" font-family=\"inherit\" font-size=\"14\" text-anchor=\"start\" fill=\"var(--fig-muted)\" font-style=\"italic\">10</text></svg>",
+   "alt": "Linha tracejada com o número 10."
+  }
+ },
+ {
+  "id": "carta-f024",
+  "module": "carta",
+  "lesson": "carta-05-profundidades-fundo",
+  "front": "A / L / Arg",
+  "back": "Areia / lama / argila."
+ },
+ {
+  "id": "carta-f025",
+  "module": "carta",
+  "lesson": "carta-05-profundidades-fundo",
+  "front": "P / C / S (carta brasileira)",
+  "back": "Pedras / cascalho / seixos. (Na INT 1, S = sand!)"
+ },
+ {
+  "id": "carta-f026",
+  "module": "carta",
+  "lesson": "carta-05-profundidades-fundo",
+  "front": "Cor / Con / R",
+  "back": "Coral / conchas / rocha."
+ },
+ {
+  "id": "carta-f027",
+  "module": "carta",
+  "lesson": "carta-05-profundidades-fundo",
+  "front": "Af.L.Con",
+  "back": "Areia fina com lama e conchas."
+ },
+ {
+  "id": "carta-f028",
+  "module": "carta",
+  "lesson": "carta-05-profundidades-fundo",
+  "front": "A/L",
+  "back": "Areia sobre lama (duas camadas)."
+ },
+ {
+  "id": "carta-f029",
+  "module": "carta",
+  "lesson": "carta-06-perigos",
+  "front": "O que é?",
+  "back": "Rocha à flor d'água no NR.",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"60\" y=\"10\" width=\"200\" height=\"140\" fill=\"var(--fig-water)\" stroke=\"var(--fig-line)\" stroke-width=\"1\" rx=\"10\"/><line x1=\"140.2\" y1=\"80\" x2=\"179.8\" y2=\"80\" stroke=\"var(--fig-ink)\" stroke-width=\"3.5200000000000005\" fill=\"none\"/><line x1=\"160\" y1=\"60.2\" x2=\"160\" y2=\"99.8\" stroke=\"var(--fig-ink)\" stroke-width=\"3.5200000000000005\" fill=\"none\"/><circle cx=\"171\" cy=\"91\" r=\"3.5\" fill=\"var(--fig-ink)\"/><circle cx=\"149\" cy=\"91\" r=\"3.5\" fill=\"var(--fig-ink)\"/><circle cx=\"171\" cy=\"69\" r=\"3.5\" fill=\"var(--fig-ink)\"/><circle cx=\"149\" cy=\"69\" r=\"3.5\" fill=\"var(--fig-ink)\"/></svg>",
+   "alt": "Cruz com quatro pontos."
+  }
+ },
+ {
+  "id": "carta-f030",
+  "module": "carta",
+  "lesson": "carta-06-perigos",
+  "front": "O que é?",
+  "back": "Rocha que cobre e descobre (0,8 m acima do NR).",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"60\" y=\"10\" width=\"200\" height=\"140\" fill=\"var(--fig-water)\" stroke=\"var(--fig-line)\" stroke-width=\"1\" rx=\"10\"/><line x1=\"146\" y1=\"60.2\" x2=\"146\" y2=\"99.8\" stroke=\"var(--fig-ink)\" stroke-width=\"3.5200000000000005\" fill=\"none\"/><line x1=\"163.1\" y1=\"70.1\" x2=\"128.9\" y2=\"89.9\" stroke=\"var(--fig-ink)\" stroke-width=\"3.5200000000000005\" fill=\"none\"/><line x1=\"163.1\" y1=\"89.9\" x2=\"128.9\" y2=\"70.1\" stroke=\"var(--fig-ink)\" stroke-width=\"3.5200000000000005\" fill=\"none\"/><text x=\"178\" y=\"72\" font-family=\"inherit\" font-size=\"16\" text-anchor=\"start\" fill=\"var(--fig-ink)\">(0</text><text x=\"197\" y=\"78\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">8</text><text x=\"206\" y=\"72\" font-family=\"inherit\" font-size=\"16\" text-anchor=\"start\" fill=\"var(--fig-ink)\">)</text></svg>",
+   "alt": "Asterisco com (0 8)."
+  }
+ },
+ {
+  "id": "carta-f031",
+  "module": "carta",
+  "lesson": "carta-06-perigos",
+  "front": "O que é?",
+  "back": "Rocha submersa perigosa, profundidade desconhecida.",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"60\" y=\"10\" width=\"200\" height=\"140\" fill=\"var(--fig-water)\" stroke=\"var(--fig-line)\" stroke-width=\"1\" rx=\"10\"/><circle cx=\"160\" cy=\"80\" r=\"30\" fill=\"var(--fig-shallow)\" stroke=\"var(--fig-ink)\" stroke-width=\"2.6\" stroke-dasharray=\"3 5\"/><line x1=\"144\" y1=\"80\" x2=\"176\" y2=\"80\" stroke=\"var(--fig-ink)\" stroke-width=\"3.2\" fill=\"none\"/><line x1=\"160\" y1=\"64\" x2=\"160\" y2=\"96\" stroke=\"var(--fig-ink)\" stroke-width=\"3.2\" fill=\"none\"/></svg>",
+   "alt": "Cruz em círculo pontilhado."
+  }
+ },
+ {
+  "id": "carta-f032",
+  "module": "carta",
+  "lesson": "carta-06-perigos",
+  "front": "O que é?",
+  "back": "Casco soçobrado perigoso, profundidade desconhecida.",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"60\" y=\"10\" width=\"200\" height=\"140\" fill=\"var(--fig-water)\" stroke=\"var(--fig-line)\" stroke-width=\"1\" rx=\"10\"/><circle cx=\"160\" cy=\"80\" r=\"32\" fill=\"var(--fig-shallow)\" stroke=\"var(--fig-ink)\" stroke-width=\"2.6\" stroke-dasharray=\"3 5\"/><line x1=\"138\" y1=\"80\" x2=\"182\" y2=\"80\" stroke=\"var(--fig-ink)\" stroke-width=\"3.2\" fill=\"none\"/><line x1=\"160\" y1=\"68\" x2=\"160\" y2=\"92\" stroke=\"var(--fig-ink)\" stroke-width=\"3.2\" fill=\"none\"/><line x1=\"150\" y1=\"72\" x2=\"150\" y2=\"88\" stroke=\"var(--fig-ink)\" stroke-width=\"3.2\" fill=\"none\"/><line x1=\"170\" y1=\"72\" x2=\"170\" y2=\"88\" stroke=\"var(--fig-ink)\" stroke-width=\"3.2\" fill=\"none\"/></svg>",
+   "alt": "Casco em círculo pontilhado."
+  }
+ },
+ {
+  "id": "carta-f033",
+  "module": "carta",
+  "lesson": "carta-06-perigos",
+  "front": "O que é?",
+  "back": "Casco soçobrado não perigoso (supostamente mais de 20 m).",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"60\" y=\"10\" width=\"200\" height=\"140\" fill=\"var(--fig-water)\" stroke=\"var(--fig-line)\" stroke-width=\"1\" rx=\"10\"/><line x1=\"138\" y1=\"80\" x2=\"182\" y2=\"80\" stroke=\"var(--fig-ink)\" stroke-width=\"3.2\" fill=\"none\"/><line x1=\"160\" y1=\"68\" x2=\"160\" y2=\"92\" stroke=\"var(--fig-ink)\" stroke-width=\"3.2\" fill=\"none\"/><line x1=\"150\" y1=\"72\" x2=\"150\" y2=\"88\" stroke=\"var(--fig-ink)\" stroke-width=\"3.2\" fill=\"none\"/><line x1=\"170\" y1=\"72\" x2=\"170\" y2=\"88\" stroke=\"var(--fig-ink)\" stroke-width=\"3.2\" fill=\"none\"/></svg>",
+   "alt": "Casco sem círculo."
+  }
+ },
+ {
+  "id": "carta-f034",
+  "module": "carta",
+  "lesson": "carta-06-perigos",
+  "front": "O que é?",
+  "back": "Obstrução, profundidade desconhecida.",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"60\" y=\"10\" width=\"200\" height=\"140\" fill=\"var(--fig-water)\" stroke=\"var(--fig-line)\" stroke-width=\"1\" rx=\"10\"/><circle cx=\"140\" cy=\"80\" r=\"28\" fill=\"var(--fig-shallow)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\" stroke-dasharray=\"2 3\"/><text x=\"176\" y=\"86\" font-family=\"inherit\" font-size=\"16\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-style=\"italic\">Obst</text></svg>",
+   "alt": "Círculo pontilhado com Obst."
+  }
+ },
+ {
+  "id": "carta-f035",
+  "module": "carta",
+  "lesson": "carta-06-perigos",
+  "front": "O que é?",
+  "back": "Fundo sujo / restos de casco: evitar fundeio e arrasto.",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"60\" y=\"10\" width=\"200\" height=\"140\" fill=\"var(--fig-water)\" stroke=\"var(--fig-line)\" stroke-width=\"1\" rx=\"10\"/><line x1=\"152.3\" y1=\"62.4\" x2=\"152.3\" y2=\"97.6\" stroke=\"var(--fig-ink)\" stroke-width=\"3.3000000000000003\" fill=\"none\"/><line x1=\"167.7\" y1=\"62.4\" x2=\"167.7\" y2=\"97.6\" stroke=\"var(--fig-ink)\" stroke-width=\"3.3000000000000003\" fill=\"none\"/><line x1=\"142.4\" y1=\"72.3\" x2=\"177.6\" y2=\"72.3\" stroke=\"var(--fig-ink)\" stroke-width=\"3.3000000000000003\" fill=\"none\"/><line x1=\"142.4\" y1=\"87.7\" x2=\"177.6\" y2=\"87.7\" stroke=\"var(--fig-ink)\" stroke-width=\"3.3000000000000003\" fill=\"none\"/></svg>",
+   "alt": "Sinal cerquilha."
+  }
+ },
+ {
+  "id": "carta-f036",
+  "module": "carta",
+  "lesson": "carta-06-perigos",
+  "front": "O que é?",
+  "back": "Recife de coral sempre encoberto.",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"60\" y=\"10\" width=\"200\" height=\"140\" fill=\"var(--fig-water)\" stroke=\"var(--fig-line)\" stroke-width=\"1\" rx=\"10\"/><path d=\"M95,110 Q85,60 140,45 Q215,35 225,85 Q228,122 170,122 Q120,126 95,110 Z\" fill=\"var(--fig-shallow)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\" stroke-dasharray=\"2 3\"/><line x1=\"120\" y1=\"80\" x2=\"130\" y2=\"80\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\" fill=\"none\"/><line x1=\"125\" y1=\"75\" x2=\"125\" y2=\"85\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\" fill=\"none\"/><line x1=\"155\" y1=\"70\" x2=\"165\" y2=\"70\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\" fill=\"none\"/><line x1=\"160\" y1=\"65\" x2=\"160\" y2=\"75\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\" fill=\"none\"/><line x1=\"190\" y1=\"88\" x2=\"200\" y2=\"88\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\" fill=\"none\"/><line x1=\"195\" y1=\"83\" x2=\"195\" y2=\"93\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\" fill=\"none\"/><line x1=\"145\" y1=\"103\" x2=\"155\" y2=\"103\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\" fill=\"none\"/><line x1=\"150\" y1=\"98\" x2=\"150\" y2=\"108\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\" fill=\"none\"/><text x=\"178\" y=\"108\" font-family=\"inherit\" font-size=\"14\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-style=\"italic\">Cor</text></svg>",
+   "alt": "Área pontilhada com cruzes e Cor."
+  }
+ },
+ {
+  "id": "carta-f037",
+  "module": "carta",
+  "lesson": "carta-06-perigos",
+  "front": "O que é?",
+  "back": "Linha de perigo envolvendo pedras.",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"60\" y=\"10\" width=\"200\" height=\"140\" fill=\"var(--fig-water)\" stroke=\"var(--fig-line)\" stroke-width=\"1\" rx=\"10\"/><path d=\"M100,120 Q90,60 140,40 Q210,25 220,80 Q228,125 170,128 Q130,132 100,120 Z\" fill=\"var(--fig-shallow)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\" stroke-dasharray=\"2 3\"/><line x1=\"150\" y1=\"71.2\" x2=\"150\" y2=\"92.8\" stroke=\"var(--fig-ink)\" stroke-width=\"1.92\" fill=\"none\"/><line x1=\"159.4\" y1=\"76.6\" x2=\"140.6\" y2=\"87.4\" stroke=\"var(--fig-ink)\" stroke-width=\"1.92\" fill=\"none\"/><line x1=\"159.4\" y1=\"87.4\" x2=\"140.6\" y2=\"76.6\" stroke=\"var(--fig-ink)\" stroke-width=\"1.92\" fill=\"none\"/><line x1=\"177.2\" y1=\"92\" x2=\"198.8\" y2=\"92\" stroke=\"var(--fig-ink)\" stroke-width=\"1.92\" fill=\"none\"/><line x1=\"188\" y1=\"81.2\" x2=\"188\" y2=\"102.8\" stroke=\"var(--fig-ink)\" stroke-width=\"1.92\" fill=\"none\"/><circle cx=\"194\" cy=\"98\" r=\"1.9\" fill=\"var(--fig-ink)\"/><circle cx=\"182\" cy=\"98\" r=\"1.9\" fill=\"var(--fig-ink)\"/><circle cx=\"194\" cy=\"86\" r=\"1.9\" fill=\"var(--fig-ink)\"/><circle cx=\"182\" cy=\"86\" r=\"1.9\" fill=\"var(--fig-ink)\"/></svg>",
+   "alt": "Área pontilhada com asterisco e cruz com pontos."
+  }
+ },
+ {
+  "id": "carta-f038",
+  "module": "carta",
+  "lesson": "carta-06-perigos",
+  "front": "PA / PD / ED / SD",
+  "back": "Posição aproximada / posição duvidosa / existência duvidosa / sondagem duvidosa."
+ },
+ {
+  "id": "carta-f039",
+  "module": "carta",
+  "lesson": "carta-06-perigos",
+  "front": "Com",
+  "back": "Comunicado, mas não confirmado."
+ },
+ {
+  "id": "carta-f040",
+  "module": "carta",
+  "lesson": "carta-07-luzes",
+  "front": "O que é?",
+  "back": "Luz (farol, farolete ou boia luminosa): ponto com chama magenta.",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"60\" y=\"10\" width=\"200\" height=\"140\" fill=\"var(--fig-water)\" stroke=\"var(--fig-line)\" stroke-width=\"1\" rx=\"10\"/><path d=\"M145.7,94.3 Q169,94.8 171.1,68.9 Q145.2,71 145.7,94.3 Z\" fill=\"var(--fig-accent)\"/><circle cx=\"140\" cy=\"100\" r=\"5.2\" fill=\"var(--fig-ink)\"/></svg>",
+   "alt": "Ponto com chama magenta."
+  }
+ },
+ {
+  "id": "carta-f041",
+  "module": "carta",
+  "lesson": "carta-07-luzes",
+  "front": "Decodifique `Lp(2)B 10s 28m 17M`",
+  "back": "Grupo de 2 lampejos, branca, período 10 s, foco a 28 m, alcance nominal 17 M."
+ },
+ {
+  "id": "carta-f042",
+  "module": "carta",
+  "lesson": "carta-07-luzes",
+  "front": "Que ritmo é este?",
+  "back": "Lp: lampejo (aceso menor que apagado).",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"20\" y=\"54\" width=\"280\" height=\"12\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-line)\" stroke-width=\"1\"/><rect x=\"20\" y=\"54\" width=\"16.8\" height=\"12\" fill=\"var(--fig-yellow)\"/><rect x=\"160\" y=\"54\" width=\"16.8\" height=\"12\" fill=\"var(--fig-yellow)\"/><text x=\"14\" y=\"64\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\"></text><text x=\"20\" y=\"100\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">dois períodos; faixa amarela = luz acesa</text></svg>",
+   "alt": "Diagrama de tempo da luz Lp."
+  }
+ },
+ {
+  "id": "carta-f043",
+  "module": "carta",
+  "lesson": "carta-07-luzes",
+  "front": "Que ritmo é este?",
+  "back": "Oc: ocultação (aceso maior que apagado).",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"20\" y=\"54\" width=\"280\" height=\"12\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-line)\" stroke-width=\"1\"/><rect x=\"20\" y=\"54\" width=\"112\" height=\"12\" fill=\"var(--fig-yellow)\"/><rect x=\"160\" y=\"54\" width=\"112\" height=\"12\" fill=\"var(--fig-yellow)\"/><text x=\"14\" y=\"64\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\"></text><text x=\"20\" y=\"100\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">dois períodos; faixa amarela = luz acesa</text></svg>",
+   "alt": "Diagrama de tempo da luz Oc."
+  }
+ },
+ {
+  "id": "carta-f044",
+  "module": "carta",
+  "lesson": "carta-07-luzes",
+  "front": "Que ritmo é este?",
+  "back": "Iso: isofásica (aceso igual ao apagado).",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"20\" y=\"54\" width=\"280\" height=\"12\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-line)\" stroke-width=\"1\"/><rect x=\"20\" y=\"54\" width=\"70\" height=\"12\" fill=\"var(--fig-yellow)\"/><rect x=\"160\" y=\"54\" width=\"70\" height=\"12\" fill=\"var(--fig-yellow)\"/><text x=\"14\" y=\"64\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\"></text><text x=\"20\" y=\"100\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">dois períodos; faixa amarela = luz acesa</text></svg>",
+   "alt": "Diagrama de tempo da luz Iso."
+  }
+ },
+ {
+  "id": "carta-f045",
+  "module": "carta",
+  "lesson": "carta-07-luzes",
+  "front": "Que ritmo é este?",
+  "back": "LpL: lampejo longo (2 s ou mais).",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"20\" y=\"54\" width=\"280\" height=\"12\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-line)\" stroke-width=\"1\"/><rect x=\"20\" y=\"54\" width=\"30.8\" height=\"12\" fill=\"var(--fig-yellow)\"/><rect x=\"160\" y=\"54\" width=\"30.8\" height=\"12\" fill=\"var(--fig-yellow)\"/><text x=\"14\" y=\"64\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\"></text><text x=\"20\" y=\"100\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">dois períodos; faixa amarela = luz acesa</text></svg>",
+   "alt": "Diagrama de tempo da luz LpL."
+  }
+ },
+ {
+  "id": "carta-f046",
+  "module": "carta",
+  "lesson": "carta-07-luzes",
+  "front": "Que ritmo é este?",
+  "back": "R: rápida (50 a 79 por minuto).",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"20\" y=\"54\" width=\"280\" height=\"12\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-line)\" stroke-width=\"1\"/><rect x=\"20\" y=\"54\" width=\"4.2\" height=\"12\" fill=\"var(--fig-yellow)\"/><rect x=\"34\" y=\"54\" width=\"4.2\" height=\"12\" fill=\"var(--fig-yellow)\"/><rect x=\"48\" y=\"54\" width=\"4.2\" height=\"12\" fill=\"var(--fig-yellow)\"/><rect x=\"62\" y=\"54\" width=\"4.2\" height=\"12\" fill=\"var(--fig-yellow)\"/><rect x=\"76\" y=\"54\" width=\"4.2\" height=\"12\" fill=\"var(--fig-yellow)\"/><rect x=\"90\" y=\"54\" width=\"4.2\" height=\"12\" fill=\"var(--fig-yellow)\"/><rect x=\"104\" y=\"54\" width=\"4.2\" height=\"12\" fill=\"var(--fig-yellow)\"/><rect x=\"118\" y=\"54\" width=\"4.2\" height=\"12\" fill=\"var(--fig-yellow)\"/><rect x=\"132\" y=\"54\" width=\"4.2\" height=\"12\" fill=\"var(--fig-yellow)\"/><rect x=\"146\" y=\"54\" width=\"4.2\" height=\"12\" fill=\"var(--fig-yellow)\"/><rect x=\"160\" y=\"54\" width=\"4.2\" height=\"12\" fill=\"var(--fig-yellow)\"/><rect x=\"174\" y=\"54\" width=\"4.2\" height=\"12\" fill=\"var(--fig-yellow)\"/><rect x=\"188\" y=\"54\" width=\"4.2\" height=\"12\" fill=\"var(--fig-yellow)\"/><rect x=\"202\" y=\"54\" width=\"4.2\" height=\"12\" fill=\"var(--fig-yellow)\"/><rect x=\"216\" y=\"54\" width=\"4.2\" height=\"12\" fill=\"var(--fig-yellow)\"/><rect x=\"230\" y=\"54\" width=\"4.2\" height=\"12\" fill=\"var(--fig-yellow)\"/><rect x=\"244\" y=\"54\" width=\"4.2\" height=\"12\" fill=\"var(--fig-yellow)\"/><rect x=\"258\" y=\"54\" width=\"4.2\" height=\"12\" fill=\"var(--fig-yellow)\"/><rect x=\"272\" y=\"54\" width=\"4.2\" height=\"12\" fill=\"var(--fig-yellow)\"/><rect x=\"286\" y=\"54\" width=\"4.2\" height=\"12\" fill=\"var(--fig-yellow)\"/><text x=\"14\" y=\"64\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\"></text><text x=\"20\" y=\"100\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">dois períodos; faixa amarela = luz acesa</text></svg>",
+   "alt": "Diagrama de tempo da luz R."
+  }
+ },
+ {
+  "id": "carta-f047",
+  "module": "carta",
+  "lesson": "carta-07-luzes",
+  "front": "MR e UR",
+  "back": "MR: 80 a 159/min. UR: 160/min ou mais."
+ },
+ {
+  "id": "carta-f048",
+  "module": "carta",
+  "lesson": "carta-07-luzes",
+  "front": "Cores: B, E, V, A",
+  "back": "Branca, encarnada, verde, amarela. (R na carta brasileira é rápida, não red.)"
+ },
+ {
+  "id": "carta-f049",
+  "module": "carta",
+  "lesson": "carta-07-luzes",
+  "front": "Farol × farolete",
+  "back": "Farol: alcance luminoso superior a 10 M (NORMAM-601). Farolete: menor."
+ },
+ {
+  "id": "carta-f050",
+  "module": "carta",
+  "lesson": "carta-07-luzes",
+  "front": "O que é?",
+  "back": "Fundeadouro (ferro).",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"60\" y=\"10\" width=\"200\" height=\"140\" fill=\"var(--fig-water)\" stroke=\"var(--fig-line)\" stroke-width=\"1\" rx=\"10\"/><circle cx=\"160\" cy=\"55.8\" r=\"5.7\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"3.3000000000000003\"/><line x1=\"160\" y1=\"61.3\" x2=\"160\" y2=\"102\" stroke=\"var(--fig-accent)\" stroke-width=\"3.5200000000000005\" fill=\"none\"/><line x1=\"146.8\" y1=\"71.2\" x2=\"173.2\" y2=\"71.2\" stroke=\"var(--fig-accent)\" stroke-width=\"3.5200000000000005\" fill=\"none\"/><path d=\"M138,86.6 Q140.2,104.2 160,104.2 Q179.8,104.2 182,86.6\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"3.5200000000000005\"/></svg>",
+   "alt": "Âncora magenta."
+  }
+ },
+ {
+  "id": "carta-f051",
+  "module": "carta",
+  "lesson": "carta-08-publicacoes",
+  "front": "Roteiro",
+  "back": "Descrição escrita da costa, portos, perigos e instruções."
+ },
+ {
+  "id": "carta-f052",
+  "module": "carta",
+  "lesson": "carta-08-publicacoes",
+  "front": "Lista de Faróis",
+  "back": "Característica completa, setores, altitude, alcance e estrutura de cada luz."
+ },
+ {
+  "id": "carta-f053",
+  "module": "carta",
+  "lesson": "carta-08-publicacoes",
+  "front": "Lista de Sinais Cegos",
+  "back": "Boias e balizas sem luz."
+ },
+ {
+  "id": "carta-f054",
+  "module": "carta",
+  "lesson": "carta-08-publicacoes",
+  "front": "Lista de Auxílios-Rádio",
+  "back": "Estações costeiras, serviços rádio, transmissão de avisos e boletins."
+ },
+ {
+  "id": "carta-f055",
+  "module": "carta",
+  "lesson": "carta-08-publicacoes",
+  "front": "Folheto Quinzenal",
+  "back": "Avisos aos Navegantes Permanentes, Temporários e Preliminares; repete os Avisos-Rádio em vigor."
+ },
+ {
+  "id": "carta-f056",
+  "module": "carta",
+  "lesson": "carta-08-publicacoes",
+  "front": "NAVAREA do Brasil",
+  "back": "NAVAREA V."
+ },
+ {
+  "id": "carta-f057",
+  "module": "carta",
+  "lesson": "carta-08-publicacoes",
+  "front": "ENC × RNC",
+  "back": "ENC: vetorial (S-57). RNC: imagem raster da carta de papel."
+ },
+ {
+  "id": "carta-f058",
+  "module": "carta",
+  "lesson": "carta-03-coordenadas",
+  "front": "Cintel",
+  "back": "Compasso de grandes arcos: traça arcos de distância maiores que a abertura do compasso comum (posição por distâncias radar)."
+ },
+ {
+  "id": "carta-f059",
+  "module": "carta",
+  "lesson": "carta-03-coordenadas",
+  "front": "Estaciógrafo (*station pointer*)",
+  "back": "Três braços: o central no zero e os laterais nos dois ângulos horizontais medidos entre três pontos. Ajustado sobre a carta, a posição fica no centro."
+ }
+]

@@ -1,0 +1,455 @@
+[
+ {
+  "id": "mares-d001",
+  "module": "mares",
+  "lesson": "mares-01-fenomeno",
+  "type": "tf",
+  "statement": "O Sol gera maré maior que a Lua, porque sua massa é milhões de vezes maior.",
+  "answer": false,
+  "explanation": "A força geradora cai com o **cubo** da distância. A Lua, muito mais próxima, produz cerca de **2,25 vezes** o efeito do Sol."
+ },
+ {
+  "id": "mares-d002",
+  "module": "mares",
+  "lesson": "mares-01-fenomeno",
+  "type": "tf",
+  "statement": "A maré de sizígia (águas vivas) ocorre na Lua nova e na Lua cheia.",
+  "answer": true,
+  "explanation": "Sol e Lua alinhados somam as forças: PM muito altas e BM muito baixas, amplitude máxima."
+ },
+ {
+  "id": "mares-d003",
+  "module": "mares",
+  "lesson": "mares-01-fenomeno",
+  "type": "tf",
+  "statement": "Numa maré semidiurna, a preamar de amanhã chega cerca de 50 minutos mais cedo que a de hoje.",
+  "answer": false,
+  "explanation": "Chega cerca de 50 min **mais tarde**: o dia lunar dura cerca de 24 h 50 min."
+ },
+ {
+  "id": "mares-d004",
+  "module": "mares",
+  "lesson": "mares-01-fenomeno",
+  "type": "match",
+  "prompt": "Associe a idade da Lua à fase",
+  "pairs": [
+   [
+    "Idade 0",
+    "Lua nova"
+   ],
+   [
+    "Idade 7",
+    "Quarto crescente"
+   ],
+   [
+    "Idade 14",
+    "Lua cheia"
+   ],
+   [
+    "Idade 21",
+    "Quarto minguante"
+   ]
+  ],
+  "explanation": "Idades 0 e 14: sizígia. Idades 7 e 21: quadratura."
+ },
+ {
+  "id": "mares-d005",
+  "module": "mares",
+  "lesson": "mares-01-fenomeno",
+  "type": "numeric",
+  "prompt": "Maré semidiurna: em quantas horas, aproximadamente, se sucedem duas preamares? (uma casa decimal)",
+  "answer": 12.4,
+  "tolerance": 0.1,
+  "unit": "h",
+  "explanation": "Dia lunar ≈ 24 h 50 min, com duas PM: 12 h 25 min ≈ **12,4 h**."
+ },
+ {
+  "id": "mares-d006",
+  "module": "mares",
+  "lesson": "mares-02-elementos",
+  "type": "tf",
+  "statement": "Amplitude da maré é a distância vertical entre o nível médio e a preamar.",
+  "answer": false,
+  "explanation": "Amplitude é **PM − BM** consecutivas, a variação total. A distância do nível médio à PM é só a metade."
+ },
+ {
+  "id": "mares-d007",
+  "module": "mares",
+  "lesson": "mares-02-elementos",
+  "type": "tf",
+  "statement": "Quando a Tábua traz altura negativa, há menos água do que a sondagem da carta indica.",
+  "answer": true,
+  "explanation": "O mar está abaixo do NR: profundidade real = sondagem + altura, e a altura é negativa."
+ },
+ {
+  "id": "mares-d008",
+  "module": "mares",
+  "lesson": "mares-02-elementos",
+  "type": "tf",
+  "statement": "Nas cartas brasileiras, o nível de redução é normalmente a média das baixa-mares de sizígia.",
+  "answer": true,
+  "explanation": "MLWS: nível abaixo do qual o mar só desce raramente. Por isso quase sempre há mais água que a carta mostra."
+ },
+ {
+  "id": "mares-d009",
+  "module": "mares",
+  "lesson": "mares-02-elementos",
+  "type": "numeric",
+  "prompt": "PM 2,4 m e BM 0,2 m consecutivas. Amplitude?",
+  "answer": 2.2,
+  "tolerance": 0,
+  "unit": "m",
+  "explanation": "Amplitude = PM − BM = 2,4 − 0,2 = **2,2 m**."
+ },
+ {
+  "id": "mares-d010",
+  "module": "mares",
+  "lesson": "mares-02-elementos",
+  "type": "numeric",
+  "prompt": "PM 3,0 m e BM 0,4 m. Nível médio dessa oscilação?",
+  "answer": 1.7,
+  "tolerance": 0,
+  "unit": "m",
+  "explanation": "Nível médio = (PM + BM) ÷ 2 = 3,4 ÷ 2 = **1,7 m**."
+ },
+ {
+  "id": "mares-d011",
+  "module": "mares",
+  "lesson": "mares-02-elementos",
+  "type": "numeric",
+  "prompt": "Sondagem 3,0 m; BM prevista −0,3 m. Profundidade na BM?",
+  "answer": 2.7,
+  "tolerance": 0,
+  "unit": "m",
+  "explanation": "Profundidade = sondagem + altura = 3,0 + (−0,3) = **2,7 m**."
+ },
+ {
+  "id": "mares-d012",
+  "module": "mares",
+  "lesson": "mares-02-elementos",
+  "type": "match",
+  "prompt": "Associe a sigla ao plano de referência",
+  "pairs": [
+   [
+    "MHWS",
+    "Média PM de sizígia"
+   ],
+   [
+    "MHWN",
+    "Média PM de quadratura"
+   ],
+   [
+    "MSL",
+    "Nível médio do mar"
+   ],
+   [
+    "MLWN",
+    "Média BM de quadratura"
+   ],
+   [
+    "MLWS",
+    "Média BM de sizígia"
+   ]
+  ],
+  "explanation": "O MLWS é normalmente o NR das cartas brasileiras."
+ },
+ {
+  "id": "mares-d013",
+  "module": "mares",
+  "lesson": "mares-02-elementos",
+  "type": "order",
+  "prompt": "Ordene os planos do mais alto para o mais baixo",
+  "items": [
+   "MHWS",
+   "MHWN",
+   "Nível médio",
+   "MLWN",
+   "MLWS"
+  ],
+  "explanation": "No quadro de Suape: MHWS 226 cm, MHWN 170 cm, NM 124 cm, MLWN 79 cm, MLWS 23 cm."
+ },
+ {
+  "id": "mares-d014",
+  "module": "mares",
+  "lesson": "mares-02-elementos",
+  "type": "match",
+  "prompt": "Associe a fase da maré à definição",
+  "pairs": [
+   [
+    "Enchente",
+    "Nível subindo"
+   ],
+   [
+    "Vazante",
+    "Nível descendo"
+   ],
+   [
+    "Estofo",
+    "Nível quase parado"
+   ],
+   [
+    "Preamar",
+    "Maior altura"
+   ],
+   [
+    "Baixa-mar",
+    "Menor altura"
+   ]
+  ],
+  "explanation": "Estofo de enchente junto à PM; estofo de vazante junto à BM."
+ },
+ {
+  "id": "mares-d015",
+  "module": "mares",
+  "lesson": "mares-03-tipos",
+  "type": "tf",
+  "statement": "A costa sul do Brasil tem maré diurna, com uma preamar por dia.",
+  "answer": false,
+  "explanation": "A costa sul tem maré **semidiurna com desigualdades diurnas**: duas PM e duas BM por dia, de alturas desiguais. Maré diurna não ocorre no Brasil."
+ },
+ {
+  "id": "mares-d016",
+  "module": "mares",
+  "lesson": "mares-03-tipos",
+  "type": "tf",
+  "statement": "As maiores amplitudes de maré do Brasil estão no litoral do Maranhão e do Pará.",
+  "answer": true,
+  "explanation": "No Golfão Maranhense a amplitude de sizígia pode passar de 7 m. No Rio de Janeiro, cerca de 1 m."
+ },
+ {
+  "id": "mares-d017",
+  "module": "mares",
+  "lesson": "mares-03-tipos",
+  "type": "tf",
+  "statement": "O Miguens recomenda os métodos senoidais (Tabelas I e II) só de Vitória para o norte.",
+  "answer": true,
+  "explanation": "Ali a maré é semidiurna e a curva é quase senoidal. Em portos de curva irregular, use margem de 10% da amplitude."
+ },
+ {
+  "id": "mares-d018",
+  "module": "mares",
+  "lesson": "mares-03-tipos",
+  "type": "match",
+  "prompt": "Associe a região à amplitude de sizígia",
+  "pairs": [
+   [
+    "Golfão Maranhense",
+    "Mais de 7 m"
+   ],
+   [
+    "Salinópolis (PA)",
+    "Cerca de 4,5 a 5,5 m"
+   ],
+   [
+    "Recife",
+    "Cerca de 2 a 2,8 m"
+   ],
+   [
+    "Rio de Janeiro",
+    "Cerca de 1 m"
+   ],
+   [
+    "Rio Grande (RS)",
+    "Média de cerca de 0,3 m"
+   ]
+  ],
+  "explanation": "Norte grande, Sul pequeno: no Sul, vento e pressão podem superar a maré astronômica."
+ },
+ {
+  "id": "mares-d019",
+  "module": "mares",
+  "lesson": "mares-04-tabuas",
+  "type": "tf",
+  "statement": "As previsões das Tábuas das Marés já incluem o efeito do vento e da pressão.",
+  "answer": false,
+  "explanation": "As Tábuas preveem só a maré **astronômica**. Vento e pressão produzem a maré meteorológica, fora da previsão."
+ },
+ {
+  "id": "mares-d020",
+  "module": "mares",
+  "lesson": "mares-04-tabuas",
+  "type": "tf",
+  "statement": "Com horário de verão em vigor, subtrai-se 1 hora das horas das Tábuas.",
+  "answer": false,
+  "explanation": "As Tábuas estão na hora legal padrão do fuso: com horário de verão, **some** 1 hora."
+ },
+ {
+  "id": "mares-d021",
+  "module": "mares",
+  "lesson": "mares-04-tabuas",
+  "type": "numeric",
+  "prompt": "Tábua: PM às 0753. Horário de verão em vigor. Hora da PM no relógio de bordo?",
+  "answer": 853,
+  "tolerance": 0,
+  "pad": 4,
+  "explanation": "Some 1 hora: 0753 + 1 h = **0853**."
+ },
+ {
+  "id": "mares-d022",
+  "module": "mares",
+  "lesson": "mares-04-tabuas",
+  "type": "numeric",
+  "prompt": "Porto de referência: PM às 1440. Correção do porto secundário: +02 h 12 min. Hora da PM no porto secundário?",
+  "answer": 1652,
+  "tolerance": 0,
+  "pad": 4,
+  "explanation": "1440 + 0212: 14 h 40 min + 2 h 12 min = 16 h 52 min = **1652**."
+ },
+ {
+  "id": "mares-d023",
+  "module": "mares",
+  "lesson": "mares-05-altura",
+  "type": "tf",
+  "statement": "Pelas Tabelas I e II, se o cálculo parte da baixa-mar, a correção é somada à altura da BM.",
+  "answer": true,
+  "explanation": "Partindo da PM, subtraia a correção; partindo da BM, some."
+ },
+ {
+  "id": "mares-d024",
+  "module": "mares",
+  "lesson": "mares-05-altura",
+  "type": "tf",
+  "statement": "A maré varia mais depressa perto da preamar e da baixa-mar.",
+  "answer": false,
+  "explanation": "Varia mais depressa no **meio** da enchente ou vazante (3ª e 4ª horas: metade da amplitude em 2 h) e quase nada perto da PM e da BM."
+ },
+ {
+  "id": "mares-d025",
+  "module": "mares",
+  "lesson": "mares-05-altura",
+  "type": "numeric",
+  "prompt": "BM 0,3 m; amplitude 2,4 m. Pela regra dos doze avos, qual a altura após 3 horas de enchente?",
+  "answer": 1.5,
+  "tolerance": 0,
+  "unit": "m",
+  "explanation": "Em 3 h: 1 + 2 + 3 = 6/12 da amplitude = 2,4 × 6/12 = 1,2 m. Altura = 0,3 + 1,2 = **1,5 m**."
+ },
+ {
+  "id": "mares-d026",
+  "module": "mares",
+  "lesson": "mares-05-altura",
+  "type": "numeric",
+  "prompt": "Amplitude 3,6 m. Pela regra dos doze avos, quanto a maré varia só na 3ª hora?",
+  "answer": 0.9,
+  "tolerance": 0,
+  "unit": "m",
+  "explanation": "Na 3ª hora, 3/12 da amplitude: 3,6 × 3 ÷ 12 = **0,9 m**."
+ },
+ {
+  "id": "mares-d027",
+  "module": "mares",
+  "lesson": "mares-05-altura",
+  "type": "order",
+  "prompt": "Ordene o cálculo da altura pelas Tabelas I e II",
+  "items": [
+   "Calcular a duração e o intervalo até a PM ou BM mais próxima",
+   "Tabela I: obter o centésimo",
+   "Tabela II: com a amplitude, obter a correção",
+   "Aplicar a correção à altura da PM ou BM"
+  ],
+  "explanation": "Subtraia a correção se partiu da PM; some se partiu da BM."
+ },
+ {
+  "id": "mares-d028",
+  "module": "mares",
+  "lesson": "mares-06-folgas",
+  "type": "tf",
+  "statement": "A quantidade de amarra para fundear é calculada sobre a profundidade na baixa-mar.",
+  "answer": false,
+  "explanation": "Calcula-se sobre a profundidade **na preamar**, mais a altura da proa. Na BM confere-se se o barco, girando, não toca o fundo."
+ },
+ {
+  "id": "mares-d029",
+  "module": "mares",
+  "lesson": "mares-06-folgas",
+  "type": "tf",
+  "statement": "Para cruzar uma barra, convém chegar na enchente, uma ou duas horas antes da preamar.",
+  "answer": true,
+  "explanation": "Se algo der errado, a maré ainda sobe e você ganha água em vez de perder."
+ },
+ {
+  "id": "mares-d030",
+  "module": "mares",
+  "lesson": "mares-06-folgas",
+  "type": "numeric",
+  "prompt": "Calado 1,5 m; folga desejada 0,5 m; menor sondagem 1,4 m. Altura de maré necessária?",
+  "answer": 0.6,
+  "tolerance": 0,
+  "unit": "m",
+  "explanation": "Maré necessária = calado + folga − sondagem = 1,5 + 0,5 − 1,4 = **0,6 m**."
+ },
+ {
+  "id": "mares-d031",
+  "module": "mares",
+  "lesson": "mares-06-folgas",
+  "type": "numeric",
+  "prompt": "Altura livre 12,0 m acima da MHWS; MHWS = 1,0 m sobre o NR. Mastro 10,5 m; folga 1,0 m. Maré máxima para passar?",
+  "answer": 1.5,
+  "tolerance": 0,
+  "unit": "m",
+  "explanation": "Face inferior: 12,0 + 1,0 = 13,0 m acima do NR. Maré máxima = 13,0 − 10,5 − 1,0 = **1,5 m**."
+ },
+ {
+  "id": "mares-d032",
+  "module": "mares",
+  "lesson": "mares-06-folgas",
+  "type": "numeric",
+  "prompt": "Sondagem 3,0 m; PM 1,5 m; proa a 0,5 m da água. Com fator 5 (cabo), quantos metros de amarra?",
+  "answer": 25,
+  "tolerance": 0,
+  "unit": "m",
+  "explanation": "Profundidade na PM + proa = 3,0 + 1,5 + 0,5 = 5,0 m. 5 × 5,0 = **25 m**."
+ },
+ {
+  "id": "mares-d033",
+  "module": "mares",
+  "lesson": "mares-07-correntes",
+  "type": "tf",
+  "statement": "A hora da preamar sempre coincide com o estofo da corrente de maré.",
+  "answer": false,
+  "explanation": "Nem sempre: em canais longos a corrente continua entrando depois da PM. As Tábuas avisam que PM e BM não são horas de estofo."
+ },
+ {
+  "id": "mares-d034",
+  "module": "mares",
+  "lesson": "mares-07-correntes",
+  "type": "tf",
+  "statement": "As velocidades das Cartas de Correntes de Maré valem para marés de sizígia.",
+  "answer": true,
+  "explanation": "Fora da sizígia, corrige-se a velocidade pelo fator do ábaco; as direções não se corrigem."
+ },
+ {
+  "id": "mares-d035",
+  "module": "mares",
+  "lesson": "mares-07-correntes",
+  "type": "tf",
+  "statement": "Pressão atmosférica baixa tende a elevar o nível do mar acima do previsto.",
+  "answer": true,
+  "explanation": "Barômetro invertido: cerca de 1 cm por hPa abaixo do normal. Baixa sobe, alta desce."
+ },
+ {
+  "id": "mares-d036",
+  "module": "mares",
+  "lesson": "mares-07-correntes",
+  "type": "numeric",
+  "prompt": "Pressão observada 1003 hPa (referência 1013 hPa). Elevação aproximada do nível, em cm?",
+  "answer": 10,
+  "tolerance": 0,
+  "unit": "cm",
+  "explanation": "Cerca de 1 cm por hPa: 1013 − 1003 = 10 hPa ≈ **10 cm**."
+ },
+ {
+  "id": "mares-d037",
+  "module": "mares",
+  "lesson": "mares-07-correntes",
+  "type": "order",
+  "prompt": "Ordene o uso das Cartas de Correntes de Maré",
+  "items": [
+   "Achar a PM mais próxima do instante",
+   "Calcular a diferença e arredondar à hora",
+   "Escolher a carta correspondente",
+   "Ler direção e velocidade no ponto"
+  ],
+  "explanation": "Depois, corrija a velocidade pelo ábaco se não for sizígia."
+ }
+]

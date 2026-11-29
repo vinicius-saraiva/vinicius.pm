@@ -1,0 +1,541 @@
+{
+  "version": 2,
+  "chart": "MA-1",
+  "kinds": {
+    "plotar-ponto": {
+      "title": "Plotar um ponto",
+      "description": "Marcar na carta uma posição dada em latitude e longitude, usando as escalas da moldura.",
+      "minutes": 3
+    },
+    "ler-coordenadas": {
+      "title": "Ler coordenadas",
+      "description": "Ler a latitude e a longitude de um ponto da carta nas escalas laterais e superior.",
+      "minutes": 3
+    },
+    "leitura-carta": {
+      "title": "Leitura da carta",
+      "description": "O que a prova mais pede: coordenadas de um objeto, o que há numa posição, sondagem e leitura do ecobatímetro, luzes e setores, altitudes, distâncias e tempo de viagem.",
+      "minutes": 4
+    },
+    "rumo-distancia": {
+      "title": "Rumo e distância",
+      "description": "Traçar a derrota entre dois pontos, ler o rumo verdadeiro na rosa e medir a distância na escala de latitudes.",
+      "minutes": 5
+    },
+    "conversao-rumos": {
+      "title": "Conversão de rumos",
+      "description": "Rv, Rmg e Rag com a declinação atualizada da rosa e o desvio da curva da agulha.",
+      "minutes": 5
+    },
+    "marcacoes-simultaneas": {
+      "title": "Marcações simultâneas",
+      "description": "Posição por duas ou três marcações de pontos notáveis, convertidas da agulha para verdadeiras.",
+      "minutes": 7
+    },
+    "marcacoes-sucessivas": {
+      "title": "Marcações sucessivas",
+      "description": "Posição por duas marcações do mesmo ponto em horas diferentes, transportando a primeira LDP. Inclui o caso de 45° e través.",
+      "minutes": 8
+    },
+    "marcacao-distancia": {
+      "title": "Marcação e distância",
+      "description": "Posição por marcação e distância radar de um ponto, ou por duas distâncias.",
+      "minutes": 5
+    },
+    "estima": {
+      "title": "Navegação estimada",
+      "description": "Posição estimada a partir do ponto de partida, rumo, velocidade e tempo, em uma ou mais pernadas.",
+      "minutes": 6
+    },
+    "corrente": {
+      "title": "Corrente",
+      "description": "Achar a corrente pela estima e pela posição observada; achar o rumo a governar e a velocidade no fundo.",
+      "minutes": 8
+    },
+    "desvio-alinhamento": {
+      "title": "Desvio por alinhamento",
+      "description": "Determinar o desvio da agulha comparando a marcação da agulha de um alinhamento com sua marcação verdadeira.",
+      "minutes": 5
+    },
+    "derrota-completa": {
+      "title": "Derrota completa",
+      "description": "Problema no estilo da prova: posição de partida, rumo e distância, rumo da agulha, ETA, posição em viagem, corrente e novo rumo.",
+      "minutes": 15
+    }
+  },
+  "variants": {
+    "leitura-carta": {
+      "coordenadas": "Coordenadas de um objeto",
+      "o-que-ha": "O que há nesta posição",
+      "profundidade": "Profundidade numa posição",
+      "ecobatimetro": "Leitura do ecobatímetro",
+      "luz": "Característica de uma luz",
+      "setor": "Setor de uma luz",
+      "altitude": "Altitude de um ponto",
+      "distancia-terra": "Distância à terra mais próxima",
+      "distancia-perigo": "Distância ao perigo mais próximo",
+      "tempo-viagem": "Tempo de viagem",
+      "distancia-objetos": "Distância entre dois objetos"
+    }
+  },
+  "path": [
+    {
+      "id": "lab-01",
+      "kind": "plotar-ponto",
+      "level": 1,
+      "seed": 1000,
+      "stage": 1,
+      "title": "Primeiro ponto na carta",
+      "minutes": 3
+    },
+    {
+      "id": "lab-02",
+      "kind": "ler-coordenadas",
+      "level": 1,
+      "seed": 1037,
+      "stage": 1,
+      "title": "Coordenadas de um farol",
+      "minutes": 3
+    },
+    {
+      "id": "lab-l01",
+      "kind": "leitura-carta",
+      "variant": "o-que-ha",
+      "level": 1,
+      "seed": 11,
+      "stage": 1,
+      "title": "Que símbolo é este",
+      "minutes": 4
+    },
+    {
+      "id": "lab-l02",
+      "kind": "leitura-carta",
+      "variant": "luz",
+      "level": 1,
+      "seed": 12,
+      "stage": 1,
+      "title": "Decifrar uma luz",
+      "minutes": 4
+    },
+    {
+      "id": "lab-l03",
+      "kind": "leitura-carta",
+      "variant": "profundidade",
+      "level": 1,
+      "seed": 13,
+      "stage": 1,
+      "title": "Ler uma sondagem",
+      "minutes": 4
+    },
+    {
+      "id": "lab-l04",
+      "kind": "leitura-carta",
+      "variant": "altitude",
+      "level": 1,
+      "seed": 14,
+      "stage": 1,
+      "title": "Altitude de um pico",
+      "minutes": 4
+    },
+    {
+      "id": "lab-l05",
+      "kind": "leitura-carta",
+      "variant": "coordenadas",
+      "level": 1,
+      "seed": 15,
+      "stage": 1,
+      "title": "Coordenadas de um objeto",
+      "minutes": 4
+    },
+    {
+      "id": "lab-03",
+      "kind": "plotar-ponto",
+      "level": 2,
+      "seed": 1074,
+      "stage": 1,
+      "title": "Ponto pelas escalas",
+      "minutes": 5
+    },
+    {
+      "id": "lab-04",
+      "kind": "ler-coordenadas",
+      "level": 2,
+      "seed": 1111,
+      "stage": 1,
+      "title": "Ler a posição de X",
+      "minutes": 5
+    },
+    {
+      "id": "lab-l06",
+      "kind": "leitura-carta",
+      "variant": "distancia-objetos",
+      "level": 1,
+      "seed": 16,
+      "stage": 1,
+      "title": "Distância entre dois faróis",
+      "minutes": 4
+    },
+    {
+      "id": "lab-l07",
+      "kind": "leitura-carta",
+      "variant": "tempo-viagem",
+      "level": 1,
+      "seed": 17,
+      "stage": 1,
+      "title": "Tempo de viagem entre dois pontos",
+      "minutes": 4
+    },
+    {
+      "id": "lab-l08",
+      "kind": "leitura-carta",
+      "variant": "ecobatimetro",
+      "level": 2,
+      "seed": 18,
+      "stage": 1,
+      "title": "Leitura do ecobatímetro",
+      "minutes": 5
+    },
+    {
+      "id": "lab-l09",
+      "kind": "leitura-carta",
+      "variant": "setor",
+      "level": 1,
+      "seed": 19,
+      "stage": 1,
+      "title": "Em que setor da luz você está",
+      "minutes": 4
+    },
+    {
+      "id": "lab-l10",
+      "kind": "leitura-carta",
+      "variant": "distancia-terra",
+      "level": 2,
+      "seed": 20,
+      "stage": 1,
+      "title": "Terra mais próxima",
+      "minutes": 5
+    },
+    {
+      "id": "lab-05",
+      "kind": "rumo-distancia",
+      "level": 1,
+      "seed": 1148,
+      "stage": 1,
+      "title": "Rumo e distância entre duas marcas",
+      "minutes": 5
+    },
+    {
+      "id": "lab-07",
+      "kind": "rumo-distancia",
+      "level": 2,
+      "seed": 1222,
+      "stage": 1,
+      "title": "Plotar e medir",
+      "minutes": 7
+    },
+    {
+      "id": "lab-08",
+      "kind": "conversao-rumos",
+      "level": 1,
+      "seed": 1259,
+      "stage": 1,
+      "title": "Do verdadeiro ao magnético",
+      "minutes": 5
+    },
+    {
+      "id": "lab-10",
+      "kind": "conversao-rumos",
+      "level": 2,
+      "seed": 1333,
+      "stage": 1,
+      "title": "A escada completa",
+      "minutes": 7
+    },
+    {
+      "id": "lab-11",
+      "kind": "conversao-rumos",
+      "level": 2,
+      "seed": 1370,
+      "stage": 1,
+      "title": "Rag a governar",
+      "minutes": 7
+    },
+    {
+      "id": "lab-12",
+      "kind": "desvio-alinhamento",
+      "level": 1,
+      "seed": 1407,
+      "stage": 1,
+      "title": "Desvio no alinhamento de Porto Novo",
+      "minutes": 5
+    },
+    {
+      "id": "lab-13",
+      "kind": "desvio-alinhamento",
+      "level": 2,
+      "seed": 1444,
+      "stage": 1,
+      "title": "Alinhamento e rosa atualizada",
+      "minutes": 7
+    },
+    {
+      "id": "lab-14",
+      "kind": "estima",
+      "level": 1,
+      "seed": 1481,
+      "stage": 2,
+      "title": "Primeira estima",
+      "minutes": 6
+    },
+    {
+      "id": "lab-16",
+      "kind": "estima",
+      "level": 2,
+      "seed": 1555,
+      "stage": 2,
+      "title": "Duas pernadas",
+      "minutes": 8
+    },
+    {
+      "id": "lab-17",
+      "kind": "marcacoes-simultaneas",
+      "level": 1,
+      "seed": 1592,
+      "stage": 2,
+      "title": "Duas marcações verdadeiras",
+      "minutes": 7
+    },
+    {
+      "id": "lab-19",
+      "kind": "marcacoes-simultaneas",
+      "level": 2,
+      "seed": 1666,
+      "stage": 2,
+      "title": "Marcações pela agulha",
+      "minutes": 9
+    },
+    {
+      "id": "lab-20",
+      "kind": "marcacao-distancia",
+      "level": 1,
+      "seed": 1703,
+      "stage": 2,
+      "title": "Marcação e distância radar",
+      "minutes": 5
+    },
+    {
+      "id": "lab-21",
+      "kind": "marcacao-distancia",
+      "level": 2,
+      "seed": 1740,
+      "stage": 2,
+      "title": "Marcação da agulha e radar",
+      "minutes": 7
+    },
+    {
+      "id": "lab-l11",
+      "kind": "leitura-carta",
+      "variant": "o-que-ha",
+      "level": 3,
+      "seed": 21,
+      "stage": 2,
+      "title": "Natureza do fundo",
+      "minutes": 6
+    },
+    {
+      "id": "lab-l12",
+      "kind": "leitura-carta",
+      "variant": "distancia-perigo",
+      "level": 2,
+      "seed": 22,
+      "stage": 2,
+      "title": "Perigo mais próximo",
+      "minutes": 5
+    },
+    {
+      "id": "lab-l13",
+      "kind": "leitura-carta",
+      "variant": "luz",
+      "level": 2,
+      "seed": 23,
+      "stage": 2,
+      "title": "Luz, período e alcance",
+      "minutes": 5
+    },
+    {
+      "id": "lab-22",
+      "kind": "marcacoes-sucessivas",
+      "level": 1,
+      "seed": 1777,
+      "stage": 2,
+      "title": "45° e través",
+      "minutes": 8
+    },
+    {
+      "id": "lab-24",
+      "kind": "marcacoes-sucessivas",
+      "level": 2,
+      "seed": 1851,
+      "stage": 2,
+      "title": "Transportar a LDP",
+      "minutes": 10
+    },
+    {
+      "id": "lab-25",
+      "kind": "corrente",
+      "level": 1,
+      "seed": 1888,
+      "stage": 2,
+      "title": "Achar a corrente",
+      "minutes": 8
+    },
+    {
+      "id": "lab-26",
+      "kind": "corrente",
+      "level": 2,
+      "seed": 1925,
+      "stage": 2,
+      "title": "Rumo a governar com corrente",
+      "minutes": 10
+    },
+    {
+      "id": "lab-l14",
+      "kind": "leitura-carta",
+      "variant": "ecobatimetro",
+      "level": 3,
+      "seed": 24,
+      "stage": 3,
+      "title": "Ecobatímetro e folga abaixo da quilha",
+      "minutes": 6
+    },
+    {
+      "id": "lab-l15",
+      "kind": "leitura-carta",
+      "variant": "setor",
+      "level": 3,
+      "seed": 25,
+      "stage": 3,
+      "title": "Setor, cor e marcação",
+      "minutes": 6
+    },
+    {
+      "id": "lab-l16",
+      "kind": "leitura-carta",
+      "variant": "tempo-viagem",
+      "level": 3,
+      "seed": 26,
+      "stage": 3,
+      "title": "Hora de chegada",
+      "minutes": 6
+    },
+    {
+      "id": "lab-l17",
+      "kind": "leitura-carta",
+      "variant": "coordenadas",
+      "level": 3,
+      "seed": 27,
+      "stage": 3,
+      "title": "Coordenadas, nível de prova",
+      "minutes": 6
+    },
+    {
+      "id": "lab-28",
+      "kind": "rumo-distancia",
+      "level": 3,
+      "seed": 1999,
+      "stage": 3,
+      "title": "Rumo, distância e ETA",
+      "minutes": 9
+    },
+    {
+      "id": "lab-29",
+      "kind": "conversao-rumos",
+      "level": 3,
+      "seed": 2036,
+      "stage": 3,
+      "title": "Proa e marcação da agulha",
+      "minutes": 9
+    },
+    {
+      "id": "lab-30",
+      "kind": "desvio-alinhamento",
+      "level": 3,
+      "seed": 2073,
+      "stage": 3,
+      "title": "Desvio e marcação na mesma proa",
+      "minutes": 9
+    },
+    {
+      "id": "lab-31",
+      "kind": "estima",
+      "level": 3,
+      "seed": 2110,
+      "stage": 3,
+      "title": "Estima com rumo da agulha",
+      "minutes": 10
+    },
+    {
+      "id": "lab-32",
+      "kind": "marcacoes-simultaneas",
+      "level": 3,
+      "seed": 2147,
+      "stage": 3,
+      "title": "Três marcações e o chapéu",
+      "minutes": 11
+    },
+    {
+      "id": "lab-33",
+      "kind": "marcacao-distancia",
+      "level": 3,
+      "seed": 2184,
+      "stage": 3,
+      "title": "Duas distâncias radar",
+      "minutes": 9
+    },
+    {
+      "id": "lab-34",
+      "kind": "marcacoes-sucessivas",
+      "level": 3,
+      "seed": 2221,
+      "stage": 3,
+      "title": "Sucessivas pela agulha",
+      "minutes": 12
+    },
+    {
+      "id": "lab-35",
+      "kind": "corrente",
+      "level": 3,
+      "seed": 2258,
+      "stage": 3,
+      "title": "Corrente e novo rumo",
+      "minutes": 12
+    },
+    {
+      "id": "lab-36",
+      "kind": "derrota-completa",
+      "level": 1,
+      "seed": 2295,
+      "stage": 3,
+      "title": "Derrota completa guiada",
+      "minutes": 15
+    },
+    {
+      "id": "lab-37",
+      "kind": "derrota-completa",
+      "level": 2,
+      "seed": 2332,
+      "stage": 3,
+      "title": "Derrota completa",
+      "minutes": 17
+    },
+    {
+      "id": "lab-38",
+      "kind": "derrota-completa",
+      "level": 3,
+      "seed": 2369,
+      "stage": 3,
+      "title": "Derrota de prova",
+      "minutes": 19
+    }
+  ]
+}

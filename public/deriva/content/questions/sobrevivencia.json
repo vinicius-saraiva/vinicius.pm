@@ -1,0 +1,677 @@
+[
+ {
+  "id": "sobrevivencia-q001",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-01-principios-abandono",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "A ordem correta das prioridades da sobrevivência no mar é:",
+  "options": [
+   "Proteção, água, localização, alimento",
+   "Água, alimento, localização, proteção",
+   "Proteção, localização, água, alimento",
+   "Localização, alimento, proteção, água",
+   "Alimento, água, proteção, localização"
+  ],
+  "answer": 2,
+  "explanation": "Primeiro proteger-se (colete, abrigo, calor), depois fazer-se localizar, depois água e, por último, alimento: sem comida se resiste semanas, sem água poucos dias, sem proteção às vezes poucas horas. A localização vem antes da água: ser achado resolve todas as outras faltas.",
+  "tags": [
+   "prioridades"
+  ]
+ },
+ {
+  "id": "sobrevivencia-q002",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-01-principios-abandono",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Com alagamento lento e o barco ainda flutuando bem, a tripulação já preparou a balsa. Pela boa prática, o abandono deve ocorrer:",
+  "options": [
+   "Assim que a balsa estiver inflada ao costado",
+   "Só depois de esgotar todos os pirotécnicos",
+   "Após desligar o VHF para poupar bateria",
+   "Imediatamente, pois a balsa é sempre mais segura",
+   "Somente quando o barco estiver efetivamente afundando, \"subindo\" para a balsa"
+  ],
+  "answer": 4,
+  "explanation": "O barco é mais fácil de achar e protege melhor; só se abandona quando ele afunda sob os pés (exceto incêndio incontrolável). Desligar o VHF ou gastar sinais à toa contraria a segurança. Balsa pronta não é motivo para sair: o barco ainda flutua e é o melhor abrigo.",
+  "tags": [
+   "abandono"
+  ]
+ },
+ {
+  "id": "sobrevivencia-q003",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-01-principios-abandono",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Antes de abandonar a embarcação, se houver tempo, os tripulantes devem:",
+  "options": [
+   "Vestir roupa quente e colete, beber água e tomar remédio contra enjoo",
+   "Comer o máximo possível de alimentos proteicos",
+   "Tirar a roupa para nadar melhor",
+   "Vestir roupa de banho leve e colete, para nadar sem peso",
+   "Retirar os coletes para embarcar na balsa com mais facilidade"
+  ],
+  "answer": 0,
+  "explanation": "Roupa quente e colete protegem do frio e do afogamento; beber água agora poupa a ração; o remédio contra enjoo previne vômito e desidratação. Tirar roupa ou colete aumenta o risco. Roupa leve perde calor; roupa quente, mesmo molhada, protege da hipotermia.",
+  "tags": [
+   "abandono",
+   "preparacao"
+  ]
+ },
+ {
+  "id": "sobrevivencia-q004",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-01-principios-abandono",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Ao ter de pular na água de certa altura, de colete, a técnica correta é:",
+  "options": [
+   "Mergulhar de cabeça, com os braços estendidos",
+   "Retirar o colete, jogá-lo na água e pular atrás dele",
+   "Segurar o colete pela gola, tampar nariz e boca, cruzar as pernas e pular com os pés primeiro",
+   "Segurar o colete pela gola, tampar nariz e boca e pular de cabeça",
+   "Pular de costas, com os braços abertos"
+  ],
+  "answer": 2,
+  "explanation": "Segurar o colete evita que ele suba e machuque o pescoço; pés primeiro e pernas cruzadas protegem. Mergulhar de cabeça com colete pode lesionar a cervical. Mesmo segurando o colete, cair de cabeça pode lesionar a cervical.",
+  "tags": [
+   "abandono"
+  ]
+ },
+ {
+  "id": "sobrevivencia-q005",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-01-principios-abandono",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "A \"bolsa de abandono\" (grab bag) deve conter, prioritariamente:",
+  "options": [
+   "Peças sobressalentes da balsa",
+   "VHF portátil, PLB, sinais, água e remédios de uso contínuo",
+   "Documentos do barco e ferramentas do motor",
+   "Roupas de banho e protetor solar apenas",
+   "Carta náutica, compasso e régua paralela"
+  ],
+  "answer": 1,
+  "explanation": "A bolsa complementa a balsa com meios de comunicação e localização, água e remédios. Ferramentas do motor e roupas de banho não ajudam a sobreviver. Material de plotagem não ajuda quem está na balsa a ser achado.",
+  "tags": [
+   "grab-bag"
+  ]
+ },
+ {
+  "id": "sobrevivencia-q006",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-02-coletes-boias",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Segundo a NORMAM-211, as embarcações empregadas na navegação costeira devem dispor de coletes salva-vidas:",
+  "options": [
+   "Classe I",
+   "Classe II",
+   "Classe III",
+   "Classe IV",
+   "Classe V"
+  ],
+  "answer": 1,
+  "explanation": "Costeira: classe II (requisitos SOLAS abrandados). Oceânica: classe I. A classe IV é para quem trabalha junto à borda; a V para esportes e embarcações miúdas. A classe III é a da navegação interior.",
+  "tags": [
+   "coletes",
+   "normam"
+  ]
+ },
+ {
+  "id": "sobrevivencia-q007",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-02-coletes-boias",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "O colete salva-vidas classe I é aquele:",
+  "options": [
+   "Fabricado com requisitos SOLAS abrandados, exigido na navegação costeira",
+   "Fabricado conforme os requisitos da SOLAS, exigido na navegação oceânica",
+   "Para uso prolongado por quem trabalha junto à borda",
+   "Destinado a esportes como moto aquática e kitesurf",
+   "Destinado à navegação interior"
+  ],
+  "answer": 1,
+  "explanation": "Classe I = SOLAS, oceânica. Esportes: classe V; interior: classe III; trabalho junto à borda: classe IV. Requisitos SOLAS abrandados são a classe II, da costeira.",
+  "tags": [
+   "coletes"
+  ]
+ },
+ {
+  "id": "sobrevivencia-q008",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-02-coletes-boias",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "A quantidade mínima de coletes salva-vidas a bordo, segundo a NORMAM-211, é:",
+  "options": [
+   "Dois por embarcação, independentemente da lotação",
+   "Um por tripulante, excluídos os passageiros",
+   "Igual ao número total de pessoas a bordo, com tamanhos para crianças",
+   "Metade do número de pessoas, pois nem todos ficam no convés",
+   "Igual à lotação da embarcação, todos em tamanho adulto"
+  ],
+  "answer": 2,
+  "explanation": "A dotação deve ser pelo menos igual ao total de pessoas a bordo, com coletes pequenos para crianças, estivados em local acessível e indicado. A norma exige coletes pequenos para as crianças; tamanho adulto não serve a elas.",
+  "tags": [
+   "coletes",
+   "dotacao"
+  ]
+ },
+ {
+  "id": "sobrevivencia-q009",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-02-coletes-boias",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Uma embarcação de médio porte com 10 m de comprimento deve dotar quantas boias salva-vidas, segundo a NORMAM-211?",
+  "options": [
+   "Duas",
+   "Três",
+   "Uma",
+   "Uma por pessoa a bordo",
+   "Nenhuma"
+  ],
+  "answer": 2,
+  "explanation": "Médio porte com menos de 12 m: 1 boia; com 12 m ou mais: 2; grande porte: 2; miúdas: dispensadas. Nenhuma faixa da norma exige três; o máximo é duas.",
+  "tags": [
+   "boias",
+   "dotacao"
+  ]
+ },
+ {
+  "id": "sobrevivencia-q010",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-02-coletes-boias",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Sobre a retinida da boia salva-vidas, a NORMAM-211 determina que pelo menos uma boia tenha retinida flutuante com comprimento:",
+  "options": [
+   "Igual ao dobro da altura de estivagem acima da linha d'água, ou 20 m, o que for maior",
+   "Igual ao comprimento da embarcação",
+   "De 30 m em todos os casos, amarrada permanentemente ao barco",
+   "De 5 m, para não embaraçar",
+   "Igual ao dobro da altura de estivagem acima da linha d'água, ou 30 m, o que for maior"
+  ],
+  "answer": 0,
+  "explanation": "É o dobro da altura de estivagem ou 20 m, o maior. A boia não fica presa permanentemente ao barco e o chicote da retinida não deve estar amarrado. O mínimo é 20 m, não 30 m.",
+  "tags": [
+   "boias",
+   "retinida"
+  ]
+ },
+ {
+  "id": "sobrevivencia-q011",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-03-pirotecnicos",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "O foguete manual estrela vermelha com paraquedas, segundo a NORMAM-211:",
+  "options": [
+   "Atinge cerca de 300 m e mostra luz vermelha de 30 000 cd por 40 s",
+   "Emite fumaça laranja por 15 min",
+   "Emite luz vermelha de 15 000 cd por 60 s, segurado na mão",
+   "Atinge 50 m e mostra luz branca por 10 s",
+   "Atinge cerca de 300 m e mostra luz vermelha de 15 000 cd por 40 s"
+  ],
+  "answer": 0,
+  "explanation": "Foguete: 300 m, 30 000 cd, 40 s. Facho manual: 15 000 cd, 60 s. Fumígeno: fumaça laranja por 3 ou 15 min. 15 000 cd é a intensidade do facho manual; o foguete tem 30 000 cd.",
+  "tags": [
+   "pirotecnicos"
+  ]
+ },
+ {
+  "id": "sobrevivencia-q012",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-03-pirotecnicos",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Para indicar a posição de uma balsa durante o dia, o sinal pirotécnico mais adequado é:",
+  "options": [
+   "Sinal de salvamento verde",
+   "Facho manual luz vermelha",
+   "Sinal fumígeno flutuante laranja",
+   "Foguete com paraquedas",
+   "Lanterna estroboscópica da balsa"
+  ],
+  "answer": 2,
+  "explanation": "De dia, a fumaça laranja é muito mais visível que uma luz. Facho e foguete são mais eficazes à noite; sinais de salvamento servem à comunicação nas fainas de salvamento. A lanterna estroboscópica é luz elétrica, para a noite, e não é pirotécnico.",
+  "tags": [
+   "fumigeno"
+  ]
+ },
+ {
+  "id": "sobrevivencia-q013",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-03-pirotecnicos",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "A dotação de pirotécnicos para embarcações de esporte e recreio na navegação costeira, segundo a NORMAM-211, é:",
+  "options": [
+   "2 foguetes com paraquedas, 2 fachos manuais e 2 fumígenos flutuantes",
+   "Dispensada",
+   "1 facho manual",
+   "2 foguetes com paraquedas e 2 fachos manuais, sem fumígenos",
+   "4 foguetes, 4 fachos e 4 fumígenos"
+  ],
+  "answer": 0,
+  "explanation": "Costeira: 2 de cada. Oceânica: 4 de cada. Interior: apenas grande porte, 1 facho. A costeira também exige 2 fumígenos flutuantes.",
+  "tags": [
+   "pirotecnicos",
+   "dotacao"
+  ]
+ },
+ {
+  "id": "sobrevivencia-q014",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-03-pirotecnicos",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Ao acionar um sinal fumígeno flutuante na balsa, deve-se lançá-lo:",
+  "options": [
+   "Do alto do toldo, segurado na mão",
+   "Para o alto, como um foguete",
+   "Na água, a sotavento da balsa",
+   "Dentro da balsa, para não perdê-lo",
+   "Na água, a barlavento da balsa"
+  ],
+  "answer": 2,
+  "explanation": "A sotavento, a fumaça é levada para longe da balsa, sem sufocar os ocupantes nem esconder a balsa. Dentro da balsa ele queima e intoxica. Segurado sobre a balsa, a fumaça e o calor atingem os ocupantes.",
+  "tags": [
+   "fumigeno"
+  ]
+ },
+ {
+  "id": "sobrevivencia-q015",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-03-pirotecnicos",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Um navio aparece à noite no horizonte; a balsa tem 2 foguetes e 2 fachos. A conduta correta é:",
+  "options": [
+   "Acender um fumígeno para o navio ver a balsa",
+   "Disparar todos os sinais ao mesmo tempo",
+   "Disparar um foguete e observar; usar fachos quando o navio se aproximar",
+   "Esperar o amanhecer para usar fumígeno",
+   "Acender os fachos imediatamente, pois duram mais"
+  ],
+  "answer": 2,
+  "explanation": "O foguete, alto e potente, chama atenção de longe; o facho serve para guiar quem já vem. Disparar tudo de uma vez desperdiça sinais. Fumaça não se vê à noite.",
+  "tags": [
+   "pirotecnicos",
+   "uso"
+  ]
+ },
+ {
+  "id": "sobrevivencia-q016",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-04-balsas",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Segundo a NORMAM-211, quanto às embarcações de sobrevivência, as embarcações de esporte e recreio na navegação costeira:",
+  "options": [
+   "Estão dispensadas de balsas, sendo recomendável um bote inflável",
+   "Devem ter baleeira fechada",
+   "Devem ter balsas para 100% das pessoas a bordo",
+   "Devem ter balsas para 100% das pessoas, podendo ser classe II",
+   "Devem ter balsas para 50% das pessoas"
+  ],
+  "answer": 0,
+  "explanation": "Costeira: balsa dispensada, bote inflável recomendado. Oceânica: balsas infláveis para 100% das pessoas, podendo ser classe II. Essa é a exigência da navegação oceânica.",
+  "tags": [
+   "balsa",
+   "normam"
+  ]
+ },
+ {
+  "id": "sobrevivencia-q017",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-04-balsas",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Para lançar uma balsa salva-vidas inflável do convés, o procedimento correto é:",
+  "options": [
+   "Verificar a boça amarrada ao barco, lançar o casulo, puxar a boça até o fim e dar um tranco para inflar",
+   "Abrir o casulo com uma faca para acionar o cilindro",
+   "Soltar a boça antes de lançar o casulo",
+   "Lançar o casulo e esperar que ele infle sozinho ao tocar a água",
+   "Inflar a balsa no convés e depois jogá-la ao mar"
+  ],
+  "answer": 0,
+  "explanation": "A boça presa ao barco é o que dispara o cilindro de CO₂ ao ser puxada até o fim; também mantém a balsa junto ao barco para o embarque. Inflar no convés é perigoso e difícil. Lançada à mão, a balsa só infla quando a boça é puxada até o fim; não infla sozinha ao tocar a água.",
+  "tags": [
+   "balsa",
+   "lancamento"
+  ]
+ },
+ {
+  "id": "sobrevivencia-q018",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-04-balsas",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Na balsa lançada por liberação hidrostática, o \"elo fraco\" da boça serve para:",
+  "options": [
+   "Prender a âncora flutuante",
+   "Impedir que a balsa infle antes da hora",
+   "Romper-se antes de a balsa inflar, para soltá-la do barco",
+   "Romper-se depois que a balsa inflou, para que o barco que afunda não a arraste",
+   "Disparar a EPIRB"
+  ],
+  "answer": 3,
+  "explanation": "O barco afundando puxa a boça e infla a balsa; em seguida o elo fraco se rompe e a balsa fica livre na superfície. Se rompesse antes, a boça não seria puxada e o cilindro não dispararia.",
+  "tags": [
+   "hru",
+   "balsa"
+  ]
+ },
+ {
+  "id": "sobrevivencia-q019",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-04-balsas",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "A âncora flutuante (drogue) da balsa serve para:",
+  "options": [
+   "Medir a profundidade",
+   "Coletar água da chuva",
+   "Fundear a balsa no fundo do mar",
+   "Aumentar a deriva para a balsa chegar mais rápido à costa",
+   "Reduzir a deriva e estabilizar a balsa contra emborcamento"
+  ],
+  "answer": 4,
+  "explanation": "A âncora flutuante cria arrasto na água: a balsa deriva menos (fica perto da posição do alerta) e fica mais estável. Não toca o fundo. Ela faz o contrário: reduz a deriva para manter a balsa perto da posição do alerta.",
+  "tags": [
+   "palamenta"
+  ]
+ },
+ {
+  "id": "sobrevivencia-q020",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-04-balsas",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "O termo \"palamenta\" da balsa salva-vidas refere-se:",
+  "options": [
+   "À cobertura (toldo)",
+   "Aos tubos de flutuação",
+   "Ao cilindro de gás que infla a balsa",
+   "Ao conjunto de equipamentos e suprimentos que acompanham a balsa",
+   "Ao certificado de revisão"
+  ],
+  "answer": 3,
+  "explanation": "Palamenta é o conjunto de equipamentos: âncora flutuante, faca, cuia, remos, sinais, água, ração, kit de reparo, primeiros socorros etc. O cilindro de CO₂ é parte do sistema de inflação, não da palamenta.",
+  "tags": [
+   "palamenta"
+  ]
+ },
+ {
+  "id": "sobrevivencia-q021",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-05-agua-fria",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Uma pessoa de colete na água fria, sem balsa e sem possibilidade de alcançar terra, deve:",
+  "options": [
+   "Abrir braços e pernas para flutuar melhor",
+   "Tirar o colete para se movimentar melhor",
+   "Nadar devagar, de costas, para poupar energia",
+   "Adotar a posição HELP e evitar nadar",
+   "Nadar vigorosamente para manter o corpo aquecido"
+  ],
+  "answer": 3,
+  "explanation": "A HELP protege as áreas de maior perda de calor. Nadar faz circular água fria junto ao corpo e acelera a hipotermia; tirar o colete expõe ao afogamento. Nadar, mesmo devagar, faz circular água fria junto ao corpo.",
+  "tags": [
+   "help",
+   "hipotermia"
+  ]
+ },
+ {
+  "id": "sobrevivencia-q022",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-05-agua-fria",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Na regra 1-10-1 para imersão em água fria, o primeiro \"1\" refere-se a:",
+  "options": [
+   "1 km que se consegue nadar",
+   "1 hora de movimento útil",
+   "1 minuto até perder a consciência",
+   "1 dia até a hipotermia",
+   "Cerca de 1 minuto de choque térmico, em que se deve controlar a respiração"
+  ],
+  "answer": 4,
+  "explanation": "1 minuto de choque térmico (suspiro e hiperventilação); 10 minutos de movimento útil; cerca de 1 hora até perder a consciência pela hipotermia. A perda de consciência pela hipotermia leva cerca de 1 hora: é o último \"1\".",
+  "tags": [
+   "1-10-1"
+  ]
+ },
+ {
+  "id": "sobrevivencia-q023",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-05-agua-fria",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Um náufrago resgatado está consciente, com tremores intensos. O tratamento adequado inclui:",
+  "options": [
+   "Abrigar do vento, retirar ou cobrir a roupa molhada, aquecer o tronco e dar bebida morna doce",
+   "Colocá-lo em banho muito quente imediatamente",
+   "Dar bebida alcoólica para aquecer",
+   "Esfregar vigorosamente braços e pernas",
+   "Abrigar do vento e fazê-lo caminhar e se exercitar para gerar calor"
+  ],
+  "answer": 0,
+  "explanation": "Hipotermia leve: isolar, aquecer o tronco, bebida morna e doce se engolir bem. Álcool dilata vasos e piora a perda de calor; esfregar ou aquecer extremidades pode levar sangue frio ao coração. Exercício leva sangue frio das extremidades ao coração; o aquecimento é pelo tronco, sem esforço.",
+  "tags": [
+   "hipotermia"
+  ]
+ },
+ {
+  "id": "sobrevivencia-q024",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-05-agua-fria",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Várias pessoas de colete na água devem preferencialmente:",
+  "options": [
+   "Nadar em fila em direção à costa",
+   "Formar um grupo (huddle), lado a lado e abraçadas, com crianças e feridos no meio",
+   "Formar um grupo, lado a lado e abraçadas, com os mais fortes no meio",
+   "Espalhar-se para cobrir maior área de busca",
+   "Ficar imóveis de braços abertos"
+  ],
+  "answer": 1,
+  "explanation": "O grupo reduz a perda de calor, dá apoio moral e forma um alvo maior para a busca. No meio vão as crianças e os feridos, que são os mais vulneráveis.",
+  "tags": [
+   "huddle"
+  ]
+ },
+ {
+  "id": "sobrevivencia-q025",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-06-rotina-balsa",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Quanto ao racionamento de água na balsa, a regra clássica é:",
+  "options": [
+   "Beber toda a água no primeiro dia, enquanto se está forte",
+   "Não beber nas primeiras 24 horas (exceto feridos e crianças) e depois cerca de 0,5 L por pessoa por dia",
+   "Não beber nos primeiros 3 dias e depois cerca de 0,5 L por pessoa por dia",
+   "Misturar água do mar à água doce para render mais",
+   "Beber 2 L por pessoa por dia desde o início"
+  ],
+  "answer": 1,
+  "explanation": "O corpo tem reservas no primeiro dia e passa a economizar; depois ~0,5 L/dia em pequenos goles. Água do mar acelera a desidratação, mesmo misturada. A abstenção é só nas primeiras 24 horas; depois o corpo precisa de água.",
+  "tags": [
+   "agua",
+   "racionamento"
+  ]
+ },
+ {
+  "id": "sobrevivencia-q026",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-06-rotina-balsa",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Em situação de sobrevivência na balsa, beber água do mar ou urina:",
+  "options": [
+   "É recomendado se misturado com água doce",
+   "É aceitável em pequenas quantidades a partir do terceiro dia",
+   "É indicado para evitar o enjoo",
+   "Nunca deve ser feito, pois acelera a desidratação",
+   "É seguro se a água for filtrada num pano limpo"
+  ],
+  "answer": 3,
+  "explanation": "O sal exige mais água dos rins para ser eliminado: piora a desidratação e leva a delírio. Nunca. Filtrar ou ferver não tira o sal.",
+  "tags": [
+   "agua"
+  ]
+ },
+ {
+  "id": "sobrevivencia-q027",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-06-rotina-balsa",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Logo após todos embarcarem na balsa e se afastarem do barco que afunda, uma das primeiras ações é:",
+  "options": [
+   "Comer as rações para recuperar energia",
+   "Disparar todos os pirotécnicos",
+   "Remar em direção à costa mais próxima",
+   "Abrir o toldo para ventilar",
+   "Lançar a âncora flutuante para reduzir a deriva"
+  ],
+  "answer": 4,
+  "explanation": "Sequência: cortar a boça, afastar-se, lançar a âncora flutuante, fechar e manter. A âncora mantém a balsa perto da posição do alerta e a estabiliza. Remar gasta energia e afasta a balsa da posição do alerta.",
+  "tags": [
+   "rotina"
+  ]
+ },
+ {
+  "id": "sobrevivencia-q028",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-06-rotina-balsa",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Por que o remédio contra enjoo deve ser tomado logo ao embarcar na balsa?",
+  "options": [
+   "Porque substitui a água nas primeiras 24 horas",
+   "Porque previne a hipotermia",
+   "Porque é exigido pelo SAR",
+   "Porque o enjoo só aparece depois do primeiro dia",
+   "Porque o vômito causa desidratação e o remédio funciona melhor antes dos sintomas"
+  ],
+  "answer": 4,
+  "explanation": "O enjoo na balsa é quase certo; vomitar perde água e moral. O remédio age melhor como prevenção. O enjoo costuma vir logo nas primeiras horas; por isso a prevenção é imediata.",
+  "tags": [
+   "enjoo"
+  ]
+ },
+ {
+  "id": "sobrevivencia-q029",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-07-resgate-mob",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Durante o resgate por helicóptero, o cabo ou gancho do guincho:",
+  "options": [
+   "Deve ser cortado se embaraçar, sem avisar o helicóptero",
+   "Não deve ser tocado antes de encostar na água ou no convés e deve ser preso ao barco para não balançar",
+   "Deve ser amarrado a um cunho para estabilizar o barco",
+   "Não deve ser tocado antes de encostar na água ou no convés, por causa da eletricidade estática, e nunca deve ser amarrado ao barco",
+   "Deve ser agarrado no ar para agilizar o resgate"
+  ],
+  "answer": 3,
+  "explanation": "O cabo acumula estática e dá choque; ao tocar a água ou o convés, descarrega. Amarrá-lo ao barco pode derrubar o helicóptero. Prendê-lo ao barco é o que nunca se faz: pode derrubar o helicóptero.",
+  "tags": [
+   "helicoptero"
+  ]
+ },
+ {
+  "id": "sobrevivencia-q030",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-07-resgate-mob",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Na curva de Williamson, após o leme todo a um bordo, o leme é passado todo ao outro bordo quando a proa tiver guinado cerca de:",
+  "options": [
+   "250°",
+   "60° do rumo original",
+   "240°",
+   "15°",
+   "180°"
+  ],
+  "answer": 1,
+  "explanation": "Williamson: leme todo a um bordo; ao defasar 60°, leme todo ao bordo oposto até o rumo recíproco, voltando pela própria esteira. 250° é a referência da manobra de Anderson. 240° é a referência da manobra de Scharnow.",
+  "tags": [
+   "williamson",
+   "mob"
+  ]
+ },
+ {
+  "id": "sobrevivencia-q031",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-07-resgate-mob",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Num caso de homem ao mar com a pessoa à vista e reação imediata, a manobra mais rápida para navio a motor é:",
+  "options": [
+   "Scharnow",
+   "Quick-stop com vela",
+   "Williamson",
+   "Parada brusca, dando máquinas atrás",
+   "Anderson (uma volta)"
+  ],
+  "answer": 4,
+  "explanation": "A Anderson leva o navio de volta mais rápido quando a reação é imediata. Williamson é preferida à noite ou com visibilidade restrita; Scharnow quando a queda não foi percebida na hora; quick-stop é para veleiros. Dar atrás com a pessoa perto do barco a põe junto do hélice.",
+  "tags": [
+   "anderson",
+   "mob"
+  ]
+ },
+ {
+  "id": "sobrevivencia-q032",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-07-resgate-mob",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "As primeiras ações diante de um homem ao mar são:",
+  "options": [
+   "Chamar a marina pelo canal 68 antes de qualquer outra ação",
+   "Parar para consultar a carta",
+   "Esperar a pessoa nadar até o barco",
+   "Gritar o alarme, lançar a boia e guinar a proa para o bordo oposto ao da queda",
+   "Gritar o alarme e o bordo, apontar sem perder a pessoa de vista, lançar a boia e marcar MOB no GNSS"
+  ],
+  "answer": 4,
+  "explanation": "Alarme, observador apontando, boia lançada e MOB gravado são simultâneos e imediatos; depois o alerta pelo rádio. Guinar a proa para o bordo oposto joga a popa e o hélice em direção à pessoa; o leme vai para o bordo da queda.",
+  "tags": [
+   "mob"
+  ]
+ },
+ {
+  "id": "sobrevivencia-q033",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-07-resgate-mob",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "A manobra de Scharnow é indicada quando:",
+  "options": [
+   "O barco é um veleiro sem motor",
+   "Há um helicóptero na cena",
+   "A pessoa caiu há poucos segundos e está à vista ao lado do barco",
+   "A queda não foi percebida imediatamente e é preciso voltar à esteira mais atrás",
+   "Se quer voltar pela esteira ao ponto da queda logo depois que ela ocorreu"
+  ],
+  "answer": 3,
+  "explanation": "Scharnow (cerca de 240° e leme ao outro bordo) coloca o navio na própria esteira em rumo recíproco mais atrás do ponto onde a manobra começou; não serve para ação imediata. Voltar pela esteira logo após a queda é a Williamson; a Scharnow cai na esteira mais atrás.",
+  "tags": [
+   "scharnow",
+   "mob"
+  ]
+ }
+]

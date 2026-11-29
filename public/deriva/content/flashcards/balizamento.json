@@ -1,0 +1,487 @@
+[
+  {
+    "id": "balizamento-f001",
+    "module": "balizamento",
+    "lesson": "balizamento-01-sistema-iala",
+    "front": "Qual região IALA o Brasil usa?",
+    "back": "Região B (Decreto 92.267/1986), como as Américas, Japão, Coreia do Sul e Filipinas."
+  },
+  {
+    "id": "balizamento-f002",
+    "module": "balizamento",
+    "lesson": "balizamento-01-sistema-iala",
+    "front": "O que muda entre as regiões A e B?",
+    "back": "Só a cor dos sinais laterais. Formato, cardinais e demais sinais são iguais."
+  },
+  {
+    "id": "balizamento-f003",
+    "module": "balizamento",
+    "lesson": "balizamento-01-sistema-iala",
+    "front": "Direção convencional do balizamento",
+    "back": "A de quem vem do mar e demanda o porto, baía, rio ou lagoa.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-6 -4 332 190\"><rect x=\"4\" y=\"20\" width=\"98\" height=\"126\" rx=\"6\" fill=\"var(--fig-shallow)\"/><path d=\"M4,20H102V60Q70,70 53,92Q36,70 4,60Z\" fill=\"var(--fig-land)\"/><path d=\"M53,140L53,84\" stroke=\"var(--fig-accent)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"53,84 56.1,91.4 49.9,91.4\" fill=\"var(--fig-accent)\"/><text x=\"53\" y=\"164\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Porto, baía</text><rect x=\"111\" y=\"20\" width=\"98\" height=\"126\" rx=\"6\" fill=\"var(--fig-land)\"/><path d=\"M111,146H209V120Q172,112 168,80Q166,48 175,20H151Q144,50 148,82Q150,110 111,120Z\" fill=\"var(--fig-shallow)\"/><path d=\"M160,134L162,36\" stroke=\"var(--fig-accent)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"162,36 165,43.4 158.7,43.3\" fill=\"var(--fig-accent)\"/><text x=\"160\" y=\"162\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Rio: da foz</text><text x=\"160\" y=\"175\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">à nascente</text><rect x=\"218\" y=\"20\" width=\"98\" height=\"126\" rx=\"6\" fill=\"var(--fig-land)\"/><ellipse cx=\"267\" cy=\"86\" rx=\"40\" ry=\"54\" fill=\"var(--fig-shallow)\"/><path d=\"M267,42L267,130\" stroke=\"var(--fig-accent)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"267,130 263.9,122.6 270.1,122.6\" fill=\"var(--fig-accent)\"/><text x=\"300\" y=\"40\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">N</text><text x=\"267\" y=\"162\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Lago isolado:</text><text x=\"267\" y=\"175\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">de N para S</text><text x=\"160\" y=\"12\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">Direção convencional do balizamento (NORMAM-17, 0205)</text></svg>",
+      "alt": "Direção convencional em porto, rio e lago."
+    }
+  },
+  {
+    "id": "balizamento-f004",
+    "module": "balizamento",
+    "lesson": "balizamento-01-sistema-iala",
+    "front": "Direção convencional num rio isolado",
+    "back": "Da foz para a nascente (subindo o rio)."
+  },
+  {
+    "id": "balizamento-f005",
+    "module": "balizamento",
+    "lesson": "balizamento-01-sistema-iala",
+    "front": "Direção convencional num lago isolado",
+    "back": "De Norte para Sul verdadeiro."
+  },
+  {
+    "id": "balizamento-f006",
+    "module": "balizamento",
+    "lesson": "balizamento-01-sistema-iala",
+    "front": "Os cinco formatos padrão de boia",
+    "back": "Cilíndrica, cônica, esférica, pilar e charuto.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><g transform=\"translate(32,112) scale(0.95)\"><clipPath id=\"bm\"><path d=\"M-18,4V-34H18V4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#bm)\"><rect x=\"-28\" y=\"-34\" width=\"56\" height=\"38.4\" fill=\"var(--fig-muted)\"/></g><path d=\"M-18,4V-34H18V4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><text x=\"32\" y=\"136.7\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Cilíndrica</text><g transform=\"translate(96,112) scale(0.95)\"><clipPath id=\"bn\"><path d=\"M-21,4L-3,-44H3L21,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#bn)\"><rect x=\"-28\" y=\"-44\" width=\"56\" height=\"48.4\" fill=\"var(--fig-muted)\"/></g><path d=\"M-21,4L-3,-44H3L21,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><text x=\"96\" y=\"136.7\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Cônica</text><g transform=\"translate(160,112) scale(0.95)\"><clipPath id=\"bo\"><path d=\"M-20,-18A20,20 0 1 1 20,-18A20,20 0 1 1 -20,-18Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#bo)\"><rect x=\"-28\" y=\"-38\" width=\"56\" height=\"42.4\" fill=\"var(--fig-muted)\"/></g><path d=\"M-20,-18A20,20 0 1 1 20,-18A20,20 0 1 1 -20,-18Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><text x=\"160\" y=\"136.7\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Esférica</text><g transform=\"translate(224,112) scale(0.95)\"><clipPath id=\"bp\"><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#bp)\"><rect x=\"-28\" y=\"-66\" width=\"56\" height=\"70.4\" fill=\"var(--fig-muted)\"/></g><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><text x=\"224\" y=\"136.7\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Pilar</text><g transform=\"translate(288,112) scale(0.95)\"><clipPath id=\"bq\"><path d=\"M-6,4V-68Q-6,-72 0,-72Q6,-72 6,-68V4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#bq)\"><rect x=\"-28\" y=\"-72\" width=\"56\" height=\"76.4\" fill=\"var(--fig-muted)\"/></g><path d=\"M-6,4V-68Q-6,-72 0,-72Q6,-72 6,-68V4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><text x=\"288\" y=\"136.7\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Charuto</text></svg>",
+      "alt": "Cinco silhuetas de boia."
+    }
+  },
+  {
+    "id": "balizamento-f007",
+    "module": "balizamento",
+    "lesson": "balizamento-02-laterais",
+    "front": "Que sinal é este? (Região B)",
+    "back": "Lateral de boreste: deixe por boreste entrando.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><g transform=\"translate(160,140) scale(1.05)\"><clipPath id=\"br\"><path d=\"M-21,4L-3,-44H3L21,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#br)\"><rect x=\"-28\" y=\"-44\" width=\"56\" height=\"48.4\" fill=\"var(--fig-red)\"/></g><path d=\"M-21,4L-3,-44H3L21,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-44V-50\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"-8,-50 8,-50 0,-63\" fill=\"var(--fig-red)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g></svg>",
+      "alt": "Boia cônica encarnada com cone no tope."
+    }
+  },
+  {
+    "id": "balizamento-f008",
+    "module": "balizamento",
+    "lesson": "balizamento-02-laterais",
+    "front": "Que sinal é este? (Região B)",
+    "back": "Lateral de bombordo: deixe por bombordo entrando.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><g transform=\"translate(160,140) scale(1.05)\"><clipPath id=\"bs\"><path d=\"M-18,4V-34H18V4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#bs)\"><rect x=\"-28\" y=\"-34\" width=\"56\" height=\"38.4\" fill=\"var(--fig-green)\"/></g><path d=\"M-18,4V-34H18V4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-34V-40\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><rect x=\"-7\" y=\"-54\" width=\"14\" height=\"14\" fill=\"var(--fig-green)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g></svg>",
+      "alt": "Boia cilíndrica verde com cilindro no tope."
+    }
+  },
+  {
+    "id": "balizamento-f009",
+    "module": "balizamento",
+    "lesson": "balizamento-02-laterais",
+    "front": "Que sinal é este?",
+    "back": "Canal preferencial a boreste (bombordo modificado). Luz Lp(2+1)V. Deixe por bombordo.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><g transform=\"translate(160,140) scale(1.05)\"><clipPath id=\"bt\"><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#bt)\"><rect x=\"-28\" y=\"-66\" width=\"56\" height=\"23.7\" fill=\"var(--fig-green)\"/><rect x=\"-28\" y=\"-42.7\" width=\"56\" height=\"23.7\" fill=\"var(--fig-red)\"/><path d=\"M-28,-42.7H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/><rect x=\"-28\" y=\"-19.3\" width=\"56\" height=\"23.7\" fill=\"var(--fig-green)\"/><path d=\"M-28,-19.3H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/></g><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-66V-72\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><rect x=\"-7\" y=\"-86\" width=\"14\" height=\"14\" fill=\"var(--fig-green)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g></svg>",
+      "alt": "Boia pilar verde com faixa encarnada e cilindro verde no tope."
+    }
+  },
+  {
+    "id": "balizamento-f010",
+    "module": "balizamento",
+    "lesson": "balizamento-02-laterais",
+    "front": "Que sinal é este?",
+    "back": "Canal preferencial a bombordo (boreste modificado). Luz Lp(2+1)E. Deixe por boreste.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><g transform=\"translate(160,140) scale(1.05)\"><clipPath id=\"bu\"><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#bu)\"><rect x=\"-28\" y=\"-66\" width=\"56\" height=\"23.7\" fill=\"var(--fig-red)\"/><rect x=\"-28\" y=\"-42.7\" width=\"56\" height=\"23.7\" fill=\"var(--fig-green)\"/><path d=\"M-28,-42.7H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/><rect x=\"-28\" y=\"-19.3\" width=\"56\" height=\"23.7\" fill=\"var(--fig-red)\"/><path d=\"M-28,-19.3H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/></g><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-66V-72\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"-8,-72 8,-72 0,-85\" fill=\"var(--fig-red)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g></svg>",
+      "alt": "Boia pilar encarnada com faixa verde e cone encarnado no tope."
+    }
+  },
+  {
+    "id": "balizamento-f011",
+    "module": "balizamento",
+    "lesson": "balizamento-02-laterais",
+    "front": "Numeração dos laterais (NORMAM-17)",
+    "back": "Verde (bombordo) par; encarnado (boreste) ímpar; crescendo no sentido da direção convencional.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"var(--fig-shallow)\"/><path d=\"M0,0H70Q90,100 60,200H0Z\" fill=\"var(--fig-land)\"/><path d=\"M320,0H250Q230,100 262,200H320Z\" fill=\"var(--fig-land)\"/><g transform=\"translate(100,170) scale(0.55)\"><clipPath id=\"b1b\"><path d=\"M-18,4V-34H18V4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b1b)\"><rect x=\"-28\" y=\"-34\" width=\"56\" height=\"38.4\" fill=\"var(--fig-green)\"/></g><path d=\"M-18,4V-34H18V4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-34V-40\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><rect x=\"-7\" y=\"-54\" width=\"14\" height=\"14\" fill=\"var(--fig-green)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><text x=\"80\" y=\"166\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">2</text><g transform=\"translate(220,170) scale(0.55)\"><clipPath id=\"b1c\"><path d=\"M-21,4L-3,-44H3L21,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b1c)\"><rect x=\"-28\" y=\"-44\" width=\"56\" height=\"48.4\" fill=\"var(--fig-red)\"/></g><path d=\"M-21,4L-3,-44H3L21,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-44V-50\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"-8,-50 8,-50 0,-63\" fill=\"var(--fig-red)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><text x=\"244\" y=\"166\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">1</text><g transform=\"translate(100,110) scale(0.55)\"><clipPath id=\"b1d\"><path d=\"M-18,4V-34H18V4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b1d)\"><rect x=\"-28\" y=\"-34\" width=\"56\" height=\"38.4\" fill=\"var(--fig-green)\"/></g><path d=\"M-18,4V-34H18V4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-34V-40\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><rect x=\"-7\" y=\"-54\" width=\"14\" height=\"14\" fill=\"var(--fig-green)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><text x=\"80\" y=\"106\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">4</text><g transform=\"translate(220,110) scale(0.55)\"><clipPath id=\"b1e\"><path d=\"M-21,4L-3,-44H3L21,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b1e)\"><rect x=\"-28\" y=\"-44\" width=\"56\" height=\"48.4\" fill=\"var(--fig-red)\"/></g><path d=\"M-21,4L-3,-44H3L21,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-44V-50\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"-8,-50 8,-50 0,-63\" fill=\"var(--fig-red)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><text x=\"244\" y=\"106\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">3</text><g transform=\"translate(100,50) scale(0.55)\"><clipPath id=\"b1f\"><path d=\"M-18,4V-34H18V4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b1f)\"><rect x=\"-28\" y=\"-34\" width=\"56\" height=\"38.4\" fill=\"var(--fig-green)\"/></g><path d=\"M-18,4V-34H18V4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-34V-40\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><rect x=\"-7\" y=\"-54\" width=\"14\" height=\"14\" fill=\"var(--fig-green)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><text x=\"80\" y=\"46\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">6</text><g transform=\"translate(220,50) scale(0.55)\"><clipPath id=\"b1g\"><path d=\"M-21,4L-3,-44H3L21,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b1g)\"><rect x=\"-28\" y=\"-44\" width=\"56\" height=\"48.4\" fill=\"var(--fig-red)\"/></g><path d=\"M-21,4L-3,-44H3L21,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-44V-50\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"-8,-50 8,-50 0,-63\" fill=\"var(--fig-red)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><text x=\"244\" y=\"46\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">5</text><path d=\"M160,194L160,24\" stroke=\"var(--fig-accent)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"160,24 163.1,31.4 156.9,31.4\" fill=\"var(--fig-accent)\"/><text x=\"160\" y=\"14\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">vindo do mar</text></svg>",
+      "alt": "Canal com boias numeradas."
+    }
+  },
+  {
+    "id": "balizamento-f012",
+    "module": "balizamento",
+    "lesson": "balizamento-02-laterais",
+    "front": "Ritmo reservado ao canal preferencial",
+    "back": "Grupo de lampejos compostos (2+1).",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-4 -4 330 168\"><text x=\"80\" y=\"76\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">?</text><rect x=\"88\" y=\"67\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"67\" width=\"4.6\" height=\"12\" fill=\"var(--fig-green)\"/><rect x=\"101.9\" y=\"67\" width=\"4.6\" height=\"12\" fill=\"var(--fig-green)\"/><rect x=\"134.3\" y=\"67\" width=\"4.6\" height=\"12\" fill=\"var(--fig-green)\"/><path d=\"M88,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"199\" y=\"67\" width=\"4.6\" height=\"12\" fill=\"var(--fig-green)\"/><rect x=\"212.9\" y=\"67\" width=\"4.6\" height=\"12\" fill=\"var(--fig-green)\"/><rect x=\"245.3\" y=\"67\" width=\"4.6\" height=\"12\" fill=\"var(--fig-green)\"/><path d=\"M199,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M88,93H310\" stroke=\"var(--fig-muted)\" fill=\"none\"/><path d=\"M88,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"88\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">0 s</text><path d=\"M143.5,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"143.5\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">6 s</text><path d=\"M199,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"199\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">12 s</text><path d=\"M254.5,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"254.5\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">18 s</text><path d=\"M310,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"310\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">24 s</text></svg>",
+      "alt": "Luz verde em grupo composto 2+1."
+    }
+  },
+  {
+    "id": "balizamento-f013",
+    "module": "balizamento",
+    "lesson": "balizamento-02-laterais",
+    "front": "Mnemônico da Região B",
+    "back": "Retornando do mar: rubro (encarnado) à direita. Em inglês: red right returning.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"4\" y=\"22\" width=\"146\" height=\"150\" rx=\"8\" fill=\"var(--fig-shallow)\"/><rect x=\"4\" y=\"22\" width=\"34\" height=\"150\" fill=\"var(--fig-land)\"/><rect x=\"116\" y=\"22\" width=\"34\" height=\"150\" fill=\"var(--fig-land)\"/><g transform=\"translate(52,118) scale(0.55)\"><clipPath id=\"b13\"><path d=\"M-18,4V-34H18V4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b13)\"><rect x=\"-28\" y=\"-34\" width=\"56\" height=\"38.4\" fill=\"var(--fig-red)\"/></g><path d=\"M-18,4V-34H18V4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-34V-40\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><rect x=\"-7\" y=\"-54\" width=\"14\" height=\"14\" fill=\"var(--fig-red)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><g transform=\"translate(102,118) scale(0.55)\"><clipPath id=\"b14\"><path d=\"M-21,4L-3,-44H3L21,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b14)\"><rect x=\"-28\" y=\"-44\" width=\"56\" height=\"48.4\" fill=\"var(--fig-green)\"/></g><path d=\"M-21,4L-3,-44H3L21,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-44V-50\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"-8,-50 8,-50 0,-63\" fill=\"var(--fig-green)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><g transform=\"translate(52,62) scale(0.55)\"><clipPath id=\"b15\"><path d=\"M-18,4V-34H18V4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b15)\"><rect x=\"-28\" y=\"-34\" width=\"56\" height=\"38.4\" fill=\"var(--fig-red)\"/></g><path d=\"M-18,4V-34H18V4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-34V-40\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><rect x=\"-7\" y=\"-54\" width=\"14\" height=\"14\" fill=\"var(--fig-red)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><g transform=\"translate(102,62) scale(0.55)\"><clipPath id=\"b16\"><path d=\"M-21,4L-3,-44H3L21,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b16)\"><rect x=\"-28\" y=\"-44\" width=\"56\" height=\"48.4\" fill=\"var(--fig-green)\"/></g><path d=\"M-21,4L-3,-44H3L21,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-44V-50\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"-8,-50 8,-50 0,-63\" fill=\"var(--fig-green)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><path d=\"M77,166L77,40\" stroke=\"var(--fig-accent)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"77,40 80.1,47.4 73.9,47.4\" fill=\"var(--fig-accent)\"/><text x=\"77\" y=\"14\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Região A</text><rect x=\"170\" y=\"22\" width=\"146\" height=\"150\" rx=\"8\" fill=\"var(--fig-shallow)\"/><rect x=\"170\" y=\"22\" width=\"34\" height=\"150\" fill=\"var(--fig-land)\"/><rect x=\"282\" y=\"22\" width=\"34\" height=\"150\" fill=\"var(--fig-land)\"/><g transform=\"translate(218,118) scale(0.55)\"><clipPath id=\"b17\"><path d=\"M-18,4V-34H18V4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b17)\"><rect x=\"-28\" y=\"-34\" width=\"56\" height=\"38.4\" fill=\"var(--fig-green)\"/></g><path d=\"M-18,4V-34H18V4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-34V-40\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><rect x=\"-7\" y=\"-54\" width=\"14\" height=\"14\" fill=\"var(--fig-green)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><g transform=\"translate(268,118) scale(0.55)\"><clipPath id=\"b18\"><path d=\"M-21,4L-3,-44H3L21,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b18)\"><rect x=\"-28\" y=\"-44\" width=\"56\" height=\"48.4\" fill=\"var(--fig-red)\"/></g><path d=\"M-21,4L-3,-44H3L21,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-44V-50\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"-8,-50 8,-50 0,-63\" fill=\"var(--fig-red)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><g transform=\"translate(218,62) scale(0.55)\"><clipPath id=\"b19\"><path d=\"M-18,4V-34H18V4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b19)\"><rect x=\"-28\" y=\"-34\" width=\"56\" height=\"38.4\" fill=\"var(--fig-green)\"/></g><path d=\"M-18,4V-34H18V4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-34V-40\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><rect x=\"-7\" y=\"-54\" width=\"14\" height=\"14\" fill=\"var(--fig-green)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><g transform=\"translate(268,62) scale(0.55)\"><clipPath id=\"b1a\"><path d=\"M-21,4L-3,-44H3L21,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b1a)\"><rect x=\"-28\" y=\"-44\" width=\"56\" height=\"48.4\" fill=\"var(--fig-red)\"/></g><path d=\"M-21,4L-3,-44H3L21,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-44V-50\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"-8,-50 8,-50 0,-63\" fill=\"var(--fig-red)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><path d=\"M243,166L243,40\" stroke=\"var(--fig-accent)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"243,40 246.1,47.4 239.9,47.4\" fill=\"var(--fig-accent)\"/><text x=\"243\" y=\"14\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Região B (Brasil)</text><text x=\"160\" y=\"194\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">Seta: quem vem do mar e entra no porto</text></svg>",
+      "alt": "Entradas de porto nas regiões A e B."
+    }
+  },
+  {
+    "id": "balizamento-f014",
+    "module": "balizamento",
+    "lesson": "balizamento-03-cardinais",
+    "front": "Que sinal é este?",
+    "back": "Cardinal norte. Passe ao norte. Luz branca R ou MR contínua.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><g transform=\"translate(160,140) scale(1.05)\"><clipPath id=\"bv\"><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#bv)\"><rect x=\"-28\" y=\"-66\" width=\"56\" height=\"35.4\" fill=\"var(--fig-black)\"/><rect x=\"-28\" y=\"-31\" width=\"56\" height=\"35.4\" fill=\"var(--fig-yellow)\"/><path d=\"M-28,-31H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/></g><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-66V-72\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"-8,-72 8,-72 0,-85\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><polygon points=\"-8,-90 8,-90 0,-103\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g></svg>",
+      "alt": "Pilar preto em cima e amarelo embaixo, cones para cima."
+    }
+  },
+  {
+    "id": "balizamento-f015",
+    "module": "balizamento",
+    "lesson": "balizamento-03-cardinais",
+    "front": "Que sinal é este?",
+    "back": "Cardinal leste. Passe a leste. Luz R(3) 10s ou MR(3) 5s.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><g transform=\"translate(160,140) scale(1.05)\"><clipPath id=\"bw\"><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#bw)\"><rect x=\"-28\" y=\"-66\" width=\"56\" height=\"23.7\" fill=\"var(--fig-black)\"/><rect x=\"-28\" y=\"-42.7\" width=\"56\" height=\"23.7\" fill=\"var(--fig-yellow)\"/><path d=\"M-28,-42.7H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/><rect x=\"-28\" y=\"-19.3\" width=\"56\" height=\"23.7\" fill=\"var(--fig-black)\"/><path d=\"M-28,-19.3H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/></g><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-66V-72\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"-8,-85 8,-85 0,-72\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><polygon points=\"-8,-86 8,-86 0,-99\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g></svg>",
+      "alt": "Pilar preto com faixa amarela, cones base com base."
+    }
+  },
+  {
+    "id": "balizamento-f016",
+    "module": "balizamento",
+    "lesson": "balizamento-03-cardinais",
+    "front": "Que sinal é este?",
+    "back": "Cardinal sul. Passe ao sul. Luz R(6)+LpL 15s ou MR(6)+LpL 10s.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><g transform=\"translate(160,140) scale(1.05)\"><clipPath id=\"bx\"><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#bx)\"><rect x=\"-28\" y=\"-66\" width=\"56\" height=\"35.4\" fill=\"var(--fig-yellow)\"/><rect x=\"-28\" y=\"-31\" width=\"56\" height=\"35.4\" fill=\"var(--fig-black)\"/><path d=\"M-28,-31H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/></g><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-66V-72\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"-8,-85 8,-85 0,-72\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><polygon points=\"-8,-103 8,-103 0,-90\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g></svg>",
+      "alt": "Pilar amarelo em cima e preto embaixo, cones para baixo."
+    }
+  },
+  {
+    "id": "balizamento-f017",
+    "module": "balizamento",
+    "lesson": "balizamento-03-cardinais",
+    "front": "Que sinal é este?",
+    "back": "Cardinal oeste. Passe a oeste. Luz R(9) 15s ou MR(9) 10s.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><g transform=\"translate(160,140) scale(1.05)\"><clipPath id=\"by\"><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#by)\"><rect x=\"-28\" y=\"-66\" width=\"56\" height=\"23.7\" fill=\"var(--fig-yellow)\"/><rect x=\"-28\" y=\"-42.7\" width=\"56\" height=\"23.7\" fill=\"var(--fig-black)\"/><path d=\"M-28,-42.7H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/><rect x=\"-28\" y=\"-19.3\" width=\"56\" height=\"23.7\" fill=\"var(--fig-yellow)\"/><path d=\"M-28,-19.3H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/></g><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-66V-72\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"-8,-72 8,-72 0,-85\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><polygon points=\"-8,-99 8,-99 0,-86\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g></svg>",
+      "alt": "Pilar amarelo com faixa preta, cones ponta com ponta."
+    }
+  },
+  {
+    "id": "balizamento-f018",
+    "module": "balizamento",
+    "lesson": "balizamento-03-cardinais",
+    "front": "Regra de cor dos cardinais",
+    "back": "As pontas dos cones apontam para as faixas pretas."
+  },
+  {
+    "id": "balizamento-f019",
+    "module": "balizamento",
+    "lesson": "balizamento-03-cardinais",
+    "front": "Luz branca: 3 lampejos rápidos a cada 10 s",
+    "back": "Cardinal leste (3 horas no relógio).",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-4 -4 330 168\"><text x=\"80\" y=\"76\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">?</text><rect x=\"88\" y=\"67\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"67\" width=\"3.3\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"99.1\" y=\"67\" width=\"3.3\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"110.2\" y=\"67\" width=\"3.3\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"199\" y=\"67\" width=\"3.3\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"210.1\" y=\"67\" width=\"3.3\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"221.2\" y=\"67\" width=\"3.3\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M199,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M88,93H310\" stroke=\"var(--fig-muted)\" fill=\"none\"/><path d=\"M88,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"88\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">0 s</text><path d=\"M143.5,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"143.5\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">5 s</text><path d=\"M199,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"199\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">10 s</text><path d=\"M254.5,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"254.5\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">15 s</text><path d=\"M310,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"310\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">20 s</text></svg>",
+      "alt": "Três lampejos rápidos e eclipse, período de 10 s."
+    }
+  },
+  {
+    "id": "balizamento-f020",
+    "module": "balizamento",
+    "lesson": "balizamento-03-cardinais",
+    "front": "Luz branca: 9 lampejos rápidos a cada 15 s",
+    "back": "Cardinal oeste (9 horas no relógio).",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-4 -4 330 168\"><text x=\"80\" y=\"76\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">?</text><rect x=\"88\" y=\"67\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"67\" width=\"2.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"95.4\" y=\"67\" width=\"2.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"102.8\" y=\"67\" width=\"2.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"110.2\" y=\"67\" width=\"2.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"117.6\" y=\"67\" width=\"2.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"125\" y=\"67\" width=\"2.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"132.4\" y=\"67\" width=\"2.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"139.8\" y=\"67\" width=\"2.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"147.2\" y=\"67\" width=\"2.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"199\" y=\"67\" width=\"2.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"206.4\" y=\"67\" width=\"2.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"213.8\" y=\"67\" width=\"2.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"221.2\" y=\"67\" width=\"2.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"228.6\" y=\"67\" width=\"2.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"236\" y=\"67\" width=\"2.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"243.4\" y=\"67\" width=\"2.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"250.8\" y=\"67\" width=\"2.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"258.2\" y=\"67\" width=\"2.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M199,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M88,93H310\" stroke=\"var(--fig-muted)\" fill=\"none\"/><path d=\"M88,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"88\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">0 s</text><path d=\"M125,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"125\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">5 s</text><path d=\"M162,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"162\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">10 s</text><path d=\"M199,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"199\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">15 s</text><path d=\"M236,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"236\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">20 s</text><path d=\"M273,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"273\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">25 s</text><path d=\"M310,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"310\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">30 s</text></svg>",
+      "alt": "Nove lampejos rápidos e eclipse, período de 15 s."
+    }
+  },
+  {
+    "id": "balizamento-f021",
+    "module": "balizamento",
+    "lesson": "balizamento-03-cardinais",
+    "front": "Limites dos quadrantes cardinais",
+    "back": "Marcações verdadeiras NW-NE, NE-SE, SE-SW e SW-NW a partir do ponto de interesse.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\"><path d=\"M160,118L75,33\" stroke=\"var(--fig-muted)\" stroke-dasharray=\"4 3\" fill=\"none\"/><path d=\"M160,118L245,33\" stroke=\"var(--fig-muted)\" stroke-dasharray=\"4 3\" fill=\"none\"/><path d=\"M160,118L245,203\" stroke=\"var(--fig-muted)\" stroke-dasharray=\"4 3\" fill=\"none\"/><path d=\"M160,118L75,203\" stroke=\"var(--fig-muted)\" stroke-dasharray=\"4 3\" fill=\"none\"/><circle cx=\"160\" cy=\"118\" r=\"12\" fill=\"var(--fig-shallow)\" stroke=\"var(--fig-ink)\"/><text x=\"160\" y=\"122\" font-family=\"inherit\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">+</text><g transform=\"translate(160,62) scale(0.5)\"><clipPath id=\"b1h\"><path d=\"M-6,4V-68Q-6,-72 0,-72Q6,-72 6,-68V4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b1h)\"><rect x=\"-28\" y=\"-72\" width=\"56\" height=\"38.4\" fill=\"var(--fig-black)\"/><rect x=\"-28\" y=\"-34\" width=\"56\" height=\"38.4\" fill=\"var(--fig-yellow)\"/><path d=\"M-28,-34H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/></g><path d=\"M-6,4V-68Q-6,-72 0,-72Q6,-72 6,-68V4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-72V-78\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"-8,-78 8,-78 0,-91\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><polygon points=\"-8,-96 8,-96 0,-109\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><g transform=\"translate(160,206) scale(0.5)\"><clipPath id=\"b1i\"><path d=\"M-6,4V-68Q-6,-72 0,-72Q6,-72 6,-68V4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b1i)\"><rect x=\"-28\" y=\"-72\" width=\"56\" height=\"38.4\" fill=\"var(--fig-yellow)\"/><rect x=\"-28\" y=\"-34\" width=\"56\" height=\"38.4\" fill=\"var(--fig-black)\"/><path d=\"M-28,-34H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/></g><path d=\"M-6,4V-68Q-6,-72 0,-72Q6,-72 6,-68V4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-72V-78\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"-8,-91 8,-91 0,-78\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><polygon points=\"-8,-109 8,-109 0,-96\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><g transform=\"translate(250,140) scale(0.5)\"><clipPath id=\"b1j\"><path d=\"M-6,4V-68Q-6,-72 0,-72Q6,-72 6,-68V4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b1j)\"><rect x=\"-28\" y=\"-72\" width=\"56\" height=\"25.7\" fill=\"var(--fig-black)\"/><rect x=\"-28\" y=\"-46.7\" width=\"56\" height=\"25.7\" fill=\"var(--fig-yellow)\"/><path d=\"M-28,-46.7H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/><rect x=\"-28\" y=\"-21.3\" width=\"56\" height=\"25.7\" fill=\"var(--fig-black)\"/><path d=\"M-28,-21.3H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/></g><path d=\"M-6,4V-68Q-6,-72 0,-72Q6,-72 6,-68V4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-72V-78\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"-8,-91 8,-91 0,-78\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><polygon points=\"-8,-92 8,-92 0,-105\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><g transform=\"translate(70,140) scale(0.5)\"><clipPath id=\"b1k\"><path d=\"M-6,4V-68Q-6,-72 0,-72Q6,-72 6,-68V4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b1k)\"><rect x=\"-28\" y=\"-72\" width=\"56\" height=\"25.7\" fill=\"var(--fig-yellow)\"/><rect x=\"-28\" y=\"-46.7\" width=\"56\" height=\"25.7\" fill=\"var(--fig-black)\"/><path d=\"M-28,-46.7H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/><rect x=\"-28\" y=\"-21.3\" width=\"56\" height=\"25.7\" fill=\"var(--fig-yellow)\"/><path d=\"M-28,-21.3H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/></g><path d=\"M-6,4V-68Q-6,-72 0,-72Q6,-72 6,-68V4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-72V-78\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"-8,-78 8,-78 0,-91\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><polygon points=\"-8,-105 8,-105 0,-92\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><text x=\"186\" y=\"22\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">N</text><text x=\"306\" y=\"122\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">E</text><text x=\"14\" y=\"122\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">W</text><text x=\"196\" y=\"222\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">S</text><text x=\"64\" y=\"30\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">NW</text><text x=\"256\" y=\"30\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">NE</text><text x=\"56\" y=\"232\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">SW</text><text x=\"266\" y=\"232\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">SE</text></svg>",
+      "alt": "Cardinais em volta de um perigo."
+    }
+  },
+  {
+    "id": "balizamento-f022",
+    "module": "balizamento",
+    "lesson": "balizamento-04-perigo-aguas-especiais",
+    "front": "Que sinal é este?",
+    "back": "Perigo isolado: águas navegáveis em toda a volta. Luz branca Lp(2).",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><g transform=\"translate(160,140) scale(1.05)\"><clipPath id=\"bz\"><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#bz)\"><rect x=\"-28\" y=\"-66\" width=\"56\" height=\"23.7\" fill=\"var(--fig-black)\"/><rect x=\"-28\" y=\"-42.7\" width=\"56\" height=\"23.7\" fill=\"var(--fig-red)\"/><path d=\"M-28,-42.7H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/><rect x=\"-28\" y=\"-19.3\" width=\"56\" height=\"23.7\" fill=\"var(--fig-black)\"/><path d=\"M-28,-19.3H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/></g><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-66V-72\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><circle cx=\"0\" cy=\"-79\" r=\"7\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"0\" cy=\"-93\" r=\"6\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g></svg>",
+      "alt": "Pilar preto com faixa encarnada e duas esferas pretas."
+    }
+  },
+  {
+    "id": "balizamento-f023",
+    "module": "balizamento",
+    "lesson": "balizamento-04-perigo-aguas-especiais",
+    "front": "Que sinal é este?",
+    "back": "Águas seguras. Luz branca Iso, Oc, LpL 10s ou Mo(A).",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><g transform=\"translate(160,140) scale(1.05)\"><clipPath id=\"b10\"><path d=\"M-20,-18A20,20 0 1 1 20,-18A20,20 0 1 1 -20,-18Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b10)\"><rect x=\"-28\" y=\"-38\" width=\"11.6\" height=\"42\" fill=\"var(--fig-red)\"/><rect x=\"-16.8\" y=\"-38\" width=\"11.6\" height=\"42\" fill=\"var(--fig-white)\"/><rect x=\"-5.6\" y=\"-38\" width=\"11.6\" height=\"42\" fill=\"var(--fig-red)\"/><rect x=\"5.6\" y=\"-38\" width=\"11.6\" height=\"42\" fill=\"var(--fig-white)\"/><rect x=\"16.8\" y=\"-38\" width=\"11.6\" height=\"42\" fill=\"var(--fig-red)\"/></g><path d=\"M-20,-18A20,20 0 1 1 20,-18A20,20 0 1 1 -20,-18Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g></svg>",
+      "alt": "Boia esférica com listras verticais encarnadas e brancas."
+    }
+  },
+  {
+    "id": "balizamento-f024",
+    "module": "balizamento",
+    "lesson": "balizamento-04-perigo-aguas-especiais",
+    "front": "Que sinal é este?",
+    "back": "Sinal especial. Luz amarela.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><g transform=\"translate(160,140) scale(1.05)\"><clipPath id=\"b11\"><path d=\"M-24,4Q-28,-11 -22,-26H22Q28,-11 24,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b11)\"><rect x=\"-28\" y=\"-26\" width=\"56\" height=\"30.4\" fill=\"var(--fig-yellow)\"/></g><path d=\"M-24,4Q-28,-11 -22,-26H22Q28,-11 24,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-26V-32\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><path d=\"M-7,-46L7,-32M7,-46L-7,-32\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"4.6\" stroke-linecap=\"square\"/><path d=\"M-7,-46L7,-32M7,-46L-7,-32\" fill=\"none\" stroke=\"var(--fig-yellow)\" stroke-width=\"3\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g></svg>",
+      "alt": "Boia amarela com X amarelo no tope."
+    }
+  },
+  {
+    "id": "balizamento-f025",
+    "module": "balizamento",
+    "lesson": "balizamento-04-perigo-aguas-especiais",
+    "front": "Luz branca Lp(2)",
+    "back": "Perigo isolado. \"Duas esferas, dois lampejos.\"",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-4 -4 330 168\"><text x=\"80\" y=\"76\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">?</text><rect x=\"88\" y=\"67\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"67\" width=\"5.6\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"104.7\" y=\"67\" width=\"5.6\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"143.5\" y=\"67\" width=\"5.6\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"160.1\" y=\"67\" width=\"5.6\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M143.5,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"199\" y=\"67\" width=\"5.6\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"215.7\" y=\"67\" width=\"5.6\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M199,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"254.5\" y=\"67\" width=\"5.6\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"271.2\" y=\"67\" width=\"5.6\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M254.5,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M88,93H310\" stroke=\"var(--fig-muted)\" fill=\"none\"/><path d=\"M88,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"88\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">0 s</text><path d=\"M143.5,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"143.5\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">5 s</text><path d=\"M199,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"199\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">10 s</text><path d=\"M254.5,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"254.5\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">15 s</text><path d=\"M310,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"310\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">20 s</text></svg>",
+      "alt": "Grupo de dois lampejos brancos a cada 5 s."
+    }
+  },
+  {
+    "id": "balizamento-f026",
+    "module": "balizamento",
+    "lesson": "balizamento-04-perigo-aguas-especiais",
+    "front": "Luz branca Morse \"A\" (· —)",
+    "back": "Águas seguras.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-4 -4 330 168\"><text x=\"80\" y=\"76\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">?</text><rect x=\"88\" y=\"67\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"67\" width=\"6.9\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"101.9\" y=\"67\" width=\"20.8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"199\" y=\"67\" width=\"6.9\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"212.9\" y=\"67\" width=\"20.8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M199,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M88,93H310\" stroke=\"var(--fig-muted)\" fill=\"none\"/><path d=\"M88,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"88\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">0 s</text><path d=\"M143.5,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"143.5\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">4 s</text><path d=\"M199,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"199\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">8 s</text><path d=\"M254.5,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"254.5\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">12 s</text><path d=\"M310,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"310\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">16 s</text></svg>",
+      "alt": "Lampejo curto seguido de lampejo longo, repetido."
+    }
+  },
+  {
+    "id": "balizamento-f027",
+    "module": "balizamento",
+    "lesson": "balizamento-04-perigo-aguas-especiais",
+    "front": "Tope de águas seguras",
+    "back": "Uma esfera encarnada.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><g transform=\"translate(160,140) scale(1.05)\"><clipPath id=\"b1l\"><path d=\"M-6,4V-68Q-6,-72 0,-72Q6,-72 6,-68V4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b1l)\"><rect x=\"-28\" y=\"-72\" width=\"11.6\" height=\"76\" fill=\"var(--fig-red)\"/><rect x=\"-16.8\" y=\"-72\" width=\"11.6\" height=\"76\" fill=\"var(--fig-white)\"/><rect x=\"-5.6\" y=\"-72\" width=\"11.6\" height=\"76\" fill=\"var(--fig-red)\"/><rect x=\"5.6\" y=\"-72\" width=\"11.6\" height=\"76\" fill=\"var(--fig-white)\"/><rect x=\"16.8\" y=\"-72\" width=\"11.6\" height=\"76\" fill=\"var(--fig-red)\"/></g><path d=\"M-6,4V-68Q-6,-72 0,-72Q6,-72 6,-68V4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-72V-78\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><circle cx=\"0\" cy=\"-85\" r=\"7\" fill=\"var(--fig-red)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g></svg>",
+      "alt": "Boia charuto de águas seguras."
+    }
+  },
+  {
+    "id": "balizamento-f028",
+    "module": "balizamento",
+    "lesson": "balizamento-04-perigo-aguas-especiais",
+    "front": "Tope de perigo isolado",
+    "back": "Duas esferas pretas, uma acima da outra.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><g transform=\"translate(160,140) scale(1.05)\"><clipPath id=\"b1m\"><path d=\"M-6,4V-68Q-6,-72 0,-72Q6,-72 6,-68V4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b1m)\"><rect x=\"-28\" y=\"-72\" width=\"56\" height=\"25.7\" fill=\"var(--fig-black)\"/><rect x=\"-28\" y=\"-46.7\" width=\"56\" height=\"25.7\" fill=\"var(--fig-red)\"/><path d=\"M-28,-46.7H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/><rect x=\"-28\" y=\"-21.3\" width=\"56\" height=\"25.7\" fill=\"var(--fig-black)\"/><path d=\"M-28,-21.3H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/></g><path d=\"M-6,4V-68Q-6,-72 0,-72Q6,-72 6,-68V4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-72V-78\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><circle cx=\"0\" cy=\"-85\" r=\"7\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"0\" cy=\"-99\" r=\"6\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g></svg>",
+      "alt": "Boia charuto de perigo isolado."
+    }
+  },
+  {
+    "id": "balizamento-f029",
+    "module": "balizamento",
+    "lesson": "balizamento-04-perigo-aguas-especiais",
+    "front": "Luz Lp(5)A 20s",
+    "back": "Boia ODAS (aquisição de dados oceânicos), sinal especial."
+  },
+  {
+    "id": "balizamento-f030",
+    "module": "balizamento",
+    "lesson": "balizamento-04-perigo-aguas-especiais",
+    "front": "Exemplos de uso do sinal especial",
+    "back": "ODAS, cabos e dutos submarinos, despejo, exercícios militares, recreação, fundeio, aquicultura."
+  },
+  {
+    "id": "balizamento-f031",
+    "module": "balizamento",
+    "lesson": "balizamento-05-novos-perigos",
+    "front": "O que é um novo perigo?",
+    "back": "Obstrução recém-descoberta, ainda não indicada nos documentos náuticos."
+  },
+  {
+    "id": "balizamento-f032",
+    "module": "balizamento",
+    "lesson": "balizamento-05-novos-perigos",
+    "front": "Como balizar um novo perigo (NORMAM-17)",
+    "back": "Sinais do sistema, ao menos um duplicado e idêntico, luzes R ou MR, Racon \"D\".",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"6\" fill=\"var(--fig-shallow)\"/><ellipse cx=\"160\" cy=\"108\" rx=\"30\" ry=\"12\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-dasharray=\"3 2\"/><path d=\"M140,108H180M150,100V116M170,100V116\" stroke=\"var(--fig-ink)\" fill=\"none\"/><text x=\"160\" y=\"136\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">casco soçobrado</text><g transform=\"translate(140,64) scale(0.5)\"><clipPath id=\"b1n\"><path d=\"M-6,4V-68Q-6,-72 0,-72Q6,-72 6,-68V4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b1n)\"><rect x=\"-28\" y=\"-72\" width=\"56\" height=\"38.4\" fill=\"var(--fig-black)\"/><rect x=\"-28\" y=\"-34\" width=\"56\" height=\"38.4\" fill=\"var(--fig-yellow)\"/><path d=\"M-28,-34H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/></g><path d=\"M-6,4V-68Q-6,-72 0,-72Q6,-72 6,-68V4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-72V-78\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"-8,-78 8,-78 0,-91\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><polygon points=\"-8,-96 8,-96 0,-109\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><g transform=\"translate(180,64) scale(0.5)\"><clipPath id=\"b1o\"><path d=\"M-6,4V-68Q-6,-72 0,-72Q6,-72 6,-68V4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b1o)\"><rect x=\"-28\" y=\"-72\" width=\"56\" height=\"38.4\" fill=\"var(--fig-black)\"/><rect x=\"-28\" y=\"-34\" width=\"56\" height=\"38.4\" fill=\"var(--fig-yellow)\"/><path d=\"M-28,-34H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/></g><path d=\"M-6,4V-68Q-6,-72 0,-72Q6,-72 6,-68V4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-72V-78\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"-8,-78 8,-78 0,-91\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><polygon points=\"-8,-96 8,-96 0,-109\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><text x=\"160\" y=\"78\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">N duplicado (idênticos)</text><g transform=\"translate(160,190) scale(0.5)\"><clipPath id=\"b1p\"><path d=\"M-6,4V-68Q-6,-72 0,-72Q6,-72 6,-68V4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b1p)\"><rect x=\"-28\" y=\"-72\" width=\"56\" height=\"38.4\" fill=\"var(--fig-yellow)\"/><rect x=\"-28\" y=\"-34\" width=\"56\" height=\"38.4\" fill=\"var(--fig-black)\"/><path d=\"M-28,-34H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/></g><path d=\"M-6,4V-68Q-6,-72 0,-72Q6,-72 6,-68V4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-72V-78\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"-8,-91 8,-91 0,-78\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><polygon points=\"-8,-109 8,-109 0,-96\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><text x=\"258\" y=\"112\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-accent)\">Racon \"D\"</text><text x=\"258\" y=\"126\" font-family=\"inherit\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-accent)\">— · ·</text></svg>",
+      "alt": "Novo perigo com cardinal duplicado."
+    }
+  },
+  {
+    "id": "balizamento-f033",
+    "module": "balizamento",
+    "lesson": "balizamento-05-novos-perigos",
+    "front": "Racon \"D\"",
+    "back": "— · · na tela do radar, com 1 milha de comprimento: novo perigo.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 176\"><circle cx=\"130\" cy=\"92\" r=\"78\" fill=\"var(--fig-black)\"/><circle cx=\"130\" cy=\"92\" r=\"3\" fill=\"var(--fig-green)\"/><circle cx=\"130\" cy=\"92\" r=\"26\" fill=\"none\" stroke=\"var(--fig-green)\" stroke-opacity=\"0.4\"/><circle cx=\"130\" cy=\"92\" r=\"52\" fill=\"none\" stroke=\"var(--fig-green)\" stroke-opacity=\"0.4\"/><circle cx=\"160\" cy=\"62\" r=\"4\" fill=\"var(--fig-green)\"/><path d=\"M166,56L186,36M190,32L195,27M199,23L204,18\" stroke=\"var(--fig-green)\" stroke-width=\"4\" fill=\"none\"/><text x=\"214\" y=\"92\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Eco do sinal</text><text x=\"214\" y=\"110\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">e, além dele,</text><text x=\"214\" y=\"128\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">a letra D: — · ·</text></svg>",
+      "alt": "Tela de radar com Racon."
+    }
+  },
+  {
+    "id": "balizamento-f034",
+    "module": "balizamento",
+    "lesson": "balizamento-05-novos-perigos",
+    "front": "Que marca é esta?",
+    "back": "Marca de naufrágio de emergência (IALA): listras azuis e amarelas, cruz amarela, luz alternada azul e amarela.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><g transform=\"translate(100,140) scale(1.4)\"><clipPath id=\"b12\"><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b12)\"><rect x=\"-28\" y=\"-66\" width=\"9.7\" height=\"70\" fill=\"var(--fig-blue)\"/><rect x=\"-18.7\" y=\"-66\" width=\"9.7\" height=\"70\" fill=\"var(--fig-yellow)\"/><rect x=\"-9.3\" y=\"-66\" width=\"9.7\" height=\"70\" fill=\"var(--fig-blue)\"/><rect x=\"0\" y=\"-66\" width=\"9.7\" height=\"70\" fill=\"var(--fig-yellow)\"/><rect x=\"9.3\" y=\"-66\" width=\"9.7\" height=\"70\" fill=\"var(--fig-blue)\"/><rect x=\"18.7\" y=\"-66\" width=\"9.7\" height=\"70\" fill=\"var(--fig-yellow)\"/></g><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-66V-72\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><path d=\"M0,-86V-72M-7,-79H7\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"4.6\" stroke-linecap=\"square\"/><path d=\"M0,-86V-72M-7,-79H7\" fill=\"none\" stroke=\"var(--fig-yellow)\" stroke-width=\"3\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><text x=\"100\" y=\"164\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">Az  A  Az  A  Az  A</text><text x=\"176\" y=\"46\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Listras verticais</text><text x=\"176\" y=\"62\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">azuis e amarelas</text><text x=\"176\" y=\"88\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Tope: cruz amarela</text><text x=\"176\" y=\"104\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">(vertical, \"+\")</text><text x=\"176\" y=\"130\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Luz Alt.Az.A</text><text x=\"176\" y=\"146\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">1 s azul, 1 s amarela</text></svg>",
+      "alt": "Pilar com listras azuis e amarelas e cruz amarela."
+    }
+  },
+  {
+    "id": "balizamento-f035",
+    "module": "balizamento",
+    "lesson": "balizamento-05-novos-perigos",
+    "front": "AIS AtoN: real, sintético e virtual",
+    "back": "Real: transmissor no sinal. Sintético: sinal físico, mensagem de estação distante. Virtual: não existe fisicamente."
+  },
+  {
+    "id": "balizamento-f036",
+    "module": "balizamento",
+    "lesson": "balizamento-06-caracteristicas-luzes",
+    "front": "Oc, Iso e Lp: a regra",
+    "back": "Oc: luz maior que eclipse. Iso: iguais. Lp: luz menor que eclipse.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-4 -4 330 192\"><text x=\"80\" y=\"33\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">F</text><rect x=\"88\" y=\"24\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"24\" width=\"222\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><text x=\"80\" y=\"61\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Oc 6s</text><rect x=\"88\" y=\"52\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"52\" width=\"92.5\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,49v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"199\" y=\"52\" width=\"92.5\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M199,49v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><text x=\"80\" y=\"89\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Oc(2) 8s</text><rect x=\"88\" y=\"80\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"80\" width=\"27.8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"134.3\" y=\"80\" width=\"74\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,77v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"236\" y=\"80\" width=\"27.8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"282.3\" y=\"80\" width=\"27.8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M236,77v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><text x=\"80\" y=\"117\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Iso 4s</text><rect x=\"88\" y=\"108\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"108\" width=\"37\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,105v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"162\" y=\"108\" width=\"37\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M162,105v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"236\" y=\"108\" width=\"37\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M236,105v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><text x=\"80\" y=\"145\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Lp 5s</text><rect x=\"88\" y=\"136\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"136\" width=\"11.1\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,133v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"180.5\" y=\"136\" width=\"11.1\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M180.5,133v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M88,160H310\" stroke=\"var(--fig-muted)\" fill=\"none\"/><path d=\"M88,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"88\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">0 s</text><path d=\"M125,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"125\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">2 s</text><path d=\"M162,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"162\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">4 s</text><path d=\"M199,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"199\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">6 s</text><path d=\"M236,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"236\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">8 s</text><path d=\"M273,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"273\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">10 s</text><path d=\"M310,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"310\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">12 s</text></svg>",
+      "alt": "Linhas do tempo de luzes fixa, ocultação, isofásica e lampejo."
+    }
+  },
+  {
+    "id": "balizamento-f037",
+    "module": "balizamento",
+    "lesson": "balizamento-06-caracteristicas-luzes",
+    "front": "R, MR e UR",
+    "back": "R: 50 a 79 lampejos/min. MR: 80 a 159. UR: 160 ou mais.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 164\"><text x=\"80\" y=\"33\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">R</text><rect x=\"88\" y=\"24\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"24\" width=\"13.3\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"132.4\" y=\"24\" width=\"13.3\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M132.4,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"176.8\" y=\"24\" width=\"13.3\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M176.8,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"221.2\" y=\"24\" width=\"13.3\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M221.2,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"265.6\" y=\"24\" width=\"13.3\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M265.6,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><text x=\"80\" y=\"63\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">MR</text><rect x=\"88\" y=\"54\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"54\" width=\"8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,51v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"110.2\" y=\"54\" width=\"8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M110.2,51v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"132.4\" y=\"54\" width=\"8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M132.4,51v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"154.6\" y=\"54\" width=\"8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M154.6,51v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"176.8\" y=\"54\" width=\"8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M176.8,51v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"199\" y=\"54\" width=\"8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M199,51v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"221.2\" y=\"54\" width=\"8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M221.2,51v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"243.4\" y=\"54\" width=\"8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M243.4,51v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"265.6\" y=\"54\" width=\"8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M265.6,51v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"287.8\" y=\"54\" width=\"8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M287.8,51v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><text x=\"80\" y=\"93\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">UR</text><rect x=\"88\" y=\"84\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"99.1\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M99.1,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"110.2\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M110.2,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"121.3\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M121.3,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"132.4\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M132.4,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"143.5\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M143.5,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"154.6\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M154.6,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"165.7\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M165.7,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"176.8\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M176.8,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"187.9\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M187.9,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"199\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M199,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"210.1\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M210.1,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"221.2\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M221.2,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"232.3\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M232.3,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"243.4\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M243.4,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"254.5\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M254.5,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"265.6\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M265.6,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"276.7\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M276.7,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"287.8\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M287.8,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"298.9\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M298.9,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><text x=\"80\" y=\"123\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Alt.BE</text><rect x=\"88\" y=\"114\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"114\" width=\"35.5\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"132.4\" y=\"114\" width=\"35.5\" height=\"12\" fill=\"var(--fig-red)\"/><path d=\"M88,111v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"176.8\" y=\"114\" width=\"35.5\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"221.2\" y=\"114\" width=\"35.5\" height=\"12\" fill=\"var(--fig-red)\"/><path d=\"M176.8,111v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"265.6\" y=\"114\" width=\"35.5\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M265.6,111v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M88,140H310\" stroke=\"var(--fig-muted)\" fill=\"none\"/><path d=\"M88,140v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"88\" y=\"156\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">0 s</text><path d=\"M132.4,140v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"132.4\" y=\"156\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">1 s</text><path d=\"M176.8,140v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"176.8\" y=\"156\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">2 s</text><path d=\"M221.2,140v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"221.2\" y=\"156\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">3 s</text><path d=\"M265.6,140v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"265.6\" y=\"156\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">4 s</text><path d=\"M310,140v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"310\" y=\"156\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">5 s</text></svg>",
+      "alt": "Linhas do tempo de luzes rápidas."
+    }
+  },
+  {
+    "id": "balizamento-f038",
+    "module": "balizamento",
+    "lesson": "balizamento-06-caracteristicas-luzes",
+    "front": "LpL",
+    "back": "Lampejo longo: 2 segundos ou mais."
+  },
+  {
+    "id": "balizamento-f039",
+    "module": "balizamento",
+    "lesson": "balizamento-06-caracteristicas-luzes",
+    "front": "Q, VQ, UQ, Fl, LFl, Al",
+    "back": "R, MR, UR, Lp, LpL, Alt."
+  },
+  {
+    "id": "balizamento-f040",
+    "module": "balizamento",
+    "lesson": "balizamento-06-caracteristicas-luzes",
+    "front": "Cores na carta: B, E, V, A, Az",
+    "back": "Branca, encarnada, verde, amarela, azul. O \"B\" costuma ser omitido."
+  },
+  {
+    "id": "balizamento-f041",
+    "module": "balizamento",
+    "lesson": "balizamento-06-caracteristicas-luzes",
+    "front": "Ordem da legenda de uma luz",
+    "back": "Característica, cor, período, altitude do foco, alcance. Ex.: Lp(2)V.6s 8m 4M."
+  },
+  {
+    "id": "balizamento-f042",
+    "module": "balizamento",
+    "lesson": "balizamento-06-caracteristicas-luzes",
+    "front": "Que característica é esta?",
+    "back": "Ocultação: luz mais longa que o eclipse.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-4 -4 330 168\"><text x=\"80\" y=\"76\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">?</text><rect x=\"88\" y=\"67\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"67\" width=\"44.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"143.5\" y=\"67\" width=\"44.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M143.5,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"199\" y=\"67\" width=\"44.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M199,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"254.5\" y=\"67\" width=\"44.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M254.5,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M88,93H310\" stroke=\"var(--fig-muted)\" fill=\"none\"/><path d=\"M88,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"88\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">0 s</text><path d=\"M143.5,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"143.5\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">5 s</text><path d=\"M199,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"199\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">10 s</text><path d=\"M254.5,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"254.5\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">15 s</text><path d=\"M310,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"310\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">20 s</text></svg>",
+      "alt": "Luz longa interrompida por eclipses curtos."
+    }
+  },
+  {
+    "id": "balizamento-f043",
+    "module": "balizamento",
+    "lesson": "balizamento-07-farois-auxilios",
+    "front": "Farol × farolete",
+    "back": "Farol: alcance acima de 10 M. Farolete: até 10 M."
+  },
+  {
+    "id": "balizamento-f044",
+    "module": "balizamento",
+    "lesson": "balizamento-07-farois-auxilios",
+    "front": "Baliza",
+    "back": "Sinal fixo cego (sem luz), com marca de tope obrigatória."
+  },
+  {
+    "id": "balizamento-f045",
+    "module": "balizamento",
+    "lesson": "balizamento-07-farois-auxilios",
+    "front": "Luz de setor",
+    "back": "Cores diferentes em arcos diferentes; o setor branco costuma cobrir o rumo seguro.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"var(--fig-shallow)\"/><path d=\"M0,0H320V34Q250,46 200,28Q160,18 120,30Q60,46 0,32Z\" fill=\"var(--fig-land)\"/><path d=\"M160,30L239.8,180.1A170,170 0 0 1 177.8,199.1Z\" fill=\"var(--fig-red)\" fill-opacity=\"0.55\"/><path d=\"M160,30L177.8,199.1A170,170 0 0 1 142.2,199.1Z\" fill=\"var(--fig-white)\" fill-opacity=\"0.9\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M160,30L142.2,199.1A170,170 0 0 1 80.2,180.1Z\" fill=\"var(--fig-green)\" fill-opacity=\"0.55\"/><circle cx=\"160\" cy=\"30\" r=\"11.5\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"30\" r=\"5\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><text x=\"214\" y=\"178\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">E</text><text x=\"106\" y=\"178\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">V</text><path d=\"M160,198L160,130\" stroke=\"var(--fig-accent)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"160,130 163.1,137.4 156.9,137.4\" fill=\"var(--fig-accent)\"/><text x=\"250\" y=\"120\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">setor branco:</text><text x=\"250\" y=\"134\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">rumo seguro</text></svg>",
+      "alt": "Luz de setor."
+    }
+  },
+  {
+    "id": "balizamento-f046",
+    "module": "balizamento",
+    "lesson": "balizamento-07-farois-auxilios",
+    "front": "Alinhamento: anterior e posterior",
+    "back": "Anterior: mais próxima e baixa. Posterior: mais distante e alta. Enfiadas = no eixo.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 184\"><rect x=\"6\" y=\"10\" width=\"148\" height=\"130\" rx=\"6\" fill=\"var(--fig-shallow)\"/><path d=\"M6,96H154\" stroke=\"var(--fig-land)\" stroke-width=\"10\" fill=\"none\"/><rect x=\"76\" y=\"34\" width=\"8\" height=\"58\" fill=\"var(--fig-red)\"/><polygon points=\"68,34 92,34 80,20\" fill=\"var(--fig-red)\"/><rect x=\"75\" y=\"66\" width=\"10\" height=\"34\" fill=\"var(--fig-red)\"/><polygon points=\"66,66 94,66 80,52\" fill=\"var(--fig-red)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><text x=\"80\" y=\"160\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Enfiadas: no eixo</text><rect x=\"166\" y=\"10\" width=\"148\" height=\"130\" rx=\"6\" fill=\"var(--fig-shallow)\"/><path d=\"M166,96H314\" stroke=\"var(--fig-land)\" stroke-width=\"10\" fill=\"none\"/><rect x=\"254\" y=\"34\" width=\"8\" height=\"58\" fill=\"var(--fig-red)\"/><polygon points=\"246,34 270,34 258,20\" fill=\"var(--fig-red)\"/><rect x=\"235\" y=\"66\" width=\"10\" height=\"34\" fill=\"var(--fig-red)\"/><polygon points=\"226,66 254,66 240,52\" fill=\"var(--fig-red)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><text x=\"240\" y=\"160\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Abertas: fora do eixo</text><text x=\"160\" y=\"178\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">Marca posterior (mais alta e mais distante) e anterior</text></svg>",
+      "alt": "Marcas de alinhamento enfiadas e abertas."
+    }
+  },
+  {
+    "id": "balizamento-f047",
+    "module": "balizamento",
+    "lesson": "balizamento-07-farois-auxilios",
+    "front": "Sinais de cerração dos auxílios",
+    "back": "Explosivo, diafone, sirene, buzina, sino, apito e gongo."
+  },
+  {
+    "id": "balizamento-f048",
+    "module": "balizamento",
+    "lesson": "balizamento-08-fluvial-pontes",
+    "front": "Ponte: painel do pilar de boreste",
+    "back": "Triângulo encarnado sobre fundo branco; à noite, luz rítmica encarnada.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-12 -4 344 188\"><rect x=\"0\" y=\"122\" width=\"320\" height=\"40\" fill=\"var(--fig-shallow)\"/><rect x=\"6\" y=\"30\" width=\"308\" height=\"16\" fill=\"var(--fig-muted)\"/><rect x=\"16\" y=\"46\" width=\"16\" height=\"112\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\"/><rect x=\"88\" y=\"46\" width=\"16\" height=\"112\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\"/><rect x=\"216\" y=\"46\" width=\"16\" height=\"112\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\"/><rect x=\"288\" y=\"46\" width=\"16\" height=\"112\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\"/><rect x=\"210\" y=\"60\" width=\"28\" height=\"28\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\"/><polygon points=\"215,83 233,83 224,65\" fill=\"var(--fig-red)\"/><rect x=\"82\" y=\"60\" width=\"28\" height=\"28\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\"/><rect x=\"88\" y=\"66\" width=\"16\" height=\"16\" fill=\"var(--fig-green)\"/><circle cx=\"160\" cy=\"62\" r=\"13\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\"/><rect x=\"148\" y=\"50\" width=\"8\" height=\"24\" fill=\"var(--fig-red)\"/><rect x=\"164\" y=\"50\" width=\"8\" height=\"24\" fill=\"var(--fig-red)\"/><text x=\"224\" y=\"172\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">boreste</text><text x=\"96\" y=\"172\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">bombordo</text><text x=\"160\" y=\"92\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">melhor</text><text x=\"160\" y=\"105\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">passagem</text><path d=\"M160,176L160,132\" stroke=\"var(--fig-accent)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"160,132 163.1,139.4 156.9,139.4\" fill=\"var(--fig-accent)\"/><text x=\"160\" y=\"18\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">Vão navegável visto por quem segue a direção convencional</text></svg>",
+      "alt": "Sinalização diurna de vão de ponte."
+    }
+  },
+  {
+    "id": "balizamento-f049",
+    "module": "balizamento",
+    "lesson": "balizamento-08-fluvial-pontes",
+    "front": "Ponte: painel do pilar de bombordo",
+    "back": "Quadrado verde sobre fundo branco; à noite, luz rítmica verde."
+  },
+  {
+    "id": "balizamento-f050",
+    "module": "balizamento",
+    "lesson": "balizamento-08-fluvial-pontes",
+    "front": "Píer fora de canal: luz",
+    "back": "Fixa amarela, alcance mínimo de 2 milhas."
+  },
+  {
+    "id": "balizamento-f051",
+    "module": "balizamento",
+    "lesson": "balizamento-08-fluvial-pontes",
+    "front": "Plataforma de petróleo: luzes",
+    "back": "Brancas sincronizadas em Morse \"U\" e luz fixa encarnada no tope; Racon \"D\" se temporária."
+  }
+]

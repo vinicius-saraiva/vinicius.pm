@@ -1,0 +1,1640 @@
+[
+ {
+  "id": "ripeam-q001",
+  "module": "ripeam",
+  "lesson": "ripeam-01-estrutura-definicoes",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "O RIPEAM-72, na sua forma atual, está dividido em:",
+  "options": [
+   "Capítulos I a V e Anexos I e II",
+   "Partes A a F e Anexos I a IV",
+   "Partes A a F e Anexos I a III",
+   "Partes A a E e Anexos I a III",
+   "Partes A a D e um anexo de sinais de perigo"
+  ],
+  "answer": 1,
+  "explanation": "Partes A (generalidades), B (governo e navegação), C (luzes e marcas), D (sinais sonoros e luminosos), E (isenções) e F (verificação do cumprimento, acrescentada pela Res. A.1085(28), em vigor em 2016), mais os Anexos I a IV. O Anexo IV, dos sinais de perigo, completa os quatro anexos.",
+  "tags": [
+   "estrutura"
+  ]
+ },
+ {
+  "id": "ripeam-q002",
+  "module": "ripeam",
+  "lesson": "ripeam-01-estrutura-definicoes",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Pelo RIPEAM, um veleiro navegando com as velas içadas e o motor em uso é considerado:",
+  "options": [
+   "Embarcação com capacidade de manobra restrita",
+   "Embarcação a vela, se a máquina for auxiliar",
+   "Embarcação de propulsão mecânica",
+   "Embarcação a vela, se o motor estiver em marcha lenta",
+   "Embarcação a vela"
+  ],
+  "answer": 2,
+  "explanation": "Regra 3(c): embarcação a vela é a que está sob vela \"desde que sua máquina de propulsão, se houver, não esteja em uso\". Com o motor em uso, é propulsão mecânica. Ser motor auxiliar não muda nada: com a máquina em uso, é propulsão mecânica.",
+  "tags": [
+   "definicoes"
+  ]
+ },
+ {
+  "id": "ripeam-q003",
+  "module": "ripeam",
+  "lesson": "ripeam-01-estrutura-definicoes",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Uma lancha que pesca de corrico (linha arrastada a pouca velocidade) é, para o RIPEAM:",
+  "options": [
+   "Com capacidade de manobra restrita",
+   "Restrita devido ao seu calado",
+   "Uma embarcação comum, não \"engajada na pesca\"",
+   "Engajada na pesca, se a linha tiver mais de 150 m",
+   "Engajada na pesca, pois tem linha na água"
+  ],
+  "answer": 2,
+  "explanation": "Regra 3(d): engajada na pesca é a que usa aparelho que restringe a manobrabilidade; não inclui quem pesca de corrico. Os 150 m são da Regra 26(c)(II), sobre aparelho estendido de quem já está engajado na pesca; o corrico não torna ninguém engajado na pesca.",
+  "tags": [
+   "definicoes"
+  ]
+ },
+ {
+  "id": "ripeam-q004",
+  "module": "ripeam",
+  "lesson": "ripeam-01-estrutura-definicoes",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "A diferença entre \"sem governo\" e \"com capacidade de manobra restrita\" é que:",
+  "options": [
+   "Manobra restrita só se aplica a navios de guerra",
+   "Sem governo é pela natureza do serviço; manobra restrita é por circunstância excepcional",
+   "As duas expressões são sinônimas no RIPEAM",
+   "Sem governo é por causa do calado; manobra restrita é por avaria",
+   "Sem governo é por circunstância excepcional; manobra restrita é pela natureza do serviço"
+  ],
+  "answer": 4,
+  "explanation": "Regra 3(f) e (g): sem governo, por circunstância excepcional (avaria); manobra restrita, pela natureza dos serviços (dragagem, cabos, mergulho, reabastecimento, remoção de minas, certos reboques). Trocar as causas é o erro clássico: avaria é sem governo; dragagem, cabos e mergulho são manobra restrita.",
+  "tags": [
+   "definicoes"
+  ]
+ },
+ {
+  "id": "ripeam-q005",
+  "module": "ripeam",
+  "lesson": "ripeam-01-estrutura-definicoes",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Uma embarcação à deriva, com o motor parado e sem estar fundeada, está:",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"4\" y=\"8\" width=\"100\" height=\"110\" rx=\"6\" fill=\"var(--fig-shallow)\"/><g transform=\"translate(54,78) rotate(0) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><path d=\"M54,54L54,24\" stroke=\"var(--fig-accent)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"54,24 57.1,31.4 50.9,31.4\" fill=\"var(--fig-accent)\"/><text x=\"54\" y=\"136\" font-family=\"inherit\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Em movimento</text><text x=\"54\" y=\"150\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">com seguimento</text><rect x=\"110\" y=\"8\" width=\"100\" height=\"110\" rx=\"6\" fill=\"var(--fig-shallow)\"/><g transform=\"translate(160,64) rotate(30) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><text x=\"160\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">à deriva</text><text x=\"160\" y=\"136\" font-family=\"inherit\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Em movimento</text><text x=\"160\" y=\"150\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">sem seguimento</text><rect x=\"216\" y=\"8\" width=\"100\" height=\"110\" rx=\"6\" fill=\"var(--fig-shallow)\"/><g transform=\"translate(266,58) rotate(0) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><path d=\"M266,74V100M258,96Q266,104 274,96\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"266\" y=\"114\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">fundeada</text><text x=\"266\" y=\"136\" font-family=\"inherit\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Não está em</text><text x=\"266\" y=\"150\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">movimento</text></svg>",
+   "alt": "Três quadros: com seguimento, à deriva e fundeada."
+  },
+  "options": [
+   "Fundeada, para efeito das luzes",
+   "Em movimento e com seguimento, pois a corrente a desloca",
+   "Sem governo, obrigatoriamente",
+   "Fora de movimento, pois não tem seguimento",
+   "Em movimento, sem seguimento"
+  ],
+  "answer": 4,
+  "explanation": "Regra 3(i): em movimento é a embarcação não fundeada, não amarrada a terra e não encalhada. Seguimento é outra coisa: andar em relação à água. A corrente a leva em relação ao fundo, mas seguimento é andar em relação à água, e à deriva ela não tem.",
+  "tags": [
+   "definicoes"
+  ]
+ },
+ {
+  "id": "ripeam-q006",
+  "module": "ripeam",
+  "lesson": "ripeam-01-estrutura-definicoes",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Segundo a Regra 2, para evitar um perigo imediato:",
+  "options": [
+   "Só o comandante de navio pode se afastar das regras",
+   "Nunca é permitido afastar-se das regras",
+   "Pode ser necessário afastar-se das regras",
+   "A embarcação com preferência fica isenta de qualquer manobra",
+   "Só é permitido afastar-se das regras com autorização da Capitania"
+  ],
+  "answer": 2,
+  "explanation": "Regra 2(b): deve-se considerar circunstâncias especiais, inclusive limitações das embarcações, que podem tornar necessário afastar-se das regras para evitar perigo imediato. A Regra 2(a) mantém a responsabilidade pela boa marinharia. A Regra 2(b) não depende de autorização: é decisão de quem enfrenta o perigo imediato.",
+  "tags": [
+   "responsabilidade"
+  ]
+ },
+ {
+  "id": "ripeam-q007",
+  "module": "ripeam",
+  "lesson": "ripeam-01-estrutura-definicoes",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "As emendas ao RIPEAM adotadas entre 1981 e 2013 foram promulgadas no Brasil pelo:",
+  "options": [
+   "Lei nº 9.537/1997",
+   "Decreto nº 10.901/2021",
+   "Decreto nº 80.068/1977",
+   "Decreto nº 92.267/1986",
+   "Decreto Legislativo nº 77/1974"
+  ],
+  "answer": 1,
+  "explanation": "O Decreto 80.068/1977 promulgou a Convenção; o 10.901/2021 promulgou as emendas de 1981 a 2013. O 92.267/1986 é o do balizamento. A Lei 9.537/1997 (LESTA) trata da segurança do tráfego aquaviário, não das emendas ao RIPEAM.",
+  "tags": [
+   "estrutura"
+  ]
+ },
+ {
+  "id": "ripeam-q008",
+  "module": "ripeam",
+  "lesson": "ripeam-02-vigilancia-risco",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "As marcações de uma embarcação que se aproxima não variam e a distância diminui, como na figura. Conclui-se que:",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><path d=\"M90,180L250,60\" stroke=\"var(--fig-accent)\" stroke-width=\"1\" stroke-dasharray=\"4 3\" fill=\"none\"/><circle cx=\"90\" cy=\"180\" r=\"3.5\" fill=\"var(--fig-ink)\"/><circle cx=\"250\" cy=\"60\" r=\"3.5\" fill=\"var(--fig-red)\"/><path d=\"M90,150L210,60\" stroke=\"var(--fig-accent)\" stroke-width=\"1\" stroke-dasharray=\"4 3\" fill=\"none\"/><circle cx=\"90\" cy=\"150\" r=\"3.5\" fill=\"var(--fig-ink)\"/><circle cx=\"210\" cy=\"60\" r=\"3.5\" fill=\"var(--fig-red)\"/><path d=\"M90,120L170,60\" stroke=\"var(--fig-accent)\" stroke-width=\"1\" stroke-dasharray=\"4 3\" fill=\"none\"/><circle cx=\"90\" cy=\"120\" r=\"3.5\" fill=\"var(--fig-ink)\"/><circle cx=\"170\" cy=\"60\" r=\"3.5\" fill=\"var(--fig-red)\"/><path d=\"M90,90L130,60\" stroke=\"var(--fig-accent)\" stroke-width=\"1\" stroke-dasharray=\"4 3\" fill=\"none\"/><circle cx=\"90\" cy=\"90\" r=\"3.5\" fill=\"var(--fig-ink)\"/><circle cx=\"130\" cy=\"60\" r=\"3.5\" fill=\"var(--fig-red)\"/><circle cx=\"90\" cy=\"60\" r=\"7\" fill=\"none\" stroke=\"var(--fig-red)\" stroke-width=\"1.6\"/></svg>",
+   "alt": "Posições sucessivas de A e B ligadas por linhas paralelas que terminam num ponto de colisão."
+  },
+  "options": [
+   "Existe risco de abalroamento",
+   "Há risco apenas à noite",
+   "Só há risco se a distância for menor que 2 milhas",
+   "Só há risco se a outra embarcação for maior",
+   "Não há risco, pois a marcação é constante"
+  ],
+  "answer": 0,
+  "explanation": "Regra 7(d)(I): deve-se presumir que o risco existe se a marcação não se altera de modo apreciável. Distância diminuindo confirma a aproximação. A Regra 7 não fixa distância: marcação constante com distância diminuindo já basta.",
+  "tags": [
+   "risco"
+  ]
+ },
+ {
+  "id": "ripeam-q009",
+  "module": "ripeam",
+  "lesson": "ripeam-02-vigilancia-risco",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Pela Regra 8, uma manobra para evitar abalroamento deve ser, se as circunstâncias permitirem:",
+  "options": [
+   "Sempre uma redução de velocidade, nunca uma guinada",
+   "Feita por pequenas alterações sucessivas de rumo",
+   "Franca, positiva, feita com ampla antecedência",
+   "Adiada até a distância mínima, para não confundir a outra",
+   "Sempre uma guinada para bombordo, passando pela popa da outra"
+  ],
+  "answer": 2,
+  "explanation": "Regra 8(a) e (b): ampla antecedência, franca e grande o bastante para ser percebida; pequenas alterações sucessivas devem ser evitadas. A Regra 8 não fixa o bordo da guinada; pede que a manobra seja franca e feita cedo.",
+  "tags": [
+   "manobra"
+  ]
+ },
+ {
+  "id": "ripeam-q010",
+  "module": "ripeam",
+  "lesson": "ripeam-02-vigilancia-risco",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "A velocidade de segurança (Regra 6) é:",
+  "options": [
+   "A máxima fixada pela Capitania para o local",
+   "Aquela que permite ação eficaz e parar a distância adequada às circunstâncias",
+   "Metade da velocidade máxima da embarcação",
+   "No máximo 7 nós em qualquer canal",
+   "A velocidade que mantém o governo com o menor consumo"
+  ],
+  "answer": 1,
+  "explanation": "Não há número fixo. A Regra 6 lista fatores: visibilidade, tráfego, manobrabilidade, luzes de fundo, vento, mar, corrente, calado e limitações do radar. Limites locais podem existir, mas a Regra 6 define a velocidade de segurança pelas circunstâncias, não por um número.",
+  "tags": [
+   "velocidade"
+  ]
+ },
+ {
+  "id": "ripeam-q011",
+  "module": "ripeam",
+  "lesson": "ripeam-02-vigilancia-risco",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Em caso de dúvida sobre a existência de risco de abalroamento, deve-se:",
+  "options": [
+   "Presumir que não existe até confirmar no radar",
+   "Presumir que o risco existe só se a marcação for constante",
+   "Manter rumo e velocidade e aguardar",
+   "Presumir que o risco existe",
+   "Chamar a outra embarcação antes de qualquer avaliação"
+  ],
+  "answer": 3,
+  "explanation": "Regra 7(a): \"Em caso de dúvida, deve-se presumir que tal risco existe.\" Na dúvida presume-se o risco, sem esperar confirmar a marcação constante.",
+  "tags": [
+   "risco"
+  ]
+ },
+ {
+  "id": "ripeam-q012",
+  "module": "ripeam",
+  "lesson": "ripeam-02-vigilancia-risco",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Pela Regra 7, mesmo com variação apreciável da marcação o risco de abalroamento pode existir quando:",
+  "options": [
+   "A outra embarcação é um veleiro",
+   "É dia e a visibilidade é boa",
+   "Se aproxima um navio muito grande, um reboque, ou a pouca distância",
+   "A outra embarcação está a mais de 5 milhas",
+   "A outra embarcação é de propulsão mecânica"
+  ],
+  "answer": 2,
+  "explanation": "Regra 7(d)(II): o risco pode existir com variação apreciável, sobretudo ao se aproximar de navio muito grande, de um reboque ou a curta distância. O tipo de propulsão não importa; a Regra 7(d)(II) cita navio muito grande, reboque e pouca distância.",
+  "tags": [
+   "risco"
+  ]
+ },
+ {
+  "id": "ripeam-q013",
+  "module": "ripeam",
+  "lesson": "ripeam-02-vigilancia-risco",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "A Regra 5 (vigilância) exige vigilância:",
+  "options": [
+   "Apenas visual, durante o dia",
+   "Visual e auditiva, e por todos os meios disponíveis",
+   "Apenas por radar, quando houver",
+   "Visual e por radar, dispensada a auditiva",
+   "Somente em visibilidade restrita"
+  ],
+  "answer": 1,
+  "explanation": "Regra 5: vigilância visual e auditiva apropriada, bem como por todos os meios disponíveis apropriados às circunstâncias. A auditiva também é exigida: a Regra 5 fala em vigilância visual e auditiva.",
+  "tags": [
+   "vigilancia"
+  ]
+ },
+ {
+  "id": "ripeam-q014",
+  "module": "ripeam",
+  "lesson": "ripeam-02-vigilancia-risco",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Na figura, que manobra atende melhor à Regra 8?",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\"><g transform=\"translate(80,170) rotate(0) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><g transform=\"translate(240,170) rotate(0) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><path d=\"M80,150L84,120L88,92L92,64L96,36\" stroke=\"var(--fig-muted)\" stroke-width=\"2\" stroke-dasharray=\"4 3\" fill=\"none\"/><path d=\"M240,150Q244,90 296,60\" stroke=\"var(--fig-accent)\" stroke-width=\"2.4\" fill=\"none\"/><path d=\"M288,64L300,57\" stroke=\"var(--fig-accent)\" stroke-width=\"2.4\" fill=\"none\"/><polygon points=\"300,57 295.2,63.4 292.1,58\" fill=\"var(--fig-accent)\"/></svg>",
+   "alt": "Rastro com pequenas guinadas e outro rastro com uma guinada franca para boreste."
+  },
+  "options": [
+   "As pequenas guinadas, que não alarmam a outra",
+   "As pequenas guinadas, se feitas com antecedência",
+   "Nenhuma: só a redução de velocidade é permitida",
+   "Qualquer uma, desde que o rumo final seja o mesmo",
+   "A guinada franca, aparente para a outra embarcação"
+  ],
+  "answer": 4,
+  "explanation": "Regra 8(b): a alteração deve ser ampla o bastante para ser imediatamente aparente, à vista ou no radar. Mesmo feitas cedo, pequenas alterações sucessivas devem ser evitadas, pois a outra não as percebe.",
+  "tags": [
+   "manobra"
+  ]
+ },
+ {
+  "id": "ripeam-q015",
+  "module": "ripeam",
+  "lesson": "ripeam-03-canais-ets",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Num canal estreito, a embarcação deve navegar:",
+  "options": [
+   "Tão perto quanto seguro do limite do canal que fica a seu boreste",
+   "Do lado que tiver menos corrente",
+   "Junto ao limite de boreste apenas à noite",
+   "Pelo meio do canal, para ter profundidade",
+   "Junto ao limite de bombordo"
+  ],
+  "answer": 0,
+  "explanation": "Regra 9(a): manter-se tão próximo quanto possível e seguro do limite exterior do canal que estiver a seu boreste. A Regra 9(a) não distingue dia e noite.",
+  "tags": [
+   "canal-estreito"
+  ]
+ },
+ {
+  "id": "ripeam-q016",
+  "module": "ripeam",
+  "lesson": "ripeam-03-canais-ets",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Num canal estreito, você ouve este sinal de um navio que vem por sua popa. Ele indica:",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><text x=\"152\" y=\"28\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Você ouve:</text><rect x=\"160\" y=\"20\" width=\"40\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"206\" y=\"20\" width=\"40\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"252\" y=\"20\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/></svg>",
+   "alt": "Dois apitos longos seguidos de um curto."
+  },
+  "options": [
+   "Que ele concorda com a ultrapassagem",
+   "Que ele está guinando para bombordo",
+   "Que ele está guinando para boreste",
+   "Que ele pretende ultrapassá-lo pelo seu boreste",
+   "Que ele pretende ultrapassá-lo pelo seu bombordo"
+  ],
+  "answer": 3,
+  "explanation": "Regra 34(c)(I): dois longos + um curto = \"pretendo ultrapassá-lo por seu boreste\"; dois longos + dois curtos = por seu bombordo. Guinar para bombordo são dois apitos curtos, sem longos.",
+  "tags": [
+   "canal-estreito",
+   "sinais"
+  ]
+ },
+ {
+  "id": "ripeam-q017",
+  "module": "ripeam",
+  "lesson": "ripeam-03-canais-ets",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Para concordar com a ultrapassagem pedida num canal estreito, a embarcação alcançada emite:",
+  "options": [
+   "Cinco apitos curtos",
+   "Dois apitos longos e um curto",
+   "Dois apitos curtos",
+   "Longo, curto, longo, curto",
+   "Um apito longo"
+  ],
+  "answer": 3,
+  "explanation": "Regra 34(c)(II): um longo, um curto, um longo e um curto (a letra C). Em dúvida, ela pode dar cinco curtos. Dois longos e um curto é o pedido de quem quer ultrapassar por boreste, não a concordância.",
+  "tags": [
+   "canal-estreito",
+   "sinais"
+  ]
+ },
+ {
+  "id": "ripeam-q018",
+  "module": "ripeam",
+  "lesson": "ripeam-03-canais-ets",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Uma embarcação de menos de 20 m ou a vela, num canal estreito:",
+  "options": [
+   "Só pode entrar no canal com autorização da Capitania",
+   "Fica dispensada de navegar junto ao limite de boreste",
+   "Deve navegar pelo meio do canal",
+   "Tem preferência sobre navios grandes, pela Regra 18",
+   "Não deve impedir a passagem de quem só pode navegar com segurança dentro do canal"
+  ],
+  "answer": 4,
+  "explanation": "Regra 9(b). As Regras 9, 10 e 13 prevalecem sobre a hierarquia da Regra 18. A Regra 9(a) vale para todas as embarcações, inclusive as pequenas e as a vela.",
+  "tags": [
+   "canal-estreito"
+  ]
+ },
+ {
+  "id": "ripeam-q019",
+  "module": "ripeam",
+  "lesson": "ripeam-03-canais-ets",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Ao cruzar uma via de tráfego de um esquema de separação de tráfego, a embarcação deve:",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"0\" y=\"30\" width=\"320\" height=\"140\" fill=\"var(--fig-shallow)\"/><rect x=\"0\" y=\"88\" width=\"320\" height=\"24\" fill=\"var(--fig-accent)\" fill-opacity=\"0.25\"/><path d=\"M40,60L120,60\" stroke=\"var(--fig-muted)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"120,60 112.6,63.1 112.6,56.9\" fill=\"var(--fig-muted)\"/><path d=\"M280,140L200,140\" stroke=\"var(--fig-muted)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"200,140 207.4,136.9 207.4,143.1\" fill=\"var(--fig-muted)\"/><g transform=\"translate(220,60) rotate(90) scale(0.8)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><g transform=\"translate(90,140) rotate(270) scale(0.8)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><g transform=\"translate(160,184) rotate(0) scale(0.8)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><path d=\"M160,168L160,20\" stroke=\"var(--fig-accent)\" stroke-width=\"2.2\" fill=\"none\"/><polygon points=\"160,20 163.1,27.4 156.9,27.4\" fill=\"var(--fig-accent)\"/></svg>",
+   "alt": "Esquema de separação com duas vias e uma embarcação cruzando perpendicularmente."
+  },
+  "options": [
+   "Entrar na zona de separação e aguardar",
+   "Navegar contra o sentido da via até a saída",
+   "Cruzar com a proa o mais próximo possível de 90° com o sentido do tráfego",
+   "Cruzar com rumo no fundo a 45° do tráfego",
+   "Cruzar com o rumo no fundo a 90°, compensando a corrente"
+  ],
+  "answer": 2,
+  "explanation": "Regra 10(c): cruzar com o aproamento tanto quanto possível em ângulo reto com a direção geral do tráfego. A regra fala em aproamento, não em rumo no fundo: com corrente, a proa fica a 90° e o rastro se inclina.",
+  "tags": [
+   "ets"
+  ]
+ },
+ {
+  "id": "ripeam-q020",
+  "module": "ripeam",
+  "lesson": "ripeam-03-canais-ets",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Ao se aproximar de uma curva de canal onde outras embarcações podem estar ocultas, deve-se:",
+  "options": [
+   "Dar dois apitos longos",
+   "Dar três apitos curtos",
+   "Dar cinco apitos curtos",
+   "Dar um apito curto",
+   "Dar um apito longo"
+  ],
+  "answer": 4,
+  "explanation": "Regras 9(f) e 34(e): um apito longo, respondido com um apito longo por quem estiver do outro lado. Um curto anuncia guinada para boreste; na curva o sinal é um longo.",
+  "tags": [
+   "canal-estreito",
+   "sinais"
+  ]
+ },
+ {
+  "id": "ripeam-q021",
+  "module": "ripeam",
+  "lesson": "ripeam-03-canais-ets",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Pode usar a zona de tráfego costeiro, mesmo podendo usar a via do esquema adjacente:",
+  "options": [
+   "Somente navios de mais de 100 m",
+   "Somente embarcações de menos de 12 m",
+   "Qualquer embarcação de propulsão mecânica",
+   "Apenas embarcações restritas pelo calado",
+   "Embarcação de menos de 20 m, a vela ou engajada na pesca"
+  ],
+  "answer": 4,
+  "explanation": "Regra 10(d)(I), emendada: embarcações de menos de 20 m, a vela e de pesca podem usar a zona de tráfego costeiro. O limite da regra é 20 m, e ela inclui a vela e a pesca.",
+  "tags": [
+   "ets"
+  ]
+ },
+ {
+  "id": "ripeam-q022",
+  "module": "ripeam",
+  "lesson": "ripeam-04-encontros",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Dois veleiros se aproximam com risco de abalroamento, como no quadro da esquerda (vento soprando de cima). Quem se mantém fora do caminho?",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 194\"><rect x=\"4\" y=\"4\" width=\"152\" height=\"186\" rx=\"6\" fill=\"none\" stroke=\"var(--fig-line)\"/><rect x=\"164\" y=\"4\" width=\"152\" height=\"186\" rx=\"6\" fill=\"none\" stroke=\"var(--fig-line)\"/><path d=\"M80,14L80,44\" stroke=\"var(--fig-muted)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"80,44 76.9,36.6 83.1,36.6\" fill=\"var(--fig-muted)\"/><g transform=\"translate(46,110) rotate(45) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/><path d=\"M0,-6L12,10\" stroke=\"var(--fig-ink)\" stroke-width=\"2.2\" fill=\"none\"/></g><g transform=\"translate(116,110) rotate(315) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/><path d=\"M0,-6L-12,10\" stroke=\"var(--fig-ink)\" stroke-width=\"2.2\" fill=\"none\"/></g><path d=\"M240,14L240,44\" stroke=\"var(--fig-muted)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"240,44 236.9,36.6 243.1,36.6\" fill=\"var(--fig-muted)\"/><g transform=\"translate(240,76) rotate(90) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/><path d=\"M0,-6L12,10\" stroke=\"var(--fig-ink)\" stroke-width=\"2.2\" fill=\"none\"/></g><g transform=\"translate(240,140) rotate(90) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/><path d=\"M0,-6L12,10\" stroke=\"var(--fig-ink)\" stroke-width=\"2.2\" fill=\"none\"/></g></svg>",
+   "alt": "Quadro esquerdo: vento de cima, um veleiro bombordo amurado e outro boreste amurado. Quadro direito: dois veleiros com o mesmo amurado."
+  },
+  "options": [
+   "Os dois, cada um guinando para boreste",
+   "O que estiver a sotavento",
+   "O que recebe o vento por bombordo",
+   "O que recebe o vento por boreste",
+   "O menor dos dois"
+  ],
+  "answer": 2,
+  "explanation": "Regra 12(a)(I): com vento de bordos diferentes, o bombordo amurado manobra. Guinarem ambos para boreste é a Regra 14, de propulsão mecânica roda a roda; entre veleiros vale a Regra 12.",
+  "tags": [
+   "vela"
+  ]
+ },
+ {
+  "id": "ripeam-q023",
+  "module": "ripeam",
+  "lesson": "ripeam-04-encontros",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Dois veleiros com o vento do mesmo bordo se aproximam com risco de abalroamento. Manobra:",
+  "options": [
+   "O que estiver mais rápido",
+   "O que estiver a barlavento",
+   "O que estiver a sotavento",
+   "O que tiver o outro por boreste",
+   "O que tiver o outro por boreste, como entre lanchas"
+  ],
+  "answer": 1,
+  "explanation": "Regra 12(a)(II): vento do mesmo bordo, o de barlavento se mantém fora do caminho do de sotavento. Ter o outro por boreste é critério da Regra 15, para propulsão mecânica; entre veleiros de mesmo bordo decide a posição em relação ao vento.",
+  "tags": [
+   "vela"
+  ]
+ },
+ {
+  "id": "ripeam-q024",
+  "module": "ripeam",
+  "lesson": "ripeam-04-encontros",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Uma embarcação é considerada \"alcançando\" outra quando se aproxima vinda de:",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 206\"><path d=\"M160,80L252.4,118.3A100,100 0 0 1 67.6,118.3Z\" fill=\"var(--fig-accent)\" fill-opacity=\"0.16\"/><path d=\"M202.5,97.6A46,46 0 0 1 117.5,97.6\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"6.6\"/><path d=\"M202.5,97.6A46,46 0 0 1 117.5,97.6\" fill=\"none\" stroke=\"var(--fig-white)\" stroke-width=\"5\"/><g transform=\"translate(160,80) rotate(0) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><path d=\"M60,80H260\" stroke=\"var(--fig-muted)\" stroke-dasharray=\"3 3\" fill=\"none\"/><g transform=\"translate(160,176) rotate(0) scale(0.8)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-accent)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g></svg>",
+   "alt": "Setor de 135° pela popa de um navio, a partir de 22,5° por ante-a-ré do través."
+  },
+  "options": [
+   "Mais de 22,5° por ante-a-ré do través da outra",
+   "Qualquer direção por ante-a-ré do través",
+   "Menos de 22,5° por ante-avante do través",
+   "Dentro do setor de 112,5° da luz de bordo da outra",
+   "Mais de 45° por ante-a-ré do través"
+  ],
+  "answer": 0,
+  "explanation": "Regra 13(b): mais de 22,5° para ré do través; à noite, só veria a luz de alcançado. O setor de 112,5° é o de cada luz de bordo; quem alcança está no setor de 135° da luz de alcançado.",
+  "tags": [
+   "ultrapassagem"
+  ]
+ },
+ {
+  "id": "ripeam-q025",
+  "module": "ripeam",
+  "lesson": "ripeam-04-encontros",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Seu veleiro, a 7 nós, alcança uma lancha que navega a 4 nós. Quem manobra?",
+  "options": [
+   "A lancha, porque é de propulsão mecânica",
+   "Os dois guinam para boreste",
+   "O veleiro, porque está alcançando",
+   "A lancha, porque a alcançada deve abrir caminho",
+   "A lancha, porque a vela tem preferência pela Regra 18"
+  ],
+  "answer": 2,
+  "explanation": "Regra 13(a): quem alcança se mantém fora do caminho, \"quaisquer que sejam as disposições\" das Seções I e II. A Regra 18 só vale \"exceto quando disposto em contrário pelas Regras 9, 10 e 13\". A alcançada mantém rumo e velocidade; quem cede é sempre quem alcança.",
+  "tags": [
+   "ultrapassagem"
+  ]
+ },
+ {
+  "id": "ripeam-q026",
+  "module": "ripeam",
+  "lesson": "ripeam-04-encontros",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Duas embarcações de propulsão mecânica se aproximam roda a roda, com risco de abalroamento. O que fazem?",
+  "options": [
+   "Ambas guinam para bombordo",
+   "A que vem do norte manobra",
+   "Ambas reduzem a velocidade e mantêm o rumo",
+   "Ambas guinam para boreste",
+   "A menor manobra e a maior mantém o rumo"
+  ],
+  "answer": 3,
+  "explanation": "Regra 14(a): cada uma guina para boreste e passam por bombordo uma da outra. A Regra 14 manda que cada uma guine para boreste; só reduzir não cumpre a regra.",
+  "tags": [
+   "roda-a-roda"
+  ]
+ },
+ {
+  "id": "ripeam-q027",
+  "module": "ripeam",
+  "lesson": "ripeam-04-encontros",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "À noite, você (lancha) vê este aspecto de outra embarcação de propulsão mecânica, com marcação constante. O que fazer?",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"160\" cy=\"100\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"100\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"160\" cy=\"72\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"72\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"118\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"118\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-green)\"/><circle cx=\"202\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"202\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-red)\"/></svg>",
+   "alt": "Painel noturno: duas luzes brancas enfiadas e as luzes verde e encarnada."
+  },
+  "options": [
+   "É rumo cruzado: manobra quem tem o outro por boreste",
+   "Guinar para bombordo",
+   "Parar as máquinas e aguardar",
+   "Manter rumo e velocidade, pois você tem preferência",
+   "É roda a roda: guinar para boreste"
+  ],
+  "answer": 4,
+  "explanation": "Luzes de mastro enfiadas e as duas luzes de bordos: a outra está de proa para você. Regra 14: ambas guinam para boreste. Com as duas luzes de bordos e os mastros enfiados não há cruzamento: é roda a roda.",
+  "tags": [
+   "roda-a-roda",
+   "luzes"
+  ]
+ },
+ {
+  "id": "ripeam-q028",
+  "module": "ripeam",
+  "lesson": "ripeam-04-encontros",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "À noite, você (lancha, a motor) vê este navio pelo seu boreste, com marcação constante. Quem manobra?",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"100\" cy=\"96\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"100\" cy=\"96\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"205\" cy=\"64\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"205\" cy=\"64\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"162\" cy=\"124\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"162\" cy=\"124\" r=\"4.2\" fill=\"var(--fig-red)\"/></svg>",
+   "alt": "Painel noturno: luz branca baixa à esquerda, branca alta à direita e luz encarnada no meio."
+  },
+  "options": [
+   "Os dois guinam para boreste, pois é roda a roda",
+   "O navio, porque vê sua luz verde",
+   "O navio, por ser maior",
+   "Ninguém: ambos mantêm rumo",
+   "Você, que tem o outro por boreste"
+  ],
+  "answer": 4,
+  "explanation": "Você vê a luz encarnada dele a seu boreste. Regra 15: quem tem a outra por boreste se mantém fora do caminho e evita cruzar a proa. \"Se a boreste o encarnado aparecer, é você quem deve ceder.\" Uma só luz de bordo e os mastros desalinhados mostram rumos cruzados, não roda a roda.",
+  "tags": [
+   "cruzamento",
+   "luzes"
+  ]
+ },
+ {
+  "id": "ripeam-q029",
+  "module": "ripeam",
+  "lesson": "ripeam-04-encontros",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "A embarcação que tem preferência (Regra 17), percebendo que a outra não manobra e a colisão não pode ser evitada só pela outra:",
+  "options": [
+   "Deve manobrar da melhor forma para evitar a colisão",
+   "Só pode reduzir a velocidade, nunca guinar",
+   "Deve guinar para bombordo, para se afastar da outra",
+   "Deve dar três apitos curtos e manter rumo",
+   "Deve manter rumo e velocidade até o fim"
+  ],
+  "answer": 0,
+  "explanation": "Regra 17(a)(II) permite manobrar quando a outra não age; 17(b) obriga a agir quando a colisão não pode mais ser evitada só pela obrigada a manobrar. A Regra 17(c) pede que, num cruzamento, ela não guine para bombordo por embarcação que esteja a seu bombordo.",
+  "tags": [
+   "preferencia"
+  ]
+ },
+ {
+  "id": "ripeam-q030",
+  "module": "ripeam",
+  "lesson": "ripeam-05-hierarquia-visibilidade",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Pela Regra 18, uma embarcação a vela em movimento deve se manter fora do caminho de:",
+  "options": [
+   "Sem governo, manobra restrita e engajada na pesca",
+   "Apenas sem governo",
+   "Qualquer embarcação maior que ela",
+   "Sem governo, manobra restrita, pesca e hidroavião",
+   "Propulsão mecânica, sem governo e pesca"
+  ],
+  "answer": 0,
+  "explanation": "Regra 18(b): a vela cede a sem governo, manobra restrita e engajada na pesca. A propulsão mecânica é quem cede à vela (18 a). O hidroavião na água é quem se mantém afastado de todas as embarcações (18 e).",
+  "tags": [
+   "hierarquia"
+  ]
+ },
+ {
+  "id": "ripeam-q031",
+  "module": "ripeam",
+  "lesson": "ripeam-05-hierarquia-visibilidade",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Sua lancha cruza o rumo de um veleiro (sem motor) com risco de abalroamento, ambos no visual e fora de canal. Quem manobra?",
+  "options": [
+   "A lancha",
+   "O veleiro, se estiver a barlavento",
+   "Os dois guinam para boreste",
+   "Quem tiver o outro por boreste",
+   "O veleiro"
+  ],
+  "answer": 0,
+  "explanation": "Regra 18(a): propulsão mecânica se mantém fora do caminho da vela. A Regra 15 só vale entre duas de propulsão mecânica. Barlavento só decide entre dois veleiros (Regra 12).",
+  "tags": [
+   "hierarquia"
+  ]
+ },
+ {
+  "id": "ripeam-q032",
+  "module": "ripeam",
+  "lesson": "ripeam-05-hierarquia-visibilidade",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Um pesqueiro engajada na pesca em movimento deve, tanto quanto possível, manter-se fora do caminho de:",
+  "options": [
+   "Apenas de hidroaviões",
+   "Embarcação sem governo e embarcação com manobra restrita",
+   "Embarcação a vela e de propulsão mecânica",
+   "Qualquer embarcação maior",
+   "Embarcação a vela, sem governo e manobra restrita"
+  ],
+  "answer": 1,
+  "explanation": "Regra 18(c). A vela é que se mantém fora do caminho do pesqueiro (18 b).",
+  "tags": [
+   "hierarquia"
+  ]
+ },
+ {
+  "id": "ripeam-q033",
+  "module": "ripeam",
+  "lesson": "ripeam-05-hierarquia-visibilidade",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Em relação a uma embarcação restrita devido ao seu calado que exibe os sinais da Regra 28, as outras (exceto sem governo e manobra restrita) devem:",
+  "options": [
+   "Evitar impedir sua passagem segura",
+   "Manter rumo e velocidade",
+   "Dar-lhe passagem apenas à noite",
+   "Ignorá-la, pois ela não tem preferência",
+   "Tratá-la como sem governo e manobrar como tal"
+  ],
+  "answer": 0,
+  "explanation": "Regra 18(d)(I): evitar impedir. E ela navega com cuidado redobrado (18 d II). Ela não é sem governo: as três encarnadas ou o cilindro pedem só que não se impeça sua passagem.",
+  "tags": [
+   "hierarquia",
+   "calado"
+  ]
+ },
+ {
+  "id": "ripeam-q034",
+  "module": "ripeam",
+  "lesson": "ripeam-05-hierarquia-visibilidade",
+  "difficulty": 3,
+  "weight": 2,
+  "stem": "Em nevoeiro, sem ver a outra embarcação, você ouve o sinal de cerração dela por ante-avante do través. Pela Regra 19 deve:",
+  "options": [
+   "Reduzir a velocidade ao mínimo de governo e, se necessário, parar",
+   "Aumentar a velocidade para sair da área",
+   "Guinar para bombordo para se afastar",
+   "Guinar para boreste e manter a velocidade",
+   "Manter rumo e velocidade, pois tem preferência"
+  ],
+  "answer": 0,
+  "explanation": "Regra 19(e): ao ouvir por ante-avante do través o sinal de cerração de outra, reduzir ao mínimo de governo, tirar todo o seguimento se necessário e navegar com extrema cautela. A Regra 19(e) manda reduzir ao mínimo de governo; manter a velocidade, com ou sem guinada, contraria a regra.",
+  "tags": [
+   "visibilidade-restrita"
+  ]
+ },
+ {
+  "id": "ripeam-q035",
+  "module": "ripeam",
+  "lesson": "ripeam-05-hierarquia-visibilidade",
+  "difficulty": 3,
+  "weight": 2,
+  "stem": "Em visibilidade restrita, um alvo detectado só no radar está avante do seu través, a boreste, com risco de situação de muito perto. Que guinada deve ser evitada?",
+  "options": [
+   "Qualquer guinada: só é permitido reduzir",
+   "Qualquer redução de velocidade",
+   "Guinada para bombordo",
+   "Guinada para boreste",
+   "Guinada que aumente a distância de passagem"
+  ],
+  "answer": 2,
+  "explanation": "Regra 19(d)(I): evitar alteração de rumo para bombordo por embarcação avante do través, exceto a que está sendo alcançada. A Regra 19(d) admite guinar; só pede evitar certas guinadas, como para bombordo neste caso.",
+  "tags": [
+   "visibilidade-restrita"
+  ]
+ },
+ {
+  "id": "ripeam-q036",
+  "module": "ripeam",
+  "lesson": "ripeam-05-hierarquia-visibilidade",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Em visibilidade restrita, entre duas embarcações que não estão no visual:",
+  "options": [
+   "A maior tem preferência",
+   "Não há embarcação com preferência; todas agem para evitar a colisão",
+   "Vale a regra de rumos cruzados pelo radar",
+   "Tem preferência quem der primeiro o sinal de cerração",
+   "O veleiro sempre tem preferência"
+  ],
+  "answer": 1,
+  "explanation": "A Regra 19 substitui a Seção II: não há \"obrigada a manobrar\" nem \"que mantém rumo\". Dar o sinal primeiro não dá preferência a ninguém.",
+  "tags": [
+   "visibilidade-restrita"
+  ]
+ },
+ {
+  "id": "ripeam-q037",
+  "module": "ripeam",
+  "lesson": "ripeam-06-luzes-propulsao-vela",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "O arco de visibilidade da luz de mastro é de:",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\"><path d=\"M160,110L160,36A74,74 0 0 1 228.4,138.3Z\" fill=\"var(--fig-green)\" fill-opacity=\"0.55\"/><path d=\"M160,110L91.6,138.3A74,74 0 0 1 160,36Z\" fill=\"var(--fig-red)\" fill-opacity=\"0.55\"/><path d=\"M160,110L213.6,132.2A58,58 0 0 1 106.4,132.2Z\" fill=\"var(--fig-white)\" fill-opacity=\"1\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M76.9,144.4A90,90 0 1 1 243.1,144.4\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"6.6\"/><path d=\"M76.9,144.4A90,90 0 1 1 243.1,144.4\" fill=\"none\" stroke=\"var(--fig-white)\" stroke-width=\"5\"/><g transform=\"translate(160,110) rotate(0) scale(0.9)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g></svg>",
+   "alt": "Arcos das luzes de uma embarcação vista de cima."
+  },
+  "options": [
+   "112,5°",
+   "135°",
+   "180°",
+   "225°",
+   "360°"
+  ],
+  "answer": 3,
+  "explanation": "Regra 21(a): 225°, da proa até 22,5° por ante-a-ré do través de cada bordo. Bordos: 112,5° cada; alcançado: 135°. Nenhuma luz de navegação do RIPEAM tem arco de 180°.",
+  "tags": [
+   "arcos"
+  ]
+ },
+ {
+  "id": "ripeam-q038",
+  "module": "ripeam",
+  "lesson": "ripeam-06-luzes-propulsao-vela",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "A luz de alcançado é:",
+  "options": [
+   "Branca, com arco de 225° pela popa",
+   "Amarela, com arco de 135° pela popa",
+   "Encarnada, com arco de 112,5°",
+   "Branca, com arco de 135° pela popa",
+   "Branca, com arco de 112,5° pela popa"
+  ],
+  "answer": 3,
+  "explanation": "Regra 21(c). A amarela de 135° é a luz de reboque. 112,5° é o arco de cada luz de bordo.",
+  "tags": [
+   "arcos"
+  ]
+ },
+ {
+  "id": "ripeam-q039",
+  "module": "ripeam",
+  "lesson": "ripeam-06-luzes-propulsao-vela",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Numa embarcação de propulsão mecânica com 50 m ou mais, o alcance mínimo da luz de mastro é:",
+  "options": [
+   "2 milhas",
+   "3 milhas",
+   "4 milhas",
+   "5 milhas",
+   "6 milhas"
+  ],
+  "answer": 4,
+  "explanation": "Regra 22(a): mastro 6 M; bordos, alcançado, reboque e circulares 3 M. Nenhuma luz da Regra 22 tem alcance mínimo de 4 M.",
+  "tags": [
+   "alcances"
+  ]
+ },
+ {
+  "id": "ripeam-q040",
+  "module": "ripeam",
+  "lesson": "ripeam-06-luzes-propulsao-vela",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Numa embarcação de menos de 12 m, o alcance mínimo das luzes de bordos é:",
+  "options": [
+   "0,5 milha",
+   "1 milha",
+   "1,5 milha",
+   "2 milhas",
+   "3 milhas"
+  ],
+  "answer": 1,
+  "explanation": "Regra 22(c): mastro 2 M, bordos 1 M, alcançado 2 M, circular 2 M. A Regra 22 não usa 1,5 M: as luzes de bordos de menos de 12 m alcançam 1 M.",
+  "tags": [
+   "alcances"
+  ]
+ },
+ {
+  "id": "ripeam-q041",
+  "module": "ripeam",
+  "lesson": "ripeam-06-luzes-propulsao-vela",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "À noite você vê este aspecto, sem mudança de marcação. O que está vendo?",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"160\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/></svg>",
+   "alt": "Painel noturno com uma única luz branca."
+  },
+  "options": [
+   "Uma embarcação a vela de proa",
+   "Uma embarcação fundeada de menos de 50 m, com certeza",
+   "Uma embarcação sem governo vista pela popa",
+   "Pode ser a luz de alcançado de quem vai à sua frente; aproximando-se, você está alcançando",
+   "A proa de uma embarcação de propulsão mecânica"
+  ],
+  "answer": 3,
+  "explanation": "Uma luz branca isolada pode ser a de alcançado (popa) ou de fundeio de embarcação pequena. Aproximando-se pela popa, você vê só a luz de alcançado e é quem alcança (Regra 13). Sem governo mostraria também duas circulares encarnadas em linha vertical.",
+  "tags": [
+   "luzes",
+   "ultrapassagem"
+  ]
+ },
+ {
+  "id": "ripeam-q042",
+  "module": "ripeam",
+  "lesson": "ripeam-06-luzes-propulsao-vela",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Que embarcação exibe estas luzes, vista de proa?",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"118\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"118\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-green)\"/><circle cx=\"202\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"202\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"160\" cy=\"70\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"70\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/></svg>",
+   "alt": "Painel noturno: uma luz branca acima e as luzes verde e encarnada abaixo."
+  },
+  "options": [
+   "Propulsão mecânica de menos de 12 m (circular branca e bordos)",
+   "Embarcação fundeada",
+   "Rebocador com reboque de menos de 200 m",
+   "Embarcação de pesca de arrasto",
+   "Veleiro de menos de 20 m"
+  ],
+  "answer": 0,
+  "explanation": "Regra 23(d)(I): menos de 12 m pode exibir uma luz circular branca e luzes de bordos. Esse rebocador mostraria duas luzes de mastro em linha vertical, não uma.",
+  "tags": [
+   "luzes",
+   "pequenas"
+  ]
+ },
+ {
+  "id": "ripeam-q043",
+  "module": "ripeam",
+  "lesson": "ripeam-06-luzes-propulsao-vela",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "À noite você vê apenas esta luz encarnada, alta, sem nenhuma luz branca. O que pode ser?",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"160\" cy=\"52\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"52\" r=\"4.2\" fill=\"var(--fig-red)\"/></svg>",
+   "alt": "Painel noturno com uma luz encarnada no alto."
+  },
+  "options": [
+   "Uma lanterna tricolor de veleiro, vista pelo bombordo",
+   "Uma embarcação sem governo",
+   "Uma embarcação de praticagem",
+   "Uma luz de reboque",
+   "Uma embarcação de propulsão mecânica vista pelo bombordo"
+  ],
+  "answer": 0,
+  "explanation": "Uma única luz encarnada alta sem luz branca: veleiro de menos de 20 m com tricolor (Regra 25 b), visto pelo setor de bombordo. Sem governo teria duas encarnadas em linha vertical. Propulsão mecânica vista pelo bombordo mostraria também a luz branca de mastro.",
+  "tags": [
+   "vela",
+   "luzes"
+  ]
+ },
+ {
+  "id": "ripeam-q044",
+  "module": "ripeam",
+  "lesson": "ripeam-06-luzes-propulsao-vela",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "De dia, um veleiro navegando com as velas e o motor deve exibir:",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 168\"><path d=\"M50,140L66,124H246L262,140Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><path d=\"M14,141H306\" stroke=\"var(--fig-shallow)\" stroke-width=\"5\" fill=\"none\"/><path d=\"M150,124V22\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" fill=\"none\"/><path d=\"M150,26L150,118L210,118Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M150,24L128,24\" stroke=\"var(--fig-muted)\" fill=\"none\"/><polygon points=\"120,35 136,35 128,49\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.6\"/><path d=\"M128,50V60\" stroke=\"var(--fig-muted)\" fill=\"none\"/></svg>",
+   "alt": "Veleiro de perfil com um cone preto com o vértice para baixo."
+  },
+  "options": [
+   "Um cone com o vértice para baixo, avante",
+   "Uma esfera preta",
+   "Um cone com o vértice para cima",
+   "Um cilindro preto",
+   "Dois cones unidos pelos vértices"
+  ],
+  "answer": 0,
+  "explanation": "Regra 25(e). O cilindro é a marca da embarcação restrita devido ao seu calado.",
+  "tags": [
+   "vela",
+   "marcas"
+  ]
+ },
+ {
+  "id": "ripeam-q045",
+  "module": "ripeam",
+  "lesson": "ripeam-06-luzes-propulsao-vela",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "As luzes circulares opcionais de um veleiro em movimento, no tope do mastro, são:",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"158\" cy=\"124\" r=\"9.7\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"158\" cy=\"124\" r=\"4.2\" fill=\"var(--fig-green)\"/><circle cx=\"160\" cy=\"40\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"40\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"160\" cy=\"55\" r=\"9.7\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"55\" r=\"4.2\" fill=\"var(--fig-green)\"/></svg>",
+   "alt": "Painel noturno: encarnada sobre verde no alto e uma luz verde embaixo."
+  },
+  "options": [
+   "Verde sobre encarnada, junto com a tricolor",
+   "Verde sobre branca",
+   "Branca sobre encarnada",
+   "Encarnada sobre verde, não usadas junto com a tricolor",
+   "Encarnada sobre verde, usadas junto com a tricolor"
+  ],
+  "answer": 3,
+  "explanation": "Regra 25(c). A Regra 25(c) proíbe exibi-las junto com a lanterna tricolor.",
+  "tags": [
+   "vela",
+   "luzes"
+  ]
+ },
+ {
+  "id": "ripeam-q046",
+  "module": "ripeam",
+  "lesson": "ripeam-07-reboque-pesca",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Que embarcação exibe estas luzes?",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"220\" cy=\"96\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"220\" cy=\"96\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"220\" cy=\"81\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"220\" cy=\"81\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"220\" cy=\"66\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"220\" cy=\"66\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"115\" cy=\"48\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"115\" cy=\"48\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"158\" cy=\"124\" r=\"9.7\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"158\" cy=\"124\" r=\"4.2\" fill=\"var(--fig-green)\"/></svg>",
+   "alt": "Painel noturno: três luzes brancas empilhadas à direita, uma branca alta à esquerda e uma verde no meio."
+  },
+  "options": [
+   "Rebocador com reboque de menos de 200 m, visto pelo bombordo",
+   "Rebocador com reboque de mais de 200 m, visto pelo seu boreste",
+   "Navio restrito pelo calado",
+   "Embarcação com manobra restrita",
+   "Rebocador com reboque de mais de 200 m, visto pelo seu bombordo"
+  ],
+  "answer": 1,
+  "explanation": "Três luzes de mastro em linha vertical: reboque com mais de 200 m (Regra 24 a). A verde indica que você vê o boreste dele. Visto pelo bombordo, ele mostraria a luz encarnada, não a verde.",
+  "tags": [
+   "reboque"
+  ]
+ },
+ {
+  "id": "ripeam-q047",
+  "module": "ripeam",
+  "lesson": "ripeam-07-reboque-pesca",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Pela popa de uma embarcação, você vê uma luz amarela logo acima de uma branca. Trata-se de:",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"160\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"160\" cy=\"111\" r=\"9.7\" fill=\"var(--fig-yellow)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"111\" r=\"4.2\" fill=\"var(--fig-yellow)\"/></svg>",
+   "alt": "Painel noturno: amarela acima de branca."
+  },
+  "options": [
+   "Uma embarcação empurrando a vante",
+   "Um pesqueiro de cerco",
+   "Um rebocador rebocando pela popa",
+   "Um aerobarco sem deslocamento",
+   "Uma embarcação de praticagem em serviço"
+  ],
+  "answer": 2,
+  "explanation": "Regra 24(a)(IV): luz de reboque amarela em linha vertical acima da luz de alcançado. Quem empurra a vante não usa luz amarela de reboque. A praticagem mostra branca sobre encarnada, e nunca luz amarela.",
+  "tags": [
+   "reboque"
+  ]
+ },
+ {
+  "id": "ripeam-q048",
+  "module": "ripeam",
+  "lesson": "ripeam-07-reboque-pesca",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "A marca diurna de um reboque com mais de 200 m é:",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 168\"><path d=\"M50,140L66,124H246L262,140Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><path d=\"M14,141H306\" stroke=\"var(--fig-shallow)\" stroke-width=\"5\" fill=\"none\"/><path d=\"M150,124V22\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" fill=\"none\"/><path d=\"M150,24L128,24\" stroke=\"var(--fig-muted)\" fill=\"none\"/><polygon points=\"128,35 136,46 128,57 120,46\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.6\"/><path d=\"M128,58V68\" stroke=\"var(--fig-muted)\" fill=\"none\"/></svg>",
+   "alt": "Embarcação de perfil com um losango preto no mastro."
+  },
+  "options": [
+   "Um losango (dois cones unidos pelas bases)",
+   "Um cilindro",
+   "Dois cones unidos pelos vértices",
+   "Uma esfera",
+   "Um cone com o vértice para cima"
+  ],
+  "answer": 0,
+  "explanation": "Regra 24(a)(V) e (e)(III): losango no rebocador e na última rebocada. Cone com o vértice para cima indica a direção de aparelho de pesca estendido a mais de 150 m.",
+  "tags": [
+   "reboque",
+   "marcas"
+  ]
+ },
+ {
+  "id": "ripeam-q049",
+  "module": "ripeam",
+  "lesson": "ripeam-07-reboque-pesca",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Que embarcação exibe estas luzes, vista de proa?",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"118\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"118\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-green)\"/><circle cx=\"202\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"202\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"160\" cy=\"70\" r=\"9.7\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"70\" r=\"4.2\" fill=\"var(--fig-green)\"/><circle cx=\"160\" cy=\"85\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"85\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"160\" cy=\"44\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"44\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/></svg>",
+   "alt": "Painel noturno: branca no alto, verde sobre branca abaixo dela e as luzes verde e encarnada embaixo."
+  },
+  "options": [
+   "Embarcação de praticagem em serviço",
+   "Rebocador",
+   "Pesqueiro de arrasto com seguimento",
+   "Pesqueiro de rede parado",
+   "Pesqueiro de arrasto sem seguimento"
+  ],
+  "answer": 2,
+  "explanation": "Verde sobre branca = arrasto; branca mais alta = luz de mastro do arrasteiro; luzes de bordos = com seguimento (Regra 26 b). Sem seguimento ele não exibiria as luzes de bordos.",
+  "tags": [
+   "pesca"
+  ]
+ },
+ {
+  "id": "ripeam-q050",
+  "module": "ripeam",
+  "lesson": "ripeam-07-reboque-pesca",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Que embarcação exibe estas luzes?",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"160\" cy=\"60\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"60\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"160\" cy=\"75\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"75\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/></svg>",
+   "alt": "Painel noturno: encarnada sobre branca, sem outras luzes."
+  },
+  "options": [
+   "Embarcação engajada na pesca (não arrasto), sem seguimento",
+   "Pesqueiro de arrasto com seguimento",
+   "Embarcação engajada na pesca (não arrasto), com seguimento",
+   "Embarcação de praticagem em serviço",
+   "Embarcação sem governo com seguimento"
+  ],
+  "answer": 0,
+  "explanation": "Encarnada sobre branca: outras pescas (Regra 26 c). Sem luzes de bordos e alcançado: sem seguimento. Prático é branca sobre encarnada. Com seguimento ela exibiria também as luzes de bordos e de alcançado.",
+  "tags": [
+   "pesca"
+  ]
+ },
+ {
+  "id": "ripeam-q051",
+  "module": "ripeam",
+  "lesson": "ripeam-07-reboque-pesca",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "A marca diurna de uma embarcação engajada na pesca é:",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 168\"><path d=\"M50,140L66,124H246L262,140Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><path d=\"M14,141H306\" stroke=\"var(--fig-shallow)\" stroke-width=\"5\" fill=\"none\"/><path d=\"M150,124V22\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" fill=\"none\"/><path d=\"M150,24L128,24\" stroke=\"var(--fig-muted)\" fill=\"none\"/><polygon points=\"120,35 136,35 120,59 136,59\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.6\"/><path d=\"M128,60V70\" stroke=\"var(--fig-muted)\" fill=\"none\"/></svg>",
+   "alt": "Embarcação de perfil com dois cones unidos pelos vértices."
+  },
+  "options": [
+   "Dois cones unidos pelas bases",
+   "Uma cesta, se tiver menos de 20 m",
+   "Um cone com o vértice para baixo",
+   "Uma esfera e um cone",
+   "Dois cones unidos pelos vértices"
+  ],
+  "answer": 4,
+  "explanation": "Regra 26(b)(I) e (c)(I). A cesta para menores de 20 m foi suprimida em 1993 (Res. A.736(18)). Por isso a cesta, mesmo em embarcação pequena, não é mais marca válida.",
+  "tags": [
+   "pesca",
+   "marcas"
+  ]
+ },
+ {
+  "id": "ripeam-q052",
+  "module": "ripeam",
+  "lesson": "ripeam-07-reboque-pesca",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Um pesqueiro (não arrasto) com aparelho estendido a mais de 150 m da embarcação indica a direção do aparelho com:",
+  "options": [
+   "Uma luz circular encarnada ou, de dia, um cone com o vértice para cima",
+   "Duas luzes encarnadas em linha vertical",
+   "Uma luz amarela intermitente",
+   "Uma luz circular branca ou, de dia, um cone com o vértice para cima",
+   "Uma luz circular verde ou, de dia, uma esfera"
+  ],
+  "answer": 3,
+  "explanation": "Regra 26(c)(II). A luz que aponta o aparelho é branca; encarnada sobre branca é o sinal da própria pesca.",
+  "tags": [
+   "pesca"
+  ]
+ },
+ {
+  "id": "ripeam-q053",
+  "module": "ripeam",
+  "lesson": "ripeam-08-restritas-fundeio",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Que embarcação exibe estas luzes, vista de proa?",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"118\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"118\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-green)\"/><circle cx=\"202\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"202\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"160\" cy=\"50\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"50\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"160\" cy=\"65\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"65\" r=\"4.2\" fill=\"var(--fig-red)\"/></svg>",
+   "alt": "Painel noturno: duas encarnadas em linha vertical e, embaixo, verde e encarnada de bordos."
+  },
+  "options": [
+   "Embarcação encalhada",
+   "Embarcação sem governo, com seguimento",
+   "Embarcação restrita pelo calado",
+   "Embarcação de propulsão mecânica rebocando",
+   "Embarcação sem governo, sem seguimento"
+  ],
+  "answer": 1,
+  "explanation": "Duas encarnadas em linha = sem governo; luzes de bordos = com seguimento (Regra 27 a). Sem luz de mastro. Sem seguimento ela não exibiria as luzes de bordos.",
+  "tags": [
+   "sem-governo"
+  ]
+ },
+ {
+  "id": "ripeam-q054",
+  "module": "ripeam",
+  "lesson": "ripeam-08-restritas-fundeio",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Que embarcação exibe estas luzes?",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"220\" cy=\"96\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"220\" cy=\"96\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"115\" cy=\"64\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"115\" cy=\"64\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"158\" cy=\"124\" r=\"9.7\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"158\" cy=\"124\" r=\"4.2\" fill=\"var(--fig-green)\"/><circle cx=\"175\" cy=\"70\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"175\" cy=\"70\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"175\" cy=\"85\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"175\" cy=\"85\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"175\" cy=\"100\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"175\" cy=\"100\" r=\"4.2\" fill=\"var(--fig-red)\"/></svg>",
+   "alt": "Painel noturno: encarnada, branca, encarnada em linha, duas luzes de mastro e uma luz verde."
+  },
+  "options": [
+   "Embarcação com capacidade de manobra restrita, fundeada",
+   "Embarcação com capacidade de manobra restrita, com seguimento",
+   "Pesqueiro de arrasto",
+   "Embarcação sem governo, com seguimento",
+   "Embarcação de praticagem fundeada"
+  ],
+  "answer": 1,
+  "explanation": "Encarnada-branca-encarnada = manobra restrita; com seguimento exibe também luzes de mastro, bordos e alcançado (Regra 27 b). Fundeada, ela trocaria as luzes de mastro e de bordos pelas de fundeio.",
+  "tags": [
+   "manobra-restrita"
+  ]
+ },
+ {
+  "id": "ripeam-q055",
+  "module": "ripeam",
+  "lesson": "ripeam-08-restritas-fundeio",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "A marca diurna de uma embarcação com capacidade de manobra restrita é:",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 168\"><path d=\"M50,140L66,124H246L262,140Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><path d=\"M14,141H306\" stroke=\"var(--fig-shallow)\" stroke-width=\"5\" fill=\"none\"/><path d=\"M150,124V22\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" fill=\"none\"/><path d=\"M150,24L128,24\" stroke=\"var(--fig-muted)\" fill=\"none\"/><circle cx=\"128\" cy=\"43\" r=\"8\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.6\"/><polygon points=\"128,59 136,70 128,81 120,70\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.6\"/><circle cx=\"128\" cy=\"97\" r=\"8\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.6\"/><path d=\"M128,106V116\" stroke=\"var(--fig-muted)\" fill=\"none\"/></svg>",
+   "alt": "Esfera, losango e esfera pretos em linha vertical."
+  },
+  "options": [
+   "Losango, esfera, losango",
+   "Três esferas",
+   "Duas esferas",
+   "Um cilindro",
+   "Esfera, losango, esfera"
+  ],
+  "answer": 4,
+  "explanation": "Regra 27(b)(II). Três esferas = encalhada; duas = sem governo; cilindro = calado. A ordem é esfera em cima e embaixo, com o losango no meio.",
+  "tags": [
+   "manobra-restrita",
+   "marcas"
+  ]
+ },
+ {
+  "id": "ripeam-q056",
+  "module": "ripeam",
+  "lesson": "ripeam-08-restritas-fundeio",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Que embarcação exibe estas luzes, vista de proa?",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"160\" cy=\"100\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"100\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"160\" cy=\"72\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"72\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"118\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"118\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-green)\"/><circle cx=\"202\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"202\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"186\" cy=\"40\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"186\" cy=\"40\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"186\" cy=\"55\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"186\" cy=\"55\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"186\" cy=\"70\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"186\" cy=\"70\" r=\"4.2\" fill=\"var(--fig-red)\"/></svg>",
+   "alt": "Painel noturno: três encarnadas em linha ao lado de duas luzes de mastro, e luzes de bordos."
+  },
+  "options": [
+   "Embarcação engajada em remoção de minas",
+   "Embarcação sem governo",
+   "Embarcação encalhada",
+   "Embarcação restrita devido ao seu calado",
+   "Rebocador com reboque longo"
+  ],
+  "answer": 3,
+  "explanation": "Regra 28: além das luzes de propulsão mecânica, três circulares encarnadas em linha vertical (ou um cilindro de dia). Encalhada mostraria duas encarnadas, não três, e luzes de fundeio em vez das de mastro e de bordos.",
+  "tags": [
+   "calado"
+  ]
+ },
+ {
+  "id": "ripeam-q057",
+  "module": "ripeam",
+  "lesson": "ripeam-08-restritas-fundeio",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Branca sobre encarnada no tope do mastro identifica:",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"162\" cy=\"124\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"162\" cy=\"124\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"160\" cy=\"46\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"46\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"160\" cy=\"61\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"61\" r=\"4.2\" fill=\"var(--fig-red)\"/></svg>",
+   "alt": "Painel noturno: branca sobre encarnada no alto e luz encarnada de bordo embaixo."
+  },
+  "options": [
+   "Pesqueiro de rede",
+   "Pesqueiro de arrasto",
+   "Embarcação fundeada",
+   "Embarcação de praticagem em serviço",
+   "Embarcação sem governo"
+  ],
+  "answer": 3,
+  "explanation": "Regra 29: branca sobre encarnada (\"white over red, pilot ahead\"). Encarnada sobre branca é pesca. O arrasto mostra verde sobre branca.",
+  "tags": [
+   "pratico"
+  ]
+ },
+ {
+  "id": "ripeam-q058",
+  "module": "ripeam",
+  "lesson": "ripeam-08-restritas-fundeio",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Que embarcação exibe estas luzes?",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"160\" cy=\"46\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"46\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"160\" cy=\"61\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"61\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"70\" cy=\"100\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"70\" cy=\"100\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"246\" cy=\"120\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"246\" cy=\"120\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/></svg>",
+   "alt": "Painel noturno: branca alta à esquerda, branca baixa à direita e duas encarnadas em linha no meio."
+  },
+  "options": [
+   "Embarcação fundeada com mais de 100 m",
+   "Embarcação encalhada",
+   "Embarcação sem governo com seguimento",
+   "Embarcação fundeada com prático",
+   "Embarcação restrita pelo calado"
+  ],
+  "answer": 1,
+  "explanation": "Regra 30(d): luzes de fundeio mais duas circulares encarnadas em linha vertical. Fundeada, de qualquer tamanho, não exibe as duas encarnadas.",
+  "tags": [
+   "encalhe"
+  ]
+ },
+ {
+  "id": "ripeam-q059",
+  "module": "ripeam",
+  "lesson": "ripeam-08-restritas-fundeio",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "A marca diurna de uma embarcação fundeada é:",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 168\"><path d=\"M50,140L66,124H246L262,140Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><path d=\"M14,141H306\" stroke=\"var(--fig-shallow)\" stroke-width=\"5\" fill=\"none\"/><path d=\"M150,124V22\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" fill=\"none\"/><path d=\"M150,24L128,24\" stroke=\"var(--fig-muted)\" fill=\"none\"/><circle cx=\"128\" cy=\"43\" r=\"8\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.6\"/><path d=\"M128,52V62\" stroke=\"var(--fig-muted)\" fill=\"none\"/></svg>",
+   "alt": "Embarcação de perfil com uma esfera preta."
+  },
+  "options": [
+   "Um cone com o vértice para baixo",
+   "Duas esferas",
+   "Um cilindro",
+   "Três esferas",
+   "Uma esfera, avante"
+  ],
+  "answer": 4,
+  "explanation": "Regra 30(a)(I). Três esferas em linha vertical indicam embarcação encalhada.",
+  "tags": [
+   "fundeio",
+   "marcas"
+  ]
+ },
+ {
+  "id": "ripeam-q060",
+  "module": "ripeam",
+  "lesson": "ripeam-08-restritas-fundeio",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Uma embarcação de propulsão mecânica exibe, além de suas luzes normais, três luzes circulares verdes (ou três esferas). Ela está:",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 168\"><path d=\"M50,140L66,124H246L262,140Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><path d=\"M14,141H306\" stroke=\"var(--fig-shallow)\" stroke-width=\"5\" fill=\"none\"/><path d=\"M150,124V22\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" fill=\"none\"/><path d=\"M118,40H182\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"150\" cy=\"26\" r=\"8\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.6\"/><circle cx=\"120\" cy=\"52\" r=\"8\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.6\"/><circle cx=\"180\" cy=\"52\" r=\"8\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.6\"/></svg>",
+   "alt": "Embarcação com três esferas: uma no tope do mastro e uma em cada lais da verga."
+  },
+  "options": [
+   "Em operação de remoção de minas; não se aproxime a menos de 500 m",
+   "Encalhada",
+   "Engajada em dragagem, com obstrução a boreste",
+   "Em operação de remoção de minas; não se aproxime a menos de 1.000 m",
+   "Com mergulhadores na água; mantenha 100 m"
+  ],
+  "answer": 3,
+  "explanation": "Regra 27(f), emendada: três verdes ou três esferas; perigoso aproximar-se a menos de 1.000 m. A distância da Regra 27(f) é 1.000 m, não 500 m.",
+  "tags": [
+   "manobra-restrita"
+  ]
+ },
+ {
+  "id": "ripeam-q061",
+  "module": "ripeam",
+  "lesson": "ripeam-08-restritas-fundeio",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Uma pequena embarcação de apoio a mergulho, que não consegue exibir as marcas da Regra 27(d), deve exibir de dia:",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 168\"><path d=\"M50,140L66,124H246L262,140Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><path d=\"M14,141H306\" stroke=\"var(--fig-shallow)\" stroke-width=\"5\" fill=\"none\"/><path d=\"M150,124V22\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" fill=\"none\"/><path d=\"M150,24L128,24\" stroke=\"var(--fig-muted)\" fill=\"none\"/><path d=\"M127,35h14l-6,12l6,12h-14z\" fill=\"var(--fig-blue)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"119\" y=\"35\" width=\"8\" height=\"24\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M128,60V70\" stroke=\"var(--fig-muted)\" fill=\"none\"/></svg>",
+   "alt": "Embarcação com uma bandeira branca e azul em rabo de andorinha."
+  },
+  "options": [
+   "Uma réplica rígida da bandeira \"A\" do Código Internacional de Sinais, com pelo menos 0,5 m",
+   "Uma bandeira \"B\" encarnada",
+   "Uma réplica rígida da bandeira \"A\" do Código Internacional de Sinais, com pelo menos 1 m",
+   "Uma bandeira vermelha com faixa diagonal branca",
+   "Duas esferas pretas"
+  ],
+  "answer": 2,
+  "explanation": "Regra 27(e). A bandeira vermelha com diagonal branca é uso esportivo nos EUA, não o sinal do RIPEAM. A réplica deve ter pelo menos 1 m de altura.",
+  "tags": [
+   "mergulho"
+  ]
+ },
+ {
+  "id": "ripeam-q062",
+  "module": "ripeam",
+  "lesson": "ripeam-09-sinais-sonoros",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "O \"apito longo\" do RIPEAM tem duração de:",
+  "options": [
+   "Cerca de 1 segundo",
+   "2 a 3 segundos",
+   "4 a 6 segundos",
+   "8 a 10 segundos",
+   "12 a 15 segundos"
+  ],
+  "answer": 2,
+  "explanation": "Regra 32(c). Apito curto: cerca de 1 segundo. Nenhum apito do RIPEAM dura tanto.",
+  "tags": [
+   "sinais"
+  ]
+ },
+ {
+  "id": "ripeam-q063",
+  "module": "ripeam",
+  "lesson": "ripeam-09-sinais-sonoros",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Uma embarcação de propulsão mecânica, no visual de outra, emite este sinal. Ela está:",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><text x=\"152\" y=\"28\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Você ouve:</text><rect x=\"160\" y=\"20\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"175\" y=\"20\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/></svg>",
+   "alt": "Dois apitos curtos."
+  },
+  "options": [
+   "Dando atrás",
+   "Em dúvida sobre as intenções da outra",
+   "Pedindo para ultrapassar",
+   "Guinando para bombordo",
+   "Guinando para boreste"
+  ],
+  "answer": 3,
+  "explanation": "Regra 34(a): 1 curto = guinando para boreste; 2 curtos = para bombordo; 3 curtos = dando atrás. Dúvida se indica com cinco ou mais apitos curtos e rápidos.",
+  "tags": [
+   "sinais"
+  ]
+ },
+ {
+  "id": "ripeam-q064",
+  "module": "ripeam",
+  "lesson": "ripeam-09-sinais-sonoros",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Três apitos curtos significam:",
+  "options": [
+   "\"Estou dando atrás\"",
+   "\"Estou parado e sem seguimento\"",
+   "\"Estou guinando para boreste\"",
+   "\"Estou em perigo\"",
+   "\"Estou guinando para bombordo\""
+  ],
+  "answer": 0,
+  "explanation": "Regra 34(a). Guinar para bombordo são dois apitos curtos.",
+  "tags": [
+   "sinais"
+  ]
+ },
+ {
+  "id": "ripeam-q065",
+  "module": "ripeam",
+  "lesson": "ripeam-09-sinais-sonoros",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Em nevoeiro, você ouve a cada 2 minutos o sinal da figura. Trata-se de:",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><text x=\"152\" y=\"28\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Você ouve:</text><rect x=\"160\" y=\"20\" width=\"40\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"214\" y=\"20\" width=\"40\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/></svg>",
+   "alt": "Dois apitos longos."
+  },
+  "options": [
+   "Embarcação de propulsão mecânica com seguimento",
+   "Embarcação de propulsão mecânica em movimento, parada e sem seguimento",
+   "Embarcação fundeada",
+   "Embarcação sem governo",
+   "Embarcação a vela"
+  ],
+  "answer": 1,
+  "explanation": "Regra 35(b): dois longos, com cerca de 2 s entre eles, a intervalos não superiores a 2 min. Com seguimento seria um longo. Sem governo dá um longo seguido de dois curtos.",
+  "tags": [
+   "cerracao"
+  ]
+ },
+ {
+  "id": "ripeam-q066",
+  "module": "ripeam",
+  "lesson": "ripeam-09-sinais-sonoros",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Em visibilidade restrita, um veleiro em movimento emite:",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><text x=\"152\" y=\"28\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Você ouve:</text><rect x=\"160\" y=\"20\" width=\"40\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"206\" y=\"20\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"221\" y=\"20\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/></svg>",
+   "alt": "Um apito longo seguido de dois curtos."
+  },
+  "options": [
+   "Sino rápido a cada minuto",
+   "Dois longos seguidos de um curto, a intervalos de até 2 minutos",
+   "Um longo a cada 2 minutos",
+   "Dois longos a cada 2 minutos",
+   "Um longo seguido de dois curtos, a intervalos de até 2 minutos"
+  ],
+  "answer": 4,
+  "explanation": "Regra 35(c): sem governo, manobra restrita, calado, vela, pesca e quem reboca ou empurra: longo + 2 curtos. Dois longos e um curto é o pedido de ultrapassagem em canal estreito.",
+  "tags": [
+   "cerracao"
+  ]
+ },
+ {
+  "id": "ripeam-q067",
+  "module": "ripeam",
+  "lesson": "ripeam-09-sinais-sonoros",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Em nevoeiro, logo após o sinal de um rebocador, você ouve este sinal. Ele vem de:",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><text x=\"152\" y=\"28\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Você ouve:</text><rect x=\"160\" y=\"20\" width=\"40\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"206\" y=\"20\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"221\" y=\"20\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"236\" y=\"20\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/></svg>",
+   "alt": "Um apito longo seguido de três curtos."
+  },
+  "options": [
+   "Uma embarcação sem governo",
+   "A última embarcação rebocada, guarnecida",
+   "Um pesqueiro fundeado",
+   "Uma embarcação encalhada",
+   "Uma embarcação de praticagem"
+  ],
+  "answer": 1,
+  "explanation": "Regra 35(e): longo + 3 curtos, se possível logo após o sinal do rebocador. Sem governo dá um longo e dois curtos; o terceiro curto identifica a rebocada.",
+  "tags": [
+   "cerracao"
+  ]
+ },
+ {
+  "id": "ripeam-q068",
+  "module": "ripeam",
+  "lesson": "ripeam-09-sinais-sonoros",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Uma embarcação fundeada em nevoeiro deve:",
+  "options": [
+   "Dar dois apitos longos a cada minuto",
+   "Dar um apito longo a cada 2 minutos",
+   "Tocar o gongo continuamente",
+   "Tocar rapidamente o sino por cerca de 5 s, a intervalos não superiores a 1 minuto",
+   "Tocar rapidamente o sino por cerca de 5 s, a intervalos não superiores a 2 minutos"
+  ],
+  "answer": 3,
+  "explanation": "Regra 35(g). Com 100 m ou mais: sino avante e gongo a ré. Pode somar curto-longo-curto para alertar quem se aproxima. O intervalo do sino de fundeio é de até 1 minuto, não 2.",
+  "tags": [
+   "cerracao"
+  ]
+ },
+ {
+  "id": "ripeam-q069",
+  "module": "ripeam",
+  "lesson": "ripeam-09-sinais-sonoros",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Qual destes NÃO é um sinal de perigo do Anexo IV?",
+  "options": [
+   "Som contínuo de qualquer aparelho de sinalização de cerração",
+   "Levantar e baixar lenta e repetidamente os braços estendidos",
+   "Foguete de estrelas verdes",
+   "Fumaça de cor alaranjada",
+   "Chamas a bordo, como as de um barril de óleo queimando"
+  ],
+  "answer": 2,
+  "explanation": "O Anexo IV prevê foguetes ou granadas com estrelas **encarnadas**. Fumaça laranja, os braços e o som contínuo são sinais de perigo. Chamas a bordo também estão no Anexo IV.",
+  "tags": [
+   "perigo"
+  ]
+ },
+ {
+  "id": "ripeam-q070",
+  "module": "ripeam",
+  "lesson": "ripeam-09-sinais-sonoros",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Pela Regra 33, a partir de que comprimento a embarcação passa a ser obrigada a ter apito e sino?",
+  "options": [
+   "12 m ou mais",
+   "15 m ou mais",
+   "20 m ou mais",
+   "50 m ou mais",
+   "100 m ou mais"
+  ],
+  "answer": 2,
+  "explanation": "Regra 33(a): apito ≥ 12 m; apito e sino ≥ 20 m; mais gongo ≥ 100 m. A Regra 33 não usa o limite de 15 m.",
+  "tags": [
+   "equipamento"
+  ]
+ },
+ {
+  "id": "ripeam-q071",
+  "module": "ripeam",
+  "lesson": "ripeam-09-sinais-sonoros",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Para chamar a atenção de outra embarcação, a Regra 36 recomenda evitar:",
+  "options": [
+   "Dirigir um holofote para a direção do perigo",
+   "Sinais luminosos que não se confundam com auxílios à navegação",
+   "Sinais sonoros que não se confundam com os do RIPEAM",
+   "Chamar a outra embarcação pelo VHF",
+   "Luzes intermitentes de alta intensidade ou rotativas, como as estroboscópicas"
+  ],
+  "answer": 4,
+  "explanation": "Regra 36, com a emenda de 1981: estroboscópicas e rotativas devem ser evitadas. Chamar pelo VHF não é o que a Regra 36 manda evitar; ela fala das luzes intermitentes ou rotativas de alta intensidade.",
+  "tags": [
+   "atencao"
+  ]
+ },
+ {
+  "id": "ripeam-q072",
+  "module": "ripeam",
+  "lesson": "ripeam-09-sinais-sonoros",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "No visual, uma embarcação de propulsão mecânica dá **um apito curto**. Pelo RIPEAM, isso significa:",
+  "options": [
+   "Estou guinando para boreste",
+   "Estou guinando para bombordo",
+   "Estou parado e sem seguimento",
+   "Estou dando máquinas atrás",
+   "Pretendo ultrapassá-lo por boreste"
+  ],
+  "answer": 0,
+  "explanation": "Regra 34: **1 curto = estou guinando para boreste**; 2 curtos = bombordo; 3 curtos = dando atrás. No RIPEAM o sinal anuncia uma manobra já em curso. Intenção de ultrapassar em canal estreito usa apitos longos e curtos (LLS ou LLSS). Parado e sem seguimento só tem sinal em visibilidade restrita: dois longos.",
+  "tags": [
+   "sinais-sonoros",
+   "regra-34",
+   "calibracao"
+  ]
+ },
+ {
+  "id": "ripeam-q073",
+  "module": "ripeam",
+  "lesson": "ripeam-09-sinais-sonoros",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Entre embarcações no visual, as sequências de **um**, **dois** e **três** apitos curtos significam, respectivamente:",
+  "options": [
+   "Guinando para bombordo; guinando para boreste; parando máquinas",
+   "Guinando para boreste; guinando para bombordo; dando máquinas atrás",
+   "Guinando para boreste; guinando para bombordo; parando máquinas",
+   "Dando máquinas adiante; dando atrás; em dúvida",
+   "Guinando para boreste; dando atrás; guinando para bombordo"
+  ],
+  "answer": 1,
+  "explanation": "Regra 34(a): **1 curto: boreste; 2 curtos: bombordo; 3 curtos: máquinas atrás**. Cinco ou mais curtos e rápidos indicam dúvida sobre as intenções da outra. Não existe sinal de 'parando máquinas'. Trocar \"dando máquinas atrás\" por \"parando máquinas\" é o erro mais comum nesta sequência.",
+  "tags": [
+   "sinais-sonoros",
+   "regra-34",
+   "calibracao"
+  ]
+ },
+ {
+  "id": "ripeam-q074",
+  "module": "ripeam",
+  "lesson": "ripeam-09-sinais-sonoros",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Para chamar a atenção de outra embarcação, o RIPEAM permite:",
+  "options": [
+   "Substituir as luzes de navegação por um holofote",
+   "Apagar e acender as luzes de bordos",
+   "Usar luzes estroboscópicas de alta intensidade",
+   "Disparar um foguete de estrelas encarnadas",
+   "Dirigir o facho de um holofote na direção do perigo, sem ofuscar outras embarcações"
+  ],
+  "answer": 4,
+  "explanation": "Regra 36: qualquer embarcação pode fazer sinais luminosos ou sonoros que não se confundam com os do RIPEAM, ou **dirigir um holofote para o perigo**, sem incomodar outras embarcações. Luzes intermitentes de alta intensidade ou rotativas (estroboscópicas) devem ser evitadas. Holofote nunca substitui as luzes de navegação. Foguete de estrelas encarnadas é sinal de perigo do Anexo IV e só se usa em perigo.",
+  "tags": [
+   "holofote",
+   "regra-36",
+   "sinais-de-atencao",
+   "calibracao"
+  ]
+ }
+]

@@ -1,0 +1,2169 @@
+{
+  "id": "meteorologia",
+  "title": "Meteorologia",
+  "summary": "Pressão, vento, nuvens, nevoeiros, frentes e ciclones vistos do Hemisfério Sul, com a leitura de cartas sinóticas, satélite, METEOROMARINHA e avisos de mau tempo. É o módulo que decide se você sai ou fica no porto.",
+  "syllabus": [
+    "11. Meteorologia: conhecimento e interpretação de Cartas Sinóticas, Boletins Meteorológicos, imagens satélite e avisos de mau tempo, características das frentes, nevoeiros, nuvens e ciclones extratropicais, conhecimento dos ventos predominantes na costa do Brasil e dos principais instrumentos meteorológicos."
+  ],
+  "lessons": [
+    {
+      "id": "meteorologia-01-atmosfera-instrumentos",
+      "title": "Atmosfera, pressão e instrumentos",
+      "minutes": 11,
+      "objectives": [
+        "Explicar pressão, temperatura, umidade e ponto de orvalho com as unidades usadas nos boletins",
+        "Reconhecer os instrumentos meteorológicos de bordo e de estação e o que cada um mede",
+        "Interpretar a tendência barométrica e separar a variação diurna normal de uma queda que anuncia mau tempo"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "O tempo que importa ao navegante acontece na **troposfera**, a camada mais baixa da atmosfera: em média uns 12 km de espessura, mais alta no equador (até cerca de 16–18 km) e mais baixa nos polos. Ali estão quase todo o vapor d'água, as nuvens, as frentes e os ventos que você vai enfrentar. A temperatura cai com a altitude, em média cerca de 6,5 °C por quilômetro."
+        },
+        {
+          "type": "p",
+          "text": "Quatro grandezas descrevem o estado do ar num lugar: **pressão**, **temperatura**, **umidade** e **vento**. O resto da meteorologia é a relação entre elas."
+        },
+        {
+          "type": "h",
+          "text": "Pressão atmosférica"
+        },
+        {
+          "type": "p",
+          "text": "Pressão é o peso da coluna de ar sobre a superfície. Nos boletins da Marinha ela vem em **hectopascal (hPa)**, numericamente igual ao milibar (mb). A atmosfera padrão ao nível do mar vale **1013,25 hPa**, o mesmo que 760 mm de mercúrio."
+        },
+        {
+          "type": "p",
+          "text": "Nas cartas, pontos de mesma pressão são ligados por **isóbaras**. O **gradiente de pressão** é a variação da pressão por distância: isóbaras juntas indicam gradiente forte e, portanto, vento forte. Centros de pressão alta são marcados **A** (alta, anticiclone; H em inglês) e de pressão baixa **B** (baixa, ciclone, depressão; L em inglês)."
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "Pressão",
+          "text": "1 hPa = 1 mb. Atmosfera padrão: 1013,25 hPa = 760 mmHg. Isóbaras juntas = vento forte; afastadas = vento fraco."
+        },
+        {
+          "type": "h",
+          "text": "Temperatura, umidade e ponto de orvalho"
+        },
+        {
+          "type": "p",
+          "text": "O ar contém vapor d'água, e quanto mais quente, mais vapor ele consegue reter. **Umidade relativa (UR)** é a razão entre o vapor presente e o máximo possível naquela temperatura. A 100% o ar está saturado e o vapor começa a condensar em gotículas: nuvem, nevoeiro, orvalho."
+        },
+        {
+          "type": "p",
+          "text": "**Ponto de orvalho (Td)** é a temperatura até a qual o ar precisa esfriar, sem mudar a quantidade de vapor, para saturar. A diferença entre a temperatura do ar e o ponto de orvalho é o indicador prático: quando ela cai para 1 ou 2 °C, espere névoa ou nevoeiro, sobretudo se o ar continuar esfriando."
+        },
+        {
+          "type": "example",
+          "title": "Risco de nevoeiro pela diferença T − Td",
+          "given": [
+            "Temperatura do ar T = 22 °C",
+            "Ponto de orvalho Td = 21 °C"
+          ],
+          "steps": [
+            "T − Td = 22 − 21 = 1 °C: o ar está muito perto da saturação (UR cerca de 94%).",
+            "No fim da tarde, com o ar passando sobre água mais fria ou a terra esfriando à noite, basta 1 °C de resfriamento para saturar.",
+            "Compare com T = 22 °C e Td = 12 °C: diferença de 10 °C, UR cerca de 53%, sem risco de nevoeiro."
+          ],
+          "answer": "Diferença de 1 °C: risco alto de névoa úmida ou nevoeiro; prepare-se para visibilidade restrita."
+        },
+        {
+          "type": "h",
+          "text": "Instrumentos meteorológicos"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Instrumento",
+            "Mede",
+            "Observação"
+          ],
+          "rows": [
+            [
+              "Barômetro de mercúrio",
+              "Pressão",
+              "Coluna de mercúrio; preciso, mas frágil e impróprio para bordo pequeno. Exige correções de temperatura e gravidade."
+            ],
+            [
+              "Barômetro aneroide",
+              "Pressão",
+              "Cápsula metálica com vácuo que se deforma com a pressão. É o barômetro de bordo."
+            ],
+            [
+              "Barógrafo",
+              "Pressão ao longo do tempo",
+              "Aneroide que registra num tambor de papel (ou digital). Mostra a tendência."
+            ],
+            [
+              "Termômetro",
+              "Temperatura do ar",
+              "Leia à sombra, ao abrigo do sol e do calor do convés."
+            ],
+            [
+              "Psicrômetro",
+              "Umidade e ponto de orvalho",
+              "Dois termômetros: bulbo seco e bulbo úmido. A diferença entre eles, numa tabela, dá UR e Td."
+            ],
+            [
+              "Higrômetro",
+              "Umidade relativa",
+              "Leitura direta (de cabelo ou eletrônico)."
+            ],
+            [
+              "Anemômetro",
+              "Velocidade do vento",
+              "De conchas ou de hélice. A bordo, com o barco andando, mede o vento aparente."
+            ],
+            [
+              "Anemoscópio, biruta, cata-vento",
+              "Direção do vento",
+              "Indicam de onde o vento sopra."
+            ],
+            [
+              "Pluviômetro",
+              "Chuva acumulada",
+              "Em milímetros. Pouco usado a bordo."
+            ]
+          ],
+          "caption": "Instrumentos que caem na prova"
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "text": "O anemômetro de bordo mede o **vento aparente**, resultado do vento real com o vento do próprio deslocamento. Para comparar com o boletim (que dá vento real), desconte o movimento do barco. Parado à deriva, aparente e real praticamente coincidem."
+        },
+        {
+          "type": "h",
+          "text": "Tendência barométrica"
+        },
+        {
+          "type": "p",
+          "text": "Um valor isolado de pressão diz pouco. O que avisa o navegante é a **tendência**: quanto e em que sentido a pressão mudou nas últimas 3 horas. Anote a leitura do barômetro no diário de bordo a cada 3 horas, ou use um barógrafo."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"44\" y1=\"150\" x2=\"304\" y2=\"150\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1\"/><text x=\"40\" y=\"154\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">1000</text><line x1=\"44\" y1=\"117.5\" x2=\"304\" y2=\"117.5\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1\"/><text x=\"40\" y=\"121.5\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">1005</text><line x1=\"44\" y1=\"85\" x2=\"304\" y2=\"85\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1\"/><text x=\"40\" y=\"89\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">1010</text><line x1=\"44\" y1=\"52.5\" x2=\"304\" y2=\"52.5\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1\"/><text x=\"40\" y=\"56.5\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">1015</text><line x1=\"44\" y1=\"20\" x2=\"304\" y2=\"20\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1\"/><text x=\"40\" y=\"24\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">1020</text><line x1=\"44\" y1=\"20\" x2=\"44\" y2=\"150\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1\"/><text x=\"44\" y=\"164\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">00h</text><line x1=\"109\" y1=\"20\" x2=\"109\" y2=\"150\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1\"/><text x=\"109\" y=\"164\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">06h</text><line x1=\"174\" y1=\"20\" x2=\"174\" y2=\"150\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1\"/><text x=\"174\" y=\"164\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">12h</text><line x1=\"239\" y1=\"20\" x2=\"239\" y2=\"150\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1\"/><text x=\"239\" y=\"164\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">18h</text><line x1=\"304\" y1=\"20\" x2=\"304\" y2=\"150\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1\"/><text x=\"304\" y=\"164\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">24h</text><path d=\"M44 46 L76.5 46 L109 51.2 L141.5 65.5 L174 88.2 L195.7 107.8 L206.5 117.5 L217.3 107.8 L239 81.8 L271.5 62.2 L304 49.2\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"2.4\"/><line x1=\"144.8\" y1=\"36.2\" x2=\"178\" y2=\"72\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><polygon points=\"180.5,74.6 174.8,72.8 179.2,68.8\" fill=\"var(--fig-ink)\"/><text x=\"141.5\" y=\"29.1\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">queda de 6 hPa em 3 h</text><text x=\"206.5\" y=\"135.1\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">frente</text><text x=\"265\" y=\"102.6\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">subida rápida</text><text x=\"44\" y=\"194\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">hPa</text><text x=\"304\" y=\"194\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">hora local</text></svg>",
+          "caption": "Traço de barógrafo na passagem de uma frente fria: queda contínua, mínimo na passagem, subida rápida depois.",
+          "alt": "Gráfico de pressão em 24 horas: estável perto de 1016 hPa, queda até cerca de 1005 hPa às 15 h, quando passa a frente, e subida rápida até 1015 hPa."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Termo (Met Office)",
+            "Variação em 3 h"
+          ],
+          "rows": [
+            [
+              "Caindo ou subindo mais devagar",
+              "1,6 a 3,5 hPa"
+            ],
+            [
+              "Caindo ou subindo rápido (quickly)",
+              "3,6 a 6,0 hPa"
+            ],
+            [
+              "Caindo ou subindo muito rápido (very rapidly)",
+              "mais de 6,0 hPa"
+            ]
+          ],
+          "caption": "Faixas de tendência usadas nos boletins britânicos"
+        },
+        {
+          "type": "p",
+          "text": "Regra prática de bordo: queda **contínua** da ordem de 1 hPa por hora já pede atenção e uma consulta ao boletim; queda acima de 6 hPa em 3 horas indica sistema intenso se aproximando, com vento forte provável. Subida muito rápida depois de uma frente também traz vento forte, agora do quadrante sul."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Tendência no padrão britânico",
+          "text": "O Met Office classifica a tendência pela variação nas 3 horas anteriores: \"quickly\" é 3,6 a 6,0 hPa e \"very rapidly\" é mais de 6,0 hPa. O critério serve para qualquer hemisfério, porque mede só a velocidade da mudança.",
+          "country": "UK"
+        },
+        {
+          "type": "h",
+          "text": "A maré barométrica dos trópicos"
+        },
+        {
+          "type": "p",
+          "text": "Mesmo com tempo bom, a pressão oscila duas vezes por dia: máximos por volta das 10 h e 22 h locais e mínimos por volta das 4 h e 16 h. Nos trópicos essa **variação diurna** chega a 2 ou 3 hPa. No Norte e no Nordeste, uma queda de 2 hPa entre 10 h e 16 h pode ser só isso. Desconfie quando a pressão cai fora desse ritmo ou fica abaixo do normal da época."
+        },
+        {
+          "type": "example",
+          "title": "Tendência do barômetro de bordo",
+          "given": [
+            "09h00: 1018 hPa",
+            "12h00: 1009 hPa",
+            "Litoral de Santa Catarina, julho"
+          ],
+          "steps": [
+            "Variação em 3 h: 1009 − 1018 = −9 hPa.",
+            "Média de 3 hPa por hora, bem acima de 6 hPa em 3 h: queda \"muito rápida\".",
+            "Não pode ser a variação diurna, que fica em poucos hPa em 6 horas."
+          ],
+          "answer": "Sistema intenso se aproximando. Consulte o aviso de mau tempo e procure abrigo antes que o vento entre."
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "text": "Cai muito: qual instrumento mede o quê (psicrômetro = umidade; anemômetro = velocidade; anemoscópio/biruta = direção; barógrafo = registro da pressão) e o significado de uma queda rápida da pressão."
+        }
+      ],
+      "keyPoints": [
+        "Pressão em hPa (= mb); atmosfera padrão 1013,25 hPa.",
+        "Ponto de orvalho é a temperatura de saturação; T − Td de 1 a 2 °C anuncia névoa ou nevoeiro.",
+        "Aneroide é o barômetro de bordo; barógrafo registra; psicrômetro dá umidade; anemômetro velocidade; anemoscópio direção.",
+        "Leia a tendência em 3 h: queda acima de 6 hPa em 3 h indica sistema intenso.",
+        "Nos trópicos a pressão oscila 2 a 3 hPa por dia sem mudança de tempo."
+      ],
+      "sources": [
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. III (Navegação eletrônica e em condições especiais), parte de meteorologia",
+          "author": "Altineu Pires Miguens (DHN)",
+          "country": "BR"
+        },
+        {
+          "title": "Meteorologia e Oceanografia: Usuário Navegante",
+          "author": "Paulo Roberto Valgas Lobo e Carlos Alberto Soares (DHN/FEMAR)",
+          "country": "BR"
+        },
+        {
+          "title": "Coast and sea glossary (tendência barométrica, termos de previsão)",
+          "author": "UK Met Office",
+          "country": "UK",
+          "url": "https://weather.metoffice.gov.uk/guides/coast-and-sea/glossary"
+        },
+        {
+          "title": "The American Practical Navigator (Bowditch), Pub. 9, cap. de meteorologia marítima",
+          "author": "NGA (EUA)",
+          "country": "US",
+          "url": "https://msi.nga.mil/Publications/APN"
+        }
+      ]
+    },
+    {
+      "id": "meteorologia-02-vento-circulacao",
+      "title": "Vento, Coriolis e Buys-Ballot no Hemisfério Sul",
+      "minutes": 11,
+      "objectives": [
+        "Explicar por que o vento sopra e por que ele gira em torno de altas e baixas",
+        "Aplicar a lei de Buys-Ballot no Hemisfério Sul e não confundir com o Hemisfério Norte",
+        "Prever as brisas marítima e terrestre e seu efeito no vento da costa"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "O vento nasce da diferença de pressão. O ar tende a ir da alta para a baixa pressão, empurrado pela **força do gradiente de pressão**. Se a Terra não girasse, o vento cortaria as isóbaras em ângulo reto, direto para a baixa."
+        },
+        {
+          "type": "h",
+          "text": "Coriolis: por que o vento não vai direto"
+        },
+        {
+          "type": "p",
+          "text": "Como a Terra gira, tudo que se move longe do equador sofre um desvio aparente, o **efeito Coriolis**. No **Hemisfério Sul o desvio é para a esquerda** do movimento; no Hemisfério Norte, para a direita. O efeito é nulo no equador e cresce com a latitude."
+        },
+        {
+          "type": "p",
+          "text": "Acima de uns mil metros, gradiente e Coriolis se equilibram e o vento corre **paralelo às isóbaras** (vento geostrófico). Perto da superfície, o atrito freia o ar, o Coriolis perde força e o vento passa a cruzar as isóbaras em direção à baixa: cerca de **10° a 20° sobre o mar** e bem mais sobre terra."
+        },
+        {
+          "type": "h",
+          "text": "Circulação em torno de altas e baixas"
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><ellipse cx=\"80\" cy=\"96\" rx=\"22\" ry=\"17.2\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1.2\"/><ellipse cx=\"80\" cy=\"96\" rx=\"40\" ry=\"31.2\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1.2\"/><ellipse cx=\"80\" cy=\"96\" rx=\"58\" ry=\"45.2\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1.2\"/><text x=\"80\" y=\"103\" font-family=\"inherit\" font-size=\"20\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">A</text><line x1=\"111.9\" y1=\"111.7\" x2=\"122\" y2=\"101.4\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\"/><polygon points=\"124.5,98.8 123,104.6 118.7,100.4\" fill=\"var(--fig-accent)\"/><line x1=\"80.1\" y1=\"124.4\" x2=\"94.1\" y2=\"127.6\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\"/><polygon points=\"97.6,128.5 91.9,130.2 93.3,124.4\" fill=\"var(--fig-accent)\"/><line x1=\"47\" y1=\"109\" x2=\"52.8\" y2=\"122.1\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\"/><polygon points=\"54.3,125.4 49.4,121.9 54.9,119.5\" fill=\"var(--fig-accent)\"/><line x1=\"48.1\" y1=\"80.3\" x2=\"38\" y2=\"90.6\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\"/><polygon points=\"35.5,93.2 37,87.4 41.3,91.6\" fill=\"var(--fig-accent)\"/><line x1=\"79.9\" y1=\"67.6\" x2=\"65.9\" y2=\"64.4\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\"/><polygon points=\"62.4,63.5 68.1,61.8 66.7,67.6\" fill=\"var(--fig-accent)\"/><line x1=\"113\" y1=\"83\" x2=\"107.2\" y2=\"69.9\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\"/><polygon points=\"105.7,66.6 110.6,70.1 105.1,72.5\" fill=\"var(--fig-accent)\"/><text x=\"80\" y=\"174\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">1028 hPa</text><ellipse cx=\"240\" cy=\"96\" rx=\"22\" ry=\"17.2\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1.2\"/><ellipse cx=\"240\" cy=\"96\" rx=\"40\" ry=\"31.2\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1.2\"/><ellipse cx=\"240\" cy=\"96\" rx=\"58\" ry=\"45.2\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1.2\"/><text x=\"240\" y=\"103\" font-family=\"inherit\" font-size=\"20\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">B</text><line x1=\"284.5\" y1=\"98.8\" x2=\"274.4\" y2=\"109.1\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\"/><polygon points=\"271.9,111.7 273.4,105.8 277.7,110\" fill=\"var(--fig-accent)\"/><line x1=\"257.6\" y1=\"128.5\" x2=\"243.6\" y2=\"125.2\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\"/><polygon points=\"240.1,124.4 245.8,122.6 244.5,128.5\" fill=\"var(--fig-accent)\"/><line x1=\"214.3\" y1=\"125.4\" x2=\"208.5\" y2=\"112.3\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\"/><polygon points=\"207,109 211.9,112.5 206.4,114.9\" fill=\"var(--fig-accent)\"/><line x1=\"195.5\" y1=\"93.2\" x2=\"205.6\" y2=\"82.9\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\"/><polygon points=\"208.1,80.3 206.6,86.2 202.3,82\" fill=\"var(--fig-accent)\"/><line x1=\"222.4\" y1=\"63.5\" x2=\"236.4\" y2=\"66.8\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\"/><polygon points=\"239.9,67.6 234.2,69.4 235.5,63.5\" fill=\"var(--fig-accent)\"/><line x1=\"265.7\" y1=\"66.6\" x2=\"271.5\" y2=\"79.7\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\"/><polygon points=\"273,83 268.1,79.5 273.6,77.1\" fill=\"var(--fig-accent)\"/><text x=\"240\" y=\"174\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">996 hPa</text><text x=\"80\" y=\"16\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Alta: anti-horária,</text><text x=\"80\" y=\"30\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">vento sai do centro</text><text x=\"240\" y=\"16\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Baixa: horária,</text><text x=\"240\" y=\"30\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">vento entra no centro</text><text x=\"160\" y=\"194\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">Hemisfério Sul, visto de cima, norte para cima</text></svg>",
+          "caption": "No Hemisfério Sul o vento gira no sentido anti-horário em torno da alta, saindo do centro, e no sentido horário em torno da baixa, entrando no centro.",
+          "alt": "Dois sistemas vistos de cima. À esquerda, alta com setas girando no sentido anti-horário e saindo para fora. À direita, baixa com setas girando no sentido horário e convergindo para o centro."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Sistema",
+            "Hemisfério Sul",
+            "Hemisfério Norte"
+          ],
+          "rows": [
+            [
+              "Alta (anticiclone)",
+              "Anti-horário, divergente",
+              "Horário, divergente"
+            ],
+            [
+              "Baixa (ciclone)",
+              "Horário, convergente",
+              "Anti-horário, convergente"
+            ]
+          ],
+          "caption": "O sentido inverte entre hemisférios; a convergência e a divergência não"
+        },
+        {
+          "type": "p",
+          "text": "Na baixa o ar converge, sobe, esfria e forma nuvens: tempo instável, chuva, vento. Na alta o ar desce, aquece e seca: céu limpo, vento mais fraco perto do centro. Isso vale nos dois hemisférios."
+        },
+        {
+          "type": "h",
+          "text": "Lei de Buys-Ballot"
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "Buys-Ballot",
+          "text": "**No Hemisfério Sul, de costas para o vento, a baixa pressão fica à sua direita** (e um pouco à frente, porque o atrito faz o vento cruzar as isóbaras em direção à baixa). No Hemisfério Norte fica à esquerda."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-4 -4 332 208\"><text x=\"80\" y=\"18\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">Hemisfério Sul</text><line x1=\"14\" y1=\"101\" x2=\"47.2\" y2=\"101\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"2.2\"/><polygon points=\"52,101 45.1,105 45.1,97\" fill=\"var(--fig-accent)\"/><text x=\"30\" y=\"92\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-accent)\">vento</text><circle cx=\"80\" cy=\"101\" r=\"6\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><path d=\"M76 88 Q71 101 76 114\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"2.2\"/><polygon points=\"93,101 87,97 87,105\" fill=\"var(--fig-ink)\"/><text x=\"80\" y=\"155\" font-family=\"inherit\" font-size=\"18\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">B</text><text x=\"80\" y=\"57\" font-family=\"inherit\" font-size=\"18\" text-anchor=\"middle\" fill=\"var(--fig-muted)\" font-weight=\"700\">A</text><line x1=\"80\" y1=\"86\" x2=\"80\" y2=\"64\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"80\" y1=\"116\" x2=\"80\" y2=\"136\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"240\" y=\"18\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">Hemisfério Norte</text><line x1=\"174\" y1=\"101\" x2=\"207.2\" y2=\"101\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"2.2\"/><polygon points=\"212,101 205.1,105 205.1,97\" fill=\"var(--fig-accent)\"/><text x=\"190\" y=\"92\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-accent)\">vento</text><circle cx=\"240\" cy=\"101\" r=\"6\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><path d=\"M236 88 Q231 101 236 114\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"2.2\"/><polygon points=\"253,101 247,97 247,105\" fill=\"var(--fig-ink)\"/><text x=\"240\" y=\"57\" font-family=\"inherit\" font-size=\"18\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">B</text><text x=\"240\" y=\"155\" font-family=\"inherit\" font-size=\"18\" text-anchor=\"middle\" fill=\"var(--fig-muted)\" font-weight=\"700\">A</text><line x1=\"240\" y1=\"86\" x2=\"240\" y2=\"162\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"240\" y1=\"116\" x2=\"240\" y2=\"38\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"160\" y1=\"30\" x2=\"160\" y2=\"176\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1\"/><text x=\"80\" y=\"192\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">costas ao vento: B à direita</text><text x=\"240\" y=\"192\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">costas ao vento: B à esquerda</text></svg>",
+          "caption": "Observador de costas para o vento: no Hemisfério Sul a baixa (B) está à direita; no Norte, à esquerda.",
+          "alt": "Dois painéis. Em cada um, uma seta de vento vindo da esquerda e um observador olhando para a direita. No painel do Hemisfério Sul, a letra B está abaixo, à direita do observador. No do Hemisfério Norte, B está acima, à esquerda."
+        },
+        {
+          "type": "example",
+          "title": "Onde está a baixa?",
+          "given": [
+            "Barco ao largo de Florianópolis",
+            "Vento de NW (noroeste)"
+          ],
+          "steps": [
+            "De costas para o vento de NW, você olha para SE.",
+            "No Hemisfério Sul a baixa fica à direita de quem olha para SE: à direita de SE fica SW.",
+            "Corrigindo pelo atrito (o vento cruza as isóbaras em direção à baixa, então ela fica um pouco à frente, para o lado para onde o vento vai), o centro está entre SW e S."
+          ],
+          "answer": "Baixa a SW-SSW do barco. Faz sentido: é o padrão da baixa que antecede uma frente fria no Sul do Brasil."
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "text": "Livros americanos e britânicos ensinam \"back to the wind, low on the LEFT\". Isso é Hemisfério Norte. Na costa do Brasil inteira ao sul do equador, a baixa fica à **direita**. Na prova, a pergunta é sempre sobre o Hemisfério Sul, a menos que diga o contrário."
+        },
+        {
+          "type": "mnemonic",
+          "text": "Sul: costas ao vento, baixa à direita.",
+          "explain": "\"S\" de Sul combina com a mão que segura o leme a boreste, à direita. No Norte é o contrário."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Austrália e Nova Zelândia",
+          "text": "O Bureau of Meteorology australiano e a MetService da Nova Zelândia descrevem a mesma circulação que vale no Brasil: altas girando no sentido anti-horário e baixas no horário. Material deles serve sem conversão; material dos EUA e do Reino Unido precisa ser espelhado.",
+          "country": "AU"
+        },
+        {
+          "type": "h",
+          "text": "Brisas marítima e terrestre"
+        },
+        {
+          "type": "p",
+          "text": "De dia a terra aquece mais rápido que o mar. O ar sobre a terra sobe, a pressão local cai e o ar do mar entra para ocupá-lo: é a **brisa marítima** (viração), que começa no fim da manhã, atinge o máximo no meio da tarde e some ao pôr do sol. À noite a terra esfria mais que o mar e o fluxo se inverte: a **brisa terrestre** (terral), em geral mais fraca, sopra da terra para o mar de madrugada."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"8\" y=\"120\" width=\"72\" height=\"30\" fill=\"var(--fig-water)\"/><path d=\"M80 120 L110 112 L130 104 L152 104 L152 150 L80 150 Z\" fill=\"var(--fig-land)\"/><text x=\"44\" y=\"140\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">mar</text><text x=\"122\" y=\"140\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">terra</text><text x=\"80\" y=\"18\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">Dia: brisa marítima</text><line x1=\"28\" y1=\"98\" x2=\"115.2\" y2=\"92.3\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"2.2\"/><polygon points=\"120,92 113.3,96.4 112.8,88.5\" fill=\"var(--fig-accent)\"/><line x1=\"132\" y1=\"82\" x2=\"132\" y2=\"47.6\" fill=\"none\" stroke=\"var(--fig-muted)\" stroke-width=\"1.4\"/><polygon points=\"132,44 135,49.2 129,49.2\" fill=\"var(--fig-muted)\"/><line x1=\"120\" y1=\"36\" x2=\"33.6\" y2=\"36\" fill=\"none\" stroke=\"var(--fig-muted)\" stroke-width=\"1.4\"/><polygon points=\"30,36 35.2,33 35.2,39\" fill=\"var(--fig-muted)\"/><line x1=\"22\" y1=\"44\" x2=\"22\" y2=\"80.4\" fill=\"none\" stroke=\"var(--fig-muted)\" stroke-width=\"1.4\"/><polygon points=\"22,84 19,78.8 25,78.8\" fill=\"var(--fig-muted)\"/><text x=\"80\" y=\"170\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">terra mais quente</text><rect x=\"168\" y=\"120\" width=\"72\" height=\"30\" fill=\"var(--fig-water)\"/><path d=\"M240 120 L270 112 L290 104 L312 104 L312 150 L240 150 Z\" fill=\"var(--fig-land)\"/><text x=\"204\" y=\"140\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">mar</text><text x=\"282\" y=\"140\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">terra</text><text x=\"240\" y=\"18\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">Noite: brisa terrestre</text><line x1=\"284\" y1=\"92\" x2=\"200.8\" y2=\"103.4\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"2.2\"/><polygon points=\"196,104 202.3,99.1 203.4,107\" fill=\"var(--fig-accent)\"/><line x1=\"184\" y1=\"86\" x2=\"184\" y2=\"51.6\" fill=\"none\" stroke=\"var(--fig-muted)\" stroke-width=\"1.4\"/><polygon points=\"184,48 187,53.2 181,53.2\" fill=\"var(--fig-muted)\"/><line x1=\"196\" y1=\"36\" x2=\"282.4\" y2=\"36\" fill=\"none\" stroke=\"var(--fig-muted)\" stroke-width=\"1.4\"/><polygon points=\"286,36 280.8,39 280.8,33\" fill=\"var(--fig-muted)\"/><line x1=\"296\" y1=\"44\" x2=\"296\" y2=\"76.4\" fill=\"none\" stroke=\"var(--fig-muted)\" stroke-width=\"1.4\"/><polygon points=\"296,80 293,74.8 299,74.8\" fill=\"var(--fig-muted)\"/><text x=\"240\" y=\"170\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">mar mais quente</text><line x1=\"160\" y1=\"28\" x2=\"160\" y2=\"180\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1\"/><text x=\"160\" y=\"194\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">seta cheia: vento à superfície</text></svg>",
+          "caption": "Brisa marítima de dia (do mar para a terra) e brisa terrestre à noite (da terra para o mar), com o retorno em altitude.",
+          "alt": "Dois painéis com mar à esquerda e terra à direita. De dia, seta à superfície do mar para a terra e circulação de retorno em altitude. À noite, seta da terra para o mar."
+        },
+        {
+          "type": "p",
+          "text": "A brisa se **soma** ao vento geral. Onde o vento predominante já sopra do mar, como o NE na costa do Sudeste, a tarde fica bem mais ventosa que a manhã. É o caso clássico da região de Cabo Frio e Búzios, onde o NE de tarde é forte na primavera e no verão. Planeje travessias costeiras para a manhã e chegue antes do pico da tarde."
+        },
+        {
+          "type": "callout",
+          "variant": "dica",
+          "text": "Calmaria de manhã cedo seguida de vento crescendo a partir das 10–11 h é a brisa marítima, não uma frente. Frente se anuncia por queda de pressão, rondada para N/NW e nuvens altas chegando de oeste ou sudoeste."
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "text": "Perguntas típicas: sentido de giro em alta e baixa no Hemisfério Sul; posição da baixa por Buys-Ballot; brisa marítima de dia e terrestre à noite."
+        }
+      ],
+      "keyPoints": [
+        "O vento vai da alta para a baixa, desviado pelo Coriolis: para a esquerda no Hemisfério Sul.",
+        "No HS: alta gira anti-horário e diverge; baixa gira horário e converge.",
+        "Buys-Ballot no HS: de costas para o vento, a baixa fica à direita.",
+        "Sobre o mar o vento cruza as isóbaras 10° a 20° em direção à baixa.",
+        "Brisa marítima de dia, terrestre à noite; a marítima reforça o vento do mar à tarde."
+      ],
+      "sources": [
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. III (Navegação eletrônica e em condições especiais), parte de meteorologia",
+          "author": "Altineu Pires Miguens (DHN)",
+          "country": "BR"
+        },
+        {
+          "title": "Meteorologia e Oceanografia: Usuário Navegante",
+          "author": "Paulo Roberto Valgas Lobo e Carlos Alberto Soares (DHN/FEMAR)",
+          "country": "BR"
+        },
+        {
+          "title": "Marine Knowledge Centre (tempo marítimo no Hemisfério Sul)",
+          "author": "Australian Bureau of Meteorology",
+          "country": "AU",
+          "url": "https://www.bom.gov.au/marine/knowledge-centre/"
+        },
+        {
+          "title": "MetService: marine weather and how to read weather maps",
+          "author": "MetService (Nova Zelândia)",
+          "country": "NZ",
+          "url": "https://www.metservice.com/marine"
+        },
+        {
+          "title": "The American Practical Navigator (Bowditch), Pub. 9, cap. de meteorologia marítima",
+          "author": "NGA (EUA)",
+          "country": "US",
+          "url": "https://msi.nga.mil/Publications/APN"
+        }
+      ]
+    },
+    {
+      "id": "meteorologia-03-beaufort-mar",
+      "title": "Escala Beaufort, estado do mar e ressaca",
+      "minutes": 10,
+      "objectives": [
+        "Usar a escala Beaufort em nós e associar cada força ao aspecto do mar",
+        "Diferenciar vaga e marulho e explicar o papel da pista, da duração e da força do vento",
+        "Ler a altura de ondas nos boletins e entender o aviso de ressaca"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Os boletins da Marinha dão o vento na **escala Beaufort** e as ondas em **metros**. Saber converter força em nós e imaginar o mar correspondente é o que transforma o boletim em decisão."
+        },
+        {
+          "type": "h",
+          "text": "Escala Beaufort"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Força",
+            "Nome",
+            "Nós",
+            "Ondas (m)",
+            "Aspecto do mar"
+          ],
+          "rows": [
+            [
+              "0",
+              "Calmaria",
+              "< 1",
+              "0",
+              "Espelhado"
+            ],
+            [
+              "1",
+              "Bafagem",
+              "1–3",
+              "0,1",
+              "Pequenas rugas"
+            ],
+            [
+              "2",
+              "Aragem",
+              "4–6",
+              "0,2",
+              "Ondulações curtas, cristas lisas"
+            ],
+            [
+              "3",
+              "Fraco",
+              "7–10",
+              "0,6",
+              "Cristas começam a quebrar; carneiros esparsos"
+            ],
+            [
+              "4",
+              "Moderado",
+              "11–16",
+              "1",
+              "Carneiros frequentes"
+            ],
+            [
+              "5",
+              "Fresco",
+              "17–21",
+              "2",
+              "Ondas moderadas, muitos carneiros, algum borrifo"
+            ],
+            [
+              "6",
+              "Muito fresco",
+              "22–27",
+              "3",
+              "Ondas grandes, cristas brancas por toda parte"
+            ],
+            [
+              "7",
+              "Forte",
+              "28–33",
+              "4",
+              "Mar se avoluma, espuma em faixas"
+            ],
+            [
+              "8",
+              "Muito forte",
+              "34–40",
+              "5,5",
+              "Ondas altas, cristas em rolo, faixas de espuma bem marcadas"
+            ],
+            [
+              "9",
+              "Duro",
+              "41–47",
+              "7",
+              "Ondas altas, borrifo reduz a visibilidade"
+            ],
+            [
+              "10",
+              "Muito duro",
+              "48–55",
+              "9",
+              "Mar branco, arrebentação pesada"
+            ],
+            [
+              "11",
+              "Tempestuoso",
+              "56–63",
+              "11,5",
+              "Ondas excepcionais, visibilidade muito reduzida"
+            ],
+            [
+              "12",
+              "Furacão",
+              "≥ 64",
+              "14 ou mais",
+              "Ar cheio de espuma e borrifo"
+            ]
+          ],
+          "caption": "Ondas: altura provável em mar aberto, longe da costa (tabela da OMM). Nomes em português conforme as tabelas de uso naval brasileiro."
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "O número que mais cai",
+          "text": "Força 7 começa em **28 nós**. É a partir daí que o Serviço Meteorológico Marinho emite **aviso de vento forte**."
+        },
+        {
+          "type": "mnemonic",
+          "text": "Do 4 em diante, some 5 ou 6 nós por força: 11, 17, 22, 28, 34, 41, 48, 56, 64.",
+          "explain": "Os limites inferiores das forças 4 a 12. Força 8 = 34 nós, força 12 = 64 nós (furacão)."
+        },
+        {
+          "type": "example",
+          "title": "Convertendo o boletim",
+          "given": [
+            "Boletim: VENTO NE 6 COM RAJADAS 7",
+            "1 nó = 1,852 km/h"
+          ],
+          "steps": [
+            "Força 6 = 22 a 27 nós; força 7 = 28 a 33 nós.",
+            "Rajada força 7 significa picos de pelo menos 28 nós, cerca de 52 km/h (28 × 1,852).",
+            "Pela tabela, força 6 já levanta ondas da ordem de 3 m em mar aberto."
+          ],
+          "answer": "Vento médio de 22 a 27 nós com rajadas acima de 28 nós: condição de aviso de vento forte nas rajadas; para lancha pequena, não saia."
+        },
+        {
+          "type": "h",
+          "text": "Vaga e marulho"
+        },
+        {
+          "type": "p",
+          "text": "**Vaga** (mar de vento) é a onda gerada pelo vento que sopra **no local**: curta, irregular, de cristas pontudas que quebram. **Marulho** (swell) é a onda que **saiu** da área onde foi gerada e viaja longe: longa, regular, arredondada, de período grande. Pode chegar marulho de uma tempestade a mil milhas, com vento fraco no local."
+        },
+        {
+          "type": "p",
+          "text": "A altura da vaga depende de três fatores: **força** do vento, **duração** (há quanto tempo sopra) e **pista** (fetch), a extensão de mar sobre a qual o vento sopra na mesma direção. Uma enseada abrigada tem pista curta; o vento SW atrás de uma frente, soprando sobre centenas de milhas de oceano, tem pista enorme."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"0\" y=\"118\" width=\"320\" height=\"52\" fill=\"var(--fig-water)\"/><rect x=\"14\" y=\"40\" width=\"150\" height=\"70\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1\" rx=\"6\"/><line x1=\"30\" y1=\"62\" x2=\"65.8\" y2=\"62\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"2\"/><polygon points=\"70,62 63.9,65.5 63.9,58.5\" fill=\"var(--fig-accent)\"/><line x1=\"70\" y1=\"62\" x2=\"105.8\" y2=\"62\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"2\"/><polygon points=\"110,62 103.9,65.5 103.9,58.5\" fill=\"var(--fig-accent)\"/><line x1=\"110\" y1=\"62\" x2=\"145.8\" y2=\"62\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"2\"/><polygon points=\"150,62 143.9,65.5 143.9,58.5\" fill=\"var(--fig-accent)\"/><text x=\"89\" y=\"54\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-accent)\">vento forte e persistente</text><line x1=\"20\" y1=\"98\" x2=\"156.4\" y2=\"98\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><polygon points=\"160,98 154.8,101 154.8,95\" fill=\"var(--fig-ink)\"/><line x1=\"160\" y1=\"98\" x2=\"23.6\" y2=\"98\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><polygon points=\"20,98 25.2,95 25.2,101\" fill=\"var(--fig-ink)\"/><text x=\"90\" y=\"92\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">pista (fetch)</text><path d=\"M14 118 l5 -6 l5 6 l5 -6 l5 6 l5 -6 l5 6 l5 -6 l5 6 l5 -6 l5 6 l5 -6 l5 6 l5 -6 l5 6 l5 -6 l5 6 l5 -6 l5 6 l5 -6 l5 6 l5 -6 l5 6 l5 -6 l5 6 l5 -6 l5 6 l5 -6 l5 6 l5 -6 l5 6\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><path d=\"M170 118 q12 -10 24 0 q12 -10 24 0 q12 -10 24 0 q12 -10 24 0 q12 -10 24 0\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><path d=\"M292 170 L292 104 L320 92 L320 170 Z\" fill=\"var(--fig-land)\"/><text x=\"89\" y=\"152\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">vagas: curtas, irregulares</text><text x=\"232\" y=\"152\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">marulho: longo, regular</text><text x=\"306\" y=\"86\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">costa</text><text x=\"160\" y=\"192\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">força × duração × pista = altura do mar</text></svg>",
+          "caption": "A vaga cresce sobre a pista; o marulho sai da área geradora e chega longo e regular à costa.",
+          "alt": "Área de vento forte sobre o mar com ondas curtas e irregulares, rotulada pista. À direita, ondas longas e regulares viajando até a costa, rotuladas marulho."
+        },
+        {
+          "type": "h",
+          "text": "Estado do mar (escala de Douglas e código da OMM)"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Código",
+            "Altura (m)",
+            "Termo dos boletins"
+          ],
+          "rows": [
+            [
+              "4",
+              "1,25–2,5",
+              "Moderado"
+            ],
+            [
+              "5",
+              "2,5–4",
+              "Grosso"
+            ],
+            [
+              "6",
+              "4–6",
+              "Muito grosso"
+            ],
+            [
+              "7",
+              "6–9",
+              "Alto"
+            ],
+            [
+              "8",
+              "9–14",
+              "Muito alto"
+            ],
+            [
+              "9",
+              "> 14",
+              "Excepcional (fenomenal)"
+            ]
+          ],
+          "caption": "Faixas superiores do código de estado do mar. Os avisos da Marinha usam 'mar grosso', 'muito grosso' e 'alto'."
+        },
+        {
+          "type": "p",
+          "text": "A escala de Douglas, criada para descrever o mar, aparece nas tabelas náuticas em duas partes: a **vaga** (graus 0 a 9) e o **marulho**. Hoje os boletins brasileiros simplesmente informam a direção e a altura das ondas em metros, como em \"ONDAS DE SW/S 3.0/4.0\": ondas vindas de SW a S, com 3 a 4 m."
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "text": "A direção da onda, como a do vento, é **de onde vem**. \"Ondas de S\" chegam do sul e batem nas praias voltadas para o sul. Corrente é o contrário: \"corrente para N\" vai para o norte."
+        },
+        {
+          "type": "h",
+          "text": "Ressaca"
+        },
+        {
+          "type": "p",
+          "text": "**Ressaca** é a chegada à costa de ondas grandes, geralmente marulho gerado por ciclones e frentes no Atlântico Sul. Ela pode acontecer com tempo bom no local. As entradas de barra, as praias abertas para o sul e os molhes ficam perigosos, e manobras de entrada e saída de marinas expostas devem ser adiadas."
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "Avisos ligados ao mar",
+          "text": "Aviso de ressaca: ondas de **2,5 m ou mais** atingindo a costa. Aviso de mar grosso: ondas de **3 m ou mais** em águas profundas."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Onda contra corrente",
+          "text": "O RYA e o Met Office lembram que as ondas ficam mais íngremes e perigosas quando correm contra uma corrente de maré ou chegam a águas rasas. No Brasil isso acontece nas barras de rios e lagoas, como a barra de Rio Grande e as barras de lagunas em SC, especialmente na vazante com ondulação de S.",
+          "country": "UK"
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "text": "Esperadas: força do vento em nós para uma força Beaufort; força 7 a partir de 28 nós; diferença entre vaga e marulho; fatores que fazem a onda crescer (força, duração, pista)."
+        }
+      ],
+      "keyPoints": [
+        "Beaufort: força 4 = 11–16 nós, 6 = 22–27, 7 = 28–33, 8 = 34–40, 12 ≥ 64.",
+        "Força 7 (28 nós) é o limiar do aviso de vento forte.",
+        "Vaga é gerada pelo vento local; marulho viaja longe da área geradora.",
+        "Altura da vaga depende de força, duração e pista (fetch).",
+        "Mar grosso 2,5–4 m; muito grosso 4–6 m; alto 6–9 m.",
+        "Ressaca: ondas de 2,5 m ou mais atingindo a costa."
+      ],
+      "sources": [
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. III (Navegação eletrônica e em condições especiais), parte de meteorologia",
+          "author": "Altineu Pires Miguens (DHN)",
+          "country": "BR"
+        },
+        {
+          "title": "Meteorologia e Oceanografia: Usuário Navegante",
+          "author": "Paulo Roberto Valgas Lobo e Carlos Alberto Soares (DHN/FEMAR)",
+          "country": "BR"
+        },
+        {
+          "title": "Avisos de mau tempo: critérios de emissão e áreas (reproduz a DHN)",
+          "author": "Clube do Arrais Amador",
+          "country": "BR",
+          "url": "https://clubedoarrais.com/avisos-de-mau-tempo/"
+        },
+        {
+          "title": "METEOROMARINHA de 27/NOV/2026 1200 UTC (texto do boletim, cópia no servidor da NOAA)",
+          "author": "Marinha do Brasil (CHM), via NWS/NOAA",
+          "country": "BR",
+          "url": "https://tgftp.nws.noaa.gov/data/raw/fq/fqst01.sbbr..txt"
+        },
+        {
+          "title": "Coast and sea glossary (tendência barométrica, termos de previsão)",
+          "author": "UK Met Office",
+          "country": "UK",
+          "url": "https://weather.metoffice.gov.uk/guides/coast-and-sea/glossary"
+        },
+        {
+          "title": "The American Practical Navigator (Bowditch), Pub. 9, cap. de meteorologia marítima",
+          "author": "NGA (EUA)",
+          "country": "US",
+          "url": "https://msi.nga.mil/Publications/APN"
+        }
+      ]
+    },
+    {
+      "id": "meteorologia-04-nuvens",
+      "title": "Nuvens: gêneros, alturas e o que anunciam",
+      "minutes": 10,
+      "objectives": [
+        "Identificar os dez gêneros de nuvens e suas famílias por altura",
+        "Associar cada nuvem ao tempo que ela costuma anunciar",
+        "Reconhecer os perigos do cumulonimbo para embarcações pequenas"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Nuvem é ar que esfriou até o ponto de orvalho e condensou. O ar esfria quando **sobe**: por aquecimento do solo (convecção), por ser empurrado sobre uma frente, ou por subir uma serra. O formato da nuvem conta como o ar está subindo, e isso diz o que vem pela frente."
+        },
+        {
+          "type": "h",
+          "text": "Os dez gêneros"
+        },
+        {
+          "type": "p",
+          "text": "A classificação da Organização Meteorológica Mundial tem **dez gêneros**, reunidos em famílias pela altura da base. As alturas abaixo são típicas de latitudes médias; nos trópicos as nuvens médias e altas ficam mais elevadas."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-4 -4 328 211\"><line x1=\"30\" y1=\"196\" x2=\"316\" y2=\"196\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"0.8\" stroke-dasharray=\"2 4\"/><text x=\"26\" y=\"200\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">0</text><line x1=\"30\" y1=\"167\" x2=\"316\" y2=\"167\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"0.8\" stroke-dasharray=\"2 4\"/><text x=\"26\" y=\"171\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">2</text><line x1=\"30\" y1=\"138\" x2=\"316\" y2=\"138\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"0.8\" stroke-dasharray=\"2 4\"/><text x=\"26\" y=\"142\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">4</text><line x1=\"30\" y1=\"109\" x2=\"316\" y2=\"109\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"0.8\" stroke-dasharray=\"2 4\"/><text x=\"26\" y=\"113\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">6</text><line x1=\"30\" y1=\"80\" x2=\"316\" y2=\"80\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"0.8\" stroke-dasharray=\"2 4\"/><text x=\"26\" y=\"84\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">8</text><line x1=\"30\" y1=\"51\" x2=\"316\" y2=\"51\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"0.8\" stroke-dasharray=\"2 4\"/><text x=\"26\" y=\"55\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">10</text><line x1=\"30\" y1=\"22\" x2=\"316\" y2=\"22\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"0.8\" stroke-dasharray=\"2 4\"/><text x=\"26\" y=\"26\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">12</text><text x=\"4\" y=\"14\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">km</text><path d=\"M44 51 q14 -8 30 -2 q8 3 16 -4\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><text x=\"70\" y=\"67\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Ci Cc Cs</text><circle cx=\"44\" cy=\"130.8\" r=\"5\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><circle cx=\"55\" cy=\"130.8\" r=\"5\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><circle cx=\"66\" cy=\"130.8\" r=\"5\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><circle cx=\"77\" cy=\"130.8\" r=\"5\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><circle cx=\"88\" cy=\"130.8\" r=\"5\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><rect x=\"104\" y=\"120.6\" width=\"50\" height=\"7\" fill=\"var(--fig-line)\" rx=\"3\"/><text x=\"95\" y=\"113.7\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Ac   As</text><rect x=\"44\" y=\"190.2\" width=\"56\" height=\"6\" fill=\"var(--fig-line)\" rx=\"3\"/><ellipse cx=\"118\" cy=\"172.8\" rx=\"7\" ry=\"4\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><ellipse cx=\"131\" cy=\"172.8\" rx=\"7\" ry=\"4\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><ellipse cx=\"144\" cy=\"172.8\" rx=\"7\" ry=\"4\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><ellipse cx=\"157\" cy=\"172.8\" rx=\"7\" ry=\"4\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><text x=\"72\" y=\"185.2\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">St</text><text x=\"138\" y=\"164.8\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Sc</text><rect x=\"180\" y=\"138\" width=\"34\" height=\"49.3\" fill=\"var(--fig-line)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" rx=\"3\"/><text x=\"197\" y=\"164.1\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Ns</text><line x1=\"186\" y1=\"189.3\" x2=\"183\" y2=\"194\" fill=\"none\" stroke=\"var(--fig-muted)\" stroke-width=\"1\"/><line x1=\"194\" y1=\"189.3\" x2=\"191\" y2=\"194\" fill=\"none\" stroke=\"var(--fig-muted)\" stroke-width=\"1\"/><line x1=\"202\" y1=\"189.3\" x2=\"199\" y2=\"194\" fill=\"none\" stroke=\"var(--fig-muted)\" stroke-width=\"1\"/><line x1=\"210\" y1=\"189.3\" x2=\"207\" y2=\"194\" fill=\"none\" stroke=\"var(--fig-muted)\" stroke-width=\"1\"/><path d=\"M224 184.4 q0 -14 10 -14 q4 -10 12 -4 q8 -4 10 6 q8 2 4 12 Z\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\"/><text x=\"240\" y=\"152.4\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Cu</text><path d=\"M268 184.4 L268 109 Q270 58.2 276 39.4 L254 33.6 L254 29.2 L316 29.2 L316 33.6 L300 39.4 Q306 58.2 306 184.4 Z\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\"/><text x=\"287\" y=\"138\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">Cb</text><line x1=\"274\" y1=\"186.4\" x2=\"271\" y2=\"194\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.2\"/><line x1=\"284\" y1=\"186.4\" x2=\"281\" y2=\"194\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.2\"/><line x1=\"294\" y1=\"186.4\" x2=\"291\" y2=\"194\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.2\"/><text x=\"70\" y=\"24\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">altas</text><text x=\"95\" y=\"91.6\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">médias</text><text x=\"100\" y=\"158.3\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">baixas</text><text x=\"232\" y=\"106.1\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">vertical</text></svg>",
+          "caption": "Famílias de nuvens por altura: altas (Ci, Cc, Cs), médias (Ac, As), baixas (St, Sc, Ns) e de desenvolvimento vertical (Cu, Cb).",
+          "alt": "Escala vertical de 0 a 12 km. No alto, cirros; no meio, altocúmulos e altostratos; embaixo, estratos e estratocúmulos; nimbostrato espesso com chuva; cúmulo pequeno e cumulonimbo do chão até 11 km com bigorna."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Família",
+            "Gêneros",
+            "Base típica"
+          ],
+          "rows": [
+            [
+              "Altas",
+              "Cirrus (Ci), Cirrocumulus (Cc), Cirrostratus (Cs)",
+              "acima de ~6 km; cristais de gelo"
+            ],
+            [
+              "Médias",
+              "Altocumulus (Ac), Altostratus (As)",
+              "~2 a 6 km"
+            ],
+            [
+              "Baixas",
+              "Stratus (St), Stratocumulus (Sc), Nimbostratus (Ns)",
+              "abaixo de ~2 km (Ns é espesso e pode ir muito acima)"
+            ],
+            [
+              "Desenvolvimento vertical",
+              "Cumulus (Cu), Cumulonimbus (Cb)",
+              "base baixa, topo pode passar de 12 km"
+            ]
+          ],
+          "caption": "Na classificação da OMM o Ns aparece como nuvem média; muitos manuais náuticos o põem entre as baixas pela base. Nos dois casos: chuva contínua."
+        },
+        {
+          "type": "mnemonic",
+          "text": "Cirro = cabelo; cúmulo = monte; estrato = camada; nimbo = chuva; alto = meio.",
+          "explain": "Os prefixos montam os nomes: cirrocúmulo = montinhos altos; nimbostrato = camada de chuva; cumulonimbo = monte de chuva."
+        },
+        {
+          "type": "h",
+          "text": "O que cada nuvem anuncia"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Nuvem",
+            "Aspecto",
+            "O que costuma indicar"
+          ],
+          "rows": [
+            [
+              "Cirrus",
+              "Filamentos brancos, \"rabos de galo\"",
+              "Se aumentam e engrossam vindo de W/SW: sistema frontal a caminho, em 24–48 h"
+            ],
+            [
+              "Cirrostratus",
+              "Véu branco que faz **halo** no sol ou na lua",
+              "Umidade crescendo em altitude; chuva possível em 12–24 h"
+            ],
+            [
+              "Altostratus",
+              "Camada cinza; sol \"de vidro fosco\", sem halo",
+              "Chuva próxima; frente se aproximando"
+            ],
+            [
+              "Altocumulus",
+              "Flocos ou rolos em bancos",
+              "Tempo variável; Ac castellanus de manhã sugere trovoadas à tarde"
+            ],
+            [
+              "Nimbostratus",
+              "Camada escura e espessa, base baixa",
+              "Chuva ou chuvisco contínuo por horas; visibilidade reduzida"
+            ],
+            [
+              "Stratus",
+              "Camada cinza baixa, uniforme",
+              "Chuvisco, névoa; nevoeiro que se levantou"
+            ],
+            [
+              "Stratocumulus",
+              "Rolos ou blocos cinzentos baixos",
+              "Tempo encoberto, geralmente sem chuva forte; comum após frente"
+            ],
+            [
+              "Cumulus (pequeno)",
+              "Couve-flor isolada, base plana",
+              "Bom tempo (Cu humilis)"
+            ],
+            [
+              "Cumulus congestus",
+              "Torres altas e crescendo",
+              "Pancadas; pode virar Cb"
+            ],
+            [
+              "Cumulonimbus",
+              "Torre enorme, topo em **bigorna**",
+              "Trovoada, rajadas violentas, granizo, raios, trombas d'água"
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Cumulonimbo: a nuvem que mais mata embarcações pequenas"
+        },
+        {
+          "type": "p",
+          "text": "O Cb é uma coluna de ar subindo com violência e, ao lado, ar frio descendo com chuva. O ar que desce bate na superfície e se espalha: é a **rajada** que chega antes da chuva, com mudança brusca de direção e força que pode dobrar em segundos. Uma lancha com vento de 10 nós pode receber 40 nós de outra direção."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Rajadas fortes e virada brusca do vento (frente de rajada).",
+            "Chuva torrencial com visibilidade quase nula.",
+            "Raios: embarcação em mar aberto é o ponto mais alto ao redor.",
+            "Granizo, trombas d'água e, em casos extremos, microexplosões (downbursts).",
+            "Mar cruzado e curto sob a nuvem."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Distância da trovoada",
+          "given": [
+            "Intervalo entre o relâmpago e o trovão: 15 s"
+          ],
+          "steps": [
+            "O som percorre cerca de 340 m por segundo, então 1 km leva aproximadamente 3 s.",
+            "15 s ÷ 3 = 5 km.",
+            "Uma trovoada a 5 km pode estar em cima do barco em 10 a 20 minutos."
+          ],
+          "answer": "Cerca de 5 km. Rize as velas, feche escotilhas, vista coletes e afaste-se do caminho da célula."
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "text": "A base escura em forma de prateleira ou rolo na frente de um Cb (nuvem de prateleira, arcus) marca a frente de rajada. Quando ela passar por cima, o vento vira e aumenta na hora."
+        },
+        {
+          "type": "callout",
+          "variant": "dica",
+          "text": "Nos fins de tarde de verão do Sudeste e do Sul, Cb formados sobre a serra descem para o litoral. Acompanhe o radar e a imagem de satélite e esteja atracado antes do fim da tarde em dias quentes e úmidos."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Atlas de Nuvens da OMM",
+          "text": "O Atlas Internacional de Nuvens da OMM tem fotos de referência de cada gênero e espécie, com versão online gratuita. É a mesma classificação usada pelo Brasil.",
+          "country": "INT"
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "text": "Clássicas: qual nuvem produz trovoada (Cb); qual dá chuva contínua (Ns); qual forma halo (Cs); nuvens altas são de cristais de gelo; família de cada gênero."
+        }
+      ],
+      "keyPoints": [
+        "Dez gêneros: Ci, Cc, Cs (altas); Ac, As (médias); St, Sc, Ns (baixas); Cu, Cb (desenvolvimento vertical).",
+        "Cirros aumentando a partir de W/SW anunciam sistema frontal.",
+        "Cirrostrato faz halo; altostrato deixa o sol fosco: chuva se aproximando.",
+        "Nimbostrato dá chuva contínua; cumulonimbo dá trovoada, rajada e granizo.",
+        "Trovão: cerca de 3 segundos por quilômetro."
+      ],
+      "sources": [
+        {
+          "title": "International Cloud Atlas",
+          "author": "Organização Meteorológica Mundial (OMM)",
+          "country": "INT",
+          "url": "https://cloudatlas.wmo.int/en/home.html"
+        },
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. III (Navegação eletrônica e em condições especiais), parte de meteorologia",
+          "author": "Altineu Pires Miguens (DHN)",
+          "country": "BR"
+        },
+        {
+          "title": "Meteorologia e Oceanografia: Usuário Navegante",
+          "author": "Paulo Roberto Valgas Lobo e Carlos Alberto Soares (DHN/FEMAR)",
+          "country": "BR"
+        },
+        {
+          "title": "The American Practical Navigator (Bowditch), Pub. 9, cap. de meteorologia marítima",
+          "author": "NGA (EUA)",
+          "country": "US",
+          "url": "https://msi.nga.mil/Publications/APN"
+        }
+      ]
+    },
+    {
+      "id": "meteorologia-05-nevoeiros",
+      "title": "Nevoeiros e visibilidade restrita",
+      "minutes": 9,
+      "objectives": [
+        "Distinguir nevoeiro de advecção, radiação, frontal e de vapor",
+        "Prever onde e quando ocorrem na costa brasileira",
+        "Aplicar a conduta de navegação em visibilidade restrita (RIPEAM Regras 19 e 35)"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Nevoeiro** é uma nuvem encostada na superfície que reduz a visibilidade horizontal para **menos de 1 km**. Com visibilidade de 1 km ou mais e ar úmido, chama-se **névoa úmida** (o \"NEVOA UMIDA\" dos boletins). **Névoa seca** é turvação por poeira ou fumaça, com ar seco."
+        },
+        {
+          "type": "p",
+          "text": "Todo nevoeiro se forma do mesmo jeito: o ar esfria até o ponto de orvalho, ou recebe umidade até saturar. O que muda é o mecanismo de resfriamento."
+        },
+        {
+          "type": "h",
+          "text": "Tipos de nevoeiro"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Tipo",
+            "Como se forma",
+            "Onde e quando"
+          ],
+          "rows": [
+            [
+              "Advecção (marítimo)",
+              "Ar quente e úmido se desloca sobre água mais fria e esfria por baixo",
+              "O mais importante no mar. Persiste de dia e com vento moderado"
+            ],
+            [
+              "Radiação",
+              "Em noite clara e calma, a terra perde calor e esfria o ar junto ao solo",
+              "Sobre terra, rios, baías e estuários; aparece de madrugada e some com o sol da manhã"
+            ],
+            [
+              "Frontal",
+              "Chuva mais quente caindo em ar frio evapora e satura o ar abaixo",
+              "Junto a frentes, sobretudo quentes e estacionárias"
+            ],
+            [
+              "De vapor (fumaça do mar)",
+              "Ar muito frio passa sobre água bem mais quente; a água \"fumega\"",
+              "Regiões polares e frias; raro no Brasil"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"0\" y=\"130\" width=\"200\" height=\"50\" fill=\"var(--fig-water)\"/><rect x=\"200\" y=\"130\" width=\"120\" height=\"50\" fill=\"var(--fig-shallow)\"/><text x=\"100\" y=\"160\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">água mais quente</text><text x=\"260\" y=\"160\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">água fria</text><line x1=\"20\" y1=\"98\" x2=\"115.2\" y2=\"98\" fill=\"none\" stroke=\"var(--fig-red)\" stroke-width=\"2.4\"/><polygon points=\"120,98 113.1,102 113.1,94\" fill=\"var(--fig-red)\"/><text x=\"70\" y=\"88\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">ar quente e úmido</text><path d=\"M190 130 Q200 104 230 106 Q260 96 290 104 Q310 104 320 100 L320 130 Z\" fill=\"var(--fig-line)\"/><text x=\"262\" y=\"120\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">nevoeiro</text><line x1=\"150\" y1=\"112\" x2=\"192.4\" y2=\"115.7\" fill=\"none\" stroke=\"var(--fig-red)\" stroke-width=\"1.6\"/><polygon points=\"196,116 190.6,118.5 191.1,112.6\" fill=\"var(--fig-red)\"/><text x=\"160\" y=\"40\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">o ar esfria por baixo até o ponto de orvalho</text><text x=\"160\" y=\"56\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">e a umidade condensa junto à superfície</text><text x=\"160\" y=\"196\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">Nevoeiro de advecção (marítimo)</text></svg>",
+          "caption": "Nevoeiro de advecção: ar quente e úmido que passa sobre água fria esfria por baixo e satura.",
+          "alt": "Seta de ar quente e úmido sobre água mais quente, passando para água fria, onde se forma uma camada de nevoeiro junto à superfície."
+        },
+        {
+          "type": "h",
+          "text": "Na costa do Brasil"
+        },
+        {
+          "type": "p",
+          "text": "No **litoral do Sul** (RS e SC), o nevoeiro de advecção é comum no **inverno e na primavera**. O vento de NE ou N, que traz ar quente e úmido antes das frentes frias, passa sobre a água costeira mais fria e satura. O boletim chega a prever \"névoa úmida ao sul de 32S\" com vento NE/N. Em Rio Grande, estudos apontam os nevoeiros de radiação e de advecção como os mais frequentes."
+        },
+        {
+          "type": "p",
+          "text": "No **Sudeste**, baías e estuários (Santos, Baía de Guanabara, Vitória) têm nevoeiros de radiação e de advecção nas manhãs de inverno, que fecham portos por algumas horas. A ressurgência de Cabo Frio, que traz água fria à superfície com o vento NE, pode favorecer névoa e nevoeiro de advecção no litoral próximo."
+        },
+        {
+          "type": "p",
+          "text": "O nevoeiro de radiação desce dos rios e da terra para as baías de madrugada e **dissipa** com o aquecimento da manhã. O de advecção pode durar dias enquanto o vento continuar trazendo ar úmido sobre água fria, e só acaba quando o vento muda, em geral com a passagem da frente."
+        },
+        {
+          "type": "callout",
+          "variant": "dica",
+          "text": "Para prever: compare a temperatura do ar e o ponto de orvalho com a temperatura da água. Se o ar chega mais quente que a água e com T − Td pequena, espere nevoeiro de advecção."
+        },
+        {
+          "type": "h",
+          "text": "Conduta em visibilidade restrita"
+        },
+        {
+          "type": "p",
+          "text": "O RIPEAM tem uma regra só para isso, a **Regra 19**, que vale para embarcações que não estejam no visual umas das outras, navegando em área de visibilidade restrita ou perto dela."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Navegar a **velocidade segura**, adequada às condições, com as máquinas prontas para manobra imediata (Regra 19 b).",
+            "Usar o radar, se houver, e avaliar o risco de abalroamento com plotagem; suposições com base em informação escassa de radar não valem (Regras 7 e 19 d).",
+            "Ao ouvir, aparentemente por ante a vante do través, o sinal de nevoeiro de outra embarcação, reduzir ao mínimo de governo e, se preciso, parar o seguimento, navegando com extrema cautela até passar o perigo (Regra 19 e).",
+            "Emitir os sinais sonoros da Regra 35: com propulsão mecânica e seguimento, **um apito longo** em intervalos de no máximo 2 minutos; parada sem seguimento, **dois longos**; veleiro, **um longo seguido de dois curtos**.",
+            "Vigia redobrada, também auditiva; ligar as luzes de navegação; ter o refletor radar içado; ouvir o canal 16 VHF."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "text": "Num barco pequeno sem radar, a melhor decisão no nevoeiro costuma ser não sair ou fundear fora das rotas de navios, em águas rasas que navio grande não alcança, sinalizando conforme a Regra 35. Entrar num canal de navegação às cegas é o erro mais perigoso."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Termos de visibilidade",
+          "text": "O Met Office define nevoeiro (fog) como visibilidade menor que 1000 m e usa \"poor\" (1000 m a 2 milhas) e \"very poor\" (menos de 1000 m) nas previsões marítimas. Os boletins brasileiros usam \"visibilidade moderada\" e \"restrita\".",
+          "country": "UK"
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "text": "Esperadas: nevoeiro marítimo = advecção (ar quente sobre água fria); radiação = noite clara e calma sobre terra; visibilidade de nevoeiro < 1 km; sinal sonoro de embarcação a motor com seguimento = um longo a cada 2 minutos."
+        }
+      ],
+      "keyPoints": [
+        "Nevoeiro: visibilidade abaixo de 1 km; névoa úmida: 1 km ou mais com ar úmido.",
+        "Advecção: ar quente e úmido sobre água fria; o nevoeiro típico do mar, comum no Sul no inverno e primavera.",
+        "Radiação: noite clara, vento fraco, sobre terra; some com o sol.",
+        "Frontal: chuva caindo em ar frio. De vapor: ar frio sobre água quente, raro no Brasil.",
+        "RIPEAM 19: velocidade segura, máquinas prontas, radar; Regra 35: um apito longo a cada 2 minutos com seguimento."
+      ],
+      "sources": [
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. III (Navegação eletrônica e em condições especiais), parte de meteorologia",
+          "author": "Altineu Pires Miguens (DHN)",
+          "country": "BR"
+        },
+        {
+          "title": "Meteorologia e Oceanografia: Usuário Navegante",
+          "author": "Paulo Roberto Valgas Lobo e Carlos Alberto Soares (DHN/FEMAR)",
+          "country": "BR"
+        },
+        {
+          "title": "RIPEAM-72, Regras 19 e 35",
+          "author": "IMO / DPC",
+          "country": "INT"
+        },
+        {
+          "title": "METEOROMARINHA de 27/NOV/2026 1200 UTC (texto do boletim, cópia no servidor da NOAA)",
+          "author": "Marinha do Brasil (CHM), via NWS/NOAA",
+          "country": "BR",
+          "url": "https://tgftp.nws.noaa.gov/data/raw/fq/fqst01.sbbr..txt"
+        },
+        {
+          "title": "Coast and sea glossary (tendência barométrica, termos de previsão)",
+          "author": "UK Met Office",
+          "country": "UK",
+          "url": "https://weather.metoffice.gov.uk/guides/coast-and-sea/glossary"
+        },
+        {
+          "title": "Nevoeiro em Rio Grande (RS): referência a Reboita e Krusche (2000) em estudo publicado na revista Atmósfera",
+          "author": "Revista Atmósfera (UNAM)",
+          "country": "INT",
+          "url": "https://www.revistascca.unam.mx/atm/index.php/atm/article/download/53232/46989?inline=1"
+        }
+      ]
+    },
+    {
+      "id": "meteorologia-06-massas-frentes",
+      "title": "Massas de ar e frentes",
+      "minutes": 12,
+      "objectives": [
+        "Reconhecer as massas de ar que atuam no Brasil",
+        "Identificar os quatro tipos de frente e seus símbolos na carta sinótica",
+        "Descrever a sequência de vento, pressão, nuvens e tempo na passagem de uma frente fria pela costa brasileira"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Massa de ar** é um grande volume de ar com temperatura e umidade parecidas, adquiridas na região onde ficou parado. **Frente** é a zona de transição entre duas massas diferentes. Quase todo o mau tempo de inverno no Sul e no Sudeste do Brasil chega com frentes frias."
+        },
+        {
+          "type": "h",
+          "text": "Massas de ar que atuam no Brasil"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Massa",
+            "Origem",
+            "Características"
+          ],
+          "rows": [
+            [
+              "Polar Atlântica (mPa)",
+              "Sul do continente e oceano ao sul",
+              "Fria e relativamente seca; entra atrás das frentes frias"
+            ],
+            [
+              "Tropical Atlântica (mTa)",
+              "Alta Subtropical do Atlântico Sul",
+              "Quente e úmida; domina o litoral com vento E/NE"
+            ],
+            [
+              "Equatorial Atlântica (mEa)",
+              "Atlântico equatorial",
+              "Quente e úmida; litoral Norte e Nordeste, com os alísios"
+            ],
+            [
+              "Equatorial Continental (mEc)",
+              "Amazônia",
+              "Quente e muito úmida; chuvas de verão no interior"
+            ],
+            [
+              "Tropical Continental (mTc)",
+              "Chaco",
+              "Quente e seca; atua pouco sobre o mar"
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Os quatro tipos de frente"
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><path d=\"M140 42 L300 42\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"2.2\"/><polygon points=\"148,42 162,42 155,32.2\" fill=\"var(--fig-ink)\"/><polygon points=\"178,42 192,42 185,32.2\" fill=\"var(--fig-ink)\"/><polygon points=\"208,42 222,42 215,32.2\" fill=\"var(--fig-ink)\"/><polygon points=\"238,42 252,42 245,32.2\" fill=\"var(--fig-ink)\"/><polygon points=\"268,42 282,42 275,32.2\" fill=\"var(--fig-ink)\"/><text x=\"10\" y=\"46\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Frente fria</text><path d=\"M140 86 L300 86\" fill=\"none\" stroke=\"var(--fig-red)\" stroke-width=\"2.2\"/><path d=\"M149 86 A6 6 0 0 1 161 86 Z\" fill=\"var(--fig-red)\"/><path d=\"M179 86 A6 6 0 0 1 191 86 Z\" fill=\"var(--fig-red)\"/><path d=\"M209 86 A6 6 0 0 1 221 86 Z\" fill=\"var(--fig-red)\"/><path d=\"M239 86 A6 6 0 0 1 251 86 Z\" fill=\"var(--fig-red)\"/><path d=\"M269 86 A6 6 0 0 1 281 86 Z\" fill=\"var(--fig-red)\"/><text x=\"10\" y=\"90\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Frente quente</text><path d=\"M140 130 L300 130\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"2.2\"/><polygon points=\"148.5,130 161.5,130 155,120.9\" fill=\"var(--fig-accent)\"/><path d=\"M178.5 130 A6.5 6.5 0 0 1 191.5 130 Z\" fill=\"var(--fig-accent)\"/><polygon points=\"208.5,130 221.5,130 215,120.9\" fill=\"var(--fig-accent)\"/><path d=\"M238.5 130 A6.5 6.5 0 0 1 251.5 130 Z\" fill=\"var(--fig-accent)\"/><polygon points=\"268.5,130 281.5,130 275,120.9\" fill=\"var(--fig-accent)\"/><text x=\"10\" y=\"134\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Frente oclusa</text><path d=\"M140 174 L300 174\" fill=\"none\" stroke=\"var(--fig-muted)\" stroke-width=\"2.2\"/><line x1=\"140\" y1=\"174\" x2=\"170\" y2=\"174\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"2.4\"/><polygon points=\"148.5,174 161.5,174 155,164.9\" fill=\"var(--fig-ink)\"/><line x1=\"170\" y1=\"174\" x2=\"200\" y2=\"174\" fill=\"none\" stroke=\"var(--fig-red)\" stroke-width=\"2.4\"/><path d=\"M178.5 174 A6.5 6.5 0 0 0 191.5 174 Z\" fill=\"var(--fig-red)\"/><line x1=\"200\" y1=\"174\" x2=\"230\" y2=\"174\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"2.4\"/><polygon points=\"208.5,174 221.5,174 215,164.9\" fill=\"var(--fig-ink)\"/><line x1=\"230\" y1=\"174\" x2=\"260\" y2=\"174\" fill=\"none\" stroke=\"var(--fig-red)\" stroke-width=\"2.4\"/><path d=\"M238.5 174 A6.5 6.5 0 0 0 251.5 174 Z\" fill=\"var(--fig-red)\"/><line x1=\"260\" y1=\"174\" x2=\"290\" y2=\"174\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"2.4\"/><polygon points=\"268.5,174 281.5,174 275,164.9\" fill=\"var(--fig-ink)\"/><text x=\"10\" y=\"178\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Frente estacionária</text><text x=\"160\" y=\"196\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">símbolos apontam para onde a frente avança</text></svg>",
+          "caption": "Símbolos de frente: triângulos para a fria, semicírculos para a quente, alternados do mesmo lado na oclusa e em lados opostos na estacionária.",
+          "alt": "Quatro linhas. Frente fria com triângulos; frente quente com semicírculos; frente oclusa com triângulos e semicírculos alternados do mesmo lado; frente estacionária com triângulos de um lado e semicírculos do outro."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Frente",
+            "O que acontece",
+            "Símbolo (cor nas cartas coloridas)"
+          ],
+          "rows": [
+            [
+              "Fria",
+              "Ar frio avança e levanta o ar quente com força: faixa estreita de Cb, pancadas, rajadas",
+              "Triângulos (azul)"
+            ],
+            [
+              "Quente",
+              "Ar quente avança e sobe devagar sobre o frio: nuvens estratiformes, chuva contínua em faixa larga",
+              "Semicírculos (encarnado)"
+            ],
+            [
+              "Oclusa",
+              "A fria alcança a quente; o ar quente é erguido do solo. Fase madura do ciclone",
+              "Triângulos e semicírculos alternados do mesmo lado (roxo)"
+            ],
+            [
+              "Estacionária",
+              "Nenhuma massa avança; tempo nublado e chuvoso persistente",
+              "Triângulos e semicírculos em lados opostos (azul e encarnado)"
+            ]
+          ],
+          "caption": "Os símbolos ficam do lado para onde a frente avança. O boletim da Marinha usa também 'frente quase-estacionária'."
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "text": "Os símbolos apontam para o **lado para onde a frente vai**, não para de onde ela vem. Uma frente fria no Sul do Brasil avança para NE, então os triângulos apontam para NE."
+        },
+        {
+          "type": "h",
+          "text": "Corte de uma frente fria"
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"0\" y=\"170\" width=\"320\" height=\"6\" fill=\"var(--fig-land)\"/><path d=\"M0 170 L0 70 Q90 80 150 128 Q166 146 172 170 Z\" fill=\"var(--fig-shallow)\"/><text x=\"56\" y=\"140\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">ar frio</text><text x=\"56\" y=\"156\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">e seco</text><text x=\"250\" y=\"150\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">ar quente e úmido</text><path d=\"M160 128 L162 60 Q164 40 176 34 L150 30 L150 22 L222 22 L222 30 L200 34 Q210 44 206 70 L204 128 Z\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\"/><text x=\"182\" y=\"92\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">Cb</text><line x1=\"168\" y1=\"132\" x2=\"164\" y2=\"166\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.3\"/><line x1=\"178\" y1=\"132\" x2=\"174\" y2=\"166\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.3\"/><line x1=\"188\" y1=\"132\" x2=\"184\" y2=\"166\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.3\"/><line x1=\"198\" y1=\"132\" x2=\"194\" y2=\"166\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.3\"/><line x1=\"286\" y1=\"120\" x2=\"225.9\" y2=\"97.5\" fill=\"none\" stroke=\"var(--fig-red)\" stroke-width=\"1.8\"/><polygon points=\"222,96 228.9,94.9 226.4,101.4\" fill=\"var(--fig-red)\"/><line x1=\"70\" y1=\"100\" x2=\"125.2\" y2=\"100\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"2\"/><polygon points=\"130,100 123.1,104 123.1,96\" fill=\"var(--fig-ink)\"/><text x=\"60\" y=\"64\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">deslocamento</text><text x=\"14\" y=\"190\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">SW</text><text x=\"306\" y=\"190\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">NE</text><text x=\"160\" y=\"190\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">superfície frontal</text></svg>",
+          "caption": "Corte vertical: a cunha de ar frio entra por baixo do ar quente e úmido e o força a subir, formando cumulonimbos na frente.",
+          "alt": "Corte de sudoeste para nordeste. À esquerda, cunha de ar frio avançando; no nariz da cunha, um cumulonimbo com chuva; à direita, ar quente e úmido sendo levantado."
+        },
+        {
+          "type": "p",
+          "text": "A superfície da frente fria é **íngreme**, por isso o mau tempo vem concentrado numa faixa estreita, de dezenas de quilômetros, e passa em poucas horas. A frente quente tem superfície suave, e as nuvens chegam centenas de quilômetros antes da frente na superfície."
+        },
+        {
+          "type": "h",
+          "text": "Passagem de uma frente fria na costa brasileira"
+        },
+        {
+          "type": "p",
+          "text": "A sequência abaixo é a do Sul e do Sudeste, onde a frente chega de SW e se desloca para NE. Ela é o espelho da descrição dos livros do Hemisfério Norte."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Fase",
+            "Vento",
+            "Pressão",
+            "Céu e tempo"
+          ],
+          "rows": [
+            [
+              "Antes (1 a 2 dias)",
+              "NE típico da alta do Atlântico, ronda para N e NW e aumenta",
+              "Caindo",
+              "Calor e umidade; cirros, depois Cs e As vindo de W/SW; névoa"
+            ],
+            [
+              "Pré-frontal (horas)",
+              "N/NW fresco a forte, rajado",
+              "Caindo mais rápido",
+              "Ac, As, Cb no horizonte SW; visibilidade cai"
+            ],
+            [
+              "Passagem",
+              "Virada brusca para **SW ou S**, rajadas fortes",
+              "Mínimo, depois sobe",
+              "Cb, pancadas fortes, trovoada; temperatura cai de repente"
+            ],
+            [
+              "Depois",
+              "SW/S forte, depois S/SE; vagas e marulho de S",
+              "Subindo rápido",
+              "Ar frio e seco; céu clareia com Cu e Sc; ótima visibilidade"
+            ],
+            [
+              "1 a 3 dias depois",
+              "Ronda para E e volta a NE quando a alta pós-frontal se junta à do Atlântico",
+              "Alta, estável",
+              "Bom tempo até a próxima frente"
+            ]
+          ],
+          "caption": "Sequência típica no Sul e Sudeste. Os detalhes variam com a intensidade da frente."
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "Rondada do vento",
+          "text": "No Hemisfério Sul, na passagem da frente fria, o vento ronda de N/NW para SW/S, no **sentido anti-horário**. No Hemisfério Norte ele ronda de SW para NW, no sentido horário. O princípio é o mesmo, só espelhado."
+        },
+        {
+          "type": "mnemonic",
+          "text": "Nordeste, Noroeste, Sudoeste: N-N-S.",
+          "explain": "A frente fria no Sul do Brasil chega com o vento passando de NE para NW (calor, pressão caindo) e vira para SW (frio, pressão subindo)."
+        },
+        {
+          "type": "callout",
+          "variant": "dica",
+          "text": "Vento N/NW forte, abafado, pressão caindo e horizonte escurecendo a SW: a frente está chegando. Procure abrigo voltado para S e SW **antes** da virada. O abrigo bom com NE vira armadilha com SW."
+        },
+        {
+          "type": "h",
+          "text": "Nomes regionais do vento"
+        },
+        {
+          "type": "p",
+          "text": "Pescadores e navegantes dão nomes aos ventos de cada lugar. Alguns têm registro em dicionários e glossários:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Pampeiro**: vento de SW frio, seco e geralmente violento que vem dos pampas, no Rio Grande do Sul, Uruguai e Argentina. Chega com a passagem de frente fria.",
+            "**Rebojo**: nome dado por marinheiros nas costas do Sul ao vento sudoeste; no sul da Bahia, registrado como prenúncio de mau tempo.",
+            "**Calafate**: nome do vento leste em Cabo Frio e Araruama, registrado em vocabulário regional pelo estrago que causava às embarcações.",
+            "**Nordestão**: nome popular do NE forte e persistente do litoral do Sudeste, especialmente na região de Cabo Frio e Búzios."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "text": "Nomes regionais mudam de um porto para outro. Na prova e no rádio use direção e força: \"vento SW força 7\"."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Pampero no Rio da Prata",
+          "text": "O glossário da American Meteorological Society define \"pampero\" como vento frio e rajado de S ou SW sobre os pampas da Argentina e do Uruguai, associado à passagem de frente fria. Na região do Rio da Prata, a versão mais forte com tempestade é chamada \"pampero sucio\".",
+          "country": "US"
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Hemisfério Norte ao contrário",
+          "text": "Textos ingleses descrevem a frente fria com vento \"veering\" (rondando no sentido horário) de SW para NW. No Brasil o vento ronda no sentido contrário, de NW para SW. Não decore a direção do livro estrangeiro: decore o princípio.",
+          "country": "UK"
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "text": "Cai muito: símbolo de cada frente; tempo associado à frente fria (Cb, pancadas, rajadas, queda de temperatura); vento rondando para S/SW após a passagem; pressão caindo antes e subindo depois."
+        }
+      ],
+      "keyPoints": [
+        "Frente fria: triângulos; quente: semicírculos; oclusa: alternados do mesmo lado; estacionária: lados opostos.",
+        "Os símbolos apontam para onde a frente avança; no Sul do Brasil a fria avança para NE.",
+        "Antes da frente fria: NE rondando para N/NW, pressão caindo, calor e umidade.",
+        "Na passagem: Cb, pancadas, rajadas, virada para SW/S, queda de temperatura.",
+        "Depois: pressão subindo, ar frio e seco, céu limpo, vento S/SE e depois E/NE.",
+        "Pampeiro: SW frio e violento do Sul; rebojo: nome do SW nas costas do Sul."
+      ],
+      "sources": [
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. III (Navegação eletrônica e em condições especiais), parte de meteorologia",
+          "author": "Altineu Pires Miguens (DHN)",
+          "country": "BR"
+        },
+        {
+          "title": "Meteorologia e Oceanografia: Usuário Navegante",
+          "author": "Paulo Roberto Valgas Lobo e Carlos Alberto Soares (DHN/FEMAR)",
+          "country": "BR"
+        },
+        {
+          "title": "CPTEC/INPE: previsão, imagens de satélite e glossário",
+          "author": "INPE",
+          "country": "BR",
+          "url": "https://www.cptec.inpe.br/"
+        },
+        {
+          "title": "Revista Brasileira de Geografia (IBGE): verbetes regionais 'pampeiro' e 'rebojo' (série Tipos e aspectos do Brasil / vocabulário geográfico)",
+          "author": "IBGE",
+          "country": "BR",
+          "url": "https://rbg.ibge.gov.br/"
+        },
+        {
+          "title": "Glossary of Meteorology: Pampero",
+          "author": "American Meteorological Society",
+          "country": "US",
+          "url": "https://glossary.ametsoc.org/wiki/Pampero/"
+        },
+        {
+          "title": "METEOROMARINHA de 27/NOV/2026 1200 UTC (texto do boletim, cópia no servidor da NOAA)",
+          "author": "Marinha do Brasil (CHM), via NWS/NOAA",
+          "country": "BR",
+          "url": "https://tgftp.nws.noaa.gov/data/raw/fq/fqst01.sbbr..txt"
+        }
+      ]
+    },
+    {
+      "id": "meteorologia-07-ciclones-ventos-brasil",
+      "title": "Ciclones extratropicais e ventos da costa do Brasil",
+      "minutes": 12,
+      "objectives": [
+        "Explicar como nascem e para onde vão os ciclones extratropicais do Atlântico Sul",
+        "Reconhecer a Alta Subtropical do Atlântico Sul, a ZCIT e a ZCAS",
+        "Descrever os ventos predominantes em cada trecho da costa brasileira"
+      ],
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Ciclones extratropicais"
+        },
+        {
+          "type": "p",
+          "text": "**Ciclone extratropical** é uma baixa pressão de latitudes médias que nasce numa frente, onde ar frio e ar quente se encontram. Ele tem frentes associadas: a fria arrastando para NW e N, a quente para E. Ao amadurecer, a fria alcança a quente e forma a oclusão."
+        },
+        {
+          "type": "p",
+          "text": "No Atlântico Sul eles se formam com frequência junto à costa da América do Sul. Estudos climatológicos apontam regiões preferenciais de **ciclogênese**: o litoral do Sul e do Sudeste do Brasil, a região do Rio da Prata (Uruguai e RS) e o litoral da Argentina. Formados, a maioria se desloca para **leste ou sudeste**, afastando-se do continente e se aprofundando sobre o oceano."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"220\" fill=\"var(--fig-water)\"/><path d=\"M0 0 L150 0 L148 14 L136 30 L120 50 L112 72 L96 92 L80 110 L64 128 L50 148 L40 162 L34 180 L30 200 L26 220 L0 220 Z\" fill=\"var(--fig-land)\" stroke=\"var(--fig-line)\" stroke-width=\"1\"/><text x=\"56\" y=\"40\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">BRASIL</text><text x=\"18\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">UY</text><ellipse cx=\"150\" cy=\"176\" rx=\"14\" ry=\"10.5\" fill=\"none\" stroke=\"var(--fig-muted)\" stroke-width=\"1.1\"/><ellipse cx=\"150\" cy=\"176\" rx=\"30\" ry=\"22.5\" fill=\"none\" stroke=\"var(--fig-muted)\" stroke-width=\"1.1\"/><ellipse cx=\"150\" cy=\"176\" rx=\"46\" ry=\"34.5\" fill=\"none\" stroke=\"var(--fig-muted)\" stroke-width=\"1.1\"/><text x=\"150\" y=\"182\" font-family=\"inherit\" font-size=\"16\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">B</text><text x=\"168\" y=\"198\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">992</text><ellipse cx=\"272\" cy=\"70\" rx=\"16\" ry=\"12.8\" fill=\"none\" stroke=\"var(--fig-muted)\" stroke-width=\"1.1\"/><ellipse cx=\"272\" cy=\"70\" rx=\"34\" ry=\"27.2\" fill=\"none\" stroke=\"var(--fig-muted)\" stroke-width=\"1.1\"/><text x=\"272\" y=\"76\" font-family=\"inherit\" font-size=\"16\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">A</text><text x=\"272\" y=\"92\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">1024</text><text x=\"30\" y=\"120\" font-family=\"inherit\" font-size=\"16\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">A</text><text x=\"30\" y=\"136\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">1026</text><path d=\"M102 60 L118 90 L136 122 L150 150 L154 162\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"2.2\"/><polygon points=\"104.8,65.3 110.5,75.9 115.1,66.6\" fill=\"var(--fig-ink)\"/><polygon points=\"116,86.5 121.9,97 126.3,87.6\" fill=\"var(--fig-ink)\"/><polygon points=\"127.8,107.4 133.7,117.9 138.1,108.5\" fill=\"var(--fig-ink)\"/><polygon points=\"139.3,128.5 144.6,139.2 149.5,130.1\" fill=\"var(--fig-ink)\"/><polygon points=\"150,150 153.8,161.4 159.9,153\" fill=\"var(--fig-ink)\"/><path d=\"M284 146 L240 156 L200 162 L164 170\" fill=\"none\" stroke=\"var(--fig-red)\" stroke-width=\"2.2\"/><path d=\"M277.2 147.6 A6 6 0 0 1 265.5 150.2 Z\" fill=\"var(--fig-red)\"/><path d=\"M251.8 153.3 A6 6 0 0 1 240.1 156 Z\" fill=\"var(--fig-red)\"/><path d=\"M226.3 158.1 A6 6 0 0 1 214.4 159.8 Z\" fill=\"var(--fig-red)\"/><path d=\"M200.6 161.9 A6 6 0 0 1 188.8 164.5 Z\" fill=\"var(--fig-red)\"/><path d=\"M175.2 167.5 A6 6 0 0 1 163.5 170.1 Z\" fill=\"var(--fig-red)\"/><circle cx=\"168\" cy=\"92\" r=\"4.5\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><line x1=\"164.8\" y1=\"88.8\" x2=\"148.2\" y2=\"72.2\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><line x1=\"148.2\" y1=\"72.2\" x2=\"136.2\" y2=\"78.6\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><line x1=\"152.4\" y1=\"76.4\" x2=\"140.4\" y2=\"82.8\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><circle cx=\"96\" cy=\"150\" r=\"4.5\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><line x1=\"92.8\" y1=\"153.2\" x2=\"76.2\" y2=\"169.8\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><line x1=\"76.2\" y1=\"169.8\" x2=\"82.6\" y2=\"181.8\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><line x1=\"80.4\" y1=\"165.6\" x2=\"86.8\" y2=\"177.6\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><line x1=\"84.7\" y1=\"161.3\" x2=\"87.9\" y2=\"167.3\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><circle cx=\"236\" cy=\"112\" r=\"4.5\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><line x1=\"236\" y1=\"107.5\" x2=\"236\" y2=\"86\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><line x1=\"236\" y1=\"86\" x2=\"223\" y2=\"82\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><line x1=\"236\" y1=\"92\" x2=\"229.5\" y2=\"90\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><text x=\"312\" y=\"14\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">esquemático</text><text x=\"196\" y=\"214\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">frente fria avança para NE</text></svg>",
+          "caption": "Carta esquemática: ciclone extratropical (B 992) ao largo do Uruguai e do RS, frente fria avançando para NE pela costa, frente quente a leste, alta pós-frontal sobre o continente e a Alta Subtropical do Atlântico Sul.",
+          "alt": "Mapa esquemático do Atlântico Sul. Costa do Brasil e Uruguai à esquerda. Baixa de 992 hPa ao largo do Uruguai com isóbaras fechadas. Frente fria saindo da baixa para noroeste até a costa, triângulos para nordeste. Frente quente saindo para leste. Alta de 1026 sobre o continente e alta de 1024 no oceano a nordeste. Barbas de vento NW antes da frente e SW depois."
+        },
+        {
+          "type": "p",
+          "text": "Os efeitos chegam ao litoral mesmo quando o centro está longe:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Vento forte** de SW a S atrás da frente fria, sobre uma pista enorme.",
+            "**Ressaca**: o marulho de S/SE chega às praias e barras do Sul e do Sudeste, às vezes um ou dois dias depois.",
+            "**Maré meteorológica**: o vento empilha água na costa e o nível do mar fica acima da previsão da tábua de marés.",
+            "Chuva forte e visibilidade reduzida na passagem das frentes."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "Ciclone bomba",
+          "text": "Ciclone **bomba** é o extratropical que se aprofunda muito rápido: queda de 24 hPa em 24 horas a 60° de latitude, critério que diminui com a latitude (cerca de 14 hPa em 24 h a 30° S)."
+        },
+        {
+          "type": "h",
+          "text": "Subtropicais e tropicais"
+        },
+        {
+          "type": "p",
+          "text": "Ciclones **subtropicais** têm características mistas (núcleo quente em baixo, frio em cima) e ocorrem no litoral do Sul e do Sudeste. O Centro de Hidrografia da Marinha dá nomes às tempestades subtropicais e tropicais que se formam na sua área."
+        },
+        {
+          "type": "p",
+          "text": "Ciclones **tropicais** (furacões) são **raríssimos no Atlântico Sul**: a água é mais fria que no Atlântico Norte, o cisalhamento do vento em altitude é forte e a ZCIT quase não desce ao sul do equador sobre o oceano. A exceção famosa é o **Catarina**, em março de 2004, primeiro furacão documentado no Atlântico Sul, que atingiu o litoral de SC e RS."
+        },
+        {
+          "type": "h",
+          "text": "Alta Subtropical do Atlântico Sul (ASAS)"
+        },
+        {
+          "type": "p",
+          "text": "A **ASAS** é uma alta semipermanente centrada no Atlântico Sul, por volta de 25° a 30° S. No Hemisfério Sul ela gira no sentido anti-horário, então no seu lado oeste, junto à costa do Brasil, o vento sopra de **NE e E**. Ela fica mais perto do continente no inverno e mais afastada no verão."
+        },
+        {
+          "type": "p",
+          "text": "A ASAS é o \"tempo normal\" da costa do Sudeste: céu com poucas nuvens, vento NE moderado que aumenta à tarde com a brisa. As frentes frias interrompem esse regime a cada poucos dias; depois a alta pós-frontal se junta de novo à ASAS e o NE volta."
+        },
+        {
+          "type": "h",
+          "text": "ZCIT e ZCAS"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**ZCIT** (Zona de Convergência Intertropical): faixa perto do equador onde os alísios de NE e SE se encontram. Céu carregado, Cb, pancadas e trovoadas, ventos fracos e variáveis entre as pancadas. Oscila de latitude durante o ano e chega mais ao sul entre março e abril, trazendo a estação chuvosa ao litoral Norte e ao norte do Nordeste.",
+            "**ZCAS** (Zona de Convergência do Atlântico Sul): faixa de nuvens orientada de NW para SE, da Amazônia ao Sudeste e ao Atlântico. Típica do verão, fica parada vários dias e causa chuva persistente no Sudeste e no oceano ao largo."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Ventos predominantes na costa"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Trecho",
+            "Vento predominante",
+            "O que interrompe"
+          ],
+          "rows": [
+            [
+              "Norte (Amapá ao Maranhão)",
+              "Alísios de E e NE",
+              "Pancadas da ZCIT, sobretudo no 1º semestre"
+            ],
+            [
+              "Nordeste (costa leste)",
+              "Alísios de E e SE",
+              "Frentes fracas que chegam ao sul da Bahia; brisas"
+            ],
+            [
+              "Sudeste (ES, RJ, SP)",
+              "NE e E, do lado oeste da ASAS, reforçado pela brisa à tarde",
+              "Frentes frias com virada para SW/S"
+            ],
+            [
+              "Sul (PR, SC, RS)",
+              "Alternância de NE e de S/SW",
+              "Passagem frequente de frentes e ciclones"
+            ]
+          ],
+          "caption": "Visão geral. O boletim do dia manda."
+        },
+        {
+          "type": "p",
+          "text": "Na região de **Cabo Frio**, o NE persistente empurra a água superficial para o largo e faz subir água fria do fundo: é a **ressurgência**. A água chega a ficar bem mais fria que no resto do litoral. Quando passa uma frente e o vento vira para S ou SW, a ressurgência cessa."
+        },
+        {
+          "type": "p",
+          "text": "No litoral norte do RS, medições mostram o NE como vento mais frequente e o quadrante S a SW como o de maior intensidade. O padrão vale para quase todo o Sul: o NE sopra muitos dias, e as maiores intensidades vêm com o vento do sul."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Frentes frias na Austrália",
+          "text": "O Bureau of Meteorology australiano descreve as frentes frias do sul da Austrália com o mesmo padrão do Sul do Brasil: vento N/NW quente antes, virada para SW com rajadas e queda de temperatura. É a melhor leitura estrangeira para este tema, porque não precisa ser espelhada.",
+          "country": "AU"
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "text": "Perguntas comuns: o que é ciclone extratropical e de onde vêm seus ventos fortes no Sul; por que furacões quase não ocorrem no Atlântico Sul; ventos predominantes no Sudeste (NE, ligados à alta subtropical)."
+        }
+      ],
+      "keyPoints": [
+        "Extratropicais nascem em frentes, muitos junto à costa do Sul do Brasil, Uruguai e Argentina, e seguem para E/SE.",
+        "Trazem vento forte de SW/S, ressaca e maré meteorológica ao Sul e Sudeste.",
+        "Ciclones tropicais são raríssimos no Atlântico Sul; Catarina (2004) foi a exceção.",
+        "ASAS: alta semipermanente que dá o NE/E da costa do Sudeste.",
+        "ZCIT: convergência dos alísios perto do equador; ZCAS: faixa NW–SE de chuva persistente no verão.",
+        "Norte e Nordeste: alísios; Sudeste: NE; Sul: alternância NE e S/SW."
+      ],
+      "sources": [
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. III (Navegação eletrônica e em condições especiais), parte de meteorologia",
+          "author": "Altineu Pires Miguens (DHN)",
+          "country": "BR"
+        },
+        {
+          "title": "Meteorologia e Oceanografia: Usuário Navegante",
+          "author": "Paulo Roberto Valgas Lobo e Carlos Alberto Soares (DHN/FEMAR)",
+          "country": "BR"
+        },
+        {
+          "title": "CPTEC/INPE: previsão, imagens de satélite e glossário",
+          "author": "INPE",
+          "country": "BR",
+          "url": "https://www.cptec.inpe.br/"
+        },
+        {
+          "title": "Hurricane Catarina (2004)",
+          "author": "Wikipedia (resumo com referências a NOAA, INMET e CPTEC)",
+          "country": "INT",
+          "url": "https://en.wikipedia.org/wiki/Hurricane_Catarina"
+        },
+        {
+          "title": "Marine Knowledge Centre (tempo marítimo no Hemisfério Sul)",
+          "author": "Australian Bureau of Meteorology",
+          "country": "AU",
+          "url": "https://www.bom.gov.au/marine/knowledge-centre/"
+        },
+        {
+          "title": "Ressurgência de Cabo Frio e vento NE (Allard, 1955, e estudos posteriores)",
+          "author": "Anais Hidrográficos (DHN) e revistas científicas",
+          "country": "BR",
+          "url": "https://www.portaldeperiodicos.marinha.mil.br/index.php/anaishidrograficos/article/download/5215/5081/19459"
+        },
+        {
+          "title": "Regime de vento no extremo norte da planície costeira do RS (Torres e Arroio do Sal)",
+          "author": "Pesquisas em Geociências (UFRGS)",
+          "country": "BR",
+          "url": "https://core.ac.uk/download/303976428.pdf"
+        }
+      ]
+    },
+    {
+      "id": "meteorologia-08-cartas-sinoticas-satelite",
+      "title": "Cartas sinóticas e imagens de satélite",
+      "minutes": 12,
+      "objectives": [
+        "Ler uma carta sinótica de superfície: isóbaras, centros de pressão, frentes e barbas de vento",
+        "Estimar direção e força do vento pelo desenho das isóbaras no Hemisfério Sul",
+        "Reconhecer frente fria, cumulonimbos, nevoeiro e ciclone em imagens de satélite"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A **carta sinótica de superfície** é a fotografia da pressão e das frentes num horário padrão (em UTC). O Centro de Hidrografia da Marinha publica cartas sinóticas da sua área, e o boletim METEOROMARINHA traz a mesma análise em texto, na parte \"análise do tempo\"."
+        },
+        {
+          "type": "h",
+          "text": "O que tem na carta"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Isóbaras**: linhas de mesma pressão, normalmente a intervalos fixos (comumente 4 hPa), com o valor escrito.",
+            "**Centros**: A (alta) e B (baixa), com a pressão central.",
+            "**Frentes**: fria, quente, oclusa e estacionária, com os símbolos da lição anterior.",
+            "**Estações**: círculos com barbas de vento e números (temperatura, pressão, tempo presente).",
+            "**Cavados** (eixos de baixa pressão alongada) em linha tracejada e **cristas** (eixos de alta)."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Barbas de vento"
+        },
+        {
+          "type": "p",
+          "text": "A barba é uma haste que sai do círculo da estação **apontando para de onde o vento vem**. Na ponta da haste ficam os traços de velocidade: **meia barba = 5 nós**, **barba inteira = 10 nós**, **flâmula (triângulo) = 50 nós**. Somam-se todas."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><circle cx=\"54\" cy=\"70\" r=\"4.5\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><line x1=\"49.5\" y1=\"70\" x2=\"20\" y2=\"70\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><line x1=\"26\" y1=\"70\" x2=\"24\" y2=\"76.5\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><text x=\"40\" y=\"100\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">5 nós</text><circle cx=\"134\" cy=\"70\" r=\"4.5\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><line x1=\"129.5\" y1=\"70\" x2=\"100\" y2=\"70\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><line x1=\"100\" y1=\"70\" x2=\"96\" y2=\"83\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><line x1=\"106\" y1=\"70\" x2=\"104\" y2=\"76.5\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><text x=\"120\" y=\"100\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">15 nós</text><circle cx=\"214\" cy=\"70\" r=\"4.5\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><line x1=\"209.5\" y1=\"70\" x2=\"180\" y2=\"70\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><line x1=\"180\" y1=\"70\" x2=\"176\" y2=\"83\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><line x1=\"186\" y1=\"70\" x2=\"182\" y2=\"83\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><line x1=\"192\" y1=\"70\" x2=\"190\" y2=\"76.5\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><text x=\"200\" y=\"100\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">25 nós</text><circle cx=\"294\" cy=\"70\" r=\"4.5\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><line x1=\"289.5\" y1=\"70\" x2=\"260\" y2=\"70\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"260,70 260,83 267,70\" fill=\"var(--fig-ink)\"/><line x1=\"269\" y1=\"70\" x2=\"267\" y2=\"76.5\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><text x=\"280\" y=\"100\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">55 nós</text><text x=\"160\" y=\"18\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">Vento de W (oeste), Hemisfério Sul</text><text x=\"160\" y=\"34\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">meia barba 5 nós, barba 10, flâmula 50</text><line x1=\"10\" y1=\"118\" x2=\"310\" y2=\"118\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1\"/><circle cx=\"96\" cy=\"160\" r=\"4.5\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><line x1=\"92.8\" y1=\"156.8\" x2=\"72\" y2=\"136\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><line x1=\"72\" y1=\"136\" x2=\"59.9\" y2=\"142.3\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><line x1=\"76.2\" y1=\"140.2\" x2=\"64.2\" y2=\"146.6\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><circle cx=\"236\" cy=\"160\" r=\"4.5\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><line x1=\"232.8\" y1=\"156.8\" x2=\"212\" y2=\"136\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><line x1=\"212\" y1=\"136\" x2=\"218.3\" y2=\"123.9\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><line x1=\"216.2\" y1=\"140.2\" x2=\"222.6\" y2=\"128.2\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><text x=\"80\" y=\"196\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">HS: barbas à direita</text><text x=\"232\" y=\"196\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">HN: barbas à esquerda</text><text x=\"160\" y=\"136\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">NW 20 nós</text></svg>",
+          "caption": "Barbas de vento: a haste aponta para a origem do vento. Meia barba 5 nós, barba 10, flâmula 50. As barbas ficam do lado da baixa pressão, que muda de hemisfério para hemisfério.",
+          "alt": "Em cima, quatro barbas de vento de oeste com 5, 15, 25 e 55 nós, barbas desenhadas para baixo. Embaixo, o mesmo vento de noroeste com 20 nós desenhado no Hemisfério Sul com barbas de um lado e no Norte com barbas do outro."
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "Lado das barbas",
+          "text": "As barbas ficam do **lado da baixa pressão**. No Hemisfério Sul, olhando para onde o vento vai, a baixa está à direita, então as barbas ficam **à direita** da haste. No Hemisfério Norte ficam à esquerda. É só um detalhe de desenho: direção e velocidade se leem do mesmo jeito."
+        },
+        {
+          "type": "example",
+          "title": "Lendo uma barba",
+          "given": [
+            "Haste apontando para SE",
+            "3 barbas inteiras e 1 meia barba"
+          ],
+          "steps": [
+            "A haste aponta para SE: o vento vem de SE.",
+            "Uma flâmula = 50 nós; não há flâmula aqui.",
+            "Três barbas inteiras = 30 nós; uma meia barba = 5 nós. Total 35 nós.",
+            "Pela Beaufort, 35 nós é força 8."
+          ],
+          "answer": "Vento de SE com 35 nós, força 8 (muito forte)."
+        },
+        {
+          "type": "h",
+          "text": "Vento pelas isóbaras"
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><path d=\"M14 40 Q80 34 150 40\" fill=\"none\" stroke=\"var(--fig-muted)\" stroke-width=\"1.2\"/><text x=\"152\" y=\"44\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">1012</text><path d=\"M14 62 Q80 56 150 62\" fill=\"none\" stroke=\"var(--fig-muted)\" stroke-width=\"1.2\"/><text x=\"152\" y=\"66\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">1008</text><path d=\"M14 84 Q80 78 150 84\" fill=\"none\" stroke=\"var(--fig-muted)\" stroke-width=\"1.2\"/><text x=\"152\" y=\"88\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">1004</text><path d=\"M14 106 Q80 100 150 106\" fill=\"none\" stroke=\"var(--fig-muted)\" stroke-width=\"1.2\"/><text x=\"152\" y=\"110\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">1000</text><path d=\"M190 40 Q250 34 306 40\" fill=\"none\" stroke=\"var(--fig-muted)\" stroke-width=\"1.2\"/><path d=\"M190 106 Q250 100 306 106\" fill=\"none\" stroke=\"var(--fig-muted)\" stroke-width=\"1.2\"/><text x=\"306\" y=\"34\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">1012</text><text x=\"306\" y=\"122\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">1008</text><line x1=\"30\" y1=\"70\" x2=\"94.7\" y2=\"79.2\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"3\"/><polygon points=\"100,80 91.6,83.4 92.9,74.4\" fill=\"var(--fig-accent)\"/><line x1=\"214\" y1=\"72\" x2=\"250.4\" y2=\"76.6\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\"/><polygon points=\"254,77 248.5,79.3 249.2,73.4\" fill=\"var(--fig-accent)\"/><text x=\"80\" y=\"140\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">isóbaras juntas</text><text x=\"80\" y=\"154\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">vento forte</text><text x=\"248\" y=\"140\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">isóbaras afastadas</text><text x=\"248\" y=\"154\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">vento fraco</text><text x=\"160\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">B ao sul: no HS o vento sopra de W,</text><text x=\"160\" y=\"190\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">cruzando as isóbaras 10–20° para a baixa</text></svg>",
+          "caption": "Com a baixa ao sul, no Hemisfério Sul o vento sopra de W, quase paralelo às isóbaras, cruzando-as um pouco para a baixa. Isóbaras juntas dão vento forte.",
+          "alt": "Isóbaras horizontais com pressão diminuindo para baixo. À esquerda, isóbaras próximas e uma seta grossa de oeste para leste levemente inclinada para baixo. À direita, isóbaras espaçadas e uma seta fina."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Ache a baixa e a alta mais próximas.",
+            "Fique de costas para o vento imaginário com a **baixa à direita** (Buys-Ballot no HS): o vento corre ao longo das isóbaras com a baixa à direita de quem olha para onde ele vai.",
+            "Gire a direção 10° a 20° em direção à baixa, pelo atrito com o mar.",
+            "Avalie a força pelo espaçamento: isóbaras pela metade da distância dão aproximadamente o dobro do vento, na mesma latitude."
+          ],
+          "ordered": true
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "text": "O mesmo espaçamento de isóbaras dá vento **mais forte em latitude baixa** do que em latitude alta, porque o Coriolis é menor perto do equador. Perto do equador as isóbaras quase não servem para estimar vento."
+        },
+        {
+          "type": "h",
+          "text": "Estação na carta (visão geral)"
+        },
+        {
+          "type": "p",
+          "text": "Em volta do círculo da estação, por convenção da OMM: temperatura no alto à esquerda, ponto de orvalho embaixo à esquerda, pressão no alto à direita em três algarismos (132 = 1013,2 hPa; 985 = 998,5 hPa), tendência à direita, tempo presente por símbolo à esquerda. O preenchimento do círculo indica a nebulosidade em oitavos do céu (oktas)."
+        },
+        {
+          "type": "h",
+          "text": "Imagens de satélite"
+        },
+        {
+          "type": "p",
+          "text": "Os satélites geoestacionários GOES, dos EUA, cobrem o Brasil; o **GOES-19** assumiu a posição GOES-Leste em 2025, no lugar do GOES-16. No Brasil as imagens estão no CPTEC/INPE e no site do CHM. Há três tipos principais:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Canal",
+            "Mostra",
+            "Uso a bordo"
+          ],
+          "rows": [
+            [
+              "Visível",
+              "Luz do sol refletida; nuvem espessa é mais branca",
+              "Só de dia; mostra textura (Cb, nevoeiro, estratos)"
+            ],
+            [
+              "Infravermelho (IR)",
+              "Temperatura do topo: quanto mais frio (alto), mais branco",
+              "Dia e noite; separa nuvem alta de baixa"
+            ],
+            [
+              "Vapor d'água",
+              "Umidade nas camadas médias e altas",
+              "Mostra correntes de jato, cavados e o ar seco que entra atrás das frentes"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "Sistema",
+            "Como aparece"
+          ],
+          "rows": [
+            [
+              "Frente fria",
+              "Faixa longa e contínua de nuvens, orientada de NW para SE do Sul do Brasil para o oceano, avançando para NE"
+            ],
+            [
+              "Ciclone extratropical",
+              "Nuvens em forma de **vírgula**: a \"cabeça\" enrolada perto da baixa e a \"cauda\" seguindo a frente fria"
+            ],
+            [
+              "Cumulonimbo",
+              "Pontos ou aglomerados muito brancos e frios no IR, de bordas nítidas, às vezes com bigorna espalhada"
+            ],
+            [
+              "Nevoeiro e estratos",
+              "No visível, mancha branca lisa colada ao litoral ou a vales; no IR, cinza (topo quente), difícil de ver à noite"
+            ],
+            [
+              "ZCIT",
+              "Faixa irregular de Cb perto do equador, de leste a oeste"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "dica",
+          "text": "Para decidir uma saída, olhe a **sequência animada** das últimas horas, não uma imagem só. Ela mostra para onde e com que velocidade a faixa da frente ou a linha de Cb se move."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Leitura de cartas no Hemisfério Sul",
+          "text": "A MetService neozelandesa ensina a ler cartas do Hemisfério Sul com o mesmo sentido de giro do Brasil e frentes frias avançando de SW. O Ocean Prediction Center da NOAA publica cartas do Atlântico Norte: lá as barbas e a circulação ficam espelhadas.",
+          "country": "NZ"
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "text": "Cobradas: leitura de barba (direção de onde vem, velocidade somando 5/10/50); identificar A, B e frentes numa carta; isóbaras juntas = vento forte; aparência da frente fria e do Cb no satélite."
+        }
+      ],
+      "keyPoints": [
+        "A haste da barba aponta para de onde o vento vem; meia barba 5, barba 10, flâmula 50 nós.",
+        "No Hemisfério Sul as barbas ficam à direita de quem olha para onde o vento vai, lado da baixa.",
+        "No HS o vento corre ao longo das isóbaras com a baixa à direita, cruzando-as 10–20° para a baixa.",
+        "Isóbaras juntas = vento forte; o mesmo espaçamento dá mais vento em latitude baixa.",
+        "Satélite: visível (dia, textura), IR (temperatura do topo, dia e noite), vapor d'água (umidade alta).",
+        "Frente fria = faixa NW–SE; extratropical = vírgula; Cb = branco e frio de bordas nítidas."
+      ],
+      "sources": [
+        {
+          "title": "Serviço Meteorológico Marinho, Centro de Hidrografia da Marinha",
+          "author": "Marinha do Brasil (CHM)",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/chm/"
+        },
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. III (Navegação eletrônica e em condições especiais), parte de meteorologia",
+          "author": "Altineu Pires Miguens (DHN)",
+          "country": "BR"
+        },
+        {
+          "title": "Meteorologia e Oceanografia: Usuário Navegante",
+          "author": "Paulo Roberto Valgas Lobo e Carlos Alberto Soares (DHN/FEMAR)",
+          "country": "BR"
+        },
+        {
+          "title": "CPTEC/INPE: previsão, imagens de satélite e glossário",
+          "author": "INPE",
+          "country": "BR",
+          "url": "https://www.cptec.inpe.br/"
+        },
+        {
+          "title": "GOES-19 é o novo GOES-East",
+          "author": "NOAA NESDIS",
+          "country": "US",
+          "url": "https://www.nesdis.noaa.gov/"
+        },
+        {
+          "title": "MetService: marine weather and how to read weather maps",
+          "author": "MetService (Nova Zelândia)",
+          "country": "NZ",
+          "url": "https://www.metservice.com/marine"
+        },
+        {
+          "title": "The American Practical Navigator (Bowditch), Pub. 9, cap. de meteorologia marítima",
+          "author": "NGA (EUA)",
+          "country": "US",
+          "url": "https://msi.nga.mil/Publications/APN"
+        }
+      ]
+    },
+    {
+      "id": "meteorologia-09-boletins-avisos",
+      "title": "METEOROMARINHA, avisos de mau tempo e decisão",
+      "minutes": 14,
+      "objectives": [
+        "Ler as três partes do METEOROMARINHA e localizar a sua área de previsão",
+        "Conhecer os critérios dos avisos de mau tempo e os meios de recebê-los",
+        "Tomar a decisão de sair ou ficar e preparar o barco para mau tempo"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "O **METEOROMARINHA** é o boletim meteorológico oficial para a navegação na área de responsabilidade do Brasil, a **METAREA V**. Ele é preparado pelo Serviço Meteorológico Marinho do Centro de Hidrografia da Marinha (CHM), elaborado e transmitido **duas vezes por dia**, com previsão para 24 e 48 horas. Sai em português e numa versão em inglês."
+        },
+        {
+          "type": "h",
+          "text": "Cabeçalho e unidades"
+        },
+        {
+          "type": "p",
+          "text": "O boletim começa com SECURITE, a data e o horário de referência, e lembra as unidades: horários em **UTC** (fuso Zulu), pressão em **hPa**, vento na **escala Beaufort**, ondas em **metros**. Para o horário de Brasília, subtraia 3 horas."
+        },
+        {
+          "type": "h",
+          "text": "As três partes"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Parte",
+            "Conteúdo"
+          ],
+          "rows": [
+            [
+              "Parte Um: avisos de mau tempo",
+              "Todos os avisos em vigor, numerados, com área, início e validade"
+            ],
+            [
+              "Parte Dois: análise do tempo",
+              "Resumo sinótico: posição das altas, baixas, frentes e da ZCIT no horário de referência"
+            ],
+            [
+              "Parte Três: previsão do tempo",
+              "Tempo, vento, ondas e visibilidade para cada área, em dois períodos de 24 horas"
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "text": "As áreas de previsão"
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\"><line x1=\"118\" y1=\"14\" x2=\"118\" y2=\"210\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"2\"/><line x1=\"112\" y1=\"14\" x2=\"124\" y2=\"14\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"2\"/><text x=\"108\" y=\"18\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Oiapoque</text><line x1=\"112\" y1=\"42\" x2=\"124\" y2=\"42\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"2\"/><text x=\"108\" y=\"46\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">São Luís</text><line x1=\"112\" y1=\"70\" x2=\"124\" y2=\"70\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"2\"/><text x=\"108\" y=\"74\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Natal</text><line x1=\"112\" y1=\"98\" x2=\"124\" y2=\"98\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"2\"/><text x=\"108\" y=\"102\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Salvador</text><line x1=\"112\" y1=\"126\" x2=\"124\" y2=\"126\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"2\"/><text x=\"108\" y=\"130\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Caravelas</text><line x1=\"112\" y1=\"154\" x2=\"124\" y2=\"154\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"2\"/><text x=\"108\" y=\"158\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Arraial do Cabo</text><line x1=\"112\" y1=\"182\" x2=\"124\" y2=\"182\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"2\"/><text x=\"108\" y=\"186\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Laguna</text><line x1=\"112\" y1=\"210\" x2=\"124\" y2=\"210\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"2\"/><text x=\"108\" y=\"214\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Chuí</text><text x=\"130\" y=\"32\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">HOTEL</text><text x=\"130\" y=\"60\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">GOLF</text><text x=\"130\" y=\"88\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">FOXTROT</text><text x=\"130\" y=\"116\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">ECHO</text><text x=\"130\" y=\"144\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">DELTA</text><text x=\"130\" y=\"172\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">CHARLIE (costeira)</text><text x=\"130\" y=\"185\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-accent)\" font-weight=\"700\">BRAVO (oceânica)</text><text x=\"130\" y=\"200\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">ALFA</text><text x=\"316\" y=\"52\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">ao largo:</text><text x=\"316\" y=\"66\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">NORTE OCEÂNICA</text><text x=\"316\" y=\"196\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">ao largo:</text><text x=\"316\" y=\"210\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">SUL OCEÂNICA</text><text x=\"316\" y=\"232\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">esquema, sem escala</text></svg>",
+          "caption": "Áreas costeiras do METEOROMARINHA do Chuí ao Oiapoque. Entre Laguna e Arraial do Cabo há uma área costeira (CHARLIE) e uma oceânica (BRAVO). Ao largo ficam as áreas Sul Oceânica e Norte Oceânica.",
+          "alt": "Diagrama vertical da costa com os limites Oiapoque, São Luís, Natal, Salvador, Caravelas, Arraial do Cabo, Laguna e Chuí, e as áreas HOTEL, GOLF, FOXTROT, ECHO, DELTA, CHARLIE costeira e BRAVO oceânica, e ALFA."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Área",
+            "Limites"
+          ],
+          "rows": [
+            [
+              "ALFA",
+              "Chuí a Laguna"
+            ],
+            [
+              "BRAVO",
+              "Laguna a Arraial do Cabo, oceânica"
+            ],
+            [
+              "CHARLIE",
+              "Laguna a Arraial do Cabo, costeira"
+            ],
+            [
+              "DELTA",
+              "Arraial do Cabo a Caravelas"
+            ],
+            [
+              "ECHO",
+              "Caravelas a Salvador"
+            ],
+            [
+              "FOXTROT",
+              "Salvador a Natal"
+            ],
+            [
+              "GOLF",
+              "Natal a São Luís"
+            ],
+            [
+              "HOTEL",
+              "São Luís a Oiapoque"
+            ]
+          ],
+          "caption": "Conforme o texto do METEOROMARINHA. Além delas, a 'Área Sul Oceânica' e a 'Área Norte Oceânica' cobrem o alto-mar da METAREA V. Os limites exatos em coordenadas estão no site do CHM."
+        },
+        {
+          "type": "example",
+          "title": "Lendo a sua área",
+          "given": [
+            "Área CHARLIE (de Laguna até Arraial do Cabo, costeira)",
+            "PANCADAS. VENTO E/NE 3/5 COM RAJADAS 6/7 AO NORTE DE 26S. ONDAS DE S 2.0/3.0."
+          ],
+          "steps": [
+            "\"VENTO E/NE 3/5\": vento de E a NE, força 3 a 5 (7 a 21 nós).",
+            "\"RAJADAS 6/7 AO NORTE DE 26S\": a parte norte da área, que inclui o litoral de SP, terá rajadas de 22 a 33 nós.",
+            "\"ONDAS DE S 2.0/3.0\": ondas vindas do sul com 2 a 3 m.",
+            "\"VISIBILIDADE MODERADA/RESTRITA DURANTE AS PANCADAS\"."
+          ],
+          "answer": "Dia ruim para lancha pequena: rajadas até força 7 e mar de 2 a 3 m de través ou de alheta em quase toda a rota."
+        },
+        {
+          "type": "h",
+          "text": "Avisos de mau tempo"
+        },
+        {
+          "type": "p",
+          "text": "O aviso é emitido quando a previsão indica, numa área, uma das condições abaixo. Ele é divulgado imediatamente e repetido nos boletins enquanto valer."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Aviso",
+            "Critério"
+          ],
+          "rows": [
+            [
+              "Vento forte",
+              "Vento de **força 7 ou mais** (28 nós ou mais)"
+            ],
+            [
+              "Mar grosso",
+              "Ondas de **3 m ou mais** em águas profundas"
+            ],
+            [
+              "Baixa visibilidade",
+              "Visibilidade de **1 km ou menos**"
+            ],
+            [
+              "Ressaca",
+              "Ondas de **2,5 m ou mais** atingindo a costa"
+            ]
+          ],
+          "caption": "Critérios divulgados pela DHN. Os avisos detalham o tipo: 'vento muito forte' (força 8), 'mar muito grosso/alto', etc."
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "text": "Os critérios estão na **NORMAM-701/DHN**, que substituiu a NORMAM-19. Resumos recentes citam limiares maiores para as áreas oceânicas (força 8 e ondas acima de 4 m) do que para as costeiras. Confira o texto vigente no site da DHN antes da prova."
+        },
+        {
+          "type": "example",
+          "title": "Lendo um aviso",
+          "given": [
+            "AVISO NR 821/2026",
+            "AVISO DE VENTO FORTE",
+            "...A PARTIR DE 281500. VENTO SE/NE 7. VALIDO ATE 300000."
+          ],
+          "steps": [
+            "\"A PARTIR DE 281500\": a partir do dia 28 às 1500 UTC = 12h00 de Brasília.",
+            "\"VALIDO ATE 300000\": até o dia 30 às 0000 UTC = 21h00 de Brasília do dia 29.",
+            "\"VENTO SE/NE 7\": vento de SE a NE, força 7 (28 a 33 nós)."
+          ],
+          "answer": "Vento forte de SE a NE, 28 a 33 nós, do meio-dia de 28 até as 21h de 29 (hora de Brasília)."
+        },
+        {
+          "type": "h",
+          "text": "Onde obter"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Site do CHM** (Serviço Meteorológico Marinho): METEOROMARINHA, avisos, cartas sinóticas, previsões especiais e mapas interativos.",
+            "**App Boletim ao Mar**, da Marinha: reúne os produtos de segurança da navegação da DHN, avisos incluídos.",
+            "**SafetyNET** (Inmarsat, GMDSS) para a METAREA V, e **NAVTEX** onde houver cobertura.",
+            "**Rádio**: a Estação Rádio da Marinha no Rio de Janeiro transmite em HF; as estações costeiras transmitem em VHF e HF. Ouça os anúncios no canal 16 e passe para o canal de trabalho indicado.",
+            "**Capitanias, delegacias e agências**, que afixam e divulgam os avisos para sua jurisdição.",
+            "**INMET e CPTEC/INPE**: previsão em terra, satélite e radar. Complementam, mas o boletim para o mar é o do CHM."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Sair ou ficar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Leia o METEOROMARINHA da sua área e os avisos em vigor **para todo o período** da travessia, mais uma margem.",
+            "Olhe a carta sinótica e o satélite: há frente ou ciclone a caminho? Em quanto tempo chega?",
+            "Compare com o seu barco e a sua tripulação: uma lancha de 6 m não é um veleiro oceânico de 12 m.",
+            "Tenha um porto de abrigo para cada trecho e saiba para que ventos ele é abrigado.",
+            "No mar, acompanhe o barômetro a cada 3 h e ouça os boletins; reavalie se a realidade estiver pior que a previsão."
+          ],
+          "ordered": true
+        },
+        {
+          "type": "h",
+          "text": "Se o mau tempo pegar você no mar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Coletes em todos, linhas de vida nos veleiros, escotilhas e gaiútas fechadas, objetos soltos peados.",
+            "Reduza pano ou velocidade cedo; rize antes de precisar.",
+            "Em lancha, receba o mar pela bochecha (30° a 45° da proa) com velocidade moderada; evite o mar de través e cuidado ao correr com mar de popa, para não atravessar.",
+            "Afaste-se de costas a sotavento e de barras com arrebentação; muitas vezes o mar aberto é mais seguro que a entrada do porto.",
+            "Comunique sua posição e intenção pelo VHF à estação costeira ou à Capitania."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Sinais locais que valem"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Céu de \"rabo de galo\" (cirros) crescendo de W/SW, halo no sol e pressão caindo: frente em 1 a 2 dias.",
+            "NE que vira N/NW abafado: frente próxima.",
+            "Marulho de S chegando com vento fraco e céu limpo: houve tempestade longe; espere ressaca.",
+            "Cúmulos crescendo cedo em manhã quente e úmida: trovoadas à tarde."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Sinais locais: o que vale e o que é folclore"
+        },
+        {
+          "type": "p",
+          "text": "Antes de existir boletim, o navegante previa o tempo pelo céu, pelo vento, pelo mar e pelo barômetro. Esses sinais continuam úteis para confirmar ou desmentir a previsão nas horas seguintes, mas não substituem o METEOROMARINHA. Os confiáveis respondem a três perguntas: a pressão está caindo? As nuvens estão engrossando e baixando? O vento saiu do seu ritmo normal? Fase da Lua, aves voando para a terra e dores nas juntas são folclore."
+        },
+        {
+          "type": "p",
+          "text": "Com tempo bom, o vento tem ritmo diário: fraco de madrugada (o terral), brisa do mar entrando entre 9 e 11 h e reforçando à tarde, calma no fim do dia. **Brisas regulares** assim indicam tempo estável. **Vento forte logo de manhã cedo** quebra esse ritmo: não é brisa, é gradiente de pressão de um sistema que se aproxima, e o tempo tende a piorar. Também anunciam piora o NE que ronda para N/NW e o barômetro caindo rápido e sem parar."
+        },
+        {
+          "type": "p",
+          "text": "**Ressaca** é a chegada à costa de marulho de grande comprimento de onda, gerado por ciclones extratropicais e frentes muitas vezes a centenas de milhas. Essas ondas arrebentam com energia incomum nas praias, barras e molhes expostos, sobretudo onde chegam de frente para a costa. O marulho viaja longe e pode chegar antes do vento, ou sem ele, com céu limpo: é sinal de mau tempo ao largo. O CHM emite aviso de ressaca quando prevê ondas de 2,5 m ou mais atingindo a costa."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Sinal",
+            "O que sugere",
+            "Confiança"
+          ],
+          "rows": [
+            [
+              "Vento forte logo de manhã cedo",
+              "Tempo vai piorar",
+              "Boa"
+            ],
+            [
+              "Barômetro caindo rápido e sem parar (mais de 6 hPa em 3 h)",
+              "Sistema intenso perto; vento forte",
+              "Alta"
+            ],
+            [
+              "Cirros engrossando para cirrostrato, com halo, vindos de W/SW",
+              "Frente em 12 a 48 h",
+              "Boa"
+            ],
+            [
+              "Ac ou As escurecendo o horizonte a W/SW, barômetro caindo",
+              "Chuva e frente próximas",
+              "Boa"
+            ],
+            [
+              "NE rondando para N/NW, ar abafado",
+              "Frente fria chegando",
+              "Boa"
+            ],
+            [
+              "Marulho longo de S com vento fraco no local",
+              "Tempestade ao largo; ressaca possível",
+              "Boa"
+            ],
+            [
+              "Brisa de dia e terral à noite, regulares, barômetro firme",
+              "Tempo estável",
+              "Boa"
+            ],
+            [
+              "Nevoeiro de verão que some antes do meio-dia; bases das nuvens subindo",
+              "Bom tempo continua",
+              "Média"
+            ],
+            [
+              "Céu vermelho no pôr do sol (bom) ou no nascer (ruim)",
+              "Bom tempo ou piora",
+              "Fraca no Brasil"
+            ],
+            [
+              "Fase da Lua, aves voando para a terra",
+              "Nada",
+              "Folclore"
+            ]
+          ],
+          "caption": "Regras práticas do Miguens (vol. III, cap. 45) e da lição 01. O ditado do céu vermelho funciona onde os sistemas chegam de oeste, como no Reino Unido; aqui as frentes vêm de SW e o NE domina, e ele vale no máximo como reforço."
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "text": "Já caiu: \"vento forte de manhã cedo\" indica que o tempo **vai piorar**. E a ressaca é causada por ondas de grande comprimento de onda (marulho) chegando de frente à costa, geradas por ciclones e frentes distantes; não é maré de sizígia nem vaga do vento local."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "NAVTEX",
+          "text": "O NAVTEX transmite em 518 kHz avisos e previsões para uns 200 a 400 milhas da costa e é obrigatório em navios SOLAS. Em barcos de recreio europeus é muito comum; no Brasil, confirme cobertura e horários antes de depender dele, e tenha sempre o VHF e o boletim pela internet.",
+          "country": "UK"
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "text": "Esperadas: partes do METEOROMARINHA; limiar do aviso de vento forte (força 7); horários em UTC; o que é a METAREA V; meios de recepção dos avisos."
+        }
+      ],
+      "keyPoints": [
+        "METEOROMARINHA: boletim do CHM para a METAREA V, duas vezes por dia, em UTC, vento em Beaufort e ondas em metros.",
+        "Parte Um avisos; Parte Dois análise do tempo; Parte Três previsão por área.",
+        "Áreas costeiras: ALFA (Chuí–Laguna), BRAVO oceânica e CHARLIE costeira (Laguna–Arraial do Cabo), DELTA, ECHO, FOXTROT, GOLF, HOTEL (São Luís–Oiapoque).",
+        "Avisos: vento ≥ força 7; ondas ≥ 3 m; visibilidade ≤ 1 km; ressaca ≥ 2,5 m na costa.",
+        "Horário de Brasília = UTC − 3.",
+        "Fontes: site do CHM, app Boletim ao Mar, SafetyNET, estações costeiras, Capitanias.",
+        "Sinais que valem: vento forte de manhã cedo, barômetro caindo rápido, cirros virando cirrostrato; brisas regulares = tempo estável. Lua e aves são folclore."
+      ],
+      "sources": [
+        {
+          "title": "METEOROMARINHA de 27/NOV/2026 1200 UTC (texto do boletim, cópia no servidor da NOAA)",
+          "author": "Marinha do Brasil (CHM), via NWS/NOAA",
+          "country": "BR",
+          "url": "https://tgftp.nws.noaa.gov/data/raw/fq/fqst01.sbbr..txt"
+        },
+        {
+          "title": "Avisos de mau tempo (METAREA V)",
+          "author": "Marinha do Brasil (CHM)",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/chm/dados-do-smm-avisos-de-mau-tempo/avisos-de-mau-tempo"
+        },
+        {
+          "title": "Avisos de mau tempo: critérios de emissão e áreas (reproduz a DHN)",
+          "author": "Clube do Arrais Amador",
+          "country": "BR",
+          "url": "https://clubedoarrais.com/avisos-de-mau-tempo/"
+        },
+        {
+          "title": "NORMAM-701/DHN: Normas da Autoridade Marítima para Atividades de Meteorologia Marítima (antiga NORMAM-19)",
+          "author": "Diretoria de Hidrografia e Navegação",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/sites/default/files/atos-normativos/dhn/portaria-dhn-dgn-21-2023.html"
+        },
+        {
+          "title": "App Boletim ao Mar (Marinha do Brasil)",
+          "author": "Governo Federal",
+          "country": "BR",
+          "url": "https://www.gov.br/pt-br/apps/boletim-ao-mar"
+        },
+        {
+          "title": "METAREA V: serviço GMDSS",
+          "author": "Organização Meteorológica Mundial (OMM)",
+          "country": "INT",
+          "url": "https://community.wmo.int/metarea-5"
+        },
+        {
+          "title": "Serviço Meteorológico Marinho, Centro de Hidrografia da Marinha",
+          "author": "Marinha do Brasil (CHM)",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/chm/"
+        },
+        {
+          "title": "Instituto Nacional de Meteorologia",
+          "author": "INMET",
+          "country": "BR",
+          "url": "https://portal.inmet.gov.br/"
+        },
+        {
+          "title": "CPTEC/INPE: previsão, imagens de satélite e glossário",
+          "author": "INPE",
+          "country": "BR",
+          "url": "https://www.cptec.inpe.br/"
+        },
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. III, cap. 45 (Noções de Meteorologia para Navegantes): previsão do tempo a bordo e regras práticas",
+          "author": "Altineu Pires Miguens (DHN)",
+          "country": "BR",
+          "url": "https://borestenautica.com.br/uploads/links/643aca79af0de.pdf"
+        },
+        {
+          "title": "Desenvolvimento de escala de classificação e de ferramentas de previsão de ressacas para a costa S/SE do Brasil (dissertação)",
+          "author": "Rodrigo Tecchio (IAG/USP)",
+          "country": "BR",
+          "url": "https://www.splus.iag.usp.br/sites/default/files/2024-10/Dissertacao_Rodrigo_Tecchio__corrigida.pdf"
+        },
+        {
+          "title": "Red sky at night",
+          "author": "Met Office",
+          "country": "UK",
+          "url": "https://weather.metoffice.gov.uk/learn-about/weather/how-weather-works/red-sky-at-night"
+        }
+      ]
+    }
+  ]
+}

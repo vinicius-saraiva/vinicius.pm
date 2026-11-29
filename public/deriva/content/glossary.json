@@ -1,0 +1,2249 @@
+[
+  {
+    "term": "Carta náutica",
+    "def": "Representação de uma área marítima com profundidades, perigos, auxílios à navegação e feições da costa, feita para navegar.",
+    "en": "Nautical chart",
+    "module": "carta"
+  },
+  {
+    "term": "Carta 12000",
+    "abbr": "INT 1",
+    "def": "Publicação da DHN que reúne símbolos, abreviaturas e termos usados nas cartas náuticas brasileiras, baseada no INT 1 internacional.",
+    "en": "Chart No. 1 / INT 1",
+    "module": "carta"
+  },
+  {
+    "term": "Projeção de Mercator",
+    "def": "Projeção usada nas cartas náuticas em que meridianos e paralelos são retas perpendiculares e a loxodromia aparece como linha reta.",
+    "en": "Mercator projection",
+    "module": "carta"
+  },
+  {
+    "term": "Latitude",
+    "abbr": "Lat",
+    "def": "Distância angular de um ponto ao equador, medida no meridiano de 0° a 90° N ou S.",
+    "en": "Latitude",
+    "module": "carta"
+  },
+  {
+    "term": "Longitude",
+    "abbr": "Long",
+    "def": "Distância angular entre o meridiano de Greenwich e o meridiano do ponto, de 0° a 180° E ou W.",
+    "en": "Longitude",
+    "module": "carta"
+  },
+  {
+    "term": "Meridiano",
+    "def": "Semicírculo máximo que liga os polos; todos os pontos de um meridiano têm a mesma longitude.",
+    "en": "Meridian",
+    "module": "carta"
+  },
+  {
+    "term": "Paralelo",
+    "def": "Círculo menor paralelo ao equador; todos os seus pontos têm a mesma latitude.",
+    "en": "Parallel of latitude",
+    "module": "carta"
+  },
+  {
+    "term": "Milha náutica",
+    "abbr": "M",
+    "def": "Unidade de distância no mar, igual a 1852 m, correspondente a um minuto de latitude.",
+    "en": "Nautical mile",
+    "module": "carta"
+  },
+  {
+    "term": "Nó",
+    "abbr": "nó",
+    "def": "Unidade de velocidade igual a uma milha náutica por hora. Não se diz 'nós por hora'.",
+    "en": "Knot",
+    "module": "carta"
+  },
+  {
+    "term": "Amarra",
+    "def": "Medida antiga de distância igual a um décimo de milha (185,2 m), ainda usada a bordo.",
+    "en": "Cable",
+    "module": "carta"
+  },
+  {
+    "term": "Escala da carta",
+    "def": "Relação entre uma distância na carta e a distância real, como 1:50.000; carta de escala grande mostra área pequena com mais detalhe.",
+    "en": "Chart scale",
+    "module": "carta"
+  },
+  {
+    "term": "Escala de latitudes",
+    "def": "Graduação das margens laterais da carta, onde se medem as distâncias em milhas.",
+    "en": "Latitude scale",
+    "module": "carta"
+  },
+  {
+    "term": "Rosa dos ventos da carta",
+    "def": "Círculo graduado impresso na carta com o norte verdadeiro e, por dentro, o magnético com a declinação e sua variação anual.",
+    "en": "Compass rose",
+    "module": "carta"
+  },
+  {
+    "term": "Sondagem",
+    "def": "Profundidade indicada na carta, em metros, referida ao nível de redução.",
+    "en": "Sounding",
+    "module": "carta"
+  },
+  {
+    "term": "Isobatimétrica",
+    "def": "Linha que une pontos de mesma profundidade na carta.",
+    "en": "Depth contour",
+    "module": "carta"
+  },
+  {
+    "term": "Nível de redução",
+    "abbr": "NR",
+    "def": "Plano de referência das sondagens da carta e das alturas da Tábua das Marés, escolhido próximo das menores baixa-mares.",
+    "en": "Chart datum",
+    "module": "carta"
+  },
+  {
+    "term": "Altitude",
+    "def": "Altura de um ponto ou de uma luz acima do nível médio do mar, indicada na carta.",
+    "en": "Elevation / height",
+    "module": "carta"
+  },
+  {
+    "term": "Natureza do fundo",
+    "def": "Indicação do tipo de fundo na carta, como areia, lama ou pedra; importa para fundear.",
+    "en": "Nature of the seabed",
+    "module": "carta"
+  },
+  {
+    "term": "Areia",
+    "abbr": "A",
+    "def": "Abreviatura da natureza do fundo areia na carta brasileira.",
+    "en": "Sand (S)",
+    "module": "carta"
+  },
+  {
+    "term": "Lama",
+    "abbr": "L",
+    "def": "Abreviatura da natureza do fundo lama na carta brasileira.",
+    "en": "Mud (M)",
+    "module": "carta"
+  },
+  {
+    "term": "Pedra",
+    "abbr": "P",
+    "def": "Abreviatura da natureza do fundo pedra na carta brasileira.",
+    "en": "Rock (R)",
+    "module": "carta"
+  },
+  {
+    "term": "Perigo isolado (na carta)",
+    "def": "Pedra, casco soçobrado ou obstrução cercado de águas navegáveis, assinalado com símbolo próprio.",
+    "en": "Isolated danger",
+    "module": "carta"
+  },
+  {
+    "term": "Casco soçobrado",
+    "def": "Embarcação naufragada; a carta indica se é perigoso à navegação e a profundidade sobre ele.",
+    "en": "Wreck",
+    "module": "carta"
+  },
+  {
+    "term": "Pedra que vela",
+    "def": "Pedra que fica descoberta em parte da maré, aparecendo na baixa-mar.",
+    "en": "Rock which covers and uncovers / drying rock",
+    "module": "carta"
+  },
+  {
+    "term": "Pedra submersa",
+    "def": "Pedra sempre coberta d'água, mesmo no nível de redução.",
+    "en": "Submerged rock",
+    "module": "carta"
+  },
+  {
+    "term": "Área de fundeio",
+    "def": "Região indicada na carta como apropriada ou designada para fundear.",
+    "en": "Anchorage area",
+    "module": "carta"
+  },
+  {
+    "term": "Ponto notável",
+    "def": "Feição de terra bem visível e identificável na carta, usada para tirar marcações.",
+    "en": "Conspicuous object / landmark",
+    "module": "carta"
+  },
+  {
+    "term": "Título da carta",
+    "def": "Bloco com nome, número, escala, unidades, datum e data da carta; leia sempre antes de usá-la.",
+    "en": "Chart title block",
+    "module": "carta"
+  },
+  {
+    "term": "Datum horizontal",
+    "def": "Sistema geodésico de referência das coordenadas da carta, como o WGS-84 ou o SIRGAS 2000.",
+    "en": "Horizontal datum",
+    "module": "carta"
+  },
+  {
+    "term": "Avisos aos Navegantes",
+    "abbr": "AN",
+    "def": "Folheto quinzenal da DHN/CHM com as correções a lançar nas cartas e publicações.",
+    "en": "Notices to Mariners",
+    "module": "carta"
+  },
+  {
+    "term": "Aviso-rádio",
+    "def": "Aviso urgente à navegação transmitido por rádio, como farol apagado ou boia fora de posição.",
+    "en": "Navigational warning",
+    "module": "carta"
+  },
+  {
+    "term": "Lista de Faróis",
+    "def": "Publicação da DHN com as características completas de faróis, faroletes e boias luminosas.",
+    "en": "List of Lights",
+    "module": "carta"
+  },
+  {
+    "term": "Roteiro",
+    "def": "Publicação da DHN que descreve a costa, portos, perigos, ventos e correntes.",
+    "en": "Sailing Directions / Pilot",
+    "module": "carta"
+  },
+  {
+    "term": "Catálogo de Cartas",
+    "def": "Publicação que mostra a numeração e os limites de todas as cartas e publicações da DHN.",
+    "en": "Chart catalogue",
+    "module": "carta"
+  },
+  {
+    "term": "Diretoria de Hidrografia e Navegação",
+    "abbr": "DHN",
+    "def": "Órgão da Marinha responsável pela cartografia náutica, sinalização e publicações de auxílio à navegação.",
+    "en": "Brazilian Navy Hydrographic Office",
+    "module": "carta"
+  },
+  {
+    "term": "Centro de Hidrografia da Marinha",
+    "abbr": "CHM",
+    "def": "Centro da DHN que produz e atualiza cartas, tábuas de marés e a previsão meteorológica marinha.",
+    "en": "Navy Hydrographic Centre",
+    "module": "carta"
+  },
+  {
+    "term": "Carta eletrônica",
+    "abbr": "ENC",
+    "def": "Carta vetorial oficial para sistemas eletrônicos de navegação.",
+    "en": "Electronic Navigational Chart",
+    "module": "carta"
+  },
+  {
+    "term": "Régua paralela",
+    "def": "Instrumento de duas réguas articuladas usado para transportar direções da rosa para qualquer ponto da carta.",
+    "en": "Parallel rulers",
+    "module": "carta"
+  },
+  {
+    "term": "Compasso de navegação",
+    "def": "Compasso de pontas secas usado para medir distâncias na escala de latitudes e marcar coordenadas.",
+    "en": "Dividers",
+    "module": "carta"
+  },
+  {
+    "term": "Par de esquadros",
+    "def": "Dois esquadros usados juntos para transportar direções na carta, no lugar da régua paralela.",
+    "en": "Set squares / triangles",
+    "module": "carta"
+  },
+  {
+    "term": "Transferidor",
+    "def": "Instrumento para medir ou traçar ângulos na carta.",
+    "en": "Protractor",
+    "module": "carta"
+  },
+  {
+    "term": "Agulha magnética",
+    "def": "Instrumento que indica a direção do norte magnético por meio de um elemento imantado; a 'bússola' do barco.",
+    "en": "Magnetic compass",
+    "module": "agulhas"
+  },
+  {
+    "term": "Agulha giroscópica",
+    "def": "Agulha que usa um giroscópio e a rotação da Terra para indicar o norte verdadeiro, sem declinação nem desvio.",
+    "en": "Gyrocompass",
+    "module": "agulhas"
+  },
+  {
+    "term": "Rosa da agulha",
+    "def": "Disco graduado de 000° a 360° da agulha, lido contra a linha de fé.",
+    "en": "Compass card",
+    "module": "agulhas"
+  },
+  {
+    "term": "Linha de fé",
+    "def": "Marca da agulha alinhada com a proa do barco, onde se lê o rumo.",
+    "en": "Lubber line",
+    "module": "agulhas"
+  },
+  {
+    "term": "Norte verdadeiro",
+    "abbr": "Nv",
+    "def": "Direção do polo norte geográfico.",
+    "en": "True north",
+    "module": "agulhas"
+  },
+  {
+    "term": "Norte magnético",
+    "abbr": "Nmg",
+    "def": "Direção para onde aponta uma agulha livre de influências de bordo.",
+    "en": "Magnetic north",
+    "module": "agulhas"
+  },
+  {
+    "term": "Norte da agulha",
+    "abbr": "Nag",
+    "def": "Direção indicada pela agulha de bordo, afetada pelo desvio.",
+    "en": "Compass north",
+    "module": "agulhas"
+  },
+  {
+    "term": "Declinação magnética",
+    "abbr": "Dmg",
+    "def": "Ângulo entre o norte verdadeiro e o norte magnético, E ou W, lido na rosa da carta. Em inglês é variation, não declination.",
+    "en": "Magnetic variation",
+    "module": "agulhas"
+  },
+  {
+    "term": "Variação anual da declinação",
+    "def": "Mudança da declinação por ano, impressa na rosa da carta, usada para atualizar a declinação.",
+    "en": "Annual change of variation",
+    "module": "agulhas"
+  },
+  {
+    "term": "Desvio da agulha",
+    "abbr": "Dag",
+    "def": "Ângulo entre o norte magnético e o norte da agulha, causado pelos ferros e equipamentos de bordo; muda com a proa.",
+    "en": "Deviation",
+    "module": "agulhas"
+  },
+  {
+    "term": "Correção total",
+    "def": "Soma algébrica da declinação e do desvio; converte direto o rumo da agulha em rumo verdadeiro.",
+    "en": "Compass error / total correction",
+    "module": "agulhas"
+  },
+  {
+    "term": "Rumo verdadeiro",
+    "abbr": "Rv",
+    "def": "Ângulo entre o norte verdadeiro e a proa, de 000° a 360°.",
+    "en": "True course / heading",
+    "module": "agulhas"
+  },
+  {
+    "term": "Rumo magnético",
+    "abbr": "Rmg",
+    "def": "Ângulo entre o norte magnético e a proa.",
+    "en": "Magnetic course / heading",
+    "module": "agulhas"
+  },
+  {
+    "term": "Rumo da agulha",
+    "abbr": "Rag",
+    "def": "Ângulo entre o norte da agulha e a proa, lido na agulha de bordo.",
+    "en": "Compass course / heading",
+    "module": "agulhas"
+  },
+  {
+    "term": "Marcação",
+    "def": "Direção de um objeto visto de bordo.",
+    "en": "Bearing",
+    "module": "agulhas"
+  },
+  {
+    "term": "Marcação verdadeira",
+    "abbr": "Mv",
+    "def": "Ângulo entre o norte verdadeiro e a direção do objeto.",
+    "en": "True bearing",
+    "module": "agulhas"
+  },
+  {
+    "term": "Marcação magnética",
+    "abbr": "Mmg",
+    "def": "Ângulo entre o norte magnético e a direção do objeto.",
+    "en": "Magnetic bearing",
+    "module": "agulhas"
+  },
+  {
+    "term": "Marcação da agulha",
+    "abbr": "Mag",
+    "def": "Marcação lida na agulha de bordo; converte-se com o desvio da proa do barco, não da marcação.",
+    "en": "Compass bearing",
+    "module": "agulhas"
+  },
+  {
+    "term": "Marcação relativa",
+    "abbr": "Mrel",
+    "def": "Ângulo entre a proa e a direção do objeto, medido de 000° a 360° no sentido horário (também escrita MR).",
+    "en": "Relative bearing",
+    "module": "agulhas"
+  },
+  {
+    "term": "Marcação polar",
+    "def": "Ângulo entre a proa e o objeto medido de 0° a 180° para boreste ou para bombordo.",
+    "en": "Relative bearing (port/starboard)",
+    "module": "agulhas"
+  },
+  {
+    "term": "Curva de desvios",
+    "def": "Gráfico ou tabela com o desvio da agulha para cada proa, obtido na compensação.",
+    "en": "Deviation curve / card",
+    "module": "agulhas"
+  },
+  {
+    "term": "Tabela de desvios",
+    "def": "Lista do desvio da agulha por proa, geralmente de 15° em 15°.",
+    "en": "Deviation table",
+    "module": "agulhas"
+  },
+  {
+    "term": "Compensação da agulha",
+    "def": "Ajuste dos ímãs corretores para reduzir o desvio, seguido da regulação para medir o desvio residual.",
+    "en": "Compass adjustment / swinging",
+    "module": "agulhas"
+  },
+  {
+    "term": "Alinhamento",
+    "def": "Dois pontos de terra vistos em linha; dá uma LDP muito precisa e serve para determinar o desvio da agulha.",
+    "en": "Transit / range",
+    "module": "agulhas"
+  },
+  {
+    "term": "Alidade",
+    "def": "Instrumento de pontaria montado sobre a agulha ou repetidora, usado para tirar marcações.",
+    "en": "Azimuth circle / pelorus sight",
+    "module": "agulhas"
+  },
+  {
+    "term": "Agulha de marcar",
+    "def": "Agulha de mão para tirar marcações de pontos notáveis.",
+    "en": "Hand bearing compass",
+    "module": "agulhas"
+  },
+  {
+    "term": "Repetidora",
+    "def": "Mostrador que repete a indicação da agulha giroscópica em outros pontos do barco.",
+    "en": "Gyro repeater",
+    "module": "agulhas"
+  },
+  {
+    "term": "Odômetro",
+    "def": "Instrumento que mede a velocidade e a distância percorrida.",
+    "en": "Log",
+    "module": "agulhas"
+  },
+  {
+    "term": "Odômetro de superfície",
+    "def": "Odômetro que mede velocidade e distância em relação à água, como o de hélice no casco.",
+    "en": "Speed log (through the water)",
+    "module": "agulhas"
+  },
+  {
+    "term": "Odômetro de fundo",
+    "def": "Odômetro que mede velocidade em relação ao fundo, como o Doppler.",
+    "en": "Ground speed log",
+    "module": "agulhas"
+  },
+  {
+    "term": "Prumo de mão",
+    "def": "Peso preso a uma linha graduada para medir a profundidade e colher amostra do fundo.",
+    "en": "Lead line / hand lead",
+    "module": "agulhas"
+  },
+  {
+    "term": "Bússola",
+    "def": "Nome popular da agulha magnética; a Marinha diz agulha.",
+    "en": "Compass",
+    "module": "agulhas"
+  },
+  {
+    "term": "Proa",
+    "def": "Parte da frente da embarcação; também a direção para onde ela aponta.",
+    "en": "Bow / heading",
+    "module": "agulhas"
+  },
+  {
+    "term": "Popa",
+    "def": "Parte de trás da embarcação.",
+    "en": "Stern",
+    "module": "agulhas"
+  },
+  {
+    "term": "Boreste",
+    "abbr": "BE",
+    "def": "Lado direito de quem olha para a proa; a luz de bordo é verde. Falso amigo: starboard.",
+    "en": "Starboard",
+    "module": "agulhas"
+  },
+  {
+    "term": "Bombordo",
+    "abbr": "BB",
+    "def": "Lado esquerdo de quem olha para a proa; a luz de bordo é encarnada.",
+    "en": "Port",
+    "module": "agulhas"
+  },
+  {
+    "term": "Través",
+    "def": "Direção perpendicular à linha proa-popa, a 090° ou 270° relativos.",
+    "en": "Abeam",
+    "module": "agulhas"
+  },
+  {
+    "term": "Bochecha",
+    "def": "Direção intermediária entre a proa e o través, cerca de 045° relativos para cada bordo.",
+    "en": "Bow (on the bow)",
+    "module": "agulhas"
+  },
+  {
+    "term": "Alheta",
+    "def": "Direção intermediária entre o través e a popa, cerca de 135° relativos para cada bordo.",
+    "en": "Quarter",
+    "module": "agulhas"
+  },
+  {
+    "term": "Navegação costeira",
+    "def": "Navegação à vista da costa, até 20 milhas, com posições obtidas por pontos de terra; limite do Mestre-Amador.",
+    "en": "Coastal navigation / piloting",
+    "module": "costeira"
+  },
+  {
+    "term": "Navegação estimada",
+    "def": "Determinação da posição a partir do último ponto, do rumo, da velocidade e do tempo decorrido.",
+    "en": "Dead reckoning",
+    "module": "costeira"
+  },
+  {
+    "term": "Posição estimada",
+    "def": "Posição calculada por rumo, velocidade e tempo; pode incluir o efeito de corrente e vento.",
+    "en": "DR / estimated position",
+    "module": "costeira"
+  },
+  {
+    "term": "Ponto observado",
+    "def": "Posição obtida pelo cruzamento de duas ou mais LDP observadas.",
+    "en": "Fix",
+    "module": "costeira"
+  },
+  {
+    "term": "Linha de posição",
+    "abbr": "LDP",
+    "def": "Lugar geométrico de posições possíveis do navio obtido por uma observação, como uma marcação ou uma distância.",
+    "en": "Line of position",
+    "module": "costeira"
+  },
+  {
+    "term": "Círculo de posição",
+    "def": "LDP circular obtida pela distância a um ponto, por radar ou ângulo vertical.",
+    "en": "Circle of position",
+    "module": "costeira"
+  },
+  {
+    "term": "Marcações simultâneas",
+    "def": "Duas ou três marcações de pontos diferentes tiradas ao mesmo tempo; o cruzamento dá a posição.",
+    "en": "Simultaneous bearings / cross bearings",
+    "module": "costeira"
+  },
+  {
+    "term": "Triângulo de incerteza",
+    "def": "Pequeno triângulo formado quando três LDP não se cruzam num ponto; indica erro nas observações.",
+    "en": "Cocked hat",
+    "module": "costeira"
+  },
+  {
+    "term": "Marcações sucessivas",
+    "def": "Marcações tiradas em momentos diferentes, transportando a primeira LDP pelo caminho percorrido.",
+    "en": "Running fix",
+    "module": "costeira"
+  },
+  {
+    "term": "Transporte de LDP",
+    "def": "Deslocar uma LDP paralelamente, no rumo e distância navegados, para cruzá-la com outra posterior.",
+    "en": "Advancing a line of position",
+    "module": "costeira"
+  },
+  {
+    "term": "Marcação e distância",
+    "def": "Posição obtida com a marcação e a distância de um mesmo ponto, geralmente por radar.",
+    "en": "Bearing and range fix",
+    "module": "costeira"
+  },
+  {
+    "term": "Ponto de partida",
+    "def": "Posição de onde se inicia a derrota ou a estima.",
+    "en": "Departure point",
+    "module": "costeira"
+  },
+  {
+    "term": "Ponto de chegada",
+    "def": "Posição prevista ou obtida no fim de uma pernada.",
+    "en": "Arrival point / destination",
+    "module": "costeira"
+  },
+  {
+    "term": "Derrota",
+    "def": "Caminho planejado ou percorrido pela embarcação, traçado na carta.",
+    "en": "Track / route",
+    "module": "costeira"
+  },
+  {
+    "term": "Pernada",
+    "def": "Trecho reto da derrota entre duas mudanças de rumo.",
+    "en": "Leg",
+    "module": "costeira"
+  },
+  {
+    "term": "Ponto de guinada",
+    "def": "Posição onde se muda de rumo na derrota.",
+    "en": "Waypoint / turning point",
+    "module": "costeira"
+  },
+  {
+    "term": "Velocidade",
+    "def": "Distância percorrida por unidade de tempo; no mar, em nós.",
+    "en": "Speed",
+    "module": "costeira"
+  },
+  {
+    "term": "Distância navegada",
+    "def": "Distância percorrida num intervalo, igual à velocidade vezes o tempo.",
+    "en": "Distance run",
+    "module": "costeira"
+  },
+  {
+    "term": "Regra dos seis minutos",
+    "def": "Em 6 minutos (um décimo de hora) o barco anda um décimo da sua velocidade em milhas.",
+    "en": "Six-minute rule",
+    "module": "costeira"
+  },
+  {
+    "term": "Corrente",
+    "def": "Movimento horizontal da água que desloca a embarcação; tem rumo (para onde vai) e velocidade.",
+    "en": "Current / tidal stream",
+    "module": "costeira"
+  },
+  {
+    "term": "Rumo da corrente",
+    "def": "Direção para onde a corrente flui. O vento é dado de onde vem; a corrente, para onde vai.",
+    "en": "Set",
+    "module": "costeira"
+  },
+  {
+    "term": "Velocidade da corrente",
+    "def": "Velocidade com que a água se desloca, em nós.",
+    "en": "Drift / rate",
+    "module": "costeira"
+  },
+  {
+    "term": "Triângulo de corrente",
+    "def": "Construção na carta que combina o vetor do barco na superfície com o vetor da corrente para obter o movimento no fundo.",
+    "en": "Current triangle / vector triangle",
+    "module": "costeira"
+  },
+  {
+    "term": "Rumo na superfície",
+    "def": "Rumo do barco em relação à água; é o que se governa.",
+    "en": "Heading / course through the water",
+    "module": "costeira"
+  },
+  {
+    "term": "Rumo no fundo",
+    "def": "Rumo efetivamente percorrido em relação ao fundo, resultado do rumo na superfície e da corrente.",
+    "en": "Course over ground (COG)",
+    "module": "costeira"
+  },
+  {
+    "term": "Velocidade na superfície",
+    "def": "Velocidade em relação à água, medida pelo odômetro de superfície.",
+    "en": "Speed through the water (STW)",
+    "module": "costeira"
+  },
+  {
+    "term": "Velocidade no fundo",
+    "def": "Velocidade em relação ao fundo, dada pelo GPS ou pelo triângulo de corrente.",
+    "en": "Speed over ground (SOG)",
+    "module": "costeira"
+  },
+  {
+    "term": "Rumo a governar",
+    "def": "Rumo na superfície que compensa a corrente para que o barco siga a derrota desejada no fundo.",
+    "en": "Course to steer",
+    "module": "costeira"
+  },
+  {
+    "term": "Abatimento",
+    "def": "Deslocamento lateral da embarcação causado pelo vento.",
+    "en": "Leeway",
+    "module": "costeira"
+  },
+  {
+    "term": "Caimento",
+    "def": "Deslocamento da embarcação causado pela corrente; também se usa para a diferença de calado entre proa e popa.",
+    "en": "Set (drift due to current)",
+    "module": "costeira"
+  },
+  {
+    "term": "Distância pelo través",
+    "def": "Distância de um ponto no momento em que fica a 090° relativos.",
+    "en": "Distance abeam",
+    "module": "costeira"
+  },
+  {
+    "term": "Ângulo duplo na proa",
+    "def": "Método de marcações sucessivas: quando a marcação relativa dobra, a distância ao ponto iguala a distância navegada.",
+    "en": "Doubling the angle on the bow",
+    "module": "costeira"
+  },
+  {
+    "term": "Auxílio visual à navegação",
+    "def": "Farol, farolete, boia ou baliza que ajuda o navegante a determinar a posição ou evitar perigos.",
+    "en": "Visual aid to navigation",
+    "module": "costeira"
+  },
+  {
+    "term": "Linha de segurança",
+    "def": "Marcação limite que mantém a embarcação afastada de um perigo.",
+    "en": "Clearing bearing / danger bearing",
+    "module": "costeira"
+  },
+  {
+    "term": "Diário de navegação",
+    "def": "Registro de horas, rumos, velocidades, posições e ocorrências da viagem.",
+    "en": "Logbook",
+    "module": "costeira"
+  },
+  {
+    "term": "Maré",
+    "def": "Subida e descida periódica do nível do mar causada principalmente pela atração da Lua e do Sol.",
+    "en": "Tide",
+    "module": "mares"
+  },
+  {
+    "term": "Preamar",
+    "abbr": "PM",
+    "def": "Nível mais alto atingido pela maré num ciclo.",
+    "en": "High water",
+    "module": "mares"
+  },
+  {
+    "term": "Baixa-mar",
+    "abbr": "BM",
+    "def": "Nível mais baixo atingido pela maré num ciclo.",
+    "en": "Low water",
+    "module": "mares"
+  },
+  {
+    "term": "Enchente",
+    "def": "Período em que a maré sobe, da baixa-mar para a preamar.",
+    "en": "Flood / rising tide",
+    "module": "mares"
+  },
+  {
+    "term": "Vazante",
+    "def": "Período em que a maré desce, da preamar para a baixa-mar.",
+    "en": "Ebb / falling tide",
+    "module": "mares"
+  },
+  {
+    "term": "Estofo",
+    "def": "Intervalo curto, perto da preamar ou da baixa-mar, em que o nível e a corrente de maré quase não variam.",
+    "en": "Slack water / stand",
+    "module": "mares"
+  },
+  {
+    "term": "Amplitude da maré",
+    "def": "Diferença de altura entre uma preamar e a baixa-mar seguinte ou anterior.",
+    "en": "Tidal range",
+    "module": "mares"
+  },
+  {
+    "term": "Altura da maré",
+    "def": "Altura da água acima do nível de redução num instante qualquer.",
+    "en": "Height of tide",
+    "module": "mares"
+  },
+  {
+    "term": "Maré de sizígia",
+    "def": "Maré de maior amplitude, perto da lua nova e da lua cheia.",
+    "en": "Spring tide",
+    "module": "mares"
+  },
+  {
+    "term": "Maré de quadratura",
+    "def": "Maré de menor amplitude, perto do quarto crescente e do quarto minguante.",
+    "en": "Neap tide",
+    "module": "mares"
+  },
+  {
+    "term": "Maré semidiurna",
+    "def": "Maré com duas preamares e duas baixa-mares por dia de alturas parecidas; predomina na costa brasileira.",
+    "en": "Semidiurnal tide",
+    "module": "mares"
+  },
+  {
+    "term": "Maré diurna",
+    "def": "Maré com uma preamar e uma baixa-mar por dia.",
+    "en": "Diurnal tide",
+    "module": "mares"
+  },
+  {
+    "term": "Maré mista",
+    "def": "Maré com duas preamares e duas baixa-mares de alturas muito diferentes.",
+    "en": "Mixed tide",
+    "module": "mares"
+  },
+  {
+    "term": "Tábua das Marés",
+    "def": "Publicação anual do CHM com horas e alturas de preamares e baixa-mares dos portos brasileiros.",
+    "en": "Tide tables",
+    "module": "mares"
+  },
+  {
+    "term": "Curva de maré",
+    "def": "Gráfico da altura da maré em função do tempo, usado para achar a altura num instante.",
+    "en": "Tidal curve",
+    "module": "mares"
+  },
+  {
+    "term": "Nível médio do mar",
+    "abbr": "NM",
+    "def": "Altura média da superfície do mar num local, referência das altitudes em terra.",
+    "en": "Mean sea level",
+    "module": "mares"
+  },
+  {
+    "term": "Profundidade",
+    "def": "Distância vertical da superfície da água ao fundo, igual à sondagem mais a altura da maré.",
+    "en": "Depth",
+    "module": "mares"
+  },
+  {
+    "term": "Folga abaixo da quilha",
+    "def": "Distância entre a quilha e o fundo: profundidade menos o calado.",
+    "en": "Under-keel clearance",
+    "module": "mares"
+  },
+  {
+    "term": "Regra dos doze avos",
+    "def": "Aproximação: a maré sobe 1, 2, 3, 3, 2 e 1 doze avos da amplitude em cada uma das seis horas.",
+    "en": "Rule of twelfths",
+    "module": "mares"
+  },
+  {
+    "term": "Corrente de maré",
+    "def": "Corrente horizontal causada pela maré, que muda de sentido com enchente e vazante.",
+    "en": "Tidal stream",
+    "module": "mares"
+  },
+  {
+    "term": "Porto de referência",
+    "def": "Porto com previsão completa na Tábua das Marés, base para portos secundários.",
+    "en": "Standard port",
+    "module": "mares"
+  },
+  {
+    "term": "Ressaca",
+    "def": "Agitação forte do mar junto à costa causada por ondas de tempestades distantes ou próximas.",
+    "en": "Storm surf / heavy swell",
+    "module": "mares"
+  },
+  {
+    "term": "Maré meteorológica",
+    "def": "Diferença entre a maré observada e a prevista, causada por vento e pressão.",
+    "en": "Storm surge / meteorological tide",
+    "module": "mares"
+  },
+  {
+    "term": "Hora legal",
+    "def": "Hora oficial do fuso; a Tábua das Marés usa a hora legal de cada porto.",
+    "en": "Standard / legal time",
+    "module": "mares"
+  },
+  {
+    "term": "Sistema global de navegação por satélite",
+    "abbr": "GNSS",
+    "def": "Nome geral dos sistemas de posicionamento por satélite, como GPS, GLONASS, Galileo e BeiDou.",
+    "en": "Global Navigation Satellite System",
+    "module": "eletronica"
+  },
+  {
+    "term": "GPS",
+    "abbr": "GPS",
+    "def": "Sistema de posicionamento por satélite dos EUA; dá posição, velocidade e rumo no fundo.",
+    "en": "Global Positioning System",
+    "module": "eletronica"
+  },
+  {
+    "term": "GNSS diferencial",
+    "abbr": "DGNSS",
+    "def": "Uso de estações de referência em terra que transmitem correções para melhorar a precisão do GNSS (DGPS no caso do GPS).",
+    "en": "Differential GNSS",
+    "module": "eletronica"
+  },
+  {
+    "term": "Waypoint",
+    "abbr": "WPT",
+    "def": "Ponto de derrota gravado no GPS ou no plotter.",
+    "en": "Waypoint",
+    "module": "eletronica"
+  },
+  {
+    "term": "Rumo no fundo (GPS)",
+    "abbr": "COG",
+    "def": "Rumo efetivo sobre o fundo indicado pelo GNSS.",
+    "en": "Course over ground",
+    "module": "eletronica"
+  },
+  {
+    "term": "Velocidade no fundo (GPS)",
+    "abbr": "SOG",
+    "def": "Velocidade sobre o fundo indicada pelo GNSS.",
+    "en": "Speed over ground",
+    "module": "eletronica"
+  },
+  {
+    "term": "Diluição da precisão",
+    "abbr": "DOP",
+    "def": "Índice da geometria dos satélites; quanto menor, melhor a precisão da posição.",
+    "en": "Dilution of precision",
+    "module": "eletronica"
+  },
+  {
+    "term": "Chartplotter",
+    "def": "Aparelho que mostra a posição GNSS sobre uma carta eletrônica.",
+    "en": "Chartplotter",
+    "module": "eletronica"
+  },
+  {
+    "term": "Radar",
+    "def": "Equipamento que emite pulsos de micro-ondas e recebe ecos para medir marcação e distância de alvos.",
+    "en": "Radar",
+    "module": "eletronica"
+  },
+  {
+    "term": "Escala do radar",
+    "def": "Alcance selecionado na tela do radar, com anéis de distância.",
+    "en": "Range scale",
+    "module": "eletronica"
+  },
+  {
+    "term": "Anéis de distância",
+    "def": "Círculos fixos na tela do radar em intervalos conhecidos de distância.",
+    "en": "Range rings",
+    "module": "eletronica"
+  },
+  {
+    "term": "Anel variável de distância",
+    "abbr": "VRM",
+    "def": "Círculo ajustável na tela do radar para medir a distância de um eco.",
+    "en": "Variable range marker",
+    "module": "eletronica"
+  },
+  {
+    "term": "Cursor eletrônico de marcação",
+    "abbr": "EBL",
+    "def": "Linha ajustável a partir do centro da tela para medir a marcação de um eco.",
+    "en": "Electronic bearing line",
+    "module": "eletronica"
+  },
+  {
+    "term": "Ganho",
+    "def": "Controle da sensibilidade do receptor do radar.",
+    "en": "Gain",
+    "module": "eletronica"
+  },
+  {
+    "term": "Supressor de retorno do mar",
+    "def": "Controle que reduz os ecos das ondas perto do barco.",
+    "en": "Sea clutter control (STC)",
+    "module": "eletronica"
+  },
+  {
+    "term": "Supressor de chuva",
+    "def": "Controle que reduz os ecos de chuva na tela do radar.",
+    "en": "Rain clutter control (FTC)",
+    "module": "eletronica"
+  },
+  {
+    "term": "Proa para cima",
+    "def": "Modo de apresentação do radar com a proa sempre no alto da tela.",
+    "en": "Head-up",
+    "module": "eletronica"
+  },
+  {
+    "term": "Norte para cima",
+    "def": "Modo de apresentação do radar com o norte verdadeiro no alto da tela.",
+    "en": "North-up",
+    "module": "eletronica"
+  },
+  {
+    "term": "Ponto de maior aproximação",
+    "abbr": "CPA",
+    "def": "Menor distância a que um alvo passará do navio, mantidos rumos e velocidades.",
+    "en": "Closest point of approach",
+    "module": "eletronica"
+  },
+  {
+    "term": "Tempo até o ponto de maior aproximação",
+    "abbr": "TCPA",
+    "def": "Tempo que falta para o alvo chegar ao CPA.",
+    "en": "Time to CPA",
+    "module": "eletronica"
+  },
+  {
+    "term": "ARPA",
+    "abbr": "ARPA",
+    "def": "Recurso do radar que acompanha alvos e calcula automaticamente rumo, velocidade, CPA e TCPA.",
+    "en": "Automatic Radar Plotting Aid",
+    "module": "eletronica"
+  },
+  {
+    "term": "Refletor radar",
+    "def": "Peça metálica que aumenta o eco de um barco pequeno no radar dos outros.",
+    "en": "Radar reflector",
+    "module": "eletronica"
+  },
+  {
+    "term": "Ecobatímetro",
+    "def": "Equipamento que mede a profundidade pelo tempo de ida e volta de um pulso sonoro até o fundo.",
+    "en": "Echo sounder / depth sounder",
+    "module": "eletronica"
+  },
+  {
+    "term": "Transdutor",
+    "def": "Peça do ecobatímetro, no casco, que emite e recebe o pulso sonoro.",
+    "en": "Transducer",
+    "module": "eletronica"
+  },
+  {
+    "term": "Navegação batimétrica",
+    "def": "Uso das profundidades medidas e das isobatimétricas da carta para confirmar a posição.",
+    "en": "Depth contour navigation",
+    "module": "eletronica"
+  },
+  {
+    "term": "Sistema de Identificação Automática",
+    "abbr": "AIS",
+    "def": "Sistema que transmite e recebe por VHF identidade, posição, rumo e velocidade das embarcações.",
+    "en": "Automatic Identification System",
+    "module": "eletronica"
+  },
+  {
+    "term": "AIS-SART",
+    "def": "Transmissor de socorro que aparece como alvo especial nas telas de AIS próximas.",
+    "en": "AIS search and rescue transmitter",
+    "module": "eletronica"
+  },
+  {
+    "term": "Radiobaliza indicadora de posição de emergência",
+    "abbr": "EPIRB",
+    "def": "Transmissor de socorro em 406 MHz detectado pelos satélites Cospas-Sarsat, que informa a posição e a identidade da embarcação.",
+    "en": "Emergency Position-Indicating Radio Beacon",
+    "module": "eletronica"
+  },
+  {
+    "term": "EPIRB de liberação livre",
+    "def": "EPIRB que se solta e se aciona sozinha por um disparador hidrostático se o barco afundar.",
+    "en": "Float-free EPIRB",
+    "module": "eletronica"
+  },
+  {
+    "term": "Disparador hidrostático",
+    "def": "Dispositivo que libera EPIRB ou balsa pela pressão da água a poucos metros de profundidade.",
+    "en": "Hydrostatic release unit",
+    "module": "eletronica"
+  },
+  {
+    "term": "Cospas-Sarsat",
+    "def": "Sistema internacional de satélites que detecta radiobalizas de 406 MHz e repassa os alertas aos centros de salvamento.",
+    "en": "Cospas-Sarsat",
+    "module": "eletronica"
+  },
+  {
+    "term": "Respondedor radar",
+    "abbr": "SART",
+    "def": "Equipamento de socorro que responde ao radar em 9 GHz com uma linha de 12 pontos na tela.",
+    "en": "Search and Rescue Transponder",
+    "module": "eletronica"
+  },
+  {
+    "term": "Radiobaliza pessoal",
+    "abbr": "PLB",
+    "def": "Radiobaliza de 406 MHz de uso individual.",
+    "en": "Personal locator beacon",
+    "module": "eletronica"
+  },
+  {
+    "term": "Balizamento",
+    "def": "Conjunto de sinais fixos e flutuantes que indicam canais, perigos e áreas ao navegante.",
+    "en": "Buoyage",
+    "module": "balizamento"
+  },
+  {
+    "term": "IALA",
+    "abbr": "IALA",
+    "def": "Associação internacional de autoridades de faróis que padronizou o sistema de balizamento marítimo.",
+    "en": "International Association of Marine Aids to Navigation and Lighthouse Authorities",
+    "module": "balizamento"
+  },
+  {
+    "term": "Região B",
+    "def": "Região da IALA usada nas Américas, Japão, Coreia do Sul e Filipinas: encarnado a boreste de quem entra no porto.",
+    "en": "IALA Region B",
+    "module": "balizamento"
+  },
+  {
+    "term": "Região A",
+    "def": "Região da IALA usada na Europa, África, Austrália e boa parte da Ásia: encarnado a bombordo de quem entra.",
+    "en": "IALA Region A",
+    "module": "balizamento"
+  },
+  {
+    "term": "Sentido convencional do balizamento",
+    "def": "Sentido de quem vem do mar e entra no porto, rio ou canal; define bombordo e boreste dos sinais laterais.",
+    "en": "Conventional direction of buoyage",
+    "module": "balizamento"
+  },
+  {
+    "term": "Sinal lateral de boreste",
+    "def": "Na região B, encarnado, tope cônico e luz encarnada; deixa-se por boreste ao entrar.",
+    "en": "Starboard-hand mark (Region B)",
+    "module": "balizamento"
+  },
+  {
+    "term": "Sinal lateral de bombordo",
+    "def": "Na região B, verde, tope cilíndrico e luz verde; deixa-se por bombordo ao entrar.",
+    "en": "Port-hand mark (Region B)",
+    "module": "balizamento"
+  },
+  {
+    "term": "Canal preferencial",
+    "def": "Sinal lateral modificado que marca uma bifurcação e indica qual é o canal principal.",
+    "en": "Preferred channel mark",
+    "module": "balizamento"
+  },
+  {
+    "term": "Sinal cardinal",
+    "def": "Sinal amarelo e preto com dois cones no tope que indica de que lado (N, S, E ou W) estão as águas seguras em relação a um perigo.",
+    "en": "Cardinal mark",
+    "module": "balizamento"
+  },
+  {
+    "term": "Cardinal norte",
+    "def": "Cones apontados para cima, preto sobre amarelo, luz branca rápida contínua; passe pelo norte.",
+    "en": "North cardinal mark",
+    "module": "balizamento"
+  },
+  {
+    "term": "Cardinal sul",
+    "def": "Cones apontados para baixo, amarelo sobre preto, luz R(6)+LpL; passe pelo sul.",
+    "en": "South cardinal mark",
+    "module": "balizamento"
+  },
+  {
+    "term": "Cardinal leste",
+    "def": "Cones base com base, preto-amarelo-preto, luz R(3); passe pelo leste.",
+    "en": "East cardinal mark",
+    "module": "balizamento"
+  },
+  {
+    "term": "Cardinal oeste",
+    "def": "Cones vértice com vértice, amarelo-preto-amarelo, luz R(9); passe pelo oeste.",
+    "en": "West cardinal mark",
+    "module": "balizamento"
+  },
+  {
+    "term": "Sinal de perigo isolado",
+    "def": "Preto com faixas horizontais encarnadas, tope de duas esferas pretas e luz branca Lp(2); perigo pequeno com águas navegáveis em volta.",
+    "en": "Isolated danger mark",
+    "module": "balizamento"
+  },
+  {
+    "term": "Sinal de águas seguras",
+    "def": "Faixas verticais encarnadas e brancas, tope de uma esfera encarnada, luz branca isofásica, de ocultação, lampejo longo ou Mo(A).",
+    "en": "Safe water mark",
+    "module": "balizamento"
+  },
+  {
+    "term": "Sinal especial",
+    "def": "Amarelo, tope em X, luz amarela; marca áreas ou estruturas especiais, como cabos e áreas de exercício.",
+    "en": "Special mark",
+    "module": "balizamento"
+  },
+  {
+    "term": "Sinal de perigo novo",
+    "def": "Sinal para perigo recém-descoberto ainda não nas publicações, com faixas azuis e amarelas e luz alternada azul e amarela.",
+    "en": "Emergency wreck marking buoy",
+    "module": "balizamento"
+  },
+  {
+    "term": "Boia",
+    "def": "Sinal flutuante fundeado.",
+    "en": "Buoy",
+    "module": "balizamento"
+  },
+  {
+    "term": "Baliza",
+    "def": "Sinal fixo, cravado no fundo ou em terra.",
+    "en": "Beacon",
+    "module": "balizamento"
+  },
+  {
+    "term": "Tope",
+    "def": "Marca no alto da boia ou baliza (cone, cilindro, esfera, X) que ajuda a identificá-la de dia.",
+    "en": "Topmark",
+    "module": "balizamento"
+  },
+  {
+    "term": "Farol",
+    "def": "Estrutura em terra com luz de grande alcance usada para reconhecer a costa e obter posição.",
+    "en": "Lighthouse",
+    "module": "balizamento"
+  },
+  {
+    "term": "Farolete",
+    "def": "Luz de menor alcance, geralmente em estrutura simples, para balizar portos e canais.",
+    "en": "Minor light",
+    "module": "balizamento"
+  },
+  {
+    "term": "Barca-farol",
+    "def": "Embarcação fundeada que funciona como farol.",
+    "en": "Lightvessel / lightship",
+    "module": "balizamento"
+  },
+  {
+    "term": "Característica da luz",
+    "def": "Conjunto de ritmo, cor e período de uma luz, como Lp(2)B 10s.",
+    "en": "Light characteristic",
+    "module": "balizamento"
+  },
+  {
+    "term": "Luz fixa",
+    "abbr": "F",
+    "def": "Luz contínua e de intensidade constante.",
+    "en": "Fixed light (F)",
+    "module": "balizamento"
+  },
+  {
+    "term": "Luz de lampejos",
+    "abbr": "Lp",
+    "def": "Luz em que a duração do clarão é menor que a da escuridão.",
+    "en": "Flashing light (Fl)",
+    "module": "balizamento"
+  },
+  {
+    "term": "Lampejo longo",
+    "abbr": "LpL",
+    "def": "Lampejo com clarão de pelo menos 2 segundos.",
+    "en": "Long-flashing light (LFl)",
+    "module": "balizamento"
+  },
+  {
+    "term": "Luz de ocultações",
+    "abbr": "Oc",
+    "def": "Luz em que a duração do clarão é maior que a da escuridão.",
+    "en": "Occulting light (Oc)",
+    "module": "balizamento"
+  },
+  {
+    "term": "Luz isofásica",
+    "abbr": "Iso",
+    "def": "Luz com clarão e escuridão de mesma duração.",
+    "en": "Isophase light (Iso)",
+    "module": "balizamento"
+  },
+  {
+    "term": "Luz rápida",
+    "abbr": "R",
+    "def": "Luz com 50 ou 60 lampejos por minuto. Atenção: em inglês é Q (quick); R em inglês significa red.",
+    "en": "Quick light (Q)",
+    "module": "balizamento"
+  },
+  {
+    "term": "Luz muito rápida",
+    "abbr": "MR",
+    "def": "Luz com 100 ou 120 lampejos por minuto.",
+    "en": "Very quick light (VQ)",
+    "module": "balizamento"
+  },
+  {
+    "term": "Luz em código Morse",
+    "abbr": "Mo",
+    "def": "Luz que mostra uma letra em Morse, como Mo(A).",
+    "en": "Morse code light (Mo)",
+    "module": "balizamento"
+  },
+  {
+    "term": "Luz alternada",
+    "abbr": "Alt",
+    "def": "Luz que muda de cor na mesma sequência.",
+    "en": "Alternating light (Al)",
+    "module": "balizamento"
+  },
+  {
+    "term": "Período",
+    "def": "Tempo de um ciclo completo da característica da luz, em segundos.",
+    "en": "Period",
+    "module": "balizamento"
+  },
+  {
+    "term": "Luz de setor",
+    "def": "Luz que mostra cores diferentes em setores de horizonte, indicando canal seguro ou perigo.",
+    "en": "Sector light",
+    "module": "balizamento"
+  },
+  {
+    "term": "Alcance luminoso",
+    "def": "Maior distância a que uma luz pode ser vista, conforme sua intensidade e a visibilidade.",
+    "en": "Luminous range",
+    "module": "balizamento"
+  },
+  {
+    "term": "Alcance geográfico",
+    "def": "Maior distância a que uma luz pode ser vista por causa da curvatura da Terra, conforme altitude da luz e do observador.",
+    "en": "Geographical range",
+    "module": "balizamento"
+  },
+  {
+    "term": "Alcance nominal",
+    "def": "Alcance luminoso com visibilidade meteorológica de 10 milhas; é o alcance impresso nas cartas brasileiras.",
+    "en": "Nominal range",
+    "module": "balizamento"
+  },
+  {
+    "term": "Encarnado",
+    "abbr": "E",
+    "def": "Termo da Marinha para a cor vermelha de luzes e sinais. Na abreviatura de luz brasileira, E = encarnada.",
+    "en": "Red (R)",
+    "module": "balizamento"
+  },
+  {
+    "term": "Verde",
+    "abbr": "V",
+    "def": "Cor das luzes e sinais de bombordo na região B; abreviatura V nas cartas brasileiras.",
+    "en": "Green (G)",
+    "module": "balizamento"
+  },
+  {
+    "term": "Branca",
+    "abbr": "B",
+    "def": "Cor de luz branca; abreviatura B nas cartas brasileiras.",
+    "en": "White (W)",
+    "module": "balizamento"
+  },
+  {
+    "term": "Amarela",
+    "abbr": "A",
+    "def": "Cor de luz amarela, usada nos sinais especiais. Na Carta 12000 a abreviatura é A; \"Am\" é âmbar (e, na natureza do fundo, areia média). Algumas apostilas escrevem \"Am\" para amarela.",
+    "en": "Yellow (Y)",
+    "module": "balizamento"
+  },
+  {
+    "term": "Sinal de cerração",
+    "def": "Sinal sonoro de terra ou de boia (sino, apito, sereia) para visibilidade restrita.",
+    "en": "Fog signal",
+    "module": "balizamento"
+  },
+  {
+    "term": "RIPEAM",
+    "abbr": "RIPEAM",
+    "def": "Regulamento Internacional para Evitar Abalroamentos no Mar, de 1972, versão brasileira do COLREG.",
+    "en": "COLREGs / International Regulations for Preventing Collisions at Sea",
+    "module": "ripeam"
+  },
+  {
+    "term": "Abalroamento",
+    "def": "Colisão entre embarcações.",
+    "en": "Collision",
+    "module": "ripeam"
+  },
+  {
+    "term": "Embarcação de propulsão mecânica",
+    "def": "Qualquer embarcação movida por máquinas; um veleiro com motor ligado é de propulsão mecânica.",
+    "en": "Power-driven vessel",
+    "module": "ripeam"
+  },
+  {
+    "term": "Embarcação a vela",
+    "def": "Embarcação sob vela sem usar máquinas de propulsão.",
+    "en": "Sailing vessel",
+    "module": "ripeam"
+  },
+  {
+    "term": "Embarcação sem governo",
+    "def": "Embarcação que, por circunstância excepcional, não consegue manobrar como exige o RIPEAM.",
+    "en": "Vessel not under command (NUC)",
+    "module": "ripeam"
+  },
+  {
+    "term": "Embarcação com capacidade de manobra restrita",
+    "def": "Embarcação que, pela natureza do trabalho, não pode sair do caminho, como dragas e embarcações rebocando com restrição.",
+    "en": "Vessel restricted in her ability to manoeuvre (RAM)",
+    "module": "ripeam"
+  },
+  {
+    "term": "Embarcação restrita devido ao seu calado",
+    "def": "Embarcação de propulsão mecânica que, pelo calado, não pode se afastar do rumo que segue.",
+    "en": "Vessel constrained by her draught",
+    "module": "ripeam"
+  },
+  {
+    "term": "Embarcação engajada na pesca",
+    "def": "Embarcação pescando com redes, linhas ou aparelhos que restringem a manobra.",
+    "en": "Vessel engaged in fishing",
+    "module": "ripeam"
+  },
+  {
+    "term": "Em movimento",
+    "def": "Embarcação que não está fundeada, amarrada a terra ou encalhada; pode estar parada na água.",
+    "en": "Underway",
+    "module": "ripeam"
+  },
+  {
+    "term": "Com seguimento",
+    "def": "Embarcação em movimento que se desloca na água.",
+    "en": "Making way",
+    "module": "ripeam"
+  },
+  {
+    "term": "Vigilância",
+    "def": "Obrigação de manter vigia visual e auditiva e por todos os meios disponíveis (Regra 5).",
+    "en": "Look-out",
+    "module": "ripeam"
+  },
+  {
+    "term": "Velocidade de segurança",
+    "def": "Velocidade que permite ação eficaz para evitar abalroamento e parar a distância adequada (Regra 6).",
+    "en": "Safe speed",
+    "module": "ripeam"
+  },
+  {
+    "term": "Risco de abalroamento",
+    "def": "Existe quando a marcação de outra embarcação que se aproxima não varia de forma apreciável (Regra 7).",
+    "en": "Risk of collision",
+    "module": "ripeam"
+  },
+  {
+    "term": "Embarcação que manobra",
+    "def": "Embarcação obrigada a se manter fora do caminho da outra, com ação antecipada e substancial.",
+    "en": "Give-way vessel",
+    "module": "ripeam"
+  },
+  {
+    "term": "Embarcação que mantém rumo e velocidade",
+    "def": "Embarcação que deve manter rumo e velocidade, podendo agir se a outra não manobrar.",
+    "en": "Stand-on vessel",
+    "module": "ripeam"
+  },
+  {
+    "term": "Roda a roda",
+    "def": "Situação em que duas embarcações de propulsão mecânica se aproximam em rumos opostos; ambas guinam para boreste.",
+    "en": "Head-on situation",
+    "module": "ripeam"
+  },
+  {
+    "term": "Rumos cruzados",
+    "def": "Situação em que duas embarcações de propulsão mecânica se cruzam; manobra quem vê a outra por boreste.",
+    "en": "Crossing situation",
+    "module": "ripeam"
+  },
+  {
+    "term": "Ultrapassagem",
+    "def": "Situação de quem se aproxima de outra vindo de mais de 22,5° por ante a ré do través dela; quem ultrapassa sempre manobra.",
+    "en": "Overtaking",
+    "module": "ripeam"
+  },
+  {
+    "term": "Canal estreito",
+    "def": "Passagem em que as embarcações devem se manter o mais próximo possível do limite exterior que fica a boreste (Regra 9).",
+    "en": "Narrow channel",
+    "module": "ripeam"
+  },
+  {
+    "term": "Esquema de separação de tráfego",
+    "def": "Área com faixas de tráfego de sentido único estabelecidas pela IMO (Regra 10).",
+    "en": "Traffic separation scheme (TSS)",
+    "module": "ripeam"
+  },
+  {
+    "term": "Visibilidade restrita",
+    "def": "Condição em que a visibilidade fica reduzida por nevoeiro, chuva ou fumaça (Regra 19).",
+    "en": "Restricted visibility",
+    "module": "ripeam"
+  },
+  {
+    "term": "Luz de mastro",
+    "def": "Luz branca no eixo da embarcação visível num arco de 225° pela proa.",
+    "en": "Masthead light",
+    "module": "ripeam"
+  },
+  {
+    "term": "Luzes de bordos",
+    "def": "Luz verde a boreste e encarnada a bombordo, cada uma num arco de 112,5°.",
+    "en": "Sidelights",
+    "module": "ripeam"
+  },
+  {
+    "term": "Luz de alcançado",
+    "def": "Luz branca na popa visível num arco de 135°.",
+    "en": "Sternlight",
+    "module": "ripeam"
+  },
+  {
+    "term": "Luz de reboque",
+    "def": "Luz amarela com as características da luz de alcançado, exibida acima dela por quem reboca.",
+    "en": "Towing light",
+    "module": "ripeam"
+  },
+  {
+    "term": "Luz circular",
+    "def": "Luz visível em todo o horizonte, 360°.",
+    "en": "All-round light",
+    "module": "ripeam"
+  },
+  {
+    "term": "Marca",
+    "def": "Sinal diurno de forma definida (esfera, cone, cilindro, losango) que indica situação ou atividade.",
+    "en": "Day shape",
+    "module": "ripeam"
+  },
+  {
+    "term": "Apito curto",
+    "def": "Som de cerca de 1 segundo.",
+    "en": "Short blast",
+    "module": "ripeam"
+  },
+  {
+    "term": "Apito longo",
+    "def": "Som de 4 a 6 segundos.",
+    "en": "Prolonged blast",
+    "module": "ripeam"
+  },
+  {
+    "term": "Sinais de manobra",
+    "def": "Um apito curto: guinando para boreste; dois: para bombordo; três: dando atrás (Regra 34).",
+    "en": "Manoeuvring signals",
+    "module": "ripeam"
+  },
+  {
+    "term": "Sinal de dúvida",
+    "def": "Pelo menos cinco apitos curtos e rápidos, quando não se entende a intenção da outra embarcação.",
+    "en": "Doubt / danger signal",
+    "module": "ripeam"
+  },
+  {
+    "term": "Sinais de perigo",
+    "def": "Sinais do Anexo IV que indicam embarcação em perigo e pedindo socorro, como foguete encarnado com paraquedas.",
+    "en": "Distress signals",
+    "module": "ripeam"
+  },
+  {
+    "term": "Fundeada",
+    "def": "Embarcação presa ao fundo pela âncora; de dia exibe uma esfera e à noite luz branca circular.",
+    "en": "At anchor",
+    "module": "ripeam"
+  },
+  {
+    "term": "Encalhada",
+    "def": "Embarcação apoiada no fundo; exibe luzes de fundeado e duas luzes encarnadas circulares, ou três esferas de dia.",
+    "en": "Aground",
+    "module": "ripeam"
+  },
+  {
+    "term": "Pressão atmosférica",
+    "def": "Peso da coluna de ar sobre um ponto, medido em hectopascais (hPa).",
+    "en": "Atmospheric pressure",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Barômetro",
+    "def": "Instrumento que mede a pressão atmosférica; a tendência de queda indica piora do tempo.",
+    "en": "Barometer",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Barógrafo",
+    "def": "Barômetro que registra a pressão num gráfico ao longo do tempo.",
+    "en": "Barograph",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Anemômetro",
+    "def": "Instrumento que mede a velocidade do vento.",
+    "en": "Anemometer",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Termômetro",
+    "def": "Instrumento que mede a temperatura do ar ou da água.",
+    "en": "Thermometer",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Psicrômetro",
+    "def": "Par de termômetros de bulbo seco e úmido usado para medir a umidade do ar.",
+    "en": "Psychrometer",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Higrômetro",
+    "def": "Instrumento que mede a umidade relativa do ar.",
+    "en": "Hygrometer",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Isóbara",
+    "def": "Linha que une pontos de mesma pressão numa carta sinótica; isóbaras juntas indicam vento forte.",
+    "en": "Isobar",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Carta sinótica",
+    "def": "Mapa com pressão, frentes e ventos num mesmo horário, base da previsão do tempo.",
+    "en": "Synoptic chart / surface pressure chart",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Alta pressão",
+    "abbr": "A",
+    "def": "Centro de pressão alta; no hemisfério sul o vento gira em sentido anti-horário em torno dela.",
+    "en": "High / anticyclone",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Baixa pressão",
+    "abbr": "B",
+    "def": "Centro de pressão baixa; no hemisfério sul o vento gira em sentido horário em torno dela.",
+    "en": "Low / depression",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Anticiclone Subtropical do Atlântico Sul",
+    "abbr": "ASAS",
+    "def": "Alta semipermanente sobre o Atlântico Sul que gera os ventos de NE a E predominantes em boa parte da costa brasileira.",
+    "en": "South Atlantic Subtropical High",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Frente fria",
+    "def": "Borda de uma massa de ar frio que avança; no Sul e Sudeste traz rondada do vento para SW e S, chuva e mar grosso.",
+    "en": "Cold front",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Frente quente",
+    "def": "Borda de uma massa de ar quente que avança sobre ar mais frio, com nebulosidade estratiforme.",
+    "en": "Warm front",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Frente estacionária",
+    "def": "Frente que quase não se desloca.",
+    "en": "Stationary front",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Frente oclusa",
+    "def": "Frente formada quando a fria alcança a quente.",
+    "en": "Occluded front",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Massa de ar",
+    "def": "Grande volume de ar com temperatura e umidade quase uniformes.",
+    "en": "Air mass",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Ciclone extratropical",
+    "def": "Baixa pressão de latitudes médias associada a frentes, frequente no Sul e Sudeste, com ventos fortes e ressaca.",
+    "en": "Extratropical cyclone",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Zona de Convergência Intertropical",
+    "abbr": "ZCIT",
+    "def": "Faixa de baixa pressão perto do equador onde convergem os alísios, com trovoadas e calmarias.",
+    "en": "Intertropical Convergence Zone (ITCZ)",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Ventos alísios",
+    "def": "Ventos regulares de leste que sopram dos anticiclones subtropicais para o equador.",
+    "en": "Trade winds",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Brisa marítima",
+    "def": "Vento que sopra do mar para a terra durante o dia.",
+    "en": "Sea breeze",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Brisa terrestre",
+    "def": "Vento que sopra da terra para o mar à noite.",
+    "en": "Land breeze",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Rajada",
+    "def": "Aumento súbito e curto da velocidade do vento.",
+    "en": "Gust",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Escala Beaufort",
+    "def": "Escala de 0 a 12 que relaciona a força do vento ao estado do mar.",
+    "en": "Beaufort scale",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Vento",
+    "def": "Ar em movimento; sua direção é dada de onde ele vem.",
+    "en": "Wind",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Rondar",
+    "def": "Mudança da direção do vento.",
+    "en": "Veer / back (wind shift)",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Nevoeiro",
+    "def": "Gotículas de água em suspensão junto à superfície que reduzem a visibilidade a menos de 1 km.",
+    "en": "Fog",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Nevoeiro de advecção",
+    "def": "Nevoeiro formado quando ar quente e úmido passa sobre água mais fria; é o nevoeiro típico do mar.",
+    "en": "Advection fog / sea fog",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Nevoeiro de radiação",
+    "def": "Nevoeiro formado em noites claras e calmas pelo resfriamento do solo; comum em terra e baías.",
+    "en": "Radiation fog",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Névoa úmida",
+    "def": "Gotículas em suspensão com visibilidade entre 1 e 5 km.",
+    "en": "Mist",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Ponto de orvalho",
+    "def": "Temperatura em que o ar fica saturado; perto da temperatura do ar, há risco de nevoeiro.",
+    "en": "Dew point",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Cúmulo-nimbo",
+    "abbr": "Cb",
+    "def": "Nuvem de trovoada de grande desenvolvimento vertical, com rajadas, raios e pancadas.",
+    "en": "Cumulonimbus",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Cirro",
+    "abbr": "Ci",
+    "def": "Nuvem alta e fibrosa de cristais de gelo; muitas vezes anuncia a aproximação de uma frente.",
+    "en": "Cirrus",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Estrato",
+    "abbr": "St",
+    "def": "Nuvem baixa em camada uniforme, às vezes com garoa.",
+    "en": "Stratus",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Imagem de satélite",
+    "def": "Imagem visível ou infravermelha que mostra nuvens e sistemas frontais.",
+    "en": "Satellite image",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Aviso de mau tempo",
+    "def": "Alerta da Marinha de vento forte, mar grosso ou ressaca para áreas da costa.",
+    "en": "Gale / storm warning",
+    "module": "meteorologia"
+  },
+  {
+    "term": "METEOROMARINHA",
+    "def": "Boletim de previsão do tempo para a navegação emitido duas vezes ao dia pelo CHM para a METAREA V.",
+    "en": "Marine weather bulletin",
+    "module": "meteorologia"
+  },
+  {
+    "term": "METAREA V",
+    "def": "Área marítima sob responsabilidade do Brasil para avisos meteorológicos e de navegação.",
+    "en": "METAREA V",
+    "module": "meteorologia"
+  },
+  {
+    "term": "NAVTEX",
+    "abbr": "NAVTEX",
+    "def": "Sistema que transmite avisos de navegação e meteorológicos em texto na frequência de 518 kHz.",
+    "en": "NAVTEX",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Mar grosso",
+    "def": "Estado do mar com ondas altas que dificultam a navegação de embarcações pequenas.",
+    "en": "Rough sea",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Marulho",
+    "def": "Ondulação gerada longe da área, por ventos distantes.",
+    "en": "Swell",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Vaga",
+    "def": "Onda gerada pelo vento local.",
+    "en": "Wind wave / sea",
+    "module": "meteorologia"
+  },
+  {
+    "term": "Estabilidade",
+    "def": "Capacidade da embarcação de voltar à posição direita depois de inclinada.",
+    "en": "Stability",
+    "module": "estabilidade"
+  },
+  {
+    "term": "Flutuabilidade",
+    "def": "Capacidade da embarcação de flutuar, dada pelo empuxo da água.",
+    "en": "Buoyancy",
+    "module": "estabilidade"
+  },
+  {
+    "term": "Reserva de flutuabilidade",
+    "def": "Volume estanque acima da linha d'água; quanto maior, mais carga e água embarcada o barco suporta.",
+    "en": "Reserve buoyancy",
+    "module": "estabilidade"
+  },
+  {
+    "term": "Empuxo",
+    "def": "Força vertical para cima igual ao peso da água deslocada (princípio de Arquimedes).",
+    "en": "Buoyant force",
+    "module": "estabilidade"
+  },
+  {
+    "term": "Deslocamento",
+    "def": "Peso da embarcação, igual ao peso da água que ela desloca.",
+    "en": "Displacement",
+    "module": "estabilidade"
+  },
+  {
+    "term": "Centro de gravidade",
+    "abbr": "G",
+    "def": "Ponto onde se considera aplicado o peso total da embarcação.",
+    "en": "Centre of gravity",
+    "module": "estabilidade"
+  },
+  {
+    "term": "Centro de carena",
+    "abbr": "B",
+    "def": "Centro do volume submerso, onde se aplica o empuxo; move-se quando o barco aderna.",
+    "en": "Centre of buoyancy",
+    "module": "estabilidade"
+  },
+  {
+    "term": "Metacentro",
+    "abbr": "M",
+    "def": "Ponto em torno do qual oscila a linha de ação do empuxo em pequenas inclinações.",
+    "en": "Metacentre",
+    "module": "estabilidade"
+  },
+  {
+    "term": "Altura metacêntrica",
+    "abbr": "GM",
+    "def": "Distância entre G e M; positiva e moderada indica estabilidade inicial adequada.",
+    "en": "Metacentric height",
+    "module": "estabilidade"
+  },
+  {
+    "term": "Braço de endireitamento",
+    "abbr": "GZ",
+    "def": "Distância entre as linhas de ação do peso e do empuxo quando o barco aderna; cria o momento que o endireita.",
+    "en": "Righting lever",
+    "module": "estabilidade"
+  },
+  {
+    "term": "Curva de estabilidade",
+    "def": "Gráfico do braço de endireitamento em função do ângulo de inclinação.",
+    "en": "Stability curve / GZ curve",
+    "module": "estabilidade"
+  },
+  {
+    "term": "Ângulo de estabilidade nula",
+    "def": "Inclinação a partir da qual o barco não volta mais e emborca.",
+    "en": "Angle of vanishing stability",
+    "module": "estabilidade"
+  },
+  {
+    "term": "Banda",
+    "def": "Inclinação permanente para um bordo causada por peso mal distribuído.",
+    "en": "List",
+    "module": "estabilidade"
+  },
+  {
+    "term": "Adernamento",
+    "def": "Inclinação transversal da embarcação, temporária ou permanente.",
+    "en": "Heel",
+    "module": "estabilidade"
+  },
+  {
+    "term": "Banda permanente por GM negativo",
+    "def": "Inclinação em que o barco fica 'mole' para um bordo e outro por ter G acima de M.",
+    "en": "Angle of loll",
+    "module": "estabilidade"
+  },
+  {
+    "term": "Superfície livre",
+    "def": "Líquido solto num tanque ou porão que se desloca com o balanço e reduz a estabilidade.",
+    "en": "Free surface effect",
+    "module": "estabilidade"
+  },
+  {
+    "term": "Calado",
+    "def": "Distância vertical da linha d'água até a parte mais baixa da quilha.",
+    "en": "Draught / draft",
+    "module": "estabilidade"
+  },
+  {
+    "term": "Borda livre",
+    "def": "Distância vertical da linha d'água até o convés.",
+    "en": "Freeboard",
+    "module": "estabilidade"
+  },
+  {
+    "term": "Trim",
+    "def": "Diferença entre o calado a vante e a ré.",
+    "en": "Trim",
+    "module": "estabilidade"
+  },
+  {
+    "term": "Balanço",
+    "def": "Movimento de inclinação de um bordo para outro.",
+    "en": "Roll",
+    "module": "estabilidade"
+  },
+  {
+    "term": "Caturro",
+    "def": "Movimento de subida e descida alternada de proa e popa.",
+    "en": "Pitch",
+    "module": "estabilidade"
+  },
+  {
+    "term": "Emborcar",
+    "def": "Virar a embarcação de quilha para cima.",
+    "en": "Capsize",
+    "module": "estabilidade"
+  },
+  {
+    "term": "Estanqueidade",
+    "def": "Condição de não deixar passar água.",
+    "en": "Watertightness",
+    "module": "estabilidade"
+  },
+  {
+    "term": "Linha d'água",
+    "def": "Linha em que a superfície da água toca o casco.",
+    "en": "Waterline",
+    "module": "estabilidade"
+  },
+  {
+    "term": "VHF marítimo",
+    "abbr": "VHF",
+    "def": "Faixa de rádio de 156 a 174 MHz usada nas comunicações de curta distância no mar, com alcance próximo da linha de visada.",
+    "en": "Marine VHF",
+    "module": "comunicacoes"
+  },
+  {
+    "term": "Canal 16",
+    "def": "Canal de VHF (156,8 MHz) de socorro, urgência, segurança e chamada.",
+    "en": "Channel 16",
+    "module": "comunicacoes"
+  },
+  {
+    "term": "Canal 70",
+    "def": "Canal de VHF reservado à chamada seletiva digital (DSC); não se usa para voz.",
+    "en": "Channel 70",
+    "module": "comunicacoes"
+  },
+  {
+    "term": "Chamada seletiva digital",
+    "abbr": "DSC",
+    "def": "Sistema que envia alertas e chamadas digitais com identificação e posição, incluindo o botão de socorro.",
+    "en": "Digital Selective Calling",
+    "module": "comunicacoes"
+  },
+  {
+    "term": "MMSI",
+    "abbr": "MMSI",
+    "def": "Número de nove dígitos que identifica uma estação de rádio marítima no DSC e no AIS.",
+    "en": "Maritime Mobile Service Identity",
+    "module": "comunicacoes"
+  },
+  {
+    "term": "GMDSS",
+    "abbr": "GMDSS",
+    "def": "Sistema Marítimo Global de Socorro e Segurança, que integra rádio, satélites e radiobalizas.",
+    "en": "Global Maritime Distress and Safety System",
+    "module": "comunicacoes"
+  },
+  {
+    "term": "MAYDAY",
+    "def": "Palavra de socorro para perigo grave e iminente à embarcação ou a pessoas, pedindo ajuda imediata.",
+    "en": "Mayday (distress)",
+    "module": "comunicacoes"
+  },
+  {
+    "term": "PAN PAN",
+    "def": "Palavra de urgência para situação séria sem perigo iminente, como avaria ou doença a bordo.",
+    "en": "Pan-pan (urgency)",
+    "module": "comunicacoes"
+  },
+  {
+    "term": "SÉCURITÉ",
+    "def": "Palavra de segurança para avisos à navegação ou meteorológicos.",
+    "en": "Sécurité (safety)",
+    "module": "comunicacoes"
+  },
+  {
+    "term": "MAYDAY RELAY",
+    "def": "Retransmissão de um socorro por outra estação.",
+    "en": "Mayday relay",
+    "module": "comunicacoes"
+  },
+  {
+    "term": "SEELONCE MAYDAY",
+    "def": "Ordem de silêncio no canal durante um tráfego de socorro.",
+    "en": "Seelonce Mayday",
+    "module": "comunicacoes"
+  },
+  {
+    "term": "Alfabeto fonético",
+    "def": "Palavras-código para soletrar letras no rádio: Alfa, Bravo, Charlie e assim por diante.",
+    "en": "Phonetic alphabet",
+    "module": "comunicacoes"
+  },
+  {
+    "term": "Indicativo de chamada",
+    "def": "Identificação de rádio de uma estação.",
+    "en": "Call sign",
+    "module": "comunicacoes"
+  },
+  {
+    "term": "Estação costeira",
+    "def": "Estação de rádio em terra do serviço móvel marítimo.",
+    "en": "Coast station",
+    "module": "comunicacoes"
+  },
+  {
+    "term": "RENEC",
+    "abbr": "RENEC",
+    "def": "Rede Nacional de Estações Costeiras, que mantém escuta e transmite avisos na costa brasileira.",
+    "en": "Brazilian national network of coast stations",
+    "module": "comunicacoes"
+  },
+  {
+    "term": "SALVAMAR BRASIL",
+    "def": "Centro de coordenação de busca e salvamento marítimo da Marinha do Brasil.",
+    "en": "Brazilian Maritime Rescue Coordination Centre (MRCC)",
+    "module": "comunicacoes"
+  },
+  {
+    "term": "Busca e salvamento",
+    "abbr": "SAR",
+    "def": "Operações para localizar e resgatar pessoas em perigo.",
+    "en": "Search and rescue",
+    "module": "comunicacoes"
+  },
+  {
+    "term": "Câmbio",
+    "def": "Palavra de procedimento que indica fim da fala, aguardando resposta.",
+    "en": "Over",
+    "module": "comunicacoes"
+  },
+  {
+    "term": "Terminado",
+    "def": "Palavra de procedimento que encerra a comunicação.",
+    "en": "Out",
+    "module": "comunicacoes"
+  },
+  {
+    "term": "Silêncio de rádio",
+    "def": "Proibição de transmitir num canal para não interferir em um socorro.",
+    "en": "Radio silence",
+    "module": "comunicacoes"
+  },
+  {
+    "term": "Chamada de rotina",
+    "def": "Chamada comum, feita no 16 ou canal de trabalho, passando logo a um canal intership.",
+    "en": "Routine call",
+    "module": "comunicacoes"
+  },
+  {
+    "term": "Potência baixa",
+    "def": "Ajuste de 1 W do VHF, usado para comunicações próximas e em portos.",
+    "en": "Low power",
+    "module": "comunicacoes"
+  },
+  {
+    "term": "Salvatagem",
+    "def": "Conjunto de equipamentos e procedimentos para salvar vidas no mar.",
+    "en": "Life-saving appliances",
+    "module": "sobrevivencia"
+  },
+  {
+    "term": "Colete salva-vidas",
+    "def": "Equipamento individual que mantém a pessoa flutuando com a cabeça fora d'água; classes definidas na NORMAM-211.",
+    "en": "Lifejacket / PFD",
+    "module": "sobrevivencia"
+  },
+  {
+    "term": "Boia circular",
+    "def": "Boia em anel lançada a quem caiu na água, muitas vezes com retinida.",
+    "en": "Lifebuoy / ring buoy",
+    "module": "sobrevivencia"
+  },
+  {
+    "term": "Retinida",
+    "def": "Cabo fino flutuante preso à boia ou lançado para alcançar quem está na água.",
+    "en": "Heaving line",
+    "module": "sobrevivencia"
+  },
+  {
+    "term": "Balsa salva-vidas",
+    "def": "Embarcação inflável de abandono com cobertura e palamenta.",
+    "en": "Liferaft",
+    "module": "sobrevivencia"
+  },
+  {
+    "term": "Palamenta",
+    "def": "Conjunto de equipamentos que acompanham a balsa ou bote: âncora flutuante, faca, bomba, sinalizadores, água e ração.",
+    "en": "Liferaft equipment pack",
+    "module": "sobrevivencia"
+  },
+  {
+    "term": "Bote de abandono",
+    "def": "Embarcação rígida ou inflável usada para abandonar o navio.",
+    "en": "Lifeboat / survival craft",
+    "module": "sobrevivencia"
+  },
+  {
+    "term": "Âncora flutuante",
+    "def": "Cone ou saco de lona lançado da balsa para reduzir a deriva e manter a balsa aproada.",
+    "en": "Sea anchor / drogue",
+    "module": "sobrevivencia"
+  },
+  {
+    "term": "Pirotécnicos",
+    "def": "Sinais de socorro com fogo ou fumaça: foguete com paraquedas, facho de mão e sinal fumígeno.",
+    "en": "Pyrotechnics / flares",
+    "module": "sobrevivencia"
+  },
+  {
+    "term": "Foguete manual estrela vermelha com paraquedas",
+    "def": "Pirotécnico que sobe cerca de 300 m e mostra luz encarnada; visível de longe à noite.",
+    "en": "Red parachute rocket",
+    "module": "sobrevivencia"
+  },
+  {
+    "term": "Facho manual",
+    "def": "Pirotécnico de mão com luz encarnada para indicar a posição a quem já está perto.",
+    "en": "Red hand flare",
+    "module": "sobrevivencia"
+  },
+  {
+    "term": "Sinal fumígeno",
+    "def": "Pirotécnico de fumaça laranja para uso de dia.",
+    "en": "Orange smoke signal",
+    "module": "sobrevivencia"
+  },
+  {
+    "term": "Hipotermia",
+    "def": "Queda perigosa da temperatura do corpo pela exposição ao frio ou à água.",
+    "en": "Hypothermia",
+    "module": "sobrevivencia"
+  },
+  {
+    "term": "Choque térmico",
+    "def": "Reação de suspiro e respiração ofegante no primeiro minuto em água fria, com risco de afogamento.",
+    "en": "Cold water shock",
+    "module": "sobrevivencia"
+  },
+  {
+    "term": "Posição HELP",
+    "def": "Posição de proteção contra o frio na água, com braços e pernas recolhidos junto ao corpo.",
+    "en": "HELP position (Heat Escape Lessening Posture)",
+    "module": "sobrevivencia"
+  },
+  {
+    "term": "Posição de grupo",
+    "def": "Náufragos abraçados em círculo para conservar calor e ser mais visíveis.",
+    "en": "Huddle position",
+    "module": "sobrevivencia"
+  },
+  {
+    "term": "Homem ao mar",
+    "def": "Situação em que alguém cai na água; grite, aponte, lance boia e marque a posição no GPS.",
+    "en": "Man overboard (MOB)",
+    "module": "sobrevivencia"
+  },
+  {
+    "term": "Abandono",
+    "def": "Saída organizada da embarcação em perigo para a balsa ou bote.",
+    "en": "Abandon ship",
+    "module": "sobrevivencia"
+  },
+  {
+    "term": "Desvirar a balsa",
+    "def": "Procedimento para endireitar uma balsa emborcada puxando pela fita de desvirar.",
+    "en": "Righting a capsized liferaft",
+    "module": "sobrevivencia"
+  },
+  {
+    "term": "Desidratação",
+    "def": "Perda de água do corpo; no mar, não beba água salgada.",
+    "en": "Dehydration",
+    "module": "sobrevivencia"
+  },
+  {
+    "term": "Extintor",
+    "def": "Equipamento portátil para combater princípio de incêndio a bordo.",
+    "en": "Fire extinguisher",
+    "module": "sobrevivencia"
+  },
+  {
+    "term": "Kit de primeiros socorros",
+    "def": "Material de pronto atendimento exigido a bordo.",
+    "en": "First aid kit",
+    "module": "sobrevivencia"
+  },
+  {
+    "term": "Colete autoinflável",
+    "def": "Colete que infla com cilindro de CO2, manual ou automaticamente ao contato com a água.",
+    "en": "Inflatable lifejacket",
+    "module": "sobrevivencia"
+  },
+  {
+    "term": "Espelho de sinalização",
+    "def": "Espelho usado para refletir o sol em direção a aeronaves ou navios.",
+    "en": "Signalling mirror",
+    "module": "sobrevivencia"
+  }
+]

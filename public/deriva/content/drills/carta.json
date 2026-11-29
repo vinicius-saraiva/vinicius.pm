@@ -1,0 +1,543 @@
+[
+ {
+  "id": "carta-d001",
+  "module": "carta",
+  "lesson": "carta-01-mercator",
+  "type": "tf",
+  "statement": "Na carta de Mercator, a loxodromia (linha de rumo constante) aparece como uma linha reta.",
+  "answer": true,
+  "explanation": "Mercator é conforme e tem meridianos retos e paralelos entre si; por isso a linha de rumo constante vira reta e o rumo se mede direto com o meridiano."
+ },
+ {
+  "id": "carta-d002",
+  "module": "carta",
+  "lesson": "carta-01-mercator",
+  "type": "tf",
+  "statement": "Na carta de Mercator, a distância se mede na escala da borda inferior, que é constante.",
+  "answer": false,
+  "explanation": "A borda inferior é a escala de **longitudes**. Distância se mede na escala de **latitudes** (bordas laterais), na altura do trecho, porque 1' de latitude = 1 M."
+ },
+ {
+  "id": "carta-d003",
+  "module": "carta",
+  "lesson": "carta-02-escalas",
+  "type": "tf",
+  "statement": "Uma carta na escala 1:300.000 tem escala maior que um plano na escala 1:25.000.",
+  "answer": false,
+  "explanation": "Quanto **maior o denominador, menor a escala**. 1:25.000 é a escala maior: cobre área menor com mais detalhe."
+ },
+ {
+  "id": "carta-d004",
+  "module": "carta",
+  "lesson": "carta-02-escalas",
+  "type": "tf",
+  "statement": "Uma carta na escala 1:300.000 é classificada pela DHN como carta de pequenos trechos.",
+  "answer": true,
+  "explanation": "Pequenos trechos vão de 1:500.000 a 1:150.000, faixa que contém 1:300.000. São cartas de navegação costeira."
+ },
+ {
+  "id": "carta-d005",
+  "module": "carta",
+  "lesson": "carta-02-escalas",
+  "type": "match",
+  "prompt": "Associe a escala à classificação da DHN",
+  "pairs": [
+   [
+    "1:2.000.000",
+    "Grandes trechos"
+   ],
+   [
+    "1:800.000",
+    "Médios trechos"
+   ],
+   [
+    "1:300.000",
+    "Pequenos trechos"
+   ],
+   [
+    "1:100.000",
+    "Particular de aproximação"
+   ]
+  ],
+  "explanation": "Grandes trechos: 1:3.000.000 a 1:1.500.000; médios: 1:1.500.000 a 1:500.000; pequenos: 1:500.000 a 1:150.000; aproximação: em geral entre 1:150.000 e 1:50.000."
+ },
+ {
+  "id": "carta-d006",
+  "module": "carta",
+  "lesson": "carta-02-escalas",
+  "type": "order",
+  "prompt": "Ordene da maior para a menor escala",
+  "items": [
+   "1:10.000",
+   "1:50.000",
+   "1:300.000",
+   "1:1.000.000"
+  ],
+  "explanation": "Maior escala = menor denominador. 1:10.000 mostra mais detalhe; 1:1.000.000 cobre área enorme com pouco detalhe."
+ },
+ {
+  "id": "carta-d007",
+  "module": "carta",
+  "lesson": "carta-02-escalas",
+  "type": "numeric",
+  "prompt": "Carta na escala 1:50.000. Uma medida de 12 mm na carta corresponde a quantos metros no terreno?",
+  "answer": 600,
+  "tolerance": 0,
+  "unit": "m",
+  "explanation": "1 mm na carta = 50.000 mm = 50 m. 12 × 50 m = **600 m**."
+ },
+ {
+  "id": "carta-d008",
+  "module": "carta",
+  "lesson": "carta-02-escalas",
+  "type": "numeric",
+  "prompt": "Plano na escala 1:25.000. Quantos milímetros ocupa na carta uma distância real de 1 km?",
+  "answer": 40,
+  "tolerance": 0,
+  "unit": "mm",
+  "explanation": "1 km = 1.000.000 mm. 1.000.000 / 25.000 = **40 mm**."
+ },
+ {
+  "id": "carta-d009",
+  "module": "carta",
+  "lesson": "carta-02-escalas",
+  "type": "numeric",
+  "prompt": "Numa carta 1:300.000, um erro de lápis de 2 mm vale quantos metros no terreno?",
+  "answer": 600,
+  "tolerance": 0,
+  "unit": "m",
+  "explanation": "1 mm = 300.000 mm = 300 m. 2 × 300 m = **600 m**. No plano 1:25.000 o mesmo erro valeria só 50 m."
+ },
+ {
+  "id": "carta-d010",
+  "module": "carta",
+  "lesson": "carta-03-coordenadas",
+  "type": "tf",
+  "statement": "No hemisfério sul, os valores de latitude crescem para baixo na borda lateral da carta.",
+  "answer": true,
+  "explanation": "Quanto mais ao sul, maior a latitude S, e o sul fica embaixo. Contar para cima é erro de quem treinou com mapas do hemisfério norte."
+ },
+ {
+  "id": "carta-d011",
+  "module": "carta",
+  "lesson": "carta-03-coordenadas",
+  "type": "tf",
+  "statement": "Em 23° S, dois pontos no mesmo paralelo separados por 10' de longitude estão a 10 M um do outro.",
+  "answer": false,
+  "explanation": "O minuto de longitude encolhe com o cosseno da latitude: em 23°, 1' ≈ 0,92 M, logo 10' ≈ 9,2 M. Só o minuto de **latitude** vale 1 M."
+ },
+ {
+  "id": "carta-d012",
+  "module": "carta",
+  "lesson": "carta-03-coordenadas",
+  "type": "numeric",
+  "prompt": "A: 22° 48,6' S  043° 10,0' W. B: 23° 01,2' S  043° 10,0' W. Distância AB, em milhas?",
+  "answer": 12.6,
+  "tolerance": 0,
+  "unit": "M",
+  "explanation": "Mesmo meridiano: distância = Δlat. 23° 01,2' − 22° 48,6' = 60' + 1,2' − 48,6' = **12,6'** = 12,6 M."
+ },
+ {
+  "id": "carta-d013",
+  "module": "carta",
+  "lesson": "carta-03-coordenadas",
+  "type": "numeric",
+  "prompt": "Em 23° S, 1' de longitude ≈ 0,92 M. Dois pontos no mesmo paralelo estão separados por 20' de longitude. Distância aproximada, em milhas?",
+  "answer": 18.4,
+  "tolerance": 0.1,
+  "unit": "M",
+  "explanation": "20 × 0,92 = **18,4 M**, e não 20 M."
+ },
+ {
+  "id": "carta-d014",
+  "module": "carta",
+  "lesson": "carta-03-coordenadas",
+  "type": "numeric",
+  "prompt": "Quantas amarras há em 0,5 milha náutica?",
+  "answer": 5,
+  "tolerance": 0,
+  "unit": "amarras",
+  "explanation": "A Carta 12000 define amarra como 0,1 M (≈ 185 m). 0,5 / 0,1 = **5 amarras**."
+ },
+ {
+  "id": "carta-d015",
+  "module": "carta",
+  "lesson": "carta-03-coordenadas",
+  "type": "order",
+  "prompt": "Ordene os passos para plotar um ponto por coordenadas",
+  "items": [
+   "Localizar a latitude na escala lateral",
+   "Traçar com a régua um trecho do paralelo",
+   "Tomar com o compasso a longitude a partir do meridiano mais próximo",
+   "Transportar a abertura sobre o paralelo e marcar",
+   "Ler de volta as coordenadas do ponto"
+  ],
+  "explanation": "Traça-se o paralelo da latitude, marca-se a longitude com o compasso medido na escala de longitudes e confere-se lendo as coordenadas de volta."
+ },
+ {
+  "id": "carta-d016",
+  "module": "carta",
+  "lesson": "carta-04-titulo-datum",
+  "type": "tf",
+  "statement": "As altitudes de terra e dos focos dos faróis são contadas a partir do nível de redução.",
+  "answer": false,
+  "explanation": "Altitudes são contadas a partir do **nível médio do mar**. O nível de redução (NR) é a referência das **profundidades** e das alturas que descobrem."
+ },
+ {
+  "id": "carta-d017",
+  "module": "carta",
+  "lesson": "carta-04-titulo-datum",
+  "type": "tf",
+  "statement": "A correção de um Aviso aos Navegantes Permanente é feita na carta a tinta violeta.",
+  "answer": true,
+  "explanation": "Permanente: tinta violeta, sem rasuras, com número e ano na margem inferior. Temporários e Avisos-Rádio vão a lápis."
+ },
+ {
+  "id": "carta-d018",
+  "module": "carta",
+  "lesson": "carta-04-titulo-datum",
+  "type": "tf",
+  "statement": "Uma reimpressão cancela a impressão anterior da carta.",
+  "answer": false,
+  "explanation": "Quem cancela a anterior é a **nova edição**. A reimpressão é só nova impressão da edição em vigor, com correções já divulgadas."
+ },
+ {
+  "id": "carta-d019",
+  "module": "carta",
+  "lesson": "carta-04-titulo-datum",
+  "type": "numeric",
+  "prompt": "Sondagem na carta 3,2 m; maré prevista 0,9 m; calado 2,0 m. Água sob a quilha, em metros?",
+  "answer": 2.1,
+  "tolerance": 0,
+  "unit": "m",
+  "explanation": "Profundidade real = 3,2 + 0,9 = 4,1 m. Sob a quilha: 4,1 − 2,0 = **2,1 m**."
+ },
+ {
+  "id": "carta-d020",
+  "module": "carta",
+  "lesson": "carta-05-profundidades-fundo",
+  "type": "tf",
+  "statement": "Na carta da DHN, a abreviatura S de natureza do fundo significa areia.",
+  "answer": false,
+  "explanation": "Na carta brasileira **S = seixos** e **A = areia**. S é areia (*sand*) só na carta internacional."
+ },
+ {
+  "id": "carta-d021",
+  "module": "carta",
+  "lesson": "carta-05-profundidades-fundo",
+  "type": "tf",
+  "statement": "A abreviatura A/L indica areia sobre lama, em duas camadas.",
+  "answer": true,
+  "explanation": "A barra indica camadas: a de cima antes da barra. Misturas usam ponto, como Af.L.Con."
+ },
+ {
+  "id": "carta-d022",
+  "module": "carta",
+  "lesson": "carta-05-profundidades-fundo",
+  "type": "match",
+  "prompt": "Associe a abreviatura brasileira ao fundo",
+  "pairs": [
+   [
+    "A",
+    "Areia"
+   ],
+   [
+    "L",
+    "Lama"
+   ],
+   [
+    "P",
+    "Pedras"
+   ],
+   [
+    "S",
+    "Seixos"
+   ],
+   [
+    "C",
+    "Cascalho"
+   ]
+  ],
+  "explanation": "Abreviaturas nacionais da Carta 12000. Cuidado: na INT 1, S é areia e P é seixos."
+ },
+ {
+  "id": "carta-d023",
+  "module": "carta",
+  "lesson": "carta-05-profundidades-fundo",
+  "type": "numeric",
+  "prompt": "Junto à costa há o número 0₈ sublinhado. A maré prevista é 1,5 m. Quantos metros de água cobrem esse ponto?",
+  "answer": 0.7,
+  "tolerance": 0,
+  "unit": "m",
+  "explanation": "Número sublinhado = altura que descobre, 0,8 m **acima** do NR. Com maré de 1,5 m: 1,5 − 0,8 = **0,7 m** de água."
+ },
+ {
+  "id": "carta-d024",
+  "module": "carta",
+  "lesson": "carta-06-perigos",
+  "type": "tf",
+  "statement": "Na carta, a abreviatura ED junto a um perigo significa que ele pode ser desconsiderado no planejamento.",
+  "answer": false,
+  "explanation": "ED = existência duvidosa: alguém comunicou e o levantamento não confirmou. Trate o perigo como existente."
+ },
+ {
+  "id": "carta-d025",
+  "module": "carta",
+  "lesson": "carta-06-perigos",
+  "type": "tf",
+  "statement": "O asterisco na carta indica pedra que cobre e descobre.",
+  "answer": true,
+  "explanation": "Asterisco: cobre e descobre (altura acima do NR entre parênteses). Cruz com pontos: à flor d'água no NR. Cruz simples: submersa."
+ },
+ {
+  "id": "carta-d026",
+  "module": "carta",
+  "lesson": "carta-06-perigos",
+  "type": "tf",
+  "statement": "O símbolo de casco soçobrado sem o círculo pontilhado indica casco perigoso à navegação.",
+  "answer": false,
+  "explanation": "É o contrário: o **círculo pontilhado** (linha de perigo) marca o casco perigoso. Sem círculo, casco não perigoso, supostamente com mais de 20 m."
+ },
+ {
+  "id": "carta-d027",
+  "module": "carta",
+  "lesson": "carta-06-perigos",
+  "type": "match",
+  "prompt": "Associe o símbolo da seção K ao significado",
+  "pairs": [
+   [
+    "Asterisco *",
+    "Cobre e descobre"
+   ],
+   [
+    "Cruz com quatro pontos",
+    "À flor d'água no NR"
+   ],
+   [
+    "Cruz simples",
+    "Pedra submersa"
+   ],
+   [
+    "#",
+    "Fundo sujo"
+   ]
+  ],
+  "explanation": "Do mais alto ao mais baixo em relação ao NR: asterisco, cruz com pontos, cruz simples. # marca fundo sujo ou restos de casco: evite fundear e arrastar."
+ },
+ {
+  "id": "carta-d028",
+  "module": "carta",
+  "lesson": "carta-06-perigos",
+  "type": "match",
+  "prompt": "Associe a abreviatura de dúvida ao significado",
+  "pairs": [
+   [
+    "PA",
+    "Posição aproximada"
+   ],
+   [
+    "PD",
+    "Posição duvidosa"
+   ],
+   [
+    "ED",
+    "Existência duvidosa"
+   ],
+   [
+    "SD",
+    "Sondagem duvidosa"
+   ],
+   [
+    "Com",
+    "Comunicado, não confirmado"
+   ]
+  ],
+  "explanation": "Todas pedem cautela: o perigo deve ser tratado como existente."
+ },
+ {
+  "id": "carta-d029",
+  "module": "carta",
+  "lesson": "carta-07-luzes",
+  "type": "tf",
+  "statement": "Na característica de uma luz em carta brasileira, a letra R indica luz encarnada.",
+  "answer": false,
+  "explanation": "Na Carta 12000, **R = rápida** (50 a 79 lampejos/min). Encarnada é **E**. R é *red* só na carta inglesa."
+ },
+ {
+  "id": "carta-d030",
+  "module": "carta",
+  "lesson": "carta-07-luzes",
+  "type": "tf",
+  "statement": "Na luz isofásica (Iso), os tempos aceso e apagado são iguais.",
+  "answer": true,
+  "explanation": "Iso: aceso = apagado. Oc: aceso maior. Lp: aceso menor."
+ },
+ {
+  "id": "carta-d031",
+  "module": "carta",
+  "lesson": "carta-07-luzes",
+  "type": "tf",
+  "statement": "O alcance impresso na característica da luz, como 17M, é o alcance geográfico.",
+  "answer": false,
+  "explanation": "O alcance da carta é o **nominal**, em milhas náuticas."
+ },
+ {
+  "id": "carta-d032",
+  "module": "carta",
+  "lesson": "carta-07-luzes",
+  "type": "tf",
+  "statement": "Quando a característica de uma luz não traz cor, a luz é branca.",
+  "answer": true,
+  "explanation": "Sem letra de cor, a luz é branca, tanto na carta brasileira quanto na inglesa."
+ },
+ {
+  "id": "carta-d033",
+  "module": "carta",
+  "lesson": "carta-07-luzes",
+  "type": "match",
+  "prompt": "Associe o ritmo à descrição",
+  "pairs": [
+   [
+    "Oc",
+    "Aceso maior que apagado"
+   ],
+   [
+    "Iso",
+    "Aceso igual ao apagado"
+   ],
+   [
+    "Lp",
+    "Aceso menor que apagado"
+   ],
+   [
+    "LpL",
+    "Lampejo de 2 s ou mais"
+   ]
+  ],
+  "explanation": "Ritmos da seção P da Carta 12000."
+ },
+ {
+  "id": "carta-d034",
+  "module": "carta",
+  "lesson": "carta-07-luzes",
+  "type": "match",
+  "prompt": "Associe a letra de cor da carta brasileira",
+  "pairs": [
+   [
+    "B",
+    "Branca"
+   ],
+   [
+    "E",
+    "Encarnada"
+   ],
+   [
+    "V",
+    "Verde"
+   ],
+   [
+    "A",
+    "Amarela"
+   ]
+  ],
+  "explanation": "Na Carta 12000, amarela é A (não Am, que é areia média) e encarnada é E."
+ },
+ {
+  "id": "carta-d035",
+  "module": "carta",
+  "lesson": "carta-07-luzes",
+  "type": "order",
+  "prompt": "Ordene os elementos da característica `Lp(2)B 10s 28m 17M`",
+  "items": [
+   "Lp(2): ritmo",
+   "B: cor",
+   "10s: período",
+   "28m: altitude do foco",
+   "17M: alcance nominal"
+  ],
+  "explanation": "A característica vem sempre na ordem ritmo, cor, período, altitude do foco e alcance."
+ },
+ {
+  "id": "carta-d036",
+  "module": "carta",
+  "lesson": "carta-08-publicacoes",
+  "type": "tf",
+  "statement": "A característica completa de um farol, com a duração de lampejos e eclipses, encontra-se no Roteiro.",
+  "answer": false,
+  "explanation": "Essa informação está na **Lista de Faróis**. O Roteiro descreve a costa, portos, fundeadouros e instruções de navegação."
+ },
+ {
+  "id": "carta-d037",
+  "module": "carta",
+  "lesson": "carta-08-publicacoes",
+  "type": "tf",
+  "statement": "A RNC é uma carta eletrônica vetorial, em que cada objeto tem atributos.",
+  "answer": false,
+  "explanation": "A RNC é **raster**: imagem digitalizada da carta de papel. Vetorial (S-57) é a ENC."
+ },
+ {
+  "id": "carta-d038",
+  "module": "carta",
+  "lesson": "carta-08-publicacoes",
+  "type": "tf",
+  "statement": "O Brasil coordena a NAVAREA V, no Atlântico Sul.",
+  "answer": true,
+  "explanation": "Na NAVAREA V o Brasil transmite os avisos-rádio de longo alcance do serviço mundial de avisos à navegação."
+ },
+ {
+  "id": "carta-d039",
+  "module": "carta",
+  "lesson": "carta-08-publicacoes",
+  "type": "match",
+  "prompt": "Onde encontrar?",
+  "pairs": [
+   [
+    "Hora da preamar",
+    "Tábuas das Marés"
+   ],
+   [
+    "Entrada de uma barra",
+    "Roteiro"
+   ],
+   [
+    "Setores de um farol",
+    "Lista de Faróis"
+   ],
+   [
+    "Significado de um símbolo",
+    "Carta 12000 (INT 1)"
+   ],
+   [
+    "Boia fora de posição",
+    "Aviso-Rádio"
+   ]
+  ],
+  "explanation": "Cada publicação da DHN tem sua função; a prova cobra qual consultar."
+ },
+ {
+  "id": "carta-d040",
+  "module": "carta",
+  "lesson": "carta-08-publicacoes",
+  "type": "match",
+  "prompt": "Associe o termo de carta eletrônica",
+  "pairs": [
+   [
+    "ENC",
+    "Vetorial oficial (S-57)"
+   ],
+   [
+    "RNC",
+    "Imagem raster da carta"
+   ],
+   [
+    "ECDIS",
+    "Sistema homologado"
+   ],
+   [
+    "Chartplotter",
+    "Auxílio de lazer"
+   ]
+  ],
+  "explanation": "Só o ECDIS com ENC oficial atualizada pode substituir a carta de papel, e apenas para navios obrigados pela SOLAS."
+ }
+]

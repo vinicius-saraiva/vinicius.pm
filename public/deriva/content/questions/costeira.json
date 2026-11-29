@@ -1,0 +1,2267 @@
+[
+ {
+  "id": "costeira-q001",
+  "module": "costeira",
+  "lesson": "costeira-01-ldp",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Qual a definição de linha de posição (LDP)?",
+  "options": [
+   "Linha que une a posição observada à posição estimada do mesmo instante",
+   "Reta que liga dois pontos notáveis representados na carta",
+   "Lugar geométrico das posições que a embarcação pode ocupar, após uma observação, num determinado instante",
+   "Direção da embarcação para o objeto observado, medida a partir do norte verdadeiro",
+   "Linha de rumo traçada a partir da última posição observada"
+  ],
+  "answer": 2,
+  "explanation": "LDP é o lugar geométrico de todas as posições possíveis após uma observação feita num instante (Miguens, cap. 4). A linha estimada→observada é o vetor da corrente; a linha de rumo não é LDP; a reta entre dois pontos só é LDP quando eles estão alinhados vistos de bordo. A direção da embarcação para o objeto é a definição de marcação, não de LDP.",
+  "tags": [
+   "ldp",
+   "definicao"
+  ]
+ },
+ {
+  "id": "costeira-q002",
+  "module": "costeira",
+  "lesson": "costeira-01-ldp",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Qual LDP é considerada a de maior precisão e dispensa qualquer instrumento para ser obtida?",
+  "options": [
+   "Circunferência de igual distância",
+   "Segmento capaz",
+   "Reta de marcação visual",
+   "Alinhamento",
+   "Isóbata"
+  ],
+  "answer": 3,
+  "explanation": "O alinhamento é obtido a olho nu, mantendo duas marcas uma atrás da outra, e é a LDP mais precisa. A marcação exige agulha ou alidade; a distância exige radar ou sextante; a isóbata exige ecobatímetro e é aproximada. O segmento capaz exige medir o ângulo horizontal com sextante ou por duas marcações.",
+  "tags": [
+   "ldp",
+   "alinhamento"
+  ]
+ },
+ {
+  "id": "costeira-q003",
+  "module": "costeira",
+  "lesson": "costeira-01-ldp",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Para que duas marcas formem um bom alinhamento, além de bem identificadas na carta, deve-se ter:",
+  "options": [
+   "As duas marcas à mesma altitude",
+   "A marca anterior com altitude maior que a posterior",
+   "A marca posterior com altitude maior que a anterior",
+   "As duas marcas a menos de 1 milha uma da outra",
+   "A marca posterior mais próxima da embarcação que a anterior"
+  ],
+  "answer": 2,
+  "explanation": "Condição essencial do Miguens: o ponto posterior deve ser mais alto que o anterior, para que ambos sejam vistos um sobre o outro. Marcas à mesma altura ou a anterior mais alta escondem a posterior. A posterior é, por definição, a mais afastada; o que se exige dela é ser mais alta.",
+  "tags": [
+   "ldp",
+   "alinhamento"
+  ]
+ },
+ {
+  "id": "costeira-q004",
+  "module": "costeira",
+  "lesson": "costeira-01-ldp",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Uma LDP isolada, obtida às 10h32 por marcação de 147°, é rotulada na carta assim:",
+  "options": [
+   "1032 e 147° escritos lado a lado acima da linha",
+   "Apenas a hora, num círculo, no ponto onde a LDP cruza o rumo",
+   "147° acima da linha e 1032 abaixo",
+   "10:32 ao lado do objeto marcado",
+   "1032 acima da linha e 147° abaixo"
+  ],
+  "answer": 4,
+  "explanation": "Na navegação costeira, a hora (4 algarismos) vai acima da LDP e o valor da marcação ou distância abaixo. O cruzamento da LDP com a linha de rumo não é posição, porque o rumo não é LDP. Hora e valor não vão do mesmo lado: hora acima, marcação abaixo.",
+  "tags": [
+   "ldp",
+   "rotulagem"
+  ]
+ },
+ {
+  "id": "costeira-q005",
+  "module": "costeira",
+  "lesson": "costeira-01-ldp",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "O ecobatímetro, com transdutor a 1,2 m abaixo da linha d'água, indica 16,3 m. A maré no instante é de 1,5 m. Que isóbata da carta você deve procurar?",
+  "options": [
+   "19,0 m",
+   "17,5 m",
+   "16,3 m",
+   "16,0 m",
+   "13,6 m"
+  ],
+  "answer": 3,
+  "explanation": "Profundidade real = 16,3 + 1,2 = 17,5 m. A carta refere sondagens ao nível de redução: subtraia a maré, 17,5 − 1,5 = 16,0 m. Somar a maré ou esquecer o calado (transdutor) são os erros mais comuns. 17,5 m é a profundidade real no instante, antes de descontar a maré.",
+  "tags": [
+   "ldp",
+   "isobata",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q006",
+  "module": "costeira",
+  "lesson": "costeira-01-ldp",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Qual LDP é traçada com o compasso, aberto na escala de latitudes e centrado no objeto?",
+  "options": [
+   "Reta de marcação",
+   "Circunferência de igual distância",
+   "Reta de altura",
+   "Isóbata",
+   "Alinhamento"
+  ],
+  "answer": 1,
+  "explanation": "A distância a um objeto (radar ou ângulo vertical) define uma circunferência centrada nele. Marcação e alinhamento são retas, traçadas com régua; a reta de altura é astronômica. A isóbata é uma linha já impressa na carta, identificada pelo ecobatímetro, não traçada com o compasso.",
+  "tags": [
+   "ldp",
+   "distancia"
+  ]
+ },
+ {
+  "id": "costeira-q007",
+  "module": "costeira",
+  "lesson": "costeira-01-ldp",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "A LDP de segmento capaz é obtida a partir de:",
+  "options": [
+   "Marcação e distância de um mesmo objeto",
+   "Duas profundidades sucessivas",
+   "Marcações sucessivas do mesmo objeto",
+   "Ângulo horizontal entre dois pontos notáveis",
+   "Ângulo vertical de um farol de altitude conhecida"
+  ],
+  "answer": 3,
+  "explanation": "O ângulo horizontal entre dois pontos define uma circunferência que passa pelos dois (segmento capaz). O ângulo vertical dá distância; marcação e distância juntas já dão posição. Marcações sucessivas dão uma reta transportada, não um segmento capaz.",
+  "tags": [
+   "ldp",
+   "segmento-capaz"
+  ]
+ },
+ {
+  "id": "costeira-q008",
+  "module": "costeira",
+  "lesson": "costeira-01-ldp",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Antes de traçar uma reta de marcação obtida na agulha magnética, é obrigatório:",
+  "options": [
+   "Traçá-la como está, pois a rosa da carta é magnética",
+   "Aplicar apenas a declinação magnética",
+   "Somar 180° e traçá-la a partir da embarcação",
+   "Convertê-la para marcação verdadeira, aplicando desvio e declinação",
+   "Convertê-la para marcação relativa"
+  ],
+  "answer": 3,
+  "explanation": "Só se traça na carta marcação verdadeira. A rosa interna magnética ajuda, mas não elimina o desvio da agulha; marcação relativa não serve para plotar; a reta é traçada a partir do objeto. Só a declinação não basta: falta corrigir o desvio da agulha.",
+  "tags": [
+   "ldp",
+   "conversao"
+  ]
+ },
+ {
+  "id": "costeira-q009",
+  "module": "costeira",
+  "lesson": "costeira-02-simultaneas",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Um farol marca 060° (verdadeira). Em que direção, a partir do farol, se traça a reta de marcação?",
+  "options": [
+   "120°",
+   "330°",
+   "060°",
+   "150°",
+   "240°"
+  ],
+  "answer": 4,
+  "explanation": "A embarcação vê o farol aos 060°; logo está a 060° + 180° = 240° do farol. A reta passa pelo farol e é traçada na recíproca. 150° e 330° são os perpendiculares, sem relação com a LDP. 120° é 180° − 060°, conta que não dá a recíproca.",
+  "tags": [
+   "simultaneas",
+   "reciproca"
+  ]
+ },
+ {
+  "id": "costeira-q010",
+  "module": "costeira",
+  "lesson": "costeira-02-simultaneas",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Com duas LDP, o ângulo de cruzamento ideal é:",
+  "options": [
+   "120°",
+   "90°",
+   "60°",
+   "45°",
+   "30°"
+  ],
+  "answer": 1,
+  "explanation": "Ideal = 180°/n. Com n = 2, 90°. 60° é o ideal para três LDP. Com duas LDP evitam-se cruzamentos menores que 30° ou maiores que 150°. 30° é o limite inferior aceitável com duas LDP, não o ideal.",
+  "tags": [
+   "simultaneas",
+   "cruzamento"
+  ]
+ },
+ {
+  "id": "costeira-q011",
+  "module": "costeira",
+  "lesson": "costeira-02-simultaneas",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Ao determinar a posição por três marcações, o ângulo ideal entre as LDP é:",
+  "options": [
+   "90°",
+   "60°",
+   "45°",
+   "30°",
+   "20°"
+  ],
+  "answer": 1,
+  "explanation": "Ideal = 180°/3 = 60°. 90° é para duas LDP; 30° é o limite inferior aceitável com duas. 20° é cruzamento raso, abaixo até do limite de 30° aceito com duas LDP.",
+  "tags": [
+   "simultaneas",
+   "cruzamento"
+  ]
+ },
+ {
+  "id": "costeira-q012",
+  "module": "costeira",
+  "lesson": "costeira-02-simultaneas",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Rumo 000°. Marcações disponíveis: A 020°, B 040°, C 100°. Qual par dá o melhor cruzamento para uma posição por duas marcações?",
+  "options": [
+   "B e C (60°)",
+   "A e B (20°)",
+   "Qualquer par, pois todos estão por boreste",
+   "A e C (80°)",
+   "A e B, por estarem os dois mais perto da proa"
+  ],
+  "answer": 3,
+  "explanation": "Cruzamentos: A–B 20° (abaixo de 30°, ruim), B–C 60°, A–C 80° (mais perto de 90°). A–C ainda combina um objeto perto da proa e outro perto do través. Estar perto da proa não basta: A e B cruzam a só 20°.",
+  "tags": [
+   "simultaneas",
+   "escolha",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q013",
+  "module": "costeira",
+  "lesson": "costeira-02-simultaneas",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Três marcações formaram um triângulo de incerteza pequeno, longe de perigos. O que fazer?",
+  "options": [
+   "Adotar o vértice mais próximo da estimada",
+   "Adotar o vértice mais próximo da costa",
+   "Adotar o centro do triângulo como posição",
+   "Adotar o vértice mais afastado da estimada",
+   "Abandonar a posição e marcar de novo"
+  ],
+  "answer": 2,
+  "explanation": "Regra do Miguens: pequeno, centro; próximo de perigo, o vértice mais próximo do perigo, com nova posição logo em seguida; grande, abandonar e refazer. A proximidade da estimada não é critério de escolha do vértice.",
+  "tags": [
+   "simultaneas",
+   "triangulo"
+  ]
+ },
+ {
+  "id": "costeira-q014",
+  "module": "costeira",
+  "lesson": "costeira-02-simultaneas",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "O triângulo de incerteza ficou junto de uma laje. Que vértice adotar?",
+  "options": [
+   "Nenhum: retomar a estimada",
+   "O centro do triângulo",
+   "O vértice mais próximo da estimada",
+   "O vértice mais próximo da laje, e obter nova posição imediatamente",
+   "O vértice mais afastado da laje"
+  ],
+  "answer": 3,
+  "explanation": "Perto de perigo, assume-se a hipótese mais desfavorável: o vértice mais próximo do perigo, confirmando logo com nova posição. A estimada não entra na escolha: perto de perigo, vale o vértice mais próximo dele.",
+  "tags": [
+   "simultaneas",
+   "triangulo"
+  ]
+ },
+ {
+  "id": "costeira-q015",
+  "module": "costeira",
+  "lesson": "costeira-02-simultaneas",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Ao marcar um objeto pela proa e outro pelo través, quando você comanda o instante, a sequência e a hora corretas são:",
+  "options": [
+   "Marcar primeiro o da proa e adotar a hora da primeira marcação",
+   "Marcar primeiro o do través, depois o da proa, e adotar a hora da última marcação",
+   "Marcar primeiro o da proa, depois o do través, e adotar a hora cheia mais próxima",
+   "Marcar primeiro o da proa, depois o do través, e adotar a hora da última marcação",
+   "A ordem não importa; adota-se a média das horas"
+  ],
+  "answer": 3,
+  "explanation": "A hora da posição é a da LDP que varia mais depressa (a do través). Marcando o través por último, adota-se a hora da última marcação. Se o través for marcado primeiro, adota-se a hora da primeira. Arredondar para a hora cheia descasa a posição do instante real das marcações.",
+  "tags": [
+   "simultaneas",
+   "sequencia"
+  ]
+ },
+ {
+  "id": "costeira-q016",
+  "module": "costeira",
+  "lesson": "costeira-02-simultaneas",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Qual NÃO é causa típica de triângulo de incerteza?",
+  "options": [
+   "Usar a escala de latitudes para medir distância",
+   "Desvio da agulha errado ou não aplicado",
+   "Erro na identificação de um objeto",
+   "Erro na plotagem de uma das retas",
+   "Intervalo grande entre as marcações"
+  ],
+  "answer": 0,
+  "explanation": "Medir distância na escala de latitudes é o procedimento correto. Desvio errado, objeto mal identificado e marcações não simultâneas são causas clássicas listadas pelo Miguens. Erro de plotagem também é causa listada pelo Miguens.",
+  "tags": [
+   "simultaneas",
+   "triangulo"
+  ]
+ },
+ {
+  "id": "costeira-q017",
+  "module": "costeira",
+  "lesson": "costeira-02-simultaneas",
+  "difficulty": 3,
+  "weight": 2,
+  "stem": "Um erro de 2° numa marcação de um farol a 10 milhas desloca a LDP, perto da embarcação, cerca de:",
+  "options": [
+   "0,7 M",
+   "0,03 M",
+   "1,0 M",
+   "2,0 M",
+   "0,3 M"
+  ],
+  "answer": 4,
+  "explanation": "Erro linear ≈ distância × tan(erro) = 10 × tan 2° = 0,35 M (pela regra do 1 em 60: 10 × 2 ÷ 60 = 0,33). Por isso se preferem objetos próximos. 0,7 M seria a largura total da faixa para um erro de ±2°, não o deslocamento da LDP.",
+  "tags": [
+   "simultaneas",
+   "erro",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q018",
+  "module": "costeira",
+  "lesson": "costeira-03-plotagem",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Na plotagem segundo o Miguens, a posição estimada corrigida é representada por:",
+  "options": [
+   "Um triângulo com a hora",
+   "Um quadrado com a hora",
+   "Uma pequena circunferência com a hora",
+   "Um losango, com a hora seguida de EC",
+   "Um traço cortando a linha de rumo"
+  ],
+  "answer": 3,
+  "explanation": "Losango + EC = estimada corrigida. Circunferência = posição observada; traço no rumo = carteada. O triângulo é o EP da escola inglesa. O quadrado é o EP da escola americana.",
+  "tags": [
+   "simbolos"
+  ]
+ },
+ {
+  "id": "costeira-q019",
+  "module": "costeira",
+  "lesson": "costeira-03-plotagem",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "A posição observada (determinada) é representada por:",
+  "options": [
+   "Pequena circunferência centrada no ponto, com hora e odômetro",
+   "Losango com a hora",
+   "Quadrado com a hora",
+   "Pequeno traço cortando a linha de rumo, com a hora",
+   "Semicírculo sobre a linha de rumo"
+  ],
+  "answer": 0,
+  "explanation": "Miguens: posição determinada = pequena circunferência. O quadrado é o EP americano e o semicírculo é o DR americano. O traço cortando o rumo é o símbolo da carteada.",
+  "tags": [
+   "simbolos"
+  ]
+ },
+ {
+  "id": "costeira-q020",
+  "module": "costeira",
+  "lesson": "costeira-03-plotagem",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "A posição carteada é:",
+  "options": [
+   "A estimada com a corrente aplicada",
+   "A posição lida no GNSS",
+   "A posição calculada só com rumo e velocidade na superfície",
+   "A posição obtida por cruzamento de LDP",
+   "A posição futura que se prevê ocupar numa hora adiante"
+  ],
+  "answer": 4,
+  "explanation": "Carteada é a previsão para hora futura, útil para antecipar faróis, isóbatas e perigos. Cruzamento de LDP é observada; estimada + corrente é estimada corrigida. Rumo e velocidade na superfície, sem corrente, dão a estimada simples.",
+  "tags": [
+   "simbolos",
+   "carteada"
+  ]
+ },
+ {
+  "id": "costeira-q021",
+  "module": "costeira",
+  "lesson": "costeira-03-plotagem",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Na escola inglesa (RYA), o símbolo de triângulo com ponto (EP) corresponde, na terminologia brasileira, a:",
+  "options": [
+   "Posição estimada simples (DR)",
+   "Posição estimada corrigida",
+   "Posição por marcações sucessivas",
+   "Posição carteada",
+   "Posição observada"
+  ],
+  "answer": 1,
+  "explanation": "O EP inglês já inclui maré e abatimento, como a nossa estimada corrigida. O DR inglês corresponde à estimada simples. Marcações sucessivas são o running fix, rotulado R FIX nos EUA.",
+  "tags": [
+   "simbolos",
+   "mundo"
+  ]
+ },
+ {
+  "id": "costeira-q022",
+  "module": "costeira",
+  "lesson": "costeira-03-plotagem",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Uma LDP de marcação das 1805 foi transportada para as 1830. Como ela é rotulada?",
+  "options": [
+   "1805-1830",
+   "1805",
+   "1830-1805",
+   "1830",
+   "1817 (hora média)"
+  ],
+  "answer": 0,
+  "explanation": "A LDP transportada repete a identificação da original e acrescenta a nova hora: 1805-1830. A ordem é a hora original e depois a nova, não o inverso.",
+  "tags": [
+   "rotulagem",
+   "transporte"
+  ]
+ },
+ {
+  "id": "costeira-q023",
+  "module": "costeira",
+  "lesson": "costeira-03-plotagem",
+  "difficulty": 3,
+  "weight": 2,
+  "stem": "Às 0800 a posição é observada. Rumo 120°, 7 nós; corrente 030°, 1 nó. A que distância da posição de 0800 fica a estimada corrigida de 0900?",
+  "options": [
+   "8,00 M",
+   "7,88 M",
+   "7,07 M",
+   "7,00 M",
+   "6,00 M"
+  ],
+  "answer": 2,
+  "explanation": "Os vetores 120°/7 M e 030°/1 M são perpendiculares: √(7² + 1²) = 7,07 M. Somar (8) ou subtrair (6) as velocidades só vale para corrente a favor ou contra. 7,88 M usa 30° entre os vetores (o valor do rumo da corrente) em vez dos 90° reais.",
+  "tags": [
+   "estimada-corrigida",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q024",
+  "module": "costeira",
+  "lesson": "costeira-03-plotagem",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Dois pontos no mesmo meridiano: 22° 58,4' S e 22° 51,2' S. A distância entre eles é:",
+  "options": [
+   "3,9 M",
+   "13,3 M",
+   "7,2 M",
+   "0,12 M",
+   "6,6 M"
+  ],
+  "answer": 2,
+  "explanation": "No mesmo meridiano, distância = Δφ em minutos: 58,4' − 51,2' = 7,2' = 7,2 M. Multiplicar por cos φ vale para longitude; ×1,852 converte para km. 3,9 M divide por 1,852 como se a diferença de latitude estivesse em quilômetros.",
+  "tags": [
+   "distancia",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q025",
+  "module": "costeira",
+  "lesson": "costeira-03-plotagem",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Para medir distâncias numa carta de Mercator, usa-se:",
+  "options": [
+   "A escala de longitudes, na borda superior",
+   "A escala de latitudes, na altura da latitude média do trecho",
+   "A escala gráfica de quilômetros da legenda",
+   "A escala de latitudes, na altura do paralelo mais ao sul da carta",
+   "Qualquer das duas escalas"
+  ],
+  "answer": 1,
+  "explanation": "1' de latitude = 1 milha; o minuto de longitude encolhe com a latitude e não serve para medir distância. Na Mercator a escala muda com a latitude; medir longe do trecho dá erro.",
+  "tags": [
+   "distancia",
+   "carta"
+  ]
+ },
+ {
+  "id": "costeira-q026",
+  "module": "costeira",
+  "lesson": "costeira-04-dvt",
+  "difficulty": 1,
+  "weight": 2,
+  "stem": "A 12,5 nós, quantas milhas se navegam em 1 h 24 min?",
+  "options": [
+   "17,5 M",
+   "15,0 M",
+   "8,9 M",
+   "15,5 M",
+   "21,0 M"
+  ],
+  "answer": 0,
+  "explanation": "1 h 24 min = 84 min = 1,4 h. D = 12,5 × 1,4 = 17,5 M. Usar 1,24 h trata minutos como decimal. 8,9 M divide a velocidade pelo tempo (12,5 ÷ 1,4) em vez de multiplicar.",
+  "tags": [
+   "dvt",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q027",
+  "module": "costeira",
+  "lesson": "costeira-04-dvt",
+  "difficulty": 2,
+  "weight": 3,
+  "stem": "Pernada de 17,6 M a 6,4 nós, partida às 1340. Qual o ETA?",
+  "options": [
+   "1610",
+   "1655",
+   "1635",
+   "1625",
+   "1402"
+  ],
+  "answer": 3,
+  "explanation": "T = 17,6 ÷ 6,4 = 2,75 h = 2 h 45 min. ETA = 1340 + 0245 = 1625. Ler 2,75 h como 2 h 75 min é o erro clássico. 1402 vem de dividir 6,4 por 17,6 (V ÷ D), que dá só 22 min.",
+  "tags": [
+   "dvt",
+   "eta",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q028",
+  "module": "costeira",
+  "lesson": "costeira-04-dvt",
+  "difficulty": 1,
+  "weight": 2,
+  "stem": "Pela regra dos seis minutos, a 14 nós a embarcação percorre em 6 minutos:",
+  "options": [
+   "0,14 M",
+   "2,8 M",
+   "8,4 M",
+   "14 M",
+   "1,4 M"
+  ],
+  "answer": 4,
+  "explanation": "6 min = 0,1 h: D = 14 × 0,1 = 1,4 M (velocidade ÷ 10). 8,4 M multiplica a velocidade pelos 6 minutos sem converter em horas.",
+  "tags": [
+   "dvt",
+   "seis-minutos"
+  ]
+ },
+ {
+  "id": "costeira-q029",
+  "module": "costeira",
+  "lesson": "costeira-04-dvt",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Pela regra dos três minutos, a 9 nós a embarcação percorre em 3 minutos aproximadamente:",
+  "options": [
+   "0,9 M",
+   "90 jardas",
+   "900 jardas",
+   "1.800 jardas",
+   "2.700 jardas"
+  ],
+  "answer": 2,
+  "explanation": "Regra dos 3 minutos: jardas em 3 min ≈ velocidade × 100 = 900 jardas. Exato: 0,45 M ≈ 911 jardas. 0,9 M seria em 6 minutos. 1.800 jardas seria a distância aproximada em 6 minutos.",
+  "tags": [
+   "dvt",
+   "tres-minutos"
+  ]
+ },
+ {
+  "id": "costeira-q030",
+  "module": "costeira",
+  "lesson": "costeira-04-dvt",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Duas posições observadas às 1012 e 1033 estão a 4,2 M uma da outra. A velocidade no fundo é:",
+  "options": [
+   "8 nós",
+   "1,5 nós",
+   "0,2 nó",
+   "20,0 nós",
+   "12 nós"
+  ],
+  "answer": 4,
+  "explanation": "Intervalo 21 min = 0,35 h; V = 4,2 ÷ 0,35 = 12 nós. Dividir por 0,21 trata minutos como decimal. 0,2 nó divide as milhas pelos 21 minutos sem converter em horas.",
+  "tags": [
+   "dvt",
+   "velocidade",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q031",
+  "module": "costeira",
+  "lesson": "costeira-04-dvt",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "A 7,6 nós, quanto tempo para navegar 9,5 M?",
+  "options": [
+   "1 h 02 min",
+   "1 h 05 min",
+   "1 h 25 min",
+   "48 min",
+   "1 h 15 min"
+  ],
+  "answer": 4,
+  "explanation": "T = 9,5 ÷ 7,6 = 1,25 h = 1 h 15 min. Lembre: 0,25 h = 15 min, não 25. 48 min vem de dividir 7,6 por 9,5 (V ÷ D).",
+  "tags": [
+   "dvt",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q032",
+  "module": "costeira",
+  "lesson": "costeira-04-dvt",
+  "difficulty": 3,
+  "weight": 3,
+  "stem": "Às 1100 faltam 12,0 M para a barra, onde a maré permite passar só até 1200. Às 1124 você percorreu 3,6 M. Que velocidade mínima precisa manter daqui em diante?",
+  "options": [
+   "23,3 nós",
+   "12,0 nós",
+   "14,0 nós",
+   "9,0 nós",
+   "8,4 nós"
+  ],
+  "answer": 2,
+  "explanation": "Restam 12,0 − 3,6 = 8,4 M em 36 min (0,6 h): V = 8,4 ÷ 0,6 = 14,0 nós. 9,0 nós é a velocidade até agora; 12,0 nós seria para a distância total em 1 h. 23,3 nós usa 0,36 h para 36 minutos.",
+  "tags": [
+   "dvt",
+   "eta",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q033",
+  "module": "costeira",
+  "lesson": "costeira-04-dvt",
+  "difficulty": 3,
+  "weight": 3,
+  "stem": "A: 23° 02,0' S 043° 10,0' W. B: 22° 56,0' S 043° 00,0' W. Usando apartamento = Δλ × cos 23°, a distância AB é aproximadamente:",
+  "options": [
+   "9,2 M",
+   "12,4 M",
+   "11,7 M",
+   "11,0 M",
+   "16,0 M"
+  ],
+  "answer": 3,
+  "explanation": "Δφ = 6,0 M. Apartamento = 10,0 × cos 23° = 9,2 M. D = √(6,0² + 9,2²) = 11,0 M. Usar Δλ sem o cosseno dá 11,7 M; somar os catetos dá 16,0. 12,4 M divide Δλ pelo cosseno em vez de multiplicar.",
+  "tags": [
+   "distancia",
+   "latitude-media",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q034",
+  "module": "costeira",
+  "lesson": "costeira-05-estima",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Navegação estimada é a determinação da posição provável com base em:",
+  "options": [
+   "Profundidades medidas pelo ecobatímetro",
+   "Marcações de pontos de terra",
+   "Rumo e distância percorrida a partir de uma posição conhecida",
+   "Posições do GNSS a cada hora",
+   "Ângulo vertical de um farol de altitude conhecida"
+  ],
+  "answer": 2,
+  "explanation": "A estima usa só as características do movimento (rumo e distância) a partir da última posição conhecida, sem referências externas. O ângulo vertical dá distância a um farol, referência externa que a estima não usa.",
+  "tags": [
+   "estima",
+   "definicao"
+  ]
+ },
+ {
+  "id": "costeira-q035",
+  "module": "costeira",
+  "lesson": "costeira-05-estima",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Qual NÃO é uma das seis regras da navegação estimada?",
+  "options": [
+   "Plotar uma estimada a cada mudança de rumo",
+   "Plotar uma estimada no instante em que se obtém uma única LDP",
+   "Plotar uma estimada a cada mudança de velocidade",
+   "Iniciar nova estima a partir de cada posição determinada",
+   "Plotar uma estimada sempre que avistar um farol"
+  ],
+  "answer": 4,
+  "explanation": "As seis regras: hora inteira (e meia), mudança de rumo, mudança de velocidade, posição determinada, LDP única e nova estima de cada posição. Avistar um farol não é regra. Mudança de velocidade é a regra 3.",
+  "tags": [
+   "estima",
+   "regras"
+  ]
+ },
+ {
+  "id": "costeira-q036",
+  "module": "costeira",
+  "lesson": "costeira-05-estima",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Uma única LDP cruza a sua linha de rumo. Esse cruzamento:",
+  "options": [
+   "É uma posição estimada corrigida",
+   "Não é posição determinada, pois a linha de rumo não é LDP",
+   "Substitui a estimada daquele instante",
+   "É uma posição determinada, que reinicia a estima",
+   "É a posição carteada daquele instante"
+  ],
+  "answer": 1,
+  "explanation": "Nota do Miguens: não se ajusta a estima com uma única LDP, e LDP cruzando o rumo não é posição, pois o rumo não é LDP. Carteada é previsão para hora futura, sem relação com o cruzamento.",
+  "tags": [
+   "estima",
+   "regras"
+  ]
+ },
+ {
+  "id": "costeira-q037",
+  "module": "costeira",
+  "lesson": "costeira-05-estima",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Desde a última posição observada você navegou 24 M por estima. Qual o raio empírico da zona de incerteza?",
+  "options": [
+   "2,4 M",
+   "4,8 M",
+   "0,24 M",
+   "0,4 M",
+   "1,0 M"
+  ],
+  "answer": 0,
+  "explanation": "Consistência empírica de 10% da distância desde a última observada: 0,1 × 24 = 2,4 M. 0,4 M aplica a regra do 1 em 60, que serve para erro de rumo, não para a zona de incerteza.",
+  "tags": [
+   "estima",
+   "consistencia",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q038",
+  "module": "costeira",
+  "lesson": "costeira-05-estima",
+  "difficulty": 3,
+  "weight": 3,
+  "stem": "Partindo da posição de 0800: rumo 090° a 15 nós até 0900; 10 nós até 1000; então rumo 145° a 15 nós até 1030. Quanto a estimada de 1030 está ao sul da posição de 0800?",
+  "options": [
+   "0,0 M",
+   "4,3 M",
+   "6,1 M",
+   "7,5 M",
+   "12,3 M"
+  ],
+  "answer": 2,
+  "explanation": "Só a pernada 145° tem componente norte-sul: 7,5 M (15 nós × 0,5 h) × cos 35° = 6,1 M para o sul. A componente leste dessa pernada é 7,5 × sen 35° = 4,3 M. 12,3 M usa 1 h na pernada 145° em vez de 30 min.",
+  "tags": [
+   "estima",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q039",
+  "module": "costeira",
+  "lesson": "costeira-05-estima",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Às 1115 você obtém uma posição observada a 1,5 M da estimada de 1115. Segundo as regras da estima, o que fazer?",
+  "options": [
+   "Apagar a estima antiga e continuar a partir da estimada",
+   "Fazer a média entre estimada e observada",
+   "Plotar a estimada de 1115, plotar a observada e iniciar nova estima a partir da observada",
+   "Descartar a observada e manter a estima, por ser mais confiável",
+   "Manter a estima, pois a diferença é menor que 10%"
+  ],
+  "answer": 2,
+  "explanation": "Regras 4 e 6: plota-se a estimada no instante da posição e, da posição determinada, parte nova linha de rumo e nova estima. A diferença entre as duas é o efeito da corrente. A posição determinada vale mais que a estima; é a estima que recomeça dela.",
+  "tags": [
+   "estima",
+   "regras"
+  ]
+ },
+ {
+  "id": "costeira-q040",
+  "module": "costeira",
+  "lesson": "costeira-05-estima",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Qual destes fatores a estima simples NÃO leva em conta?",
+  "options": [
+   "Corrente de maré",
+   "Tempo decorrido",
+   "Rumo verdadeiro governado",
+   "Distância navegada pelo odômetro",
+   "Velocidade na superfície"
+  ],
+  "answer": 0,
+  "explanation": "A estima simples usa rumo, velocidade e tempo; corrente, vento e mau governo ficam de fora e aparecem como diferença para a observada. A distância do odômetro é exatamente o que a estima usa.",
+  "tags": [
+   "estima"
+  ]
+ },
+ {
+  "id": "costeira-q041",
+  "module": "costeira",
+  "lesson": "costeira-05-estima",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Às 0800 o farol ALFA marca 270° a 6 M. Rumo 090°, 15 nós. A que distância do farol estará a estimada de 0900?",
+  "options": [
+   "6 M",
+   "21 M",
+   "15 M",
+   "9 M",
+   "16 M"
+  ],
+  "answer": 1,
+  "explanation": "A embarcação está 6 M a leste do farol e se afasta para leste: 6 + 15 = 21 M. 9 M seria se rumasse para o farol. 16 M trata a distância ao farol e a pernada como perpendiculares, mas estão na mesma linha.",
+  "tags": [
+   "estima",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q042",
+  "module": "costeira",
+  "lesson": "costeira-06-sucessivas",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Para transportar uma LDP do instante t para o instante t', é preciso conhecer:",
+  "options": [
+   "O rumo e a distância navegada no intervalo",
+   "A profundidade nos dois instantes",
+   "O alcance geográfico do objeto marcado",
+   "A declinação magnética do local",
+   "A marcação do mesmo objeto em t'"
+  ],
+  "answer": 0,
+  "explanation": "A LDP é deslocada paralelamente, segundo o rumo e a distância navegada entre t e t'. O alcance geográfico serve para saber quando a luz boia, não para transportar LDP.",
+  "tags": [
+   "transporte"
+  ]
+ },
+ {
+  "id": "costeira-q043",
+  "module": "costeira",
+  "lesson": "costeira-06-sucessivas",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "O intervalo máximo recomendado entre as LDP numa posição por marcações sucessivas na navegação costeira é:",
+  "options": [
+   "2 horas",
+   "5 minutos",
+   "Não há limite, se rumo e velocidade forem constantes",
+   "30 minutos",
+   "1 hora"
+  ],
+  "answer": 3,
+  "explanation": "O transporte é processo estimado e acumula erros de corrente e governo; o Miguens recomenda evitar mais de 30 minutos. 1 hora é o dobro do limite recomendado.",
+  "tags": [
+   "transporte",
+   "limite"
+  ]
+ },
+ {
+  "id": "costeira-q044",
+  "module": "costeira",
+  "lesson": "costeira-06-sucessivas",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Rumo 000°, 10 nós. Às 1300 a caixa d'água marca 284°, odômetro 0107,0. Às 1330 o odômetro marca 0112,0. A LDP de 1300 deve ser transportada:",
+  "options": [
+   "5,0 M no 104°",
+   "5,0 M no 284°",
+   "10,0 M no 000°",
+   "5,0 M no 180°",
+   "5,0 M no 000°"
+  ],
+  "answer": 4,
+  "explanation": "Distância = 0112,0 − 0107,0 = 5,0 M (confere 10 × 0,5 h), no rumo navegado 000°. Não se transporta na direção da marcação. 5,0 M no 180° desloca a LDP para trás, no sentido contrário ao navegado.",
+  "tags": [
+   "transporte",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q045",
+  "module": "costeira",
+  "lesson": "costeira-06-sucessivas",
+  "difficulty": 3,
+  "weight": 3,
+  "stem": "Rumo 090°, 12 nós. Às 1805 uma torre marca 040°; às 1830 marca 330°. Qual a distância à torre às 1830?",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\"><circle cx=\"150\" cy=\"40\" r=\"4\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><circle cx=\"150\" cy=\"40\" r=\"1.2\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"150\" y=\"31\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Torre</text><line x1=\"106.5\" y1=\"91.8\" x2=\"56.4\" y2=\"151.5\" stroke=\"var(--fig-accent)\" stroke-width=\"1.8\" fill=\"none\"/><text x=\"71.5\" y=\"97.8\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">1805</text><line x1=\"186.4\" y1=\"103\" x2=\"218.9\" y2=\"159.3\" stroke=\"var(--fig-accent)\" stroke-width=\"1.8\" fill=\"none\"/><text x=\"195.7\" y=\"105.3\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">LDP 1830</text><line x1=\"236.5\" y1=\"91.8\" x2=\"186.4\" y2=\"151.5\" stroke=\"var(--fig-accent)\" stroke-width=\"1.8\" fill=\"none\" stroke-dasharray=\"6 3\"/><text x=\"149.8\" y=\"151.6\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">1805-1830</text><line x1=\"73\" y1=\"131.8\" x2=\"203\" y2=\"131.8\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><polygon points=\"203,131.8 196.5,134.5 196.5,129.1\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"138\" y=\"165.8\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">R 090  vel 12  d = 5 M</text><line x1=\"76.5\" y1=\"127.6\" x2=\"206.5\" y2=\"127.6\" stroke=\"var(--fig-muted)\" stroke-width=\"1.2\" fill=\"none\" stroke-dasharray=\"3 3\"/><polygon points=\"206.5,127.6 200,130.4 200,124.9\" fill=\"var(--fig-muted)\" stroke=\"none\"/><circle cx=\"203\" cy=\"131.8\" r=\"5\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><circle cx=\"203\" cy=\"131.8\" r=\"1.2\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"213\" y=\"147.8\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">posição 1830</text><line x1=\"300\" y1=\"40\" x2=\"300\" y2=\"14\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><polygon points=\"300,14 302.7,20.4 297.3,20.4\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"300\" y=\"10\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">N</text></svg>",
+   "alt": "Construção da posição por marcações sucessivas com a LDP de 1805 transportada 5 milhas para leste."
+  },
+  "options": [
+   "2,4 M",
+   "5,0 M",
+   "4,1 M",
+   "4,6 M",
+   "3,2 M"
+  ],
+  "answer": 2,
+  "explanation": "d = 12 × 25/60 = 5,0 M. Ângulos: 50° em 1805 (entre 090° e 040°), 60° em 1830 (entre 270° e 330°), 70° na torre. Lei dos senos: 5 × sen 50° ÷ sen 70° = 4,08 M. O valor com sen 60° é a distância às 1805. 2,4 M usa 0,25 h para 25 minutos.",
+  "tags": [
+   "running-fix",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q046",
+  "module": "costeira",
+  "lesson": "costeira-06-sucessivas",
+  "difficulty": 3,
+  "weight": 3,
+  "stem": "Rumo 095°, 12 nós; corrente 190°, 3 nós. Marcações às 1215 e 1245. A LDP de 1215 deve ser transportada aproximadamente:",
+  "options": [
+   "6,1 M no 095°",
+   "7,5 M no 190°",
+   "6,0 M no 095°",
+   "6,1 M no 109°",
+   "6,3 M no 081°"
+  ],
+  "answer": 3,
+  "explanation": "Superfície em 30 min: 6,0 M no 095°. Corrente: 1,5 M no 190°. Soma: 6,1 M no 109°. Ignorar a corrente dá 6,0 M no 095°. 6,3 M no 081° subtrai o vetor corrente em vez de somar.",
+  "tags": [
+   "transporte",
+   "corrente",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q047",
+  "module": "costeira",
+  "lesson": "costeira-06-sucessivas",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Houve mudança de rumo entre as duas marcações. Como transportar a primeira LDP?",
+  "options": [
+   "Não é possível transportar com mudança de rumo",
+   "Pelo primeiro rumo e pela distância total navegada",
+   "Paralelamente à linha que une as estimadas dos dois instantes, pela distância entre elas",
+   "Pelo último rumo e pela distância total navegada",
+   "Pela média dos dois rumos e pela distância total navegada"
+  ],
+  "answer": 2,
+  "explanation": "Une-se a estimada do 1º instante à do 2º; o transporte segue essa direção e distância (Miguens, Fig. 6.4). A distância total navegada é maior que o deslocamento entre as estimadas; a média dos rumos também não substitui a linha estimada→estimada.",
+  "tags": [
+   "transporte"
+  ]
+ },
+ {
+  "id": "costeira-q048",
+  "module": "costeira",
+  "lesson": "costeira-06-sucessivas",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "A posição por marcações sucessivas, comparada às demais, é:",
+  "options": [
+   "Exata, desde que o intervalo não passe de 30 minutos",
+   "Mais precisa que LDP simultâneas",
+   "Melhor que a estima pura e menos precisa que LDP simultâneas",
+   "Pior que a estima pura",
+   "Equivalente à posição por alinhamento"
+  ],
+  "answer": 2,
+  "explanation": "Avaliação do Miguens: processo aproximado, melhor que a estima pura, pior que uma boa posição por LDP simultâneas. O limite de 30 minutos reduz o erro, mas o transporte continua sendo estimado.",
+  "tags": [
+   "transporte"
+  ]
+ },
+ {
+  "id": "costeira-q049",
+  "module": "costeira",
+  "lesson": "costeira-06-sucessivas",
+  "difficulty": 2,
+  "weight": 3,
+  "stem": "Rumo 180°. Marcação às 0900 a 8 nós; às 0915 a velocidade cai para 6 nós; segunda marcação às 0925. De quanto se transporta a LDP de 0900?",
+  "options": [
+   "1,8 M no 180°",
+   "3,0 M no 180°",
+   "2,5 M no 180°",
+   "3,3 M no 180°",
+   "2,9 M no 180°"
+  ],
+  "answer": 1,
+  "explanation": "8 × 15/60 = 2,0 M + 6 × 10/60 = 1,0 M = 3,0 M. Usar uma só velocidade (ou a média simples) dá valores errados. 1,8 M lê 15 e 10 minutos como 0,15 h e 0,10 h.",
+  "tags": [
+   "transporte",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q050",
+  "module": "costeira",
+  "lesson": "costeira-07-especiais",
+  "difficulty": 1,
+  "weight": 2,
+  "stem": "Na marcação de quatro quartas, o objeto é marcado a 45° e depois a 90° da proa. A distância pelo través é igual a:",
+  "options": [
+   "Metade da distância navegada",
+   "Distância navegada × 0,7",
+   "Distância navegada entre as duas marcações",
+   "Distância navegada × 1,41",
+   "O dobro da distância navegada"
+  ],
+  "answer": 2,
+  "explanation": "45° e 90°: o triângulo é isósceles; distância pelo través = distância navegada. 1,41 × d é a distância na 2ª marcação do par 26,5°–45°, não do 45°–90°.",
+  "tags": [
+   "especiais",
+   "quatro-quartas"
+  ]
+ },
+ {
+  "id": "costeira-q051",
+  "module": "costeira",
+  "lesson": "costeira-07-especiais",
+  "difficulty": 2,
+  "weight": 3,
+  "stem": "8 nós. O farol está a 45° BE às 0912 e pelo través de BE às 0939. Distância ao farol às 0939:",
+  "options": [
+   "4,5 M",
+   "3,6 M",
+   "5,1 M",
+   "2,7 M",
+   "2,2 M"
+  ],
+  "answer": 1,
+  "explanation": "27 min = 0,45 h; 8 × 0,45 = 3,6 M, igual à distância pelo través. 2,2 M lê 27 minutos como 0,27 h.",
+  "tags": [
+   "especiais",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q052",
+  "module": "costeira",
+  "lesson": "costeira-07-especiais",
+  "difficulty": 2,
+  "weight": 3,
+  "stem": "Rumo 090°, 15 nós. Às 1600 uma antena tem marcação polar 30° BB (odômetro 0410,0); às 1622, 60° BB (odômetro 0415,5). Distância à antena às 1622:",
+  "options": [
+   "11,0 M",
+   "5,5 M",
+   "3,3 M",
+   "2,8 M",
+   "4,8 M"
+  ],
+  "answer": 1,
+  "explanation": "A segunda marcação polar é o dobro da primeira: distância ao objeto = distância navegada = 0415,5 − 0410,0 = 5,5 M. 4,8 M é a distância prevista no través. 3,3 M lê 22 minutos como 0,22 h; o odômetro já dá a distância.",
+  "tags": [
+   "especiais",
+   "dobrar",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q053",
+  "module": "costeira",
+  "lesson": "costeira-07-especiais",
+  "difficulty": 2,
+  "weight": 3,
+  "stem": "Após a situação de 30° e 60° com d = 5,5 M, mantendo rumo, a que distância o objeto passará pelo través?",
+  "options": [
+   "4,8 M",
+   "9,5 M",
+   "2,8 M",
+   "5,5 M",
+   "3,9 M"
+  ],
+  "answer": 0,
+  "explanation": "dt = d2 × sen M2 = 5,5 × sen 60° = 4,76 M (regra dos 7/8). 3,9 M aplica o fator 7/10 do par 22,5°–45° ao par 30°–60°.",
+  "tags": [
+   "especiais",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q054",
+  "module": "costeira",
+  "lesson": "costeira-07-especiais",
+  "difficulty": 2,
+  "weight": 3,
+  "stem": "10 nós. O objeto passa de 26,5° para 45° da proa em 18 min. A distância prevista no través é:",
+  "options": [
+   "4,2 M",
+   "6,0 M",
+   "1,5 M",
+   "3,0 M",
+   "1,8 M"
+  ],
+  "answer": 3,
+  "explanation": "Par 26,5°–45°: distância navegada = distância no través. 10 × 0,3 h = 3,0 M. 1,8 M lê 18 minutos como 0,18 h.",
+  "tags": [
+   "especiais",
+   "26-45",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q055",
+  "module": "costeira",
+  "lesson": "costeira-07-especiais",
+  "difficulty": 3,
+  "weight": 3,
+  "stem": "Série de Traub a 12 nós, com marcações consecutivas a cada 10 minutos. Distância pelo través:",
+  "options": [
+   "1,0 M",
+   "2,0 M",
+   "4,0 M",
+   "6,0 M",
+   "8,0 M"
+  ],
+  "answer": 2,
+  "explanation": "d = 12 × 10/60 = 2,0 M entre marcações; na série de Traub a distância pelo través é 2d = 4,0 M. 8,0 M seria 4d; a propriedade da série é 2d.",
+  "tags": [
+   "traub",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q056",
+  "module": "costeira",
+  "lesson": "costeira-07-especiais",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Usando a série de Traub, os intervalos de tempo entre marcações consecutivas estão diminuindo. Isso indica:",
+  "options": [
+   "Corrente empurrando a embarcação em direção ao objeto",
+   "Corrente afastando a embarcação do objeto",
+   "Corrente contra, no sentido oposto ao rumo",
+   "Corrente a favor, no sentido do rumo",
+   "Erro de desvio da agulha"
+  ],
+  "answer": 0,
+  "explanation": "Miguens: intervalos decrescentes, corrente para o objeto; crescentes, corrente afastando. Corrente só ao longo do rumo muda a velocidade no fundo por igual, e os intervalos continuam iguais entre si.",
+  "tags": [
+   "traub",
+   "corrente"
+  ]
+ },
+ {
+  "id": "costeira-q057",
+  "module": "costeira",
+  "lesson": "costeira-07-especiais",
+  "difficulty": 3,
+  "weight": 3,
+  "stem": "Marcações polares de 30° e 90° de um mesmo objeto, com 6,0 M navegados entre elas. Distância no través:",
+  "options": [
+   "5,2 M",
+   "6,0 M",
+   "10,4 M",
+   "3,0 M",
+   "3,5 M"
+  ],
+  "answer": 4,
+  "explanation": "d2 = d × sen 30° ÷ sen(90° − 30°) = 6 × 0,5 ÷ 0,866 = 3,46 M; como a segunda é 90°, é a distância no través. 10,4 M inverte a razão dos senos (6 × sen 60° ÷ sen 30°).",
+  "tags": [
+   "especiais",
+   "formula",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q058",
+  "module": "costeira",
+  "lesson": "costeira-08-corrente",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "O rumo da corrente indica:",
+  "options": [
+   "A direção de onde a corrente vem",
+   "A direção para onde a corrente flui",
+   "A direção do vento que a gera",
+   "A direção da ondulação predominante",
+   "O rumo no fundo da embarcação"
+  ],
+  "answer": 1,
+  "explanation": "Corrente é designada para onde vai; vento, de onde vem. Ondulação é outro fenômeno; o rumo da corrente é para onde a água corre.",
+  "tags": [
+   "corrente",
+   "definicao"
+  ]
+ },
+ {
+  "id": "costeira-q059",
+  "module": "costeira",
+  "lesson": "costeira-08-corrente",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "No Miguens, abatimento é:",
+  "options": [
+   "A distância entre a estimada e a observada",
+   "O ângulo entre o rumo na superfície e o rumo no fundo",
+   "A componente lateral do deslocamento causado pela corrente",
+   "A diferença entre velocidade no fundo e na superfície",
+   "A componente do deslocamento ao longo do rumo no fundo"
+  ],
+  "answer": 1,
+  "explanation": "Abatimento = ângulo RN–Rfd, contado para BE ou BB. A componente lateral é o caimento; a diferença de distâncias é avanço ou atraso. A componente ao longo do rumo é o avanço ou atraso.",
+  "tags": [
+   "corrente",
+   "abatimento"
+  ]
+ },
+ {
+  "id": "costeira-q060",
+  "module": "costeira",
+  "lesson": "costeira-08-corrente",
+  "difficulty": 2,
+  "weight": 3,
+  "stem": "Rumo 090°, 10 nós. A posição observada de 0900 está 1,5 M ao sul da estimada de 0900 (última observada às 0800). Rumo e velocidade da corrente:",
+  "options": [
+   "270°, 1,5 nó",
+   "180°, 0,15 nó",
+   "000°, 1,5 nó",
+   "180°, 1,5 nó",
+   "090°, 1,5 nó"
+  ],
+  "answer": 3,
+  "explanation": "O vetor vai da estimada para a observada: para o sul, 180°. 1,5 M em 1 h = 1,5 nó. 000° é o sentido invertido. 270° é o sentido oposto ao rumo, não a direção estimada→observada.",
+  "tags": [
+   "corrente",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q061",
+  "module": "costeira",
+  "lesson": "costeira-08-corrente",
+  "difficulty": 3,
+  "weight": 3,
+  "stem": "Mesma situação (rumo 090°, 10 nós, corrente 180°, 1,5 nó). Rumo e velocidade no fundo:",
+  "options": [
+   "090°, 11,5 nós",
+   "099°, 8,5 nós",
+   "081°, 10,1 nós",
+   "099°, 10,1 nós",
+   "099°, 11,5 nós"
+  ],
+  "answer": 3,
+  "explanation": "Vetores perpendiculares: Rfd = 090° + arctan(1,5/10) = 099°; velfd = √(10² + 1,5²) = 10,1 nós. 081° desvia para o lado errado. Somar 10 + 1,5 só vale para corrente na mesma direção do rumo.",
+  "tags": [
+   "corrente",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q062",
+  "module": "costeira",
+  "lesson": "costeira-08-corrente",
+  "difficulty": 2,
+  "weight": 3,
+  "stem": "Governando 000° a 8 nós, com corrente de 090° a 2 nós, o rumo no fundo é aproximadamente:",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"110\" y1=\"190\" x2=\"110\" y2=\"30\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"110,30 112.7,36.4 107.3,36.4\" fill=\"var(--fig-ink)\" stroke=\"none\"/><line x1=\"110\" y1=\"30\" x2=\"150\" y2=\"30\" stroke=\"var(--fig-accent)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"150,30 144.5,32.3 144.5,27.7\" fill=\"var(--fig-accent)\" stroke=\"none\"/><polygon points=\"143.4,30 137.9,32.3 137.9,27.7\" fill=\"var(--fig-accent)\" stroke=\"none\"/><polygon points=\"136.8,30 131.3,32.3 131.3,27.7\" fill=\"var(--fig-accent)\" stroke=\"none\"/><line x1=\"110\" y1=\"190\" x2=\"150\" y2=\"30\" stroke=\"var(--fig-green)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"150,30 150.9,35.9 146.4,34.8\" fill=\"var(--fig-green)\" stroke=\"none\"/><polygon points=\"148.4,36.4 149.3,42.3 144.8,41.2\" fill=\"var(--fig-green)\" stroke=\"none\"/><text x=\"102\" y=\"110\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">superfície</text><text x=\"102\" y=\"124\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">000° · 8 nós</text><text x=\"130\" y=\"22\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-accent)\">corrente 090° · 2 nós</text><text x=\"142\" y=\"108\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-green)\">fundo</text><text x=\"142\" y=\"122\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-green)\">014° · 8,2 nós</text><line x1=\"290\" y1=\"40\" x2=\"290\" y2=\"14\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><polygon points=\"290,14 292.7,20.4 287.3,20.4\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"290\" y=\"10\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">N</text><text x=\"200\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">1 seta: superfície</text><text x=\"200\" y=\"190\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-green)\">2 setas: fundo</text><text x=\"200\" y=\"162\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-accent)\">3 setas: corrente</text></svg>",
+   "alt": "Triângulo de corrente com superfície 000° a 8 nós e corrente 090° a 2 nós."
+  },
+  "options": [
+   "090°",
+   "014°",
+   "000°",
+   "346°",
+   "076°"
+  ],
+  "answer": 1,
+  "explanation": "tan(abt) = 2 ÷ 8 → 14,0°; a corrente para leste leva o rumo no fundo para 014°. 346° seria corrente para oeste. 076° toma o ângulo pelo lado errado do triângulo: arctan(8 ÷ 2).",
+  "tags": [
+   "corrente",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q063",
+  "module": "costeira",
+  "lesson": "costeira-08-corrente",
+  "difficulty": 3,
+  "weight": 3,
+  "stem": "Derrota desejada 000°, velocidade 6 nós, corrente 090° a 3 nós. Rumo a governar:",
+  "options": [
+   "030°",
+   "270°",
+   "333°",
+   "000°",
+   "330°"
+  ],
+  "answer": 4,
+  "explanation": "6 × sen x = 3 → x = 30°. Governa-se contra a corrente (para oeste): 330°. 030° iria a favor da corrente. 270° aponta direto contra a corrente e não avança nada para o norte.",
+  "tags": [
+   "corrente",
+   "rumo-governar",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q064",
+  "module": "costeira",
+  "lesson": "costeira-08-corrente",
+  "difficulty": 3,
+  "weight": 3,
+  "stem": "No caso anterior (6 nós, governando 330°, corrente 090° a 3 nós), a velocidade no fundo é:",
+  "options": [
+   "9,0 nós",
+   "6,7 nós",
+   "6,0 nós",
+   "5,2 nós",
+   "3,0 nós"
+  ],
+  "answer": 3,
+  "explanation": "velfd = 6 × cos 30° = 5,20 nós: parte da velocidade é gasta para anular a corrente. 6,7 nós soma os vetores como se a corrente aumentasse a velocidade.",
+  "tags": [
+   "corrente",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q065",
+  "module": "costeira",
+  "lesson": "costeira-08-corrente",
+  "difficulty": 3,
+  "weight": 3,
+  "stem": "Você precisa estar 12 M ao norte em 1 h 30 min. Corrente 270°, 1,5 nó. Rumo e velocidade na superfície:",
+  "options": [
+   "011°, 9,5 nós",
+   "000°, 8,0 nós",
+   "009°, 9,4 nós",
+   "349°, 8,1 nós",
+   "011°, 8,1 nós"
+  ],
+  "answer": 4,
+  "explanation": "velfd = 12 ÷ 1,5 = 8 nós no 000°. Superfície = fundo − corrente: leste +1,5, norte 8 → RN = 011°, velN = √(8² + 1,5²) = 8,1 nós. 009°, 9,4 nós usa 1,30 h para 1 h 30 min.",
+  "tags": [
+   "corrente",
+   "chegar-na-hora",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q066",
+  "module": "costeira",
+  "lesson": "costeira-08-corrente",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Rumo desejado 090°. Vento de norte com abatimento estimado de 6°. Que rumo governar?",
+  "options": [
+   "090°",
+   "084°",
+   "078°",
+   "270°",
+   "096°"
+  ],
+  "answer": 1,
+  "explanation": "Vento de norte empurra para o sul (caminho 096°). Governe 6° para barlavento: 090° − 6° = 084°. 078° aplica a correção de 6° duas vezes.",
+  "tags": [
+   "abatimento",
+   "vento",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q067",
+  "module": "costeira",
+  "lesson": "costeira-08-corrente",
+  "difficulty": 2,
+  "weight": 3,
+  "stem": "Após 20 M, a embarcação está 3 M fora da derrota. Pela regra do 1 em 60, o erro de rumo foi de:",
+  "options": [
+   "15°",
+   "18°",
+   "6°",
+   "9°",
+   "3°"
+  ],
+  "answer": 3,
+  "explanation": "Erro = afastamento × 60 ÷ distância = 3 × 60 ÷ 20 = 9°. 18° usa 10 M em vez dos 20 M navegados.",
+  "tags": [
+   "1-em-60",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q068",
+  "module": "costeira",
+  "lesson": "costeira-08-corrente",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Em inglês, 'set and drift' corresponde a:",
+  "options": [
+   "Proa e velocidade na superfície",
+   "Abatimento e caimento",
+   "Rumo e velocidade da corrente",
+   "Rumo e velocidade no fundo",
+   "Rumo a governar e velocidade de avanço"
+  ],
+  "answer": 2,
+  "explanation": "Set = direção para onde a corrente vai; drift = sua velocidade. COG/SOG são rumo e velocidade no fundo. Rumo a governar é o course to steer.",
+  "tags": [
+   "mundo",
+   "corrente"
+  ]
+ },
+ {
+  "id": "costeira-q069",
+  "module": "costeira",
+  "lesson": "costeira-09-auxilios",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Pela convenção da DHN, a diferença entre farol e farolete é:",
+  "options": [
+   "Farol é guarnecido e farolete é automático",
+   "O alcance luminoso noturno: farol acima de 20 milhas; farolete até 20 milhas",
+   "Farolete é flutuante e farol é fixo",
+   "A altura da estrutura",
+   "O alcance luminoso noturno: farol acima de 10 milhas; farolete até 10 milhas"
+  ],
+  "answer": 4,
+  "explanation": "A distinção é convencional, só pelo alcance luminoso noturno (Miguens, cap. 13). Ambos são fixos; guarnição não define o tipo. O limite é 10 milhas; 20 milhas é a referência dos faróis de aterragem.",
+  "tags": [
+   "auxilios",
+   "farol"
+  ]
+ },
+ {
+  "id": "costeira-q070",
+  "module": "costeira",
+  "lesson": "costeira-09-auxilios",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Alcance nominal de uma luz é:",
+  "options": [
+   "O alcance luminoso com visibilidade meteorológica de 10 milhas",
+   "O alcance luminoso com visibilidade meteorológica de 20 milhas",
+   "O alcance geográfico para olho a 5 m",
+   "O menor entre o luminoso e o geográfico",
+   "O alcance com visibilidade ilimitada"
+  ],
+  "answer": 0,
+  "explanation": "Definição: alcance luminoso numa atmosfera com visibilidade meteorológica de 10 milhas, observador de vista normal. A visibilidade de referência do alcance nominal é 10 milhas, não 20.",
+  "tags": [
+   "alcance",
+   "nominal"
+  ]
+ },
+ {
+  "id": "costeira-q071",
+  "module": "costeira",
+  "lesson": "costeira-09-auxilios",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "O alcance geográfico depende de:",
+  "options": [
+   "Elevação da luz, altura do olho do observador e curvatura da Terra",
+   "Cor da luz e período",
+   "Elevação da luz e intensidade luminosa",
+   "Intensidade luminosa e visibilidade",
+   "Somente da intensidade da luz"
+  ],
+  "answer": 0,
+  "explanation": "Geográfico é limitado pela curvatura da Terra; intensidade e visibilidade definem o luminoso. A intensidade entra no alcance luminoso, não no geográfico.",
+  "tags": [
+   "alcance",
+   "geografico"
+  ]
+ },
+ {
+  "id": "costeira-q072",
+  "module": "costeira",
+  "lesson": "costeira-09-auxilios",
+  "difficulty": 2,
+  "weight": 3,
+  "stem": "Olho a 7 m e luz a 60 m de altitude. Pela fórmula D = 1,93 (√H + √h), o alcance geográfico é:",
+  "options": [
+   "20,1 M",
+   "14,9 M",
+   "15,8 M",
+   "5,1 M",
+   "31,6 M"
+  ],
+  "answer": 0,
+  "explanation": "√7 = 2,65; √60 = 7,75; soma 10,39; × 1,93 = 20,1 M (valor da tabela da Lista de Faróis citado pelo Miguens). Somar as alturas antes da raiz dá 15,8 M; esquecer o olho dá 14,9 M. 5,1 M é só o horizonte do observador (1,93 × √7), sem a parcela da luz.",
+  "tags": [
+   "alcance",
+   "geografico",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q073",
+  "module": "costeira",
+  "lesson": "costeira-09-auxilios",
+  "difficulty": 2,
+  "weight": 3,
+  "stem": "Olho a 4 m, luz a 49 m, alcance luminoso 22 M. A que distância a luz deve ser avistada primeiro?",
+  "options": [
+   "17,4 M",
+   "14,1 M",
+   "39,4 M",
+   "22,0 M",
+   "13,5 M"
+  ],
+  "answer": 0,
+  "explanation": "Geográfico = 1,93 × (2 + 7) = 17,4 M, menor que o luminoso (22 M). Vale o menor: a luz boia a cerca de 17,4 M. 14,1 M soma as alturas antes de tirar a raiz.",
+  "tags": [
+   "alcance",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q074",
+  "module": "costeira",
+  "lesson": "costeira-09-auxilios",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Um farol tem alcance luminoso de 9 M e alcance geográfico de 19 M. Na carta da DHN, o alcance registrado é:",
+  "options": [
+   "19 M",
+   "14 M",
+   "28 M",
+   "9 M",
+   "10 M"
+  ],
+  "answer": 3,
+  "explanation": "A DHN registra o menor dos dois alcances, porque é a distância em que o navegante poderá avistar a luz. 10 M é a diferença entre os dois alcances, que não tem significado.",
+  "tags": [
+   "alcance",
+   "carta"
+  ]
+ },
+ {
+  "id": "costeira-q075",
+  "module": "costeira",
+  "lesson": "costeira-09-auxilios",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Os limites dos setores de uma luz são dados por:",
+  "options": [
+   "Marcações verdadeiras do largo para o sinal, no sentido horário",
+   "Marcações verdadeiras do largo para o sinal, no sentido anti-horário",
+   "Marcações verdadeiras do sinal para o largo",
+   "Marcações relativas à proa da embarcação",
+   "Marcações magnéticas do largo para o sinal"
+  ],
+  "answer": 0,
+  "explanation": "Lista de Faróis/Miguens: marcações verdadeiras tomadas do mar para o sinal, de 000° a 360°, sentido horário, ou seja, como o navegante vê o farol. Os setores são descritos no sentido horário.",
+  "tags": [
+   "setores"
+  ]
+ },
+ {
+  "id": "costeira-q076",
+  "module": "costeira",
+  "lesson": "costeira-09-auxilios",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Às 2140 a luz de um farol boia no horizonte. A informação útil para a posição é:",
+  "options": [
+   "A distância é o alcance luminoso da carta",
+   "A distância é o alcance nominal",
+   "Nenhuma: só a marcação serve",
+   "A distância é o alcance geográfico calculado só com a altitude da luz",
+   "A distância ao farol é o alcance geográfico calculado para a sua altura de olho"
+  ],
+  "answer": 4,
+  "explanation": "Ao boiar, a luz está exatamente no limite geográfico, uma LDP de distância; somada à marcação dá posição. O clarão antes de boiar não serve para isso. Sem a altura do olho, a conta dá menos que a distância real.",
+  "tags": [
+   "alcance",
+   "boiar"
+  ]
+ },
+ {
+  "id": "costeira-q077",
+  "module": "costeira",
+  "lesson": "costeira-10-derrota",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Navegando para o norte, a marcação de perigo de um farol é 'NMT 340°'. O farol está marcando 352°. Você está:",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 205\"><polygon points=\"96.4,9.6 116.8,30 120.2,81 140.6,132 130.4,186.4 0,200 0,0\" fill=\"var(--fig-land)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M130.5,137.8 q20,-6 28,12 q4,16 -20,22 q-18,-4 -8,-34 z\" fill=\"var(--fig-shallow)\" stroke=\"var(--fig-red)\" stroke-width=\"1.2\"/><text x=\"126.5\" y=\"193.8\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">baixio</text><path d=\"M110,30 l-9,-18 a10,10 0 0 1 8,-3 z\" fill=\"var(--fig-accent)\" stroke=\"none\"/><circle cx=\"110\" cy=\"30\" r=\"3\" fill=\"var(--fig-ink)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><text x=\"103\" y=\"34\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Farol</text><line x1=\"110\" y1=\"30\" x2=\"170.5\" y2=\"196.1\" stroke=\"var(--fig-red)\" stroke-width=\"1.8\" fill=\"none\" stroke-dasharray=\"6 3\"/><line x1=\"124\" y1=\"68.3\" x2=\"131.9\" y2=\"65.4\" stroke=\"var(--fig-red)\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"130.4\" y1=\"85.9\" x2=\"138.3\" y2=\"83\" stroke=\"var(--fig-red)\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"136.7\" y1=\"103.5\" x2=\"144.7\" y2=\"100.6\" stroke=\"var(--fig-red)\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"143.1\" y1=\"121.1\" x2=\"151.1\" y2=\"118.1\" stroke=\"var(--fig-red)\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"149.5\" y1=\"138.6\" x2=\"157.5\" y2=\"135.7\" stroke=\"var(--fig-red)\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"155.9\" y1=\"156.2\" x2=\"163.9\" y2=\"153.3\" stroke=\"var(--fig-red)\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"162.3\" y1=\"173.8\" x2=\"170.3\" y2=\"170.9\" stroke=\"var(--fig-red)\" stroke-width=\"1.2\" fill=\"none\"/><polygon points=\"198.3,101.6 203.1,111.2 203.1,122 193.5,122 193.5,111.2\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/><line x1=\"198.3\" y1=\"113.6\" x2=\"110\" y2=\"30\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"2 3\"/><text x=\"208.3\" y=\"117.6\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">313°: seguro</text><text x=\"314\" y=\"30\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-red)\" font-weight=\"600\">Marcação de perigo</text><text x=\"314\" y=\"46\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">farol NMT 340°</text><text x=\"314\" y=\"62\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">acima de 340°: perigo</text></svg>",
+   "alt": "Marcação de perigo NMT 340° a partir de um farol, tangente a um baixio."
+  },
+  "options": [
+   "Exatamente sobre a linha de perigo",
+   "No lado perigoso: abra para o largo até a marcação ficar abaixo de 340°",
+   "No lado seguro, pois 352° é maior que 340°",
+   "No lado perigoso: guine para terra até a marcação ficar abaixo de 340°",
+   "No lado seguro, desde que a profundidade seja maior que o calado"
+  ],
+  "answer": 1,
+  "explanation": "NMT = não mais que 340°. 352° excede o limite: a embarcação está do lado do baixio. Afastando-se para o largo, a marcação diminui. Guinar para terra aumenta a marcação e aproxima do baixio.",
+  "tags": [
+   "perigo",
+   "nmt"
+  ]
+ },
+ {
+  "id": "costeira-q078",
+  "module": "costeira",
+  "lesson": "costeira-10-derrota",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Para a navegação costeira, as cartas a usar são:",
+  "options": [
+   "As de maior escala disponíveis para o trecho",
+   "Qualquer uma, desde que atualizada",
+   "As cartas gerais, por cobrirem mais área",
+   "As de menor escala, por serem mais leves de manusear",
+   "As de maior escala só nos portos; no trecho costeiro, a carta geral"
+  ],
+  "answer": 0,
+  "explanation": "Cartas de maior escala têm menos deformação e todos os detalhes (perigos, auxílios, pontos notáveis) necessários à costeira. Navegação costeira nunca se faz em carta geral.",
+  "tags": [
+   "planejamento",
+   "cartas"
+  ]
+ },
+ {
+  "id": "costeira-q079",
+  "module": "costeira",
+  "lesson": "costeira-10-derrota",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Antes de suspender, para saber se cartas e publicações estão atualizadas, consulta-se:",
+  "options": [
+   "Roteiro",
+   "Carta 12000",
+   "Lista de Auxílios-Rádio",
+   "Tábuas das Marés",
+   "Avisos aos Navegantes"
+  ],
+  "answer": 4,
+  "explanation": "Os Avisos aos Navegantes trazem as correções das cartas e publicações. O Roteiro descreve a costa e é ele próprio corrigido pelos Avisos aos Navegantes.",
+  "tags": [
+   "planejamento",
+   "publicacoes"
+  ]
+ },
+ {
+  "id": "costeira-q080",
+  "module": "costeira",
+  "lesson": "costeira-10-derrota",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "A isóbata de segurança é usada para:",
+  "options": [
+   "Medir a distância a um farol",
+   "Determinar a corrente de maré",
+   "Indicar a profundidade em que se deve fundear",
+   "Definir uma profundidade abaixo da qual não se deve entrar, com alarme do ecobatímetro",
+   "Substituir a marcação de perigo em águas profundas"
+  ],
+  "answer": 3,
+  "explanation": "Ela funciona como cerca: escolhida na carta com folga, corrigida de calado e maré. Escolha de fundeadouro é outro assunto; a isóbata de segurança é limite a não cruzar.",
+  "tags": [
+   "perigo",
+   "isobata"
+  ]
+ },
+ {
+  "id": "costeira-q081",
+  "module": "costeira",
+  "lesson": "costeira-10-derrota",
+  "difficulty": 2,
+  "weight": 3,
+  "stem": "Pernada WP2–WP3 de 9,8 M, velocidade de avanço planejada 7 nós, passagem prevista por WP2 às 1450. ETA em WP3:",
+  "options": [
+   "1600",
+   "1710",
+   "1614",
+   "1628",
+   "1630"
+  ],
+  "answer": 2,
+  "explanation": "T = 9,8 ÷ 7 = 1,4 h = 1 h 24 min. ETA = 1450 + 0124 = 1614. 1630 lê 1,4 h como 1 h 40 min.",
+  "tags": [
+   "planejamento",
+   "eta",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q082",
+  "module": "costeira",
+  "lesson": "costeira-10-derrota",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Na aterragem, a técnica de 'mirar um lado' (aim off) serve para:",
+  "options": [
+   "Economizar combustível",
+   "Avistar o farol mais cedo",
+   "Dispensar a navegação estimada",
+   "Chegar exatamente no ponto de destino, sem margem para erro",
+   "Saber para que lado guinar ao avistar a costa, mesmo com erro de estima"
+  ],
+  "answer": 4,
+  "explanation": "Mirando deliberadamente um lado do destino, ao avistar a costa você sabe que ele está do outro lado. Mirar um lado é justamente não apontar para o destino exato.",
+  "tags": [
+   "aterragem"
+  ]
+ },
+ {
+  "id": "costeira-q083",
+  "module": "costeira",
+  "lesson": "costeira-10-derrota",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Um perigo ficou dentro da margem de segurança da derrota planejada. O correto é:",
+  "options": [
+   "Aumentar a velocidade para passar o trecho mais depressa",
+   "Alterar a derrota para manter o perigo fora da margem",
+   "Navegar o trecho só de dia",
+   "Manter a derrota e vigiar o perigo",
+   "Reduzir a margem até o perigo ficar fora"
+  ],
+  "answer": 1,
+  "explanation": "A margem é decisão de planejamento; o que entra nela obriga a reestudar a derrota. Velocidade não tira o perigo da margem; só a mudança de derrota tira.",
+  "tags": [
+   "planejamento",
+   "margem"
+  ]
+ },
+ {
+  "id": "costeira-q084",
+  "module": "costeira",
+  "lesson": "costeira-10-derrota",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Na carta, ao lado de cada pernada planejada, registram-se:",
+  "options": [
+   "Somente a velocidade de avanço",
+   "Rumo da agulha, distância e ETA dos pontos de inflexão",
+   "Rumo da agulha e declinação",
+   "Somente as coordenadas dos pontos",
+   "Rumo verdadeiro, distância e ETA dos pontos de inflexão"
+  ],
+  "answer": 4,
+  "explanation": "Miguens: rumos verdadeiros, distâncias, velocidade de avanço e ETA de cada ponto de inflexão. Na carta se registra o rumo verdadeiro; o da agulha é calculado à parte.",
+  "tags": [
+   "planejamento"
+  ]
+ },
+ {
+  "id": "costeira-q085",
+  "module": "costeira",
+  "lesson": "costeira-11-problemas",
+  "difficulty": 2,
+  "weight": 3,
+  "stem": "Marcação da agulha de um farol 052°, desvio 3° W, declinação 21° W. Em que direção, a partir do farol, se traça a LDP?",
+  "options": [
+   "208°",
+   "250°",
+   "214°",
+   "028°",
+   "256°"
+  ],
+  "answer": 0,
+  "explanation": "Mv = 052° − 3° − 21° = 028°. A reta sai do farol na recíproca: 208°. 256° vem de somar as correções W; 214° de errar o sinal do desvio. 250° erra o sinal da declinação.",
+  "tags": [
+   "problema",
+   "conversao",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q086",
+  "module": "costeira",
+  "lesson": "costeira-11-problemas",
+  "difficulty": 2,
+  "weight": 3,
+  "stem": "Rumo 180°, 7 nós. Às 1310 o farol marca 135°; às 1340, 090°. Posição de 1340 em relação ao farol:",
+  "options": [
+   "3,5 M no 270° do farol",
+   "3,5 M no 315° do farol",
+   "3,5 M no 090° do farol",
+   "2,5 M no 270° do farol",
+   "7,0 M no 270° do farol"
+  ],
+  "answer": 0,
+  "explanation": "Polares 45° BB e 90° BB: distância navegada (7 × 0,5 = 3,5 M) = distância pelo través. O farol marca 090°, logo a embarcação está a 270° dele. 315° é a recíproca da marcação de 1310, não da de 1340.",
+  "tags": [
+   "problema",
+   "quatro-quartas",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q087",
+  "module": "costeira",
+  "lesson": "costeira-11-problemas",
+  "difficulty": 3,
+  "weight": 3,
+  "stem": "0900 posição observada; rumo 045°, 10 nós. A observada de 1030 está 2,1 M no 135° da estimada de 1030. Corrente:",
+  "options": [
+   "315°, 1,4 nó",
+   "135°, 1,4 nó",
+   "135°, 2,1 nós",
+   "045°, 1,4 nó",
+   "135°, 1,6 nó"
+  ],
+  "answer": 1,
+  "explanation": "Rumo: da estimada para a observada, 135°. Velocidade: 2,1 M ÷ 1,5 h = 1,4 nó. Esquecer de dividir pelo tempo dá 2,1; inverter o vetor dá 315°. 1,6 nó divide por 1,3 h, lendo 1 h 30 min como decimal.",
+  "tags": [
+   "problema",
+   "corrente",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q088",
+  "module": "costeira",
+  "lesson": "costeira-11-problemas",
+  "difficulty": 3,
+  "weight": 3,
+  "stem": "No problema anterior, o rumo no fundo de 0900 a 1030 foi aproximadamente:",
+  "options": [
+   "057°",
+   "053°",
+   "135°",
+   "045°",
+   "037°"
+  ],
+  "answer": 1,
+  "explanation": "Rfd = 045° + arctan(2,1 ÷ 15) = 045° + 8,0° = 053°. 037° põe o abatimento para o lado errado. 057° divide os 2,1 M pela velocidade (10) em vez da distância navegada (15 M).",
+  "tags": [
+   "problema",
+   "corrente",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q089",
+  "module": "costeira",
+  "lesson": "costeira-11-problemas",
+  "difficulty": 3,
+  "weight": 3,
+  "stem": "0800: destino 12,0 M ao norte. Lancha a 6 nós, corrente 090° a 3 nós, governando o rumo correto. ETA:",
+  "options": [
+   "1200",
+   "1031",
+   "1019",
+   "1000",
+   "0947"
+  ],
+  "answer": 2,
+  "explanation": "Governa 330°; velfd = 6 × cos 30° = 5,20 nós; T = 12 ÷ 5,20 = 2,31 h = 2 h 19 min; ETA 1019. 1000 usa 6 nós sem corrente. 1031 lê 2,31 h como 2 h 31 min.",
+  "tags": [
+   "problema",
+   "eta",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q090",
+  "module": "costeira",
+  "lesson": "costeira-11-problemas",
+  "difficulty": 3,
+  "weight": 3,
+  "stem": "Olho a 4 m, farol a 49 m com alcance luminoso 15 M. A 25 M do farol, aproando a ele a 7 nós, em quanto tempo a luz será avistada?",
+  "options": [
+   "1 h 05 min",
+   "1 h 26 min",
+   "1 h 43 min",
+   "3 h 34 min",
+   "2 h 09 min"
+  ],
+  "answer": 1,
+  "explanation": "Geográfico = 1,93 × 9 = 17,4 M; vale o menor, 15 M. Faltam 25 − 15 = 10 M: 10 ÷ 7 = 1,43 h = 1 h 26 min. 1 h 43 min lê 1,43 h como se fossem minutos.",
+  "tags": [
+   "problema",
+   "alcance",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q091",
+  "module": "costeira",
+  "lesson": "costeira-11-problemas",
+  "difficulty": 3,
+  "weight": 3,
+  "stem": "Rumo 000°. 1400: torre marca 045°. 8 nós até 1410, depois 6 nós. 1430: torre marca 135°. Distância à torre às 1430:",
+  "options": [
+   "2,8 M",
+   "4,7 M",
+   "3,3 M",
+   "2,5 M",
+   "2,4 M"
+  ],
+  "answer": 4,
+  "explanation": "Distância navegada: 1,33 + 2,00 = 3,33 M. Com polares 45° e 135°, o ângulo na torre é 90°: distância = 3,33 × sen 45° = 2,36 M. 2,8 M usa 8 nós nos 30 minutos inteiros.",
+  "tags": [
+   "problema",
+   "running-fix",
+   "calculo"
+  ]
+ },
+ {
+  "id": "costeira-q092",
+  "module": "costeira",
+  "lesson": "costeira-11-problemas",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Num problema de carta com corrente, qual a ordem correta de trabalho?",
+  "options": [
+   "Plotar primeiro o vetor corrente e só depois converter os rumos",
+   "Medir primeiro e converter no final",
+   "Plotar com rumos da agulha e corrigir a posição final pela declinação",
+   "Resolver só por conta, sem desenhar",
+   "Converter para verdadeiro, plotar o conhecido, construir o triângulo, medir e conferir com conta de cabeça"
+  ],
+  "answer": 4,
+  "explanation": "Plotar exige valores verdadeiros desde o início; conferir com D = V × T e 1 em 60 elimina distratores. A conversão para verdadeiro vem antes de qualquer plotagem.",
+  "tags": [
+   "problema",
+   "metodo"
+  ]
+ },
+ {
+  "id": "costeira-q093",
+  "module": "costeira",
+  "lesson": "costeira-04-dvt",
+  "difficulty": 1,
+  "weight": 2,
+  "stem": "Uma lancha precisa percorrer 14,0 milhas a 12 nós. Quanto tempo levará?",
+  "options": [
+   "51 min",
+   "1 h 10 min",
+   "1 h 17 min",
+   "1 h 06 min",
+   "1 h 24 min"
+  ],
+  "answer": 1,
+  "explanation": "T = D ÷ V = 14,0 ÷ 12 = 1,1667 h. A parte decimal se converte em minutos: 0,1667 × 60 = 10 min. Tempo = **1 h 10 min**. '1 h 17 min' lê 1,17 h como se fossem minutos; 51 min inverte a fórmula (V ÷ D). 1 h 24 min divide por 10 nós em vez de 12.",
+  "tags": [
+   "dvt",
+   "tempo",
+   "calculo",
+   "calibracao"
+  ]
+ },
+ {
+  "id": "costeira-q094",
+  "module": "costeira",
+  "lesson": "costeira-04-dvt",
+  "difficulty": 1,
+  "weight": 2,
+  "stem": "Uma embarcação percorreu 22,5 milhas em 1 h 30 min. Sua velocidade média foi:",
+  "options": [
+   "15,0 nós",
+   "11,3 nós",
+   "0,25 nó",
+   "33,8 nós",
+   "17,3 nós"
+  ],
+  "answer": 0,
+  "explanation": "1 h 30 min = 1,5 h (30 min ÷ 60 = 0,5). V = D ÷ T = 22,5 ÷ 1,5 = **15,0 nós**. 17,3 nós usa 1,30 h, confundindo minutos com decimal; multiplicar D × T não dá velocidade. 0,25 nó divide as milhas por 90 minutos sem converter em horas.",
+  "tags": [
+   "dvt",
+   "velocidade",
+   "calculo",
+   "calibracao"
+  ]
+ },
+ {
+  "id": "costeira-q095",
+  "module": "costeira",
+  "lesson": "costeira-04-dvt",
+  "difficulty": 1,
+  "weight": 2,
+  "stem": "Navegando a 8,0 nós durante 2 h 15 min, a distância percorrida é:",
+  "options": [
+   "17,2 M",
+   "20,0 M",
+   "3,6 M",
+   "16,0 M",
+   "18,0 M"
+  ],
+  "answer": 4,
+  "explanation": "2 h 15 min = 2,25 h (15 ÷ 60 = 0,25). D = V × T = 8,0 × 2,25 = **18,0 M**. 17,2 M usa 2,15 h; 16,0 M despreza os 15 minutos. 3,6 M divide a velocidade pelo tempo em vez de multiplicar.",
+  "tags": [
+   "dvt",
+   "distancia",
+   "calculo",
+   "calibracao"
+  ]
+ },
+ {
+  "id": "costeira-q096",
+  "module": "costeira",
+  "lesson": "costeira-04-dvt",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Uma embarcação suspende às 13h50 para um porto a 31,5 milhas, com velocidade de 9 nós. A hora estimada de chegada é:",
+  "options": [
+   "14h07",
+   "16h55",
+   "17h20",
+   "17h40",
+   "17h05"
+  ],
+  "answer": 2,
+  "explanation": "T = 31,5 ÷ 9 = 3,5 h = **3 h 30 min**. Chegada = 13h50 + 3h30 = **17h20**. 17h40 toma 3,5 h como 3 h 50 min; as outras somam errado os minutos. 14h07 vem de dividir 9 por 31,5 (V ÷ D).",
+  "tags": [
+   "dvt",
+   "eta",
+   "calculo",
+   "calibracao"
+  ]
+ },
+ {
+  "id": "costeira-q097",
+  "module": "costeira",
+  "lesson": "costeira-04-dvt",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Num problema de navegação, o tempo de 0,45 h corresponde a:",
+  "options": [
+   "24 min",
+   "27 min",
+   "45 min",
+   "4 min 30 s",
+   "75 min"
+  ],
+  "answer": 1,
+  "explanation": "Para converter décimos de hora em minutos, multiplique por 60: 0,45 × 60 = **27 min**. Ler '0,45 h' como 45 minutos é o erro mais comum nos problemas de carta. 75 min divide 45 por 0,6, conversão feita no sentido errado.",
+  "tags": [
+   "dvt",
+   "conversao-tempo",
+   "calibracao"
+  ]
+ },
+ {
+  "id": "costeira-q098",
+  "module": "costeira",
+  "lesson": "costeira-02-simultaneas",
+  "difficulty": 2,
+  "weight": 3,
+  "stem": "Um farol está em 23° 00,0' S 043° 10,0' W. A embarcação marca o farol aos 000° verdadeiros e mede, no radar, 7,5 milhas até ele. A posição da embarcação é:",
+  "options": [
+   "23° 07,5' S 043° 10,0' W",
+   "23° 08,2' S 043° 10,0' W",
+   "23° 00,0' S 043° 02,5' W",
+   "22° 52,5' S 043° 10,0' W",
+   "23° 00,0' S 043° 17,5' W"
+  ],
+  "answer": 0,
+  "explanation": "Se o farol está aos 000° (ao norte) da embarcação, a embarcação está ao **sul** do farol, sobre o mesmo meridiano, a 7,5 M. No mesmo meridiano, 7,5 M = 7,5' de latitude. No hemisfério sul, ir para o sul aumenta a latitude: 23° 00,0' + 7,5' = **23° 07,5' S**, longitude 043° 10,0' W. 22° 52,5' S plota a marcação a partir do farol, sem tirar a recíproca; as outras aplicam a distância na longitude. 23° 08,2' S divide as milhas por 0,92, correção que só vale para longitude.",
+  "tags": [
+   "marcacao-distancia",
+   "plotagem",
+   "problema",
+   "calculo",
+   "calibracao"
+  ]
+ },
+ {
+  "id": "costeira-q099",
+  "module": "costeira",
+  "lesson": "costeira-02-simultaneas",
+  "difficulty": 3,
+  "weight": 3,
+  "stem": "Um farol está em 23° 00,0' S 042° 00,0' W. A embarcação marca o farol aos 270° verdadeiros, a 9,2 milhas (radar). Considerando 1' de longitude ≈ 0,92 M nessa latitude, a posição da embarcação é:",
+  "options": [
+   "23° 09,2' S 042° 00,0' W",
+   "23° 00,0' S 041° 51,5' W",
+   "23° 00,0' S 041° 50,0' W",
+   "23° 00,0' S 041° 50,8' W",
+   "23° 00,0' S 042° 10,0' W"
+  ],
+  "answer": 2,
+  "explanation": "Farol aos 270° (a oeste) significa que a embarcação está a **leste** do farol, no mesmo paralelo. 9,2 M ao longo do paralelo de 23° valem 9,2 ÷ 0,92 = **10,0' de longitude**. A leste, a longitude W diminui: 042° 00,0' − 10,0' = **041° 50,0' W**, latitude 23° 00,0' S. 042° 10,0' W põe o barco a oeste (sem recíproca); 041° 50,8' W usa as milhas como minutos de longitude. 041° 51,5' W multiplica por 0,92 em vez de dividir.",
+  "tags": [
+   "marcacao-distancia",
+   "plotagem",
+   "apartamento",
+   "problema",
+   "calculo",
+   "calibracao"
+  ]
+ },
+ {
+  "id": "costeira-q100",
+  "module": "costeira",
+  "lesson": "costeira-05-estima",
+  "difficulty": 2,
+  "weight": 3,
+  "stem": "Às 0800 a posição observada é 23° 10,0' S 043° 00,0' W. A embarcação segue no rumo verdadeiro 180°, a 10 nós, sem corrente. A posição estimada às 0930 é:",
+  "options": [
+   "23° 10,0' S 042° 45,0' W",
+   "23° 23,0' S 043° 00,0' W",
+   "23° 25,0' S 043° 00,0' W",
+   "23° 16,7' S 043° 00,0' W",
+   "22° 55,0' S 043° 00,0' W"
+  ],
+  "answer": 2,
+  "explanation": "De 0800 a 0930 são 1,5 h; distância = 10 × 1,5 = 15 M. Rumo 180° é ao longo do meridiano, para o sul: 15 M = 15' de latitude. No hemisfério sul, indo para o sul, a latitude aumenta: 23° 10,0' + 15,0' = **23° 25,0' S**, longitude inalterada. 22° 55,0' S vai para o norte; 23° 23,0' S usa 1,3 h. 23° 16,7' S calcula a distância como V ÷ T (10 ÷ 1,5).",
+  "tags": [
+   "estima",
+   "problema",
+   "calculo",
+   "calibracao"
+  ]
+ },
+ {
+  "id": "costeira-q101",
+  "module": "costeira",
+  "lesson": "costeira-05-estima",
+  "difficulty": 3,
+  "weight": 3,
+  "stem": "Posição de partida 22° 59,0' S 043° 05,0' W. A embarcação navega no rumo verdadeiro 090°, a 12 nós, durante 46 minutos. Usando 1' de longitude ≈ 0,92 M nessa latitude, a longitude estimada no fim do trecho é:",
+  "options": [
+   "042° 55,0' W",
+   "042° 56,5' W",
+   "043° 00,4' W",
+   "043° 15,0' W",
+   "042° 55,8' W"
+  ],
+  "answer": 0,
+  "explanation": "Distância = 12 × 46 ÷ 60 = 9,2 M, para leste, ao longo do paralelo. Diferença de longitude = 9,2 ÷ 0,92 = 10,0'. Indo para leste no hemisfério ocidental, a longitude W **diminui**: 043° 05,0' − 10,0' = **042° 55,0' W**. 043° 15,0' W foi para oeste; 042° 55,8' W toma milhas como minutos de longitude. 042° 56,5' W multiplica por 0,92 em vez de dividir.",
+  "tags": [
+   "estima",
+   "apartamento",
+   "problema",
+   "calculo",
+   "calibracao"
+  ]
+ },
+ {
+  "id": "costeira-q102",
+  "module": "costeira",
+  "lesson": "costeira-02-simultaneas",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Para fixar a posição com duas marcações, recomenda-se visar um objeto pela proa (ou pela popa) e outro pelo través, porque assim:",
+  "options": [
+   "As duas LDP se cruzam perto de 45°, o ângulo ideal para duas marcações",
+   "Os dois objetos ficam sempre à mesma distância",
+   "As duas marcações dispensam a correção do desvio",
+   "O da proa mostra o caimento e o do través mostra o avanço ou atraso",
+   "O da proa mostra o avanço ou atraso e o do través mostra o caimento"
+  ],
+  "answer": 4,
+  "explanation": "A marcação do objeto pela proa corre ao longo do rumo e mostra quanto a embarcação está **adiantada ou atrasada** em relação à estima; a do través corta o rumo e mostra o **caimento** para um bordo. Além disso, as duas LDP cruzam perto de 90°. O desvio continua tendo de ser aplicado. Proa e través cruzam perto de 90°, que é o ideal para duas LDP; 45° não é.",
+  "tags": [
+   "ldp",
+   "simultaneas",
+   "avanco",
+   "caimento",
+   "calibracao"
+  ]
+ },
+ {
+  "id": "costeira-q103",
+  "module": "costeira",
+  "lesson": "costeira-09-auxilios",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "A carta mostra um farol com a característica `LpB 10s 49m 13M` e setor de visibilidade entre as marcações 300° e 090° (contadas do mar para o farol). Do convés de uma lancha (olho a 3 m), você avista a luz na marcação verdadeira 045°. Pode-se concluir que a embarcação está:",
+  "options": [
+   "Fora do setor de visibilidade e a mais de 13 M do farol",
+   "Exatamente pelo través do farol",
+   "Dentro do setor de visibilidade e a mais de 16 M do farol",
+   "Dentro do setor de visibilidade e a cerca de 13 M ou menos do farol",
+   "Dentro do setor de visibilidade e a cerca de 3,3 M do farol"
+  ],
+  "answer": 3,
+  "explanation": "O setor 300°→090° (sentido horário, passando por 000°) contém 045°: você está **dentro** dele. A carta registra o menor entre o alcance luminoso e o geográfico, aqui 13 M; o geográfico para foco a 49 m e olho a 3 m é 1,93 × (√49 + √3) = 1,93 × (7,0 + 1,73) ≈ 16,9 M, maior. Logo, em visibilidade normal, quem vê a luz está a **até cerca de 13 M**. Ver a luz não diz nada sobre estar pelo través. 3,3 M é só o horizonte do observador (1,93 × √3); ver a luz não fixa a distância nesse valor.",
+  "tags": [
+   "alcance",
+   "setor",
+   "farol",
+   "carta-de-exercicio",
+   "calibracao"
+  ]
+ },
+ {
+  "id": "costeira-q104",
+  "module": "costeira",
+  "lesson": "costeira-11-problemas",
+  "difficulty": 2,
+  "weight": 3,
+  "stem": "Uma embarcação de socorro sai do ponto 23° 02,0' S 043° 10,0' W para um ponto 23° 14,0' S 043° 10,0' W, a 8 nós. O rumo verdadeiro, a distância e o tempo de viagem são:",
+  "options": [
+   "000°, 12,0 M e 1 h 30 min",
+   "180°, 12,0 M e 1 h 12 min",
+   "180°, 11,0 M e 1 h 22 min",
+   "180°, 12,0 M e 1 h 30 min",
+   "180°, 12,0 M e 40 min"
+  ],
+  "answer": 3,
+  "explanation": "Mesma longitude: os pontos estão no mesmo meridiano, e o destino tem latitude S maior, logo fica **ao sul**: rumo **180°**. Distância = diferença de latitude = 23° 14,0' − 23° 02,0' = 12,0' = **12,0 M**. Tempo = 12,0 ÷ 8 = 1,5 h = **1 h 30 min**. 000° é o rumo inverso; 1 h 12 min lê 1,5 h errado (1,2 h). 40 min vem de dividir 8 por 12 (V ÷ D).",
+  "tags": [
+   "rumo-distancia",
+   "dvt",
+   "problema",
+   "calculo",
+   "calibracao"
+  ]
+ },
+ {
+  "id": "costeira-q105",
+  "module": "costeira",
+  "lesson": "costeira-11-problemas",
+  "difficulty": 3,
+  "weight": 3,
+  "stem": "Dois pontos estão no paralelo de 23° S: A em 042° 30,0' W e B em 042° 15,0' W. Considerando que, nessa latitude, 1' de longitude ≈ 0,92 M, o rumo verdadeiro de A para B e a distância são:",
+  "options": [
+   "090° e 13,8 M",
+   "090° e 16,3 M",
+   "270° e 15,0 M",
+   "090° e 15,0 M",
+   "270° e 13,8 M"
+  ],
+  "answer": 0,
+  "explanation": "A longitude W de B é menor: B está **a leste** de A, rumo **090°**. Diferença de longitude = 042° 30,0' − 042° 15,0' = 15,0'. Distância ao longo do paralelo = 15,0 × 0,92 = **13,8 M**. 15,0 M toma minutos de longitude por milhas; 16,3 M divide por 0,92 em vez de multiplicar; 270° é o sentido inverso. Na carta, essa distância se mede com o compasso na escala de latitudes, na altura do trecho. 270° e 15,0 M juntam dois erros: sentido invertido e minutos de longitude tomados por milhas.",
+  "tags": [
+   "rumo-distancia",
+   "apartamento",
+   "problema",
+   "calculo",
+   "calibracao"
+  ]
+ }
+]

@@ -1,0 +1,1752 @@
+[
+  {
+    "id": "agulhas-q001",
+    "module": "agulhas",
+    "lesson": "agulhas-01-direcoes",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Na figura, o ângulo entre o NV e o NM recebe o nome de:",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-4 -4 341 248\"><line x1=\"150\" y1=\"210\" x2=\"150\" y2=\"41.4\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\" fill=\"none\"/><polygon points=\"150,35 153.6,43 146.4,43\" fill=\"var(--fig-ink)\"/><text x=\"150\" y=\"25\" font-family=\"inherit\" font-size=\"13\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">NV</text><line x1=\"150\" y1=\"210\" x2=\"114.9\" y2=\"45.1\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\" fill=\"none\"/><polygon points=\"113.6,38.8 118.8,45.9 111.8,47.4\" fill=\"var(--fig-accent)\"/><text x=\"104\" y=\"29.1\" font-family=\"inherit\" font-size=\"13\" text-anchor=\"end\" fill=\"var(--fig-accent)\" font-weight=\"700\">NM</text><line x1=\"150\" y1=\"210\" x2=\"126.5\" y2=\"43\" stroke=\"var(--fig-green)\" stroke-width=\"1.6\" fill=\"none\"/><polygon points=\"125.6,36.7 130.3,44.1 123.2,45.1\" fill=\"var(--fig-green)\"/><text x=\"110\" y=\"16\" font-family=\"inherit\" font-size=\"13\" text-anchor=\"start\" fill=\"var(--fig-green)\" font-weight=\"700\">Nag</text><line x1=\"150\" y1=\"210\" x2=\"289.8\" y2=\"234.7\" stroke=\"var(--fig-ink)\" stroke-width=\"2.2\" fill=\"none\"/><polygon points=\"297.7,236 287.1,238.7 288.7,229.9\" fill=\"var(--fig-ink)\"/><text x=\"301.7\" y=\"232\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"600\">proa</text><path d=\"M125.1,92.6 A120,120 0 0 1 150,90\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.3\"/><text x=\"132.6\" y=\"80.7\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-accent)\">Dmg 12° W</text><path d=\"M130.2,117.1 A95,95 0 0 1 136.8,115.9\" fill=\"none\" stroke=\"var(--fig-green)\" stroke-width=\"1.3\"/><text x=\"127.3\" y=\"131.5\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-green)\">Dag 4° E</text></svg>",
+      "alt": "Três setas: NV vertical, NM 12 graus a oeste, Nag 4 graus a leste do NM, e uma seta de proa."
+    },
+    "options": [
+      "variação total",
+      "desvio da giro",
+      "declinação magnética",
+      "desvio da agulha",
+      "marcação relativa"
+    ],
+    "answer": 2,
+    "explanation": "O ângulo entre o norte verdadeiro e o norte magnético é a **declinação magnética** (Dmg). O desvio fica entre NM e Nag; a variação total, entre NV e Nag; marcação relativa é medida a partir da proa. O desvio da giro é o ângulo entre o NV e o norte da giro, não o NM.",
+    "tags": [
+      "conceito",
+      "declinacao"
+    ]
+  },
+  {
+    "id": "agulhas-q002",
+    "module": "agulhas",
+    "lesson": "agulhas-01-direcoes",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "O ângulo entre o norte verdadeiro e o norte da agulha é chamado de:",
+    "options": [
+      "desvio da agulha",
+      "declinação magnética",
+      "variação total",
+      "marcação da agulha",
+      "desvio da giro"
+    ],
+    "answer": 2,
+    "explanation": "Entre NV e Nag está a **variação total**, soma algébrica da declinação (NV–NM) e do desvio (NM–Nag): Vt = Dmg + Dag. Marcação da agulha parte do Nag, mas vai até um objeto, não até o NV.",
+    "tags": [
+      "conceito",
+      "variacao-total"
+    ]
+  },
+  {
+    "id": "agulhas-q003",
+    "module": "agulhas",
+    "lesson": "agulhas-01-direcoes",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Quais rumos e marcações podem ser traçados diretamente na carta náutica?",
+    "options": [
+      "somente os verdadeiros",
+      "os da agulha, desde que corrigidos do desvio",
+      "somente os magnéticos",
+      "qualquer um, desde que se indique a referência",
+      "os relativos, medidos a partir da proa"
+    ],
+    "answer": 0,
+    "explanation": "Regra do Miguens: na carta só se traçam **rumos e marcações verdadeiros**. Corrigir só o desvio leva ao magnético, que ainda precisa da declinação. Relativos dependem da proa do momento e precisam ser convertidos antes de ir para a carta.",
+    "tags": [
+      "conceito"
+    ]
+  },
+  {
+    "id": "agulhas-q004",
+    "module": "agulhas",
+    "lesson": "agulhas-01-direcoes",
+    "difficulty": 1,
+    "weight": 2,
+    "stem": "Uma embarcação marca um farol a 070°. Em que marcação a embarcação é vista a partir do farol?",
+    "options": [
+      "250°",
+      "290°",
+      "160°",
+      "110°",
+      "070°"
+    ],
+    "answer": 0,
+    "explanation": "A recíproca é a direção ± 180°: 070° + 180° = **250°**. 110° é o suplemento (180 − 70), erro comum; 290° é 360 − 70. 160° soma 90° (o través), não 180°.",
+    "tags": [
+      "reciproca"
+    ]
+  },
+  {
+    "id": "agulhas-q005",
+    "module": "agulhas",
+    "lesson": "agulhas-01-direcoes",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "A diferença entre proa e rumo, numa embarcação que governa firme, deve-se principalmente a:",
+    "options": [
+      "erro de paralaxe na leitura da rosa",
+      "desvio da agulha",
+      "abatimento pelo vento e caimento pela corrente",
+      "variação total (declinação mais desvio)",
+      "declinação magnética"
+    ],
+    "answer": 2,
+    "explanation": "Proa é para onde o barco aponta; rumo é a direção do deslocamento. Vento (abatimento) e corrente (caimento) separam os dois. Desvio e declinação mudam a **referência**, não a diferença entre proa e rumo. A variação total é só a soma das duas referências e também não separa proa de rumo.",
+    "tags": [
+      "conceito"
+    ]
+  },
+  {
+    "id": "agulhas-q006",
+    "module": "agulhas",
+    "lesson": "agulhas-01-direcoes",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Na rosa antiga graduada em quartas, quanto vale uma quarta?",
+    "options": [
+      "15°",
+      "11° 15'",
+      "10°",
+      "11° 25'",
+      "22° 30'"
+    ],
+    "answer": 1,
+    "explanation": "A rosa em quartas divide 360° em 32 partes: 360 / 32 = **11,25° = 11° 15'**. 22° 30' são duas quartas (por exemplo, de N a NNE). 11° 25' lê os décimos de 11,25° como minutos: 0,25° = 15', não 25'.",
+    "tags": [
+      "rosa"
+    ]
+  },
+  {
+    "id": "agulhas-q007",
+    "module": "agulhas",
+    "lesson": "agulhas-02-declinacao",
+    "difficulty": 2,
+    "weight": 2,
+    "stem": "A rosa de uma carta indica `20° 10' W 1990 (6' W)`. Qual a declinação magnética em 1993?",
+    "options": [
+      "20° 28' W",
+      "20° 10' W",
+      "20° 16' W",
+      "20° 28' E",
+      "19° 52' W"
+    ],
+    "answer": 0,
+    "explanation": "Anos: 1993 − 1990 = 3. Variação acumulada: 3 × 6' = 18' (0° 18' W). Com sinais (E +, W −): −1210' − 18' = −1228' = **20° 28' W**. Variação no mesmo sentido da declinação aumenta o valor. Distratores: aplicar a variação com o sinal trocado, esquecer a atualização ou trocar E por W. 20° 28' E faz a conta certa e troca W por E no resultado.",
+    "tags": [
+      "declinacao",
+      "atualizacao",
+      "calculo"
+    ]
+  },
+  {
+    "id": "agulhas-q008",
+    "module": "agulhas",
+    "lesson": "agulhas-02-declinacao",
+    "difficulty": 2,
+    "weight": 2,
+    "stem": "A rosa de uma carta indica `21° 30' W 2015 (7' W)`. Qual a declinação magnética em 2026?",
+    "options": [
+      "21° 37' W",
+      "21° 30' W",
+      "22° 47' W",
+      "20° 13' W",
+      "22° 47' E"
+    ],
+    "answer": 2,
+    "explanation": "Anos: 2026 − 2015 = 11. Variação acumulada: 11 × 7' = 77' (1° 17' W). Com sinais (E +, W −): −1290' − 77' = −1367' = **22° 47' W**. Variação no mesmo sentido da declinação aumenta o valor. Distratores: aplicar a variação com o sinal trocado, esquecer a atualização ou trocar E por W. 22° 47' E faz a conta certa e troca W por E no resultado.",
+    "tags": [
+      "declinacao",
+      "atualizacao",
+      "calculo"
+    ]
+  },
+  {
+    "id": "agulhas-q009",
+    "module": "agulhas",
+    "lesson": "agulhas-02-declinacao",
+    "difficulty": 2,
+    "weight": 2,
+    "stem": "A rosa de uma carta indica `4° 15' W 2010 (8' E)`. Qual a declinação magnética em 2026?",
+    "options": [
+      "4° 07' W",
+      "4° 15' W",
+      "6° 23' W",
+      "2° 07' W",
+      "2° 07' E"
+    ],
+    "answer": 3,
+    "explanation": "Anos: 2026 − 2010 = 16. Variação acumulada: 16 × 8' = 128' (2° 08' E). Com sinais (E +, W −): −255' + 128' = −127' = **2° 07' W**. Variação em sentido oposto diminui o valor. Distratores: aplicar a variação com o sinal trocado, esquecer a atualização ou trocar E por W. 2° 07' E faz a conta certa e troca W por E no resultado.",
+    "tags": [
+      "declinacao",
+      "atualizacao",
+      "calculo"
+    ]
+  },
+  {
+    "id": "agulhas-q010",
+    "module": "agulhas",
+    "lesson": "agulhas-02-declinacao",
+    "difficulty": 3,
+    "weight": 2,
+    "stem": "A rosa de uma carta indica `1° 20' E 2000 (6' W)`. Qual a declinação magnética em 2026?",
+    "options": [
+      "3° 56' E",
+      "1° 14' E",
+      "1° 16' W",
+      "1° 16' E",
+      "1° 20' E"
+    ],
+    "answer": 2,
+    "explanation": "Anos: 2026 − 2000 = 26. Variação acumulada: 26 × 6' = 156' (2° 36' W). Com sinais (E +, W −): +80' − 156' = −76' = **1° 16' W**. Variação em sentido oposto diminui o valor e, aqui, faz a declinação trocar de lado. Distratores: aplicar a variação com o sinal trocado, esquecer a atualização ou trocar E por W. 1° 16' E acerta o valor mas esquece que a declinação passou para W.",
+    "tags": [
+      "declinacao",
+      "atualizacao",
+      "calculo"
+    ]
+  },
+  {
+    "id": "agulhas-q011",
+    "module": "agulhas",
+    "lesson": "agulhas-02-declinacao",
+    "difficulty": 2,
+    "weight": 2,
+    "stem": "A rosa de uma carta indica `23° 05' W 2018 (8' W)`. Qual a declinação magnética em 2025?",
+    "options": [
+      "22° 09' W",
+      "24° 01' E",
+      "23° 13' W",
+      "23° 05' W",
+      "24° 01' W"
+    ],
+    "answer": 4,
+    "explanation": "Anos: 2025 − 2018 = 7. Variação acumulada: 7 × 8' = 56' (0° 56' W). Com sinais (E +, W −): −1385' − 56' = −1441' = **24° 01' W**. Variação no mesmo sentido da declinação aumenta o valor. Distratores: aplicar a variação com o sinal trocado, esquecer a atualização ou trocar E por W. 24° 01' E faz a conta certa e troca W por E no resultado.",
+    "tags": [
+      "declinacao",
+      "atualizacao",
+      "calculo"
+    ]
+  },
+  {
+    "id": "agulhas-q012",
+    "module": "agulhas",
+    "lesson": "agulhas-02-declinacao",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Declinação magnética W significa que:",
+    "options": [
+      "a agulha aponta para oeste",
+      "o norte magnético está a oeste do norte da agulha",
+      "o norte verdadeiro está a oeste do norte magnético",
+      "o norte magnético está a oeste do norte verdadeiro",
+      "a variação anual é para oeste"
+    ],
+    "answer": 3,
+    "explanation": "A designação E ou W diz **de que lado do meridiano verdadeiro está o meridiano magnético**. W: NM a oeste do NV. A variação anual é outra informação, entre parênteses. A posição do NM em relação ao Nag é o desvio, não a declinação.",
+    "tags": [
+      "declinacao",
+      "conceito"
+    ]
+  },
+  {
+    "id": "agulhas-q013",
+    "module": "agulhas",
+    "lesson": "agulhas-02-declinacao",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "As linhas que unem pontos de mesma declinação magnética chamam-se:",
+    "options": [
+      "isogônicas",
+      "isóclinas",
+      "agônicas",
+      "isobatimétricas",
+      "isóbaras"
+    ],
+    "answer": 0,
+    "explanation": "**Isogônicas** unem pontos de mesma declinação; **agônica** é a de declinação nula; isobatimétricas unem profundidades iguais; isóbaras, pressões iguais. Isóclinas unem pontos de mesma inclinação magnética, não de mesma declinação.",
+    "tags": [
+      "declinacao"
+    ]
+  },
+  {
+    "id": "agulhas-q014",
+    "module": "agulhas",
+    "lesson": "agulhas-02-declinacao",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Por que a declinação magnética de uma carta precisa ser atualizada para o ano da navegação?",
+    "options": [
+      "porque a agulha perde magnetismo com o uso",
+      "porque a carta é impressa com o valor do ano seguinte",
+      "porque o datum da carta muda a cada edição",
+      "porque o desvio da agulha muda com os anos",
+      "porque os polos magnéticos se deslocam e a declinação varia com o tempo"
+    ],
+    "answer": 4,
+    "explanation": "A declinação varia **no espaço e no tempo** (os polos magnéticos se movem). A rosa traz o ano de referência e a variação anual justamente para essa atualização. O estado da agulha afeta o desvio de bordo, não a declinação, que é do lugar.",
+    "tags": [
+      "declinacao"
+    ]
+  },
+  {
+    "id": "agulhas-q015",
+    "module": "agulhas",
+    "lesson": "agulhas-03-desvio",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "O desvio da agulha magnética depende principalmente:",
+    "options": [
+      "da marcação do objeto observado",
+      "da latitude apenas",
+      "da hora do dia",
+      "da declinação magnética do lugar",
+      "da proa da embarcação"
+    ],
+    "answer": 4,
+    "explanation": "Os ferros e equipamentos de bordo giram com o barco; em cada **proa** o campo do barco se combina de modo diferente com o da Terra. Por isso a tabela de desvios é organizada por proa. A declinação é do lugar e é a mesma para qualquer proa; não é ela que faz o desvio variar.",
+    "tags": [
+      "desvio",
+      "conceito"
+    ]
+  },
+  {
+    "id": "agulhas-q016",
+    "module": "agulhas",
+    "lesson": "agulhas-03-desvio",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Segundo a norma citada no Miguens, uma agulha magnética deve ser compensada quando seus desvios excederem:",
+    "options": [
+      "1°",
+      "3°",
+      "5°",
+      "10°",
+      "15°"
+    ],
+    "answer": 1,
+    "explanation": "Compensa-se quando os desvios passam de **3°**. Depois da compensação ficam os desvios residuais, registrados na tabela/curva e no certificado de compensação. 15° é um desvio muito maior que o limite: a compensação vem bem antes.",
+    "tags": [
+      "desvio",
+      "compensacao"
+    ]
+  },
+  {
+    "id": "agulhas-q017",
+    "module": "agulhas",
+    "lesson": "agulhas-03-desvio",
+    "difficulty": 1,
+    "weight": 2,
+    "stem": "Pela curva de desvios da figura, qual o desvio na proa 090°?",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\"><rect x=\"40\" y=\"18\" width=\"268\" height=\"152\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1\"/><line x1=\"40\" y1=\"154.8\" x2=\"308\" y2=\"154.8\" stroke=\"var(--fig-line)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"35\" y=\"158.8\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">4W</text><line x1=\"40\" y1=\"124.4\" x2=\"308\" y2=\"124.4\" stroke=\"var(--fig-line)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"35\" y=\"128.4\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">2W</text><line x1=\"40\" y1=\"94\" x2=\"308\" y2=\"94\" stroke=\"var(--fig-line)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"35\" y=\"98\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">0</text><line x1=\"40\" y1=\"63.6\" x2=\"308\" y2=\"63.6\" stroke=\"var(--fig-line)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"35\" y=\"67.6\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">2E</text><line x1=\"40\" y1=\"33.2\" x2=\"308\" y2=\"33.2\" stroke=\"var(--fig-line)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"35\" y=\"37.2\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">4E</text><line x1=\"40\" y1=\"94\" x2=\"308\" y2=\"94\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"40\" y1=\"170\" x2=\"40\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><text x=\"40\" y=\"187\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">000</text><line x1=\"73.5\" y1=\"170\" x2=\"73.5\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"107\" y1=\"170\" x2=\"107\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><text x=\"107\" y=\"187\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">090</text><line x1=\"140.5\" y1=\"170\" x2=\"140.5\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"174\" y1=\"170\" x2=\"174\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><text x=\"174\" y=\"187\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">180</text><line x1=\"207.5\" y1=\"170\" x2=\"207.5\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"241\" y1=\"170\" x2=\"241\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><text x=\"241\" y=\"187\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">270</text><line x1=\"274.5\" y1=\"170\" x2=\"274.5\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"308\" y1=\"170\" x2=\"308\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><text x=\"308\" y=\"187\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">360</text><text x=\"174\" y=\"204\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">proa (rumo) da embarcação</text><path d=\"M40,78.8 C51.2,66.1 62.3,56 73.5,48.4 C84.7,40.8 95.8,30.7 107,33.2 C118.2,35.7 129.3,50.9 140.5,63.6 C151.7,76.3 162.8,96.5 174,109.2 C185.2,121.9 196.3,132 207.5,139.6 C218.7,147.2 229.8,157.3 241,154.8 C252.2,152.3 263.3,137.1 274.5,124.4 C285.7,111.7 296.8,91.5 308,78.8\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"78.8\" r=\"2.6\" fill=\"var(--fig-accent)\"/><circle cx=\"73.5\" cy=\"48.4\" r=\"2.6\" fill=\"var(--fig-accent)\"/><circle cx=\"107\" cy=\"33.2\" r=\"2.6\" fill=\"var(--fig-accent)\"/><circle cx=\"140.5\" cy=\"63.6\" r=\"2.6\" fill=\"var(--fig-accent)\"/><circle cx=\"174\" cy=\"109.2\" r=\"2.6\" fill=\"var(--fig-accent)\"/><circle cx=\"207.5\" cy=\"139.6\" r=\"2.6\" fill=\"var(--fig-accent)\"/><circle cx=\"241\" cy=\"154.8\" r=\"2.6\" fill=\"var(--fig-accent)\"/><circle cx=\"274.5\" cy=\"124.4\" r=\"2.6\" fill=\"var(--fig-accent)\"/><circle cx=\"308\" cy=\"78.8\" r=\"2.6\" fill=\"var(--fig-accent)\"/><text x=\"44\" y=\"30\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">desvio (E acima, W abaixo)</text></svg>",
+      "alt": "Curva de desvios: 1 E em 000, 3 E em 045, 4 E em 090, 2 E em 135, 1 W em 180, 3 W em 225, 4 W em 270, 2 W em 315."
+    },
+    "options": [
+      "4° W",
+      "3° E",
+      "0°",
+      "4° E",
+      "5° E"
+    ],
+    "answer": 3,
+    "explanation": "Na proa 090° a curva passa por 4 acima da linha zero: **4° E** (E acima, W abaixo). O distrator de sinal trocado é o erro de ler o eixo ao contrário. 3° E é o valor da proa 045°, lido na posição errada da curva.",
+    "tags": [
+      "desvio",
+      "curva"
+    ]
+  },
+  {
+    "id": "agulhas-q018",
+    "module": "agulhas",
+    "lesson": "agulhas-03-desvio",
+    "difficulty": 1,
+    "weight": 2,
+    "stem": "Pela curva de desvios da figura, qual o desvio na proa 225°?",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\"><rect x=\"40\" y=\"18\" width=\"268\" height=\"152\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1\"/><line x1=\"40\" y1=\"154.8\" x2=\"308\" y2=\"154.8\" stroke=\"var(--fig-line)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"35\" y=\"158.8\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">4W</text><line x1=\"40\" y1=\"124.4\" x2=\"308\" y2=\"124.4\" stroke=\"var(--fig-line)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"35\" y=\"128.4\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">2W</text><line x1=\"40\" y1=\"94\" x2=\"308\" y2=\"94\" stroke=\"var(--fig-line)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"35\" y=\"98\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">0</text><line x1=\"40\" y1=\"63.6\" x2=\"308\" y2=\"63.6\" stroke=\"var(--fig-line)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"35\" y=\"67.6\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">2E</text><line x1=\"40\" y1=\"33.2\" x2=\"308\" y2=\"33.2\" stroke=\"var(--fig-line)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"35\" y=\"37.2\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">4E</text><line x1=\"40\" y1=\"94\" x2=\"308\" y2=\"94\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"40\" y1=\"170\" x2=\"40\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><text x=\"40\" y=\"187\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">000</text><line x1=\"73.5\" y1=\"170\" x2=\"73.5\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"107\" y1=\"170\" x2=\"107\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><text x=\"107\" y=\"187\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">090</text><line x1=\"140.5\" y1=\"170\" x2=\"140.5\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"174\" y1=\"170\" x2=\"174\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><text x=\"174\" y=\"187\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">180</text><line x1=\"207.5\" y1=\"170\" x2=\"207.5\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"241\" y1=\"170\" x2=\"241\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><text x=\"241\" y=\"187\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">270</text><line x1=\"274.5\" y1=\"170\" x2=\"274.5\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"308\" y1=\"170\" x2=\"308\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><text x=\"308\" y=\"187\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">360</text><text x=\"174\" y=\"204\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">proa (rumo) da embarcação</text><path d=\"M40,78.8 C51.2,66.1 62.3,56 73.5,48.4 C84.7,40.8 95.8,30.7 107,33.2 C118.2,35.7 129.3,50.9 140.5,63.6 C151.7,76.3 162.8,96.5 174,109.2 C185.2,121.9 196.3,132 207.5,139.6 C218.7,147.2 229.8,157.3 241,154.8 C252.2,152.3 263.3,137.1 274.5,124.4 C285.7,111.7 296.8,91.5 308,78.8\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"78.8\" r=\"2.6\" fill=\"var(--fig-accent)\"/><circle cx=\"73.5\" cy=\"48.4\" r=\"2.6\" fill=\"var(--fig-accent)\"/><circle cx=\"107\" cy=\"33.2\" r=\"2.6\" fill=\"var(--fig-accent)\"/><circle cx=\"140.5\" cy=\"63.6\" r=\"2.6\" fill=\"var(--fig-accent)\"/><circle cx=\"174\" cy=\"109.2\" r=\"2.6\" fill=\"var(--fig-accent)\"/><circle cx=\"207.5\" cy=\"139.6\" r=\"2.6\" fill=\"var(--fig-accent)\"/><circle cx=\"241\" cy=\"154.8\" r=\"2.6\" fill=\"var(--fig-accent)\"/><circle cx=\"274.5\" cy=\"124.4\" r=\"2.6\" fill=\"var(--fig-accent)\"/><circle cx=\"308\" cy=\"78.8\" r=\"2.6\" fill=\"var(--fig-accent)\"/><text x=\"44\" y=\"30\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">desvio (E acima, W abaixo)</text></svg>",
+      "alt": "Curva de desvios: 1 E em 000, 3 E em 045, 4 E em 090, 2 E em 135, 1 W em 180, 3 W em 225, 4 W em 270, 2 W em 315."
+    },
+    "options": [
+      "0°",
+      "1° W",
+      "4° W",
+      "3° W",
+      "3° E"
+    ],
+    "answer": 3,
+    "explanation": "Na proa 225° a curva passa por 3 abaixo da linha zero: **3° W** (E acima, W abaixo). O distrator de sinal trocado é o erro de ler o eixo ao contrário. 1° W é o valor da proa 180°, lido na posição errada da curva.",
+    "tags": [
+      "desvio",
+      "curva"
+    ]
+  },
+  {
+    "id": "agulhas-q019",
+    "module": "agulhas",
+    "lesson": "agulhas-03-desvio",
+    "difficulty": 2,
+    "weight": 2,
+    "stem": "Com a tabela de desvios do módulo (000° 1° E; 045° 3° E; 090° 4° E; 135° 2° E; 180° 1° W; 225° 3° W; 270° 4° W; 315° 2° W), qual o desvio para a proa 067,5°?",
+    "options": [
+      "3,5° E",
+      "7° E",
+      "3,5° W",
+      "3° E",
+      "4° E"
+    ],
+    "answer": 0,
+    "explanation": "067,5° está no meio entre 045° (3° E) e 090° (4° E); interpolando com sinais: (+3 + +4) / 2 = +3,5 → **3,5° E**. 7° E soma os dois desvios e esquece de dividir por dois.",
+    "tags": [
+      "desvio",
+      "interpolacao",
+      "calculo"
+    ]
+  },
+  {
+    "id": "agulhas-q020",
+    "module": "agulhas",
+    "lesson": "agulhas-03-desvio",
+    "difficulty": 2,
+    "weight": 2,
+    "stem": "Com a tabela de desvios do módulo (000° 1° E; 045° 3° E; 090° 4° E; 135° 2° E; 180° 1° W; 225° 3° W; 270° 4° W; 315° 2° W), qual o desvio para a proa 157,5°?",
+    "options": [
+      "2° E",
+      "1,5° E",
+      "0,5° E",
+      "1° W",
+      "0,5° W"
+    ],
+    "answer": 2,
+    "explanation": "157,5° está no meio entre 135° (2° E) e 180° (1° W); interpolando com sinais: (+2 + -1) / 2 = +0,5 → **0,5° E**. 1,5° E faz a média dos valores sem os sinais ((2 + 1) / 2).",
+    "tags": [
+      "desvio",
+      "interpolacao",
+      "calculo"
+    ]
+  },
+  {
+    "id": "agulhas-q021",
+    "module": "agulhas",
+    "lesson": "agulhas-03-desvio",
+    "difficulty": 2,
+    "weight": 2,
+    "stem": "Com a tabela de desvios do módulo (000° 1° E; 045° 3° E; 090° 4° E; 135° 2° E; 180° 1° W; 225° 3° W; 270° 4° W; 315° 2° W), qual o desvio para a proa 292,5°?",
+    "options": [
+      "3° E",
+      "4° W",
+      "2° W",
+      "1° W",
+      "3° W"
+    ],
+    "answer": 4,
+    "explanation": "292,5° está no meio entre 270° (4° W) e 315° (2° W); interpolando com sinais: (-4 + -2) / 2 = -3,0 → **3° W**. 1° W subtrai os desvios em vez de somá-los ((−4 − (−2)) / 2).",
+    "tags": [
+      "desvio",
+      "interpolacao",
+      "calculo"
+    ]
+  },
+  {
+    "id": "agulhas-q022",
+    "module": "agulhas",
+    "lesson": "agulhas-03-desvio",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Qual das situações abaixo NÃO altera os desvios de uma agulha já compensada?",
+    "options": [
+      "mudança da declinação magnética de uma área para outra",
+      "instalação de um alto-falante perto da agulha",
+      "esquecer uma chave de fenda junto à bitácula",
+      "um encalhe com choque violento",
+      "embarque de carga de aço no porão"
+    ],
+    "answer": 0,
+    "explanation": "A declinação é propriedade do **lugar**, não do barco: muda o Rv correspondente, mas não o desvio. Os outros três mudam o campo magnético de bordo e, portanto, os desvios. Carga de aço muda o campo magnético de bordo e, portanto, os desvios.",
+    "tags": [
+      "desvio"
+    ]
+  },
+  {
+    "id": "agulhas-q023",
+    "module": "agulhas",
+    "lesson": "agulhas-04-conversao-rumos",
+    "difficulty": 2,
+    "weight": 3,
+    "stem": "Rumo da agulha 085°; desvio da agulha para essa proa 5° E; declinação magnética 20° W. Qual o rumo verdadeiro?",
+    "options": [
+      "110°",
+      "070°",
+      "100°",
+      "090°",
+      "060°"
+    ],
+    "answer": 1,
+    "explanation": "Subindo a escada (corrigir), E soma e W subtrai. Rmg = Rag + Dag = 085° + 5 = 090°. Rv = Rmg + Dmg = 090° − 20 = **070°**. Conferência: Vt = 15° W; Rv = Rag + Vt = 070°. Os distratores trocam o sinal de um ou dos dois termos, ou param no rumo magnético. 090° é o rumo magnético: falta aplicar a declinação.",
+    "tags": [
+      "conversao",
+      "calculo",
+      "rumo"
+    ]
+  },
+  {
+    "id": "agulhas-q024",
+    "module": "agulhas",
+    "lesson": "agulhas-04-conversao-rumos",
+    "difficulty": 3,
+    "weight": 3,
+    "stem": "Rumo da agulha 160°; desvio da agulha para essa proa 2° W; declinação magnética 20,5° W. Qual o rumo verdadeiro?",
+    "options": [
+      "141,5°",
+      "178,5°",
+      "182,5°",
+      "158°",
+      "137,5°"
+    ],
+    "answer": 4,
+    "explanation": "Subindo a escada (corrigir), E soma e W subtrai. Rmg = Rag + Dag = 160° − 2 = 158°. Rv = Rmg + Dmg = 158° − 20,5 = **137,5°**. Conferência: Vt = 22,5° W; Rv = Rag + Vt = 137,5°. Os distratores trocam o sinal de um ou dos dois termos, ou param no rumo magnético. 158° é o rumo magnético: falta aplicar a declinação.",
+    "tags": [
+      "conversao",
+      "calculo",
+      "rumo"
+    ]
+  },
+  {
+    "id": "agulhas-q025",
+    "module": "agulhas",
+    "lesson": "agulhas-04-conversao-rumos",
+    "difficulty": 2,
+    "weight": 3,
+    "stem": "Rumo da agulha 355°; desvio da agulha para essa proa 1° E; declinação magnética 7° E. Qual o rumo verdadeiro?",
+    "options": [
+      "001°",
+      "003°",
+      "347°",
+      "349°",
+      "356°"
+    ],
+    "answer": 1,
+    "explanation": "Subindo a escada (corrigir), E soma e W subtrai. Rmg = Rag + Dag = 355° + 1 = 356°. Rv = Rmg + Dmg = 356° + 7 = **003°**. Conferência: Vt = 8° E; Rv = Rag + Vt = 003°. Os distratores trocam o sinal de um ou dos dois termos, ou param no rumo magnético. 356° é o rumo magnético: falta aplicar a declinação.",
+    "tags": [
+      "conversao",
+      "calculo",
+      "rumo"
+    ]
+  },
+  {
+    "id": "agulhas-q026",
+    "module": "agulhas",
+    "lesson": "agulhas-04-conversao-rumos",
+    "difficulty": 2,
+    "weight": 3,
+    "stem": "Rumo da agulha 212°; desvio da agulha para essa proa 3° E; declinação magnética 22° W. Qual o rumo verdadeiro?",
+    "options": [
+      "237°",
+      "231°",
+      "215°",
+      "187°",
+      "193°"
+    ],
+    "answer": 4,
+    "explanation": "Subindo a escada (corrigir), E soma e W subtrai. Rmg = Rag + Dag = 212° + 3 = 215°. Rv = Rmg + Dmg = 215° − 22 = **193°**. Conferência: Vt = 19° W; Rv = Rag + Vt = 193°. Os distratores trocam o sinal de um ou dos dois termos, ou param no rumo magnético. 215° é o rumo magnético: falta aplicar a declinação.",
+    "tags": [
+      "conversao",
+      "calculo",
+      "rumo"
+    ]
+  },
+  {
+    "id": "agulhas-q027",
+    "module": "agulhas",
+    "lesson": "agulhas-04-conversao-rumos",
+    "difficulty": 2,
+    "weight": 3,
+    "stem": "O rumo verdadeiro tirado da carta é 075°. Declinação 15° W; desvio para a proa 3° E. Em que rumo da agulha se deve governar?",
+    "options": [
+      "063°",
+      "087°",
+      "093°",
+      "090°",
+      "057°"
+    ],
+    "answer": 1,
+    "explanation": "Descendo a escada (descorrigir), E subtrai e W soma. Rmg = Rv − Dmg = 075° + 15 = 090°. Rag = Rmg − Dag = 090° − 3 = **087°**. Distratores: aplicar os sinais do sentido de corrigir, ou esquecer o desvio. 090° é o rumo magnético: esquece o desvio.",
+    "tags": [
+      "conversao",
+      "calculo",
+      "rumo"
+    ]
+  },
+  {
+    "id": "agulhas-q028",
+    "module": "agulhas",
+    "lesson": "agulhas-04-conversao-rumos",
+    "difficulty": 2,
+    "weight": 3,
+    "stem": "O rumo verdadeiro tirado da carta é 010°. Declinação 22° W; desvio para a proa 2° W. Em que rumo da agulha se deve governar?",
+    "options": [
+      "350°",
+      "346°",
+      "034°",
+      "032°",
+      "030°"
+    ],
+    "answer": 2,
+    "explanation": "Descendo a escada (descorrigir), E subtrai e W soma. Rmg = Rv − Dmg = 010° + 22 = 032°. Rag = Rmg − Dag = 032° + 2 = **034°**. Distratores: aplicar os sinais do sentido de corrigir, ou esquecer o desvio. 032° é o rumo magnético: esquece o desvio.",
+    "tags": [
+      "conversao",
+      "calculo",
+      "rumo"
+    ]
+  },
+  {
+    "id": "agulhas-q029",
+    "module": "agulhas",
+    "lesson": "agulhas-04-conversao-rumos",
+    "difficulty": 3,
+    "weight": 3,
+    "stem": "O rumo verdadeiro tirado da carta é 350°. Declinação 4° E; desvio para a proa 3° W. Em que rumo da agulha se deve governar?",
+    "options": [
+      "346°",
+      "343°",
+      "357°",
+      "349°",
+      "351°"
+    ],
+    "answer": 3,
+    "explanation": "Descendo a escada (descorrigir), E subtrai e W soma. Rmg = Rv − Dmg = 350° − 4 = 346°. Rag = Rmg − Dag = 346° + 3 = **349°**. Distratores: aplicar os sinais do sentido de corrigir, ou esquecer o desvio. 346° é o rumo magnético: esquece o desvio.",
+    "tags": [
+      "conversao",
+      "calculo",
+      "rumo"
+    ]
+  },
+  {
+    "id": "agulhas-q030",
+    "module": "agulhas",
+    "lesson": "agulhas-04-conversao-rumos",
+    "difficulty": 2,
+    "weight": 3,
+    "stem": "O rumo verdadeiro tirado da carta é 120°. Declinação 21° W; desvio para a proa 2° E. Em que rumo da agulha se deve governar?",
+    "options": [
+      "097°",
+      "101°",
+      "139°",
+      "141°",
+      "143°"
+    ],
+    "answer": 2,
+    "explanation": "Descendo a escada (descorrigir), E subtrai e W soma. Rmg = Rv − Dmg = 120° + 21 = 141°. Rag = Rmg − Dag = 141° − 2 = **139°**. Distratores: aplicar os sinais do sentido de corrigir, ou esquecer o desvio. 141° é o rumo magnético: esquece o desvio.",
+    "tags": [
+      "conversao",
+      "calculo",
+      "rumo"
+    ]
+  },
+  {
+    "id": "agulhas-q031",
+    "module": "agulhas",
+    "lesson": "agulhas-04-conversao-rumos",
+    "difficulty": 1,
+    "weight": 2,
+    "stem": "Declinação 21° W e desvio 3° E. Qual a variação total?",
+    "options": [
+      "24° W",
+      "21° W",
+      "18° W",
+      "24° E",
+      "18° E"
+    ],
+    "answer": 2,
+    "explanation": "Vt = Dmg + Dag com sinais: −21 + 3 = −18 → **18° W**. 24° W seria somar os valores absolutos sem respeitar o sinal. 21° W é só a declinação, sem o desvio.",
+    "tags": [
+      "variacao-total",
+      "calculo"
+    ]
+  },
+  {
+    "id": "agulhas-q032",
+    "module": "agulhas",
+    "lesson": "agulhas-04-conversao-rumos",
+    "difficulty": 1,
+    "weight": 3,
+    "stem": "Rumo da agulha 240° e variação total 18° W. Qual o rumo verdadeiro?",
+    "options": [
+      "060°",
+      "222°",
+      "258°",
+      "042°",
+      "240°"
+    ],
+    "answer": 1,
+    "explanation": "Rv = Rag + Vt = 240 − 18 = **222°**. 258° resulta de somar a variação W (sinal trocado). 060° é a recíproca do próprio rumo da agulha (240° − 180°).",
+    "tags": [
+      "variacao-total",
+      "calculo",
+      "conversao"
+    ]
+  },
+  {
+    "id": "agulhas-q033",
+    "module": "agulhas",
+    "lesson": "agulhas-04-conversao-rumos",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Pelo mnemônico \"error west, compass best\", com variação total W:",
+    "options": [
+      "rumo da agulha e verdadeiro são iguais",
+      "a variação total deve ser somada ao rumo da agulha",
+      "o rumo da agulha é menor que o verdadeiro",
+      "o desvio deve ser ignorado",
+      "o rumo da agulha é maior que o verdadeiro"
+    ],
+    "answer": 4,
+    "explanation": "*Compass best*: com erro (variação total) W, o valor da agulha é o **maior**. Ex.: Rv 222°, Vt 18° W → Rag 240°. Com erro E, *compass least*, a agulha é menor. Variação total W se **subtrai** do rumo da agulha para chegar ao verdadeiro; somar é o sinal trocado.",
+    "tags": [
+      "mnemonico",
+      "conversao"
+    ]
+  },
+  {
+    "id": "agulhas-q034",
+    "module": "agulhas",
+    "lesson": "agulhas-04-conversao-rumos",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "No mnemônico CADET (\"Compass ADd East → True\"), \"compass\" e \"true\" correspondem, respectivamente, a:",
+    "options": [
+      "rumo verdadeiro e rumo da agulha",
+      "rumo da agulha e rumo verdadeiro",
+      "rumo magnético e rumo verdadeiro",
+      "rumo da agulha e rumo magnético",
+      "desvio e declinação"
+    ],
+    "answer": 1,
+    "explanation": "*Compass* = agulha (Rag); *true* = verdadeiro (Rv). Para ir da agulha ao verdadeiro, soma-se o que for E: é o nosso \"corrigir: E soma\". *True* é o verdadeiro, não o magnético.",
+    "tags": [
+      "mnemonico"
+    ]
+  },
+  {
+    "id": "agulhas-q035",
+    "module": "agulhas",
+    "lesson": "agulhas-05-marcacoes",
+    "difficulty": 1,
+    "weight": 2,
+    "stem": "Ao converter uma marcação da agulha em verdadeira, o desvio a usar é o correspondente:",
+    "options": [
+      "à proa da embarcação no momento da marcação",
+      "à média dos desvios da tabela",
+      "à marcação magnética do objeto",
+      "à marcação verdadeira do objeto",
+      "à marcação da agulha do objeto"
+    ],
+    "answer": 0,
+    "explanation": "O desvio depende da orientação dos ferros de bordo, isto é, do **rumo do barco**. Entra-se na tabela com a proa, nunca com a marcação. É a pegadinha clássica da prova. A marcação magnética também é direção do objeto, não proa do barco.",
+    "tags": [
+      "marcacao",
+      "desvio"
+    ]
+  },
+  {
+    "id": "agulhas-q036",
+    "module": "agulhas",
+    "lesson": "agulhas-05-marcacoes",
+    "difficulty": 3,
+    "weight": 3,
+    "stem": "Com a tabela de desvios do módulo, a embarcação governa no Rag 090° e marca um farol na Mag 327°. Declinação 20° W. Qual a marcação verdadeira do farol?",
+    "options": [
+      "351°",
+      "343°",
+      "306°",
+      "331°",
+      "311°"
+    ],
+    "answer": 4,
+    "explanation": "Desvio da **proa** 090°: 4° E. Mmg = 327° + 4 = 331°. Mv = 331° − 20 = **311°**. Usar o desvio da direção marcada (327° → 1° W) daria 306°, errado. 331° é a marcação magnética: falta aplicar a declinação.",
+    "tags": [
+      "marcacao",
+      "conversao",
+      "calculo"
+    ]
+  },
+  {
+    "id": "agulhas-q037",
+    "module": "agulhas",
+    "lesson": "agulhas-05-marcacoes",
+    "difficulty": 3,
+    "weight": 3,
+    "stem": "Com a tabela de desvios do módulo, a embarcação governa no Rag 180° e marca um farol na Mag 045°. Declinação 22° W. Qual a marcação verdadeira do farol?",
+    "options": [
+      "066°",
+      "044°",
+      "068°",
+      "022°",
+      "026°"
+    ],
+    "answer": 3,
+    "explanation": "Desvio da **proa** 180°: 1° W. Mmg = 045° − 1 = 044°. Mv = 044° − 22 = **022°**. Usar o desvio da direção marcada (045° → 3° E) daria 026°, errado. 044° é a marcação magnética: falta aplicar a declinação.",
+    "tags": [
+      "marcacao",
+      "conversao",
+      "calculo"
+    ]
+  },
+  {
+    "id": "agulhas-q038",
+    "module": "agulhas",
+    "lesson": "agulhas-05-marcacoes",
+    "difficulty": 3,
+    "weight": 3,
+    "stem": "Com a tabela de desvios do módulo, a embarcação governa no Rag 270° e marca um farol na Mag 135°. Declinação 21° W. Qual a marcação verdadeira do farol?",
+    "options": [
+      "116°",
+      "110°",
+      "160°",
+      "131°",
+      "152°"
+    ],
+    "answer": 1,
+    "explanation": "Desvio da **proa** 270°: 4° W. Mmg = 135° − 4 = 131°. Mv = 131° − 21 = **110°**. Usar o desvio da direção marcada (135° → 2° E) daria 116°, errado. 131° é a marcação magnética: falta aplicar a declinação.",
+    "tags": [
+      "marcacao",
+      "conversao",
+      "calculo"
+    ]
+  },
+  {
+    "id": "agulhas-q039",
+    "module": "agulhas",
+    "lesson": "agulhas-05-marcacoes",
+    "difficulty": 1,
+    "weight": 2,
+    "stem": "Rumo verdadeiro 040°; um farol é visto na marcação relativa 070°. Qual a marcação verdadeira do farol?",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\"><line x1=\"130\" y1=\"140\" x2=\"130\" y2=\"36.4\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\" fill=\"none\"/><polygon points=\"130,30 133.6,38 126.4,38\" fill=\"var(--fig-ink)\"/><text x=\"130\" y=\"24\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">NV</text><line x1=\"130\" y1=\"140\" x2=\"194.3\" y2=\"63.4\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\" stroke-dasharray=\"5 3\"/><text x=\"198.3\" y=\"61.4\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">proa</text><line x1=\"130\" y1=\"140\" x2=\"271\" y2=\"191.3\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M273,187.8 Q284.3,185 282,172.3 Q269.7,176.6 273,187.8 Z\" fill=\"var(--fig-accent)\"/><circle cx=\"271\" cy=\"191.3\" r=\"2.6\" fill=\"var(--fig-ink)\"/><text x=\"279\" y=\"195.3\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">farol</text><path d=\"M165.4,97.9 A55,55 0 0 1 181.7,158.8\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.4\"/><text x=\"193.8\" y=\"127.4\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-accent)\" font-weight=\"700\">Mr 070°</text><path d=\"M130,106 A34,34 0 0 1 151.9,114\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><text x=\"124\" y=\"90\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Rv 040°</text><polygon points=\"144.1,123.1 141.3,139 125.8,157.4 113.6,147.1 129,128.7\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\"/><text x=\"316\" y=\"24\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Mv = Rv + Mr</text><text x=\"316\" y=\"40\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\" font-weight=\"700\">= 040° + 070° = 110°</text></svg>",
+      "alt": "Barco com proa a 040 graus e farol a 70 graus por boreste."
+    },
+    "options": [
+      "030°",
+      "330°",
+      "290°",
+      "110°",
+      "070°"
+    ],
+    "answer": 3,
+    "explanation": "Mv = Rv + Mr = 040 + 070 = **110°**. 030° é a diferença (070 − 040); 070° confunde relativa com verdadeira. 290° é a recíproca da marcação verdadeira, a direção do barco vista do farol.",
+    "tags": [
+      "marcacao-relativa",
+      "calculo"
+    ]
+  },
+  {
+    "id": "agulhas-q040",
+    "module": "agulhas",
+    "lesson": "agulhas-05-marcacoes",
+    "difficulty": 2,
+    "weight": 2,
+    "stem": "Rumo verdadeiro 300°; uma ponta é marcada na relativa 120°. Qual a marcação verdadeira?",
+    "options": [
+      "420°",
+      "120°",
+      "240°",
+      "180°",
+      "060°"
+    ],
+    "answer": 4,
+    "explanation": "Mv = 300 + 120 = 420 → 420 − 360 = **060°**. 420° não existe na rosa; 180° é 300 − 120. 120° confunde a relativa com a verdadeira.",
+    "tags": [
+      "marcacao-relativa",
+      "calculo"
+    ]
+  },
+  {
+    "id": "agulhas-q041",
+    "module": "agulhas",
+    "lesson": "agulhas-05-marcacoes",
+    "difficulty": 2,
+    "weight": 3,
+    "stem": "Rumo verdadeiro 200°; uma boia está a 30° por bombordo. Qual a marcação verdadeira da boia?",
+    "options": [
+      "010°",
+      "230°",
+      "170°",
+      "350°",
+      "330°"
+    ],
+    "answer": 2,
+    "explanation": "Por BB, Mr = 360 − 30 = 330°; Mv = 200 + 330 = 530 → **170°**. Atalho: Mv = Rv − 30. 230° seria somar (como se fosse por BE); 330° é a própria relativa. 350° é a recíproca de 170°, a direção do barco vista da boia.",
+    "tags": [
+      "marcacao-polar",
+      "calculo"
+    ]
+  },
+  {
+    "id": "agulhas-q042",
+    "module": "agulhas",
+    "lesson": "agulhas-05-marcacoes",
+    "difficulty": 1,
+    "weight": 2,
+    "stem": "Rumo verdadeiro 085°; um farol está pelo través de boreste. Qual sua marcação verdadeira?",
+    "options": [
+      "175°",
+      "265°",
+      "355°",
+      "090°",
+      "085°"
+    ],
+    "answer": 0,
+    "explanation": "Través de boreste = Mr 090°. Mv = 085 + 090 = **175°**. Través de bombordo seria 085 + 270 = 355°. 090° é a própria marcação relativa do través, não a verdadeira.",
+    "tags": [
+      "marcacao-relativa",
+      "calculo"
+    ]
+  },
+  {
+    "id": "agulhas-q043",
+    "module": "agulhas",
+    "lesson": "agulhas-05-marcacoes",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Num taxímetro com a graduação 000° travada na linha de fé, a marcação lida com a alidade é:",
+    "options": [
+      "marcação verdadeira",
+      "marcação da giro",
+      "marcação magnética",
+      "marcação da agulha",
+      "marcação relativa"
+    ],
+    "answer": 4,
+    "explanation": "Com 000° na linha de fé, o zero da rosa é a proa: lê-se **marcação relativa**. Para ler Mag, gira-se a rosa até que a linha de fé indique o Rag e o barco esteja exatamente nesse rumo. Para ler marcação da giro, a rosa precisa estar orientada pela giro, como numa repetidora, e não travada com 000° na linha de fé.",
+    "tags": [
+      "taximetro",
+      "marcacao-relativa"
+    ]
+  },
+  {
+    "id": "agulhas-q044",
+    "module": "agulhas",
+    "lesson": "agulhas-05-marcacoes",
+    "difficulty": 2,
+    "weight": 3,
+    "stem": "Rumo da agulha 110°, desvio 2° E, declinação 20,5° W. A Mag de um farol é 072°. Qual a Mv?",
+    "options": [
+      "053,5°",
+      "094,5°",
+      "049,5°",
+      "090,5°",
+      "074°"
+    ],
+    "answer": 0,
+    "explanation": "Mmg = 072 + 2 = 074°; Mv = 074 − 20,5 = **053,5°** (exemplo). 090,5° troca os dois sinais (subtrai o desvio E e soma a declinação W); 049,5° subtrai o desvio E; 074° para no magnético. 094,5° soma a declinação W.",
+    "tags": [
+      "marcacao",
+      "conversao",
+      "calculo"
+    ]
+  },
+  {
+    "id": "agulhas-q045",
+    "module": "agulhas",
+    "lesson": "agulhas-06-alinhamento",
+    "difficulty": 2,
+    "weight": 3,
+    "stem": "Um alinhamento tem, na carta, marcação verdadeira 340°. Declinação do ano: 21° W. Cruzando o alinhamento na proa 000°, lê-se na agulha a marcação 003° no instante do enfiamento. Qual o desvio para essa proa?",
+    "options": [
+      "2° E",
+      "2° W",
+      "3° W",
+      "23° W",
+      "44° W"
+    ],
+    "answer": 1,
+    "explanation": "Mmg = Mv − Dmg = 340° + 21 = 001°. Dag = Mmg − Mag = 001° − 003° = -2° → **2° W**. Agulha lendo mais que o magnético indica desvio W. Distratores: sinal trocado, ou comparar a marcação da agulha direto com a verdadeira, esquecendo a declinação. 44° W aplica a declinação com o sinal trocado (Mmg = 340° − 21° = 319°).",
+    "tags": [
+      "desvio",
+      "alinhamento",
+      "calculo"
+    ]
+  },
+  {
+    "id": "agulhas-q046",
+    "module": "agulhas",
+    "lesson": "agulhas-06-alinhamento",
+    "difficulty": 2,
+    "weight": 3,
+    "stem": "Um alinhamento tem, na carta, marcação verdadeira 340°. Declinação do ano: 21° W. Cruzando o alinhamento na proa 090°, lê-se na agulha a marcação 358° no instante do enfiamento. Qual o desvio para essa proa?",
+    "options": [
+      "3° E",
+      "39° W",
+      "3° W",
+      "4° E",
+      "18° W"
+    ],
+    "answer": 0,
+    "explanation": "Mmg = Mv − Dmg = 340° + 21 = 001°. Dag = Mmg − Mag = 001° − 358° = +3° → **3° E**. Agulha lendo menos que o magnético indica desvio E. Distratores: sinal trocado, ou comparar a marcação da agulha direto com a verdadeira, esquecendo a declinação. 39° W aplica a declinação com o sinal trocado (Mmg = 340° − 21° = 319°).",
+    "tags": [
+      "desvio",
+      "alinhamento",
+      "calculo"
+    ]
+  },
+  {
+    "id": "agulhas-q047",
+    "module": "agulhas",
+    "lesson": "agulhas-06-alinhamento",
+    "difficulty": 3,
+    "weight": 3,
+    "stem": "Um alinhamento tem, na carta, marcação verdadeira 095°. Declinação do ano: 22° W. Cruzando o alinhamento na proa 180°, lê-se na agulha a marcação 120° no instante do enfiamento. Qual o desvio para essa proa?",
+    "options": [
+      "25° W",
+      "4° W",
+      "47° W",
+      "3° W",
+      "3° E"
+    ],
+    "answer": 3,
+    "explanation": "Mmg = Mv − Dmg = 095° + 22 = 117°. Dag = Mmg − Mag = 117° − 120° = -3° → **3° W**. Agulha lendo mais que o magnético indica desvio W. Distratores: sinal trocado, ou comparar a marcação da agulha direto com a verdadeira, esquecendo a declinação. 47° W aplica a declinação com o sinal trocado (Mmg = 095° − 22° = 073°).",
+    "tags": [
+      "desvio",
+      "alinhamento",
+      "calculo"
+    ]
+  },
+  {
+    "id": "agulhas-q048",
+    "module": "agulhas",
+    "lesson": "agulhas-06-alinhamento",
+    "difficulty": 2,
+    "weight": 3,
+    "stem": "Um alinhamento tem, na carta, marcação verdadeira 200°. Declinação do ano: 20° W. Cruzando o alinhamento na proa 270°, lê-se na agulha a marcação 216° no instante do enfiamento. Qual o desvio para essa proa?",
+    "options": [
+      "16° W",
+      "4° E",
+      "5° E",
+      "36° W",
+      "4° W"
+    ],
+    "answer": 1,
+    "explanation": "Mmg = Mv − Dmg = 200° + 20 = 220°. Dag = Mmg − Mag = 220° − 216° = +4° → **4° E**. Agulha lendo menos que o magnético indica desvio E. Distratores: sinal trocado, ou comparar a marcação da agulha direto com a verdadeira, esquecendo a declinação. 36° W aplica a declinação com o sinal trocado (Mmg = 200° − 20° = 180°).",
+    "tags": [
+      "desvio",
+      "alinhamento",
+      "calculo"
+    ]
+  },
+  {
+    "id": "agulhas-q049",
+    "module": "agulhas",
+    "lesson": "agulhas-06-alinhamento",
+    "difficulty": 2,
+    "weight": 3,
+    "stem": "Governando exatamente sobre um alinhamento cuja direção magnética é 117°, a agulha indica 114°. Qual o desvio nessa proa?",
+    "options": [
+      "6° E",
+      "3° E",
+      "3° W",
+      "0°",
+      "6° W"
+    ],
+    "answer": 1,
+    "explanation": "Dag = Rmg − Rag = 117 − 114 = +3 → **3° E**. A agulha lê menos que o magnético: desvio E. 6° W dobra a diferença e troca o sinal.",
+    "tags": [
+      "alinhamento",
+      "calculo"
+    ]
+  },
+  {
+    "id": "agulhas-q050",
+    "module": "agulhas",
+    "lesson": "agulhas-06-alinhamento",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Qual a distância mínima recomendada ao objeto, no método de determinação do desvio por marcação de um ponto distante?",
+    "options": [
+      "2 milhas",
+      "6 milhas",
+      "20 milhas",
+      "3 milhas",
+      "1 milha"
+    ],
+    "answer": 1,
+    "explanation": "Com o objeto a pelo menos **6 milhas**, o navio pode girar num círculo de cerca de 100 m de raio e a marcação do objeto varia menos de 0,5° (Miguens). A 3 milhas, num giro de cerca de 100 m de raio, a marcação do objeto varia cerca de 1°, o dobro do tolerado.",
+    "tags": [
+      "metodos"
+    ]
+  },
+  {
+    "id": "agulhas-q051",
+    "module": "agulhas",
+    "lesson": "agulhas-06-alinhamento",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Durante a determinação dos desvios, quanto tempo o Miguens recomenda manter o navio em cada proa antes de medir?",
+    "options": [
+      "30 minutos",
+      "1 minuto",
+      "3 a 4 minutos",
+      "1 hora",
+      "10 a 15 segundos"
+    ],
+    "answer": 2,
+    "explanation": "**3 a 4 minutos** em cada proa, para que o magnetismo induzido produza seus efeitos; guinadas lentas, com pouco leme. Um minuto é pouco para o magnetismo induzido se acomodar à nova proa.",
+    "tags": [
+      "metodos"
+    ]
+  },
+  {
+    "id": "agulhas-q052",
+    "module": "agulhas",
+    "lesson": "agulhas-06-alinhamento",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "O método mais usado a bordo de navios para determinar os desvios da agulha de governo é:",
+    "options": [
+      "marcação de ponto distante",
+      "prumo de mão",
+      "azimute do Sol",
+      "comparação com a agulha giroscópica",
+      "leitura da rosa de rumos da carta"
+    ],
+    "answer": 3,
+    "explanation": "A agulha de governo em geral não permite marcar; compara-se seu rumo com o da **giro** (descontados Dgi e declinação) em proas equidistantes. A rosa da carta dá a declinação, não o desvio de bordo.",
+    "tags": [
+      "metodos"
+    ]
+  },
+  {
+    "id": "agulhas-q053",
+    "module": "agulhas",
+    "lesson": "agulhas-07-instrumentos",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "A agulha giroscópica, funcionando corretamente, indica o norte:",
+    "options": [
+      "magnético",
+      "de quadrícula",
+      "verdadeiro",
+      "da agulha",
+      "magnético, corrigido apenas do desvio"
+    ],
+    "answer": 2,
+    "explanation": "A giro é um giroscópio busca-meridiano: seu eixo fica no **meridiano verdadeiro**. Por isso não precisa de declinação, só do pequeno desvio da giro. Corrigido só do desvio, o que se tem ainda é o norte magnético, que depende da declinação.",
+    "tags": [
+      "giro"
+    ]
+  },
+  {
+    "id": "agulhas-q054",
+    "module": "agulhas",
+    "lesson": "agulhas-07-instrumentos",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Sobre o desvio da agulha giroscópica (Dgi), é correto afirmar que:",
+    "options": [
+      "é sempre igual à declinação",
+      "só existe em latitudes altas",
+      "varia com o rumo, como o desvio da magnética",
+      "é eliminado pela compensação com ímãs corretores",
+      "é o mesmo em todos os rumos"
+    ],
+    "answer": 4,
+    "explanation": "O **Dgi é constante para todos os rumos**; o Dag da magnética varia com o rumo. As causas são diferentes (erros de latitude, velocidade, ajuste). Ímãs corretores servem para a agulha magnética; a giro não é magnética.",
+    "tags": [
+      "giro"
+    ]
+  },
+  {
+    "id": "agulhas-q055",
+    "module": "agulhas",
+    "lesson": "agulhas-07-instrumentos",
+    "difficulty": 2,
+    "weight": 3,
+    "stem": "Rumo da giro 145°, desvio da giro 1° W. Uma marcação da giro de 032° corresponde a qual marcação verdadeira?",
+    "options": [
+      "031°",
+      "032°",
+      "144°",
+      "033°",
+      "176°"
+    ],
+    "answer": 0,
+    "explanation": "Mv = Mgi + Dgi = 032 − 1 = **031°**. O mesmo Dgi vale para o rumo: Rv = 144°. 033° troca o sinal. 144° é o rumo verdadeiro (145° − 1°), não a marcação pedida.",
+    "tags": [
+      "giro",
+      "calculo"
+    ]
+  },
+  {
+    "id": "agulhas-q056",
+    "module": "agulhas",
+    "lesson": "agulhas-07-instrumentos",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "A linha gravada na cuba da agulha, alinhada com a linha proa-popa, chama-se:",
+    "options": [
+      "linha de fé",
+      "linha de rumo",
+      "linha de força",
+      "linha agônica",
+      "linha de visada"
+    ],
+    "answer": 0,
+    "explanation": "A **linha de fé** representa a proa; o rumo se lê na graduação da rosa que está contra ela. Linha de rumo é o traço do rumo na carta, não a marca da cuba.",
+    "tags": [
+      "agulha-magnetica"
+    ]
+  },
+  {
+    "id": "agulhas-q057",
+    "module": "agulhas",
+    "lesson": "agulhas-07-instrumentos",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "O pedestal em que se monta a agulha magnética, e que abriga os corretores, chama-se:",
+    "options": [
+      "cuba",
+      "bitácula",
+      "cardan",
+      "taxímetro",
+      "peloro"
+    ],
+    "answer": 1,
+    "explanation": "**Bitácula** é o pedestal da agulha magnética. **Peloro** é o suporte do taxímetro ou da repetidora; **cuba** é o recipiente com líquido; **cardan** é a suspensão que mantém a cuba nivelada. O taxímetro é a rosa de marcar sem agulha, com alidade, não o pedestal da magnética.",
+    "tags": [
+      "agulha-magnetica"
+    ]
+  },
+  {
+    "id": "agulhas-q058",
+    "module": "agulhas",
+    "lesson": "agulhas-07-instrumentos",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Qual é uma limitação da agulha giroscópica em relação à magnética?",
+    "options": [
+      "aponta para o norte magnético",
+      "precisa de correção pela declinação",
+      "é afetada pelos ferros de bordo",
+      "depende de energia elétrica contínua",
+      "não pode alimentar repetidoras"
+    ],
+    "answer": 3,
+    "explanation": "A giro precisa de **energia contínua** e manutenção especializada. As outras alternativas são características da magnética ou falsas. Correção pela declinação é coisa da magnética; a giro já indica o norte verdadeiro.",
+    "tags": [
+      "giro"
+    ]
+  },
+  {
+    "id": "agulhas-q059",
+    "module": "agulhas",
+    "lesson": "agulhas-07-instrumentos",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Para tirar a marcação de um objeto distante sobre uma repetidora da giro, com imagem ampliada, usa-se:",
+    "options": [
+      "círculo azimutal",
+      "prumo de mão",
+      "alidade telescópica",
+      "alidade de pínulas",
+      "lente de governo"
+    ],
+    "answer": 2,
+    "explanation": "A **alidade telescópica** é um círculo azimutal com luneta, para objetos distantes. A alidade de pínulas não amplia; a lente de governo só facilita ler o rumo. O círculo azimutal tem fenda de visada e mira, mas não tem luneta: não amplia a imagem.",
+    "tags": [
+      "alidade"
+    ]
+  },
+  {
+    "id": "agulhas-q060",
+    "module": "agulhas",
+    "lesson": "agulhas-08-odometro-prumo",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Qual tipo de odômetro pode medir a velocidade em relação ao fundo?",
+    "options": [
+      "odômetro eletromagnético",
+      "odômetro Doppler",
+      "odômetro de fundo tipo Pitot",
+      "velocímetro de pequeno hélice",
+      "odômetro de superfície"
+    ],
+    "answer": 1,
+    "explanation": "O **Doppler**, usando o fundo como referência (até cerca de 90 m), mede a velocidade no fundo. Superfície, Pitot e eletromagnético medem em relação à água, apesar do nome \"de fundo\" dos dois últimos. O velocímetro de hélice, comum em lanchas, também mede velocidade na água.",
+    "tags": [
+      "odometro"
+    ]
+  },
+  {
+    "id": "agulhas-q061",
+    "module": "agulhas",
+    "lesson": "agulhas-08-odometro-prumo",
+    "difficulty": 3,
+    "weight": 3,
+    "stem": "Um barco navega a 10 nós na água contra uma corrente de 2 nós entre dois pontos distantes 100 M. Quanto o odômetro de superfície registrará na travessia?",
+    "options": [
+      "125 M",
+      "120 M",
+      "83,3 M",
+      "80 M",
+      "100 M"
+    ],
+    "answer": 0,
+    "explanation": "Velocidade no fundo = 10 − 2 = 8 nós; tempo = 100 / 8 = 12,5 h; o odômetro mede na água: 10 × 12,5 = **125 M**. 83,3 M seria com a corrente a favor (100/12 × 10). 80 M inverte a razão entre as velocidades (100 × 8 / 10).",
+    "tags": [
+      "odometro",
+      "corrente",
+      "calculo"
+    ]
+  },
+  {
+    "id": "agulhas-q062",
+    "module": "agulhas",
+    "lesson": "agulhas-08-odometro-prumo",
+    "difficulty": 3,
+    "weight": 3,
+    "stem": "Na corrida da milha (1 M), a ida levou 5 min 00 s e a volta 6 min 40 s. Qual a velocidade do barco na água?",
+    "options": [
+      "1,5 nó",
+      "10,5 nós",
+      "12,0 nós",
+      "11,0 nós",
+      "9,0 nós"
+    ],
+    "answer": 1,
+    "explanation": "Ida: 60/5 = 12,0 nós; volta: 60/6,667 = 9,0 nós. A média anula a corrente: (12 + 9)/2 = **10,5 nós**. 1,5 nó é a corrente. 11,0 nós esquece os 40 segundos da volta (60 / 6 = 10 nós; média 11,0).",
+    "tags": [
+      "corrida-da-milha",
+      "calculo"
+    ]
+  },
+  {
+    "id": "agulhas-q063",
+    "module": "agulhas",
+    "lesson": "agulhas-08-odometro-prumo",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "No prumo de mão, para que serve o sebo colocado no cavado da chumbada?",
+    "options": [
+      "proteger a chumbada da corrosão",
+      "fazer a chumbada flutuar ao ser recolhida",
+      "lubrificar a linha",
+      "trazer amostra da natureza do fundo",
+      "aumentar o peso da chumbada"
+    ],
+    "answer": 3,
+    "explanation": "O sebo (ou sabão) traz grãos do fundo, indicando a **tença** (areia, lama, conchas; nada se for pedra). O sebo não protege a chumbada: é renovado a cada lançamento para colher a amostra.",
+    "tags": [
+      "prumo"
+    ]
+  },
+  {
+    "id": "agulhas-q064",
+    "module": "agulhas",
+    "lesson": "agulhas-08-odometro-prumo",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Segundo o Miguens, como é marcada a linha do prumo de mão aos 6 metros?",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"44\" y1=\"70\" x2=\"304\" y2=\"70\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M14,61 L40,64 L40,76 L14,79 Z\" fill=\"var(--fig-muted)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><rect x=\"10\" y=\"61\" width=\"4\" height=\"18\" fill=\"var(--fig-yellow)\"/><text x=\"12\" y=\"98\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">sebo</text><rect x=\"65.8\" y=\"58\" width=\"6\" height=\"12\" fill=\"var(--fig-land)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><text x=\"68.8\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">1</text><circle cx=\"93.5\" cy=\"70\" r=\"2.6\" fill=\"var(--fig-ink)\"/><text x=\"93.5\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">2</text><rect x=\"115.3\" y=\"58\" width=\"6\" height=\"12\" fill=\"var(--fig-land)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><text x=\"118.3\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">3</text><circle cx=\"140\" cy=\"70\" r=\"2.6\" fill=\"var(--fig-ink)\"/><circle cx=\"146\" cy=\"70\" r=\"2.6\" fill=\"var(--fig-ink)\"/><text x=\"143\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">4</text><rect x=\"164.8\" y=\"58\" width=\"6\" height=\"12\" fill=\"var(--fig-land)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><text x=\"167.8\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">5</text><circle cx=\"186.6\" cy=\"70\" r=\"2.6\" fill=\"var(--fig-ink)\"/><circle cx=\"192.6\" cy=\"70\" r=\"2.6\" fill=\"var(--fig-ink)\"/><circle cx=\"198.6\" cy=\"70\" r=\"2.6\" fill=\"var(--fig-ink)\"/><text x=\"192.6\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">6</text><rect x=\"214.3\" y=\"58\" width=\"6\" height=\"12\" fill=\"var(--fig-land)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><text x=\"217.3\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">7</text><circle cx=\"233.1\" cy=\"70\" r=\"2.6\" fill=\"var(--fig-ink)\"/><circle cx=\"239.1\" cy=\"70\" r=\"2.6\" fill=\"var(--fig-ink)\"/><circle cx=\"245.1\" cy=\"70\" r=\"2.6\" fill=\"var(--fig-ink)\"/><circle cx=\"251.1\" cy=\"70\" r=\"2.6\" fill=\"var(--fig-ink)\"/><text x=\"242.1\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">8</text><rect x=\"263.9\" y=\"58\" width=\"6\" height=\"12\" fill=\"var(--fig-land)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><text x=\"266.9\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">9</text><circle cx=\"291.6\" cy=\"70\" r=\"5\" fill=\"var(--fig-ink)\"/><rect x=\"288.6\" y=\"75\" width=\"6\" height=\"14\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><text x=\"291.6\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">10</text><text x=\"44\" y=\"42\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">marcas em metros a partir do zero</text><text x=\"20\" y=\"128\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">ímpares (1, 3, 5...)</text><text x=\"140\" y=\"128\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">tira de couro</text><text x=\"20\" y=\"143\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">2 / 4 / 6 / 8</text><text x=\"140\" y=\"143\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">1 / 2 / 3 / 4 nós de merlim</text><text x=\"20\" y=\"158\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">10 m</text><text x=\"140\" y=\"158\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">1 pinha + filele branco</text><text x=\"20\" y=\"173\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">20 m</text><text x=\"140\" y=\"173\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">2 pinhas + filele azul</text><text x=\"20\" y=\"188\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">30 m</text><text x=\"140\" y=\"188\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">3 pinhas + filele encarnado</text></svg>",
+      "alt": "Linha do prumo com marcas de 1 a 10 metros."
+    },
+    "options": [
+      "uma pinha e filele branco",
+      "três nós de merlim",
+      "uma tira de couro",
+      "dois nós de merlim",
+      "quatro nós de merlim"
+    ],
+    "answer": 1,
+    "explanation": "Pares 2, 4, 6, 8 m: 1, 2, **3**, 4 nós de merlim. Ímpares: tira de couro. 10 m: uma pinha e filele branco. Quatro nós de merlim marcam os 8 m.",
+    "tags": [
+      "prumo"
+    ]
+  },
+  {
+    "id": "agulhas-q065",
+    "module": "agulhas",
+    "lesson": "agulhas-08-odometro-prumo",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Qual a velocidade máxima recomendada para sondar com prumo de mão?",
+    "options": [
+      "10 nós",
+      "1 nó",
+      "6 nós",
+      "5 nós",
+      "3 nós"
+    ],
+    "answer": 4,
+    "explanation": "Reduz-se a no máximo **3 nós**, lança-se a chumbada para vante e lê-se com a linha a pique. A 5 nós a linha não fica a pique e a leitura sai maior que a real.",
+    "tags": [
+      "prumo"
+    ]
+  },
+  {
+    "id": "agulhas-q066",
+    "module": "agulhas",
+    "lesson": "agulhas-08-odometro-prumo",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Por causa da catenária da linha, a profundidade lida no prumo de mão tende a ser:",
+    "options": [
+      "menor que a real",
+      "corrigida automaticamente da altura da maré",
+      "referida ao nível médio do mar",
+      "maior que a real",
+      "igual à real em qualquer caso"
+    ],
+    "answer": 3,
+    "explanation": "Linha em curva ou fora do a pique gasta mais linha que a profundidade: o prumo indica **mais** fundo do que há (Miguens). O prumo mede a água do momento; não há correção de maré na leitura.",
+    "tags": [
+      "prumo"
+    ]
+  },
+  {
+    "id": "agulhas-q067",
+    "module": "agulhas",
+    "lesson": "agulhas-02-declinacao",
+    "difficulty": 2,
+    "weight": 2,
+    "stem": "A rosa da carta indica `21° 48' W 2016 (7' W)`. A declinação magnética atualizada para 2026 é:",
+    "options": [
+      "22° 58' E",
+      "21° 48' W",
+      "21° 55' W",
+      "20° 38' W",
+      "22° 58' W"
+    ],
+    "answer": 4,
+    "explanation": "Anos: 2026 − 2016 = 10. Variação acumulada: 10 × 7' = 70' = 1° 10' **W**. Mesmo sentido da declinação (W com W): **aumenta**. 21° 48' + 1° 10' = **22° 58' W**. 20° 38' W subtrai como se a variação fosse E; 21° 55' W aplica só um ano. 21° 48' W esquece de atualizar a declinação.",
+    "tags": [
+      "declinacao",
+      "atualizacao",
+      "calculo",
+      "calibracao"
+    ]
+  },
+  {
+    "id": "agulhas-q068",
+    "module": "agulhas",
+    "lesson": "agulhas-02-declinacao",
+    "difficulty": 2,
+    "weight": 2,
+    "stem": "Na rosa de rumos lê-se `23° 05' W 2012 (5' E)`. Qual a declinação magnética em 2026?",
+    "options": [
+      "22° 00' W",
+      "24° 15' W",
+      "21° 55' W",
+      "23° 05' W",
+      "21° 55' E"
+    ],
+    "answer": 2,
+    "explanation": "Anos: 2026 − 2012 = 14. Variação: 14 × 5' = 70' = 1° 10' **E**. Sentido oposto ao da declinação (W): **diminui**. 23° 05' − 1° 10' = **21° 55' W**. Somar (24° 15' W) é o erro clássico de 'o tempo passou, aumenta'; 22° 00' W conta 13 anos. 23° 05' W esquece de atualizar a declinação.",
+    "tags": [
+      "declinacao",
+      "atualizacao",
+      "calculo",
+      "calibracao"
+    ]
+  },
+  {
+    "id": "agulhas-q069",
+    "module": "agulhas",
+    "lesson": "agulhas-02-declinacao",
+    "difficulty": 3,
+    "weight": 2,
+    "stem": "Uma carta antiga indica declinação `0° 40' E 2010 (6' W)`. Para 2026, a declinação será:",
+    "options": [
+      "01° 36' W",
+      "02° 16' E",
+      "00° 56' W",
+      "00° 40' E",
+      "00° 56' E"
+    ],
+    "answer": 2,
+    "explanation": "Anos: 16. Variação: 16 × 6' = 96' = 1° 36' **W**. Com sinais (E +, W −): +40' − 96' = −56' → **00° 56' W**. A declinação **trocou de lado**, de E para W. 00° 56' E esquece a troca; 02° 16' E soma; 01° 36' W é só a variação acumulada. 00° 40' E esquece de atualizar a declinação.",
+    "tags": [
+      "declinacao",
+      "atualizacao",
+      "troca-de-lado",
+      "calculo",
+      "calibracao"
+    ]
+  },
+  {
+    "id": "agulhas-q070",
+    "module": "agulhas",
+    "lesson": "agulhas-04-conversao-rumos",
+    "difficulty": 3,
+    "weight": 3,
+    "stem": "A rosa da carta indica `22° 20' W 2016 (4' W)`. Em 2026 a embarcação governa no rumo da agulha 080°, e o desvio da agulha para essa proa é 3° E. O rumo verdadeiro é:",
+    "options": [
+      "054°",
+      "061°",
+      "060°",
+      "083°",
+      "106°"
+    ],
+    "answer": 2,
+    "explanation": "1) Declinação 2026: 10 anos × 4' = 40' W, mesmo sentido: 22° 20' + 40' = **23° 00' W**. 2) Rmg = Rag + Dag = 080° + 3° = 083°. 3) Rv = Rmg + Dmg = 083° − 23° = **060°**. 054° troca o sinal do desvio; 106° soma a declinação W; 061° usa a declinação da rosa sem atualizar (083° − 22° 20' ≈ 060,7°). 083° é o rumo magnético: falta aplicar a declinação.",
+    "tags": [
+      "conversao",
+      "declinacao",
+      "atualizacao",
+      "calunga",
+      "calculo",
+      "calibracao"
+    ]
+  },
+  {
+    "id": "agulhas-q071",
+    "module": "agulhas",
+    "lesson": "agulhas-04-conversao-rumos",
+    "difficulty": 2,
+    "weight": 2,
+    "stem": "Declinação magnética 21° W e desvio da agulha 4° E. A variação total (Vt) e o rumo verdadeiro correspondente ao rumo da agulha 200° são:",
+    "options": [
+      "Vt 17° W; Rv 183°",
+      "Vt 17° E; Rv 217°",
+      "Vt 25° W; Rv 175°",
+      "Vt 17° W; Rv 217°",
+      "Vt 25° E; Rv 225°"
+    ],
+    "answer": 0,
+    "explanation": "A variação total é a **soma algébrica** da declinação e do desvio: Vt = −21° + 4° = **−17° = 17° W**. Rv = Rag + Vt = 200° − 17° = **183°**. 25° W soma os valores sem os sinais; 17° E troca o sinal do resultado. Vt 17° W com Rv 217° acerta a variação, mas a soma ao rumo da agulha em vez de subtrair.",
+    "tags": [
+      "variacao-total",
+      "conversao",
+      "calunga",
+      "calculo",
+      "calibracao"
+    ]
+  },
+  {
+    "id": "agulhas-q072",
+    "module": "agulhas",
+    "lesson": "agulhas-04-conversao-rumos",
+    "difficulty": 2,
+    "weight": 2,
+    "stem": "Para seguir o rumo verdadeiro 120°, com declinação magnética 21° W e desvio da agulha 3° E, o timoneiro deve governar no rumo magnético e no rumo da agulha de:",
+    "options": [
+      "Rmg 141° e Rag 138°",
+      "Rmg 099° e Rag 096°",
+      "Rmg 138° e Rag 141°",
+      "Rmg 099° e Rag 102°",
+      "Rmg 141° e Rag 144°"
+    ],
+    "answer": 0,
+    "explanation": "Do verdadeiro para a agulha, os sinais se invertem: Rmg = Rv − Dmg = 120° − (−21°) = **141°**; Rag = Rmg − Dag = 141° − 3° = **138°**. Conferência: Rag 138° + 3° = 141°; 141° − 21° = 120°. As combinações com Rmg 099° ou com Rag 144° aplicam algum sinal no sentido errado. Rmg 138° e Rag 141° troca os dois valores entre si.",
+    "tags": [
+      "conversao",
+      "calunga",
+      "calculo",
+      "calibracao"
+    ]
+  },
+  {
+    "id": "agulhas-q073",
+    "module": "agulhas",
+    "lesson": "agulhas-05-marcacoes",
+    "difficulty": 2,
+    "weight": 2,
+    "stem": "Navegando no rumo verdadeiro 230°, avista-se uma ponta a 070° por bombordo. A marcação verdadeira da ponta é:",
+    "options": [
+      "160°",
+      "340°",
+      "070°",
+      "300°",
+      "290°"
+    ],
+    "answer": 0,
+    "explanation": "Marcação polar por BB: Mr = 360° − 070° = 290°. Mv = Rv + Mr = 230° + 290° = 520° → 520° − 360° = **160°**. Atalho: por BB, Mv = Rv − valor = 230° − 70° = 160°. 300° trata como se fosse por boreste; 340° é a recíproca. 290° é a marcação relativa, ainda sem somar o rumo.",
+    "tags": [
+      "marcacao-polar",
+      "marcacao-relativa",
+      "calculo",
+      "calibracao"
+    ]
+  },
+  {
+    "id": "agulhas-q074",
+    "module": "agulhas",
+    "lesson": "agulhas-05-marcacoes",
+    "difficulty": 2,
+    "weight": 2,
+    "stem": "Sendo o rumo verdadeiro 310° e um farol avistado a 080° por boreste, a marcação verdadeira do farol é:",
+    "options": [
+      "390°",
+      "080°",
+      "230°",
+      "210°",
+      "030°"
+    ],
+    "answer": 4,
+    "explanation": "Por BE a marcação relativa é o próprio valor: Mv = Rv + 80° = 310° + 80° = 390° → **030°** (tira-se 360°). 230° trata como bombordo; '390°' esquece de tirar 360°; 210° é a recíproca. 080° é a própria marcação polar, ainda sem somar o rumo.",
+    "tags": [
+      "marcacao-polar",
+      "calculo",
+      "calibracao"
+    ]
+  },
+  {
+    "id": "agulhas-q075",
+    "module": "agulhas",
+    "lesson": "agulhas-05-marcacoes",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Um objeto na marcação relativa 300° está, em marcação polar:",
+    "options": [
+      "A 300° por bombordo",
+      "A 060° por boreste",
+      "A 120° por boreste",
+      "A 060° por bombordo",
+      "A 120° por bombordo"
+    ],
+    "answer": 3,
+    "explanation": "Relativas acima de 180° ficam a bombordo. Marcação polar por BB = 360° − Mr = 360° − 300° = **060° por BB**. Por BE a polar é igual à relativa (até 180°); a polar nunca passa de 180°. 120° por boreste subtrai 180° da relativa, conta que não dá marcação polar.",
+    "tags": [
+      "marcacao-polar",
+      "marcacao-relativa",
+      "calibracao"
+    ]
+  },
+  {
+    "id": "agulhas-q076",
+    "module": "agulhas",
+    "lesson": "agulhas-05-marcacoes",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "O ângulo formado entre a proa da embarcação e a linha de visada de um objeto, contado de 000° a 180° por boreste ou por bombordo, chama-se:",
+    "options": [
+      "Marcação da agulha",
+      "Marcação relativa",
+      "Marcação magnética",
+      "Marcação verdadeira",
+      "Marcação polar"
+    ],
+    "answer": 4,
+    "explanation": "**Marcação polar**: da proa, de 0° a 180°, por BE ou por BB (\"30° por BB\"). A **relativa** também parte da proa, mas vai de 000° a 360° no sentido horário. Verdadeira e da agulha partem do norte verdadeiro e do norte da agulha. A magnética parte do norte magnético, não da proa.",
+    "tags": [
+      "marcacao-polar",
+      "definicoes",
+      "calibracao"
+    ]
+  },
+  {
+    "id": "agulhas-q077",
+    "module": "agulhas",
+    "lesson": "agulhas-06-alinhamento",
+    "difficulty": 3,
+    "weight": 2,
+    "stem": "Duas embarcações próximas se marcam ao mesmo tempo. A embarcação A marca B aos 128° pela sua agulha magnética; B, com agulha sem desvio, marca A aos 306°. O desvio da agulha de A, na proa em que está, é:",
+    "options": [
+      "4° W",
+      "2° E",
+      "0°",
+      "2° W",
+      "1° W"
+    ],
+    "answer": 3,
+    "explanation": "A agulha de B não tem desvio, logo 306° é marcação magnética. A recíproca dá a marcação magnética de B vista de A: Mmg = 306° − 180° = 126°. Desvio = Mmg − Mag = 126° − 128° = −2° → **2° W** (a agulha de A lê mais que o magnético). Como as duas estão no mesmo lugar, a declinação é a mesma e não entra na conta. 0° seria o caso de marcações exatamente recíprocas (128° e 308°).",
+    "tags": [
+      "desvio",
+      "marcacoes-reciprocas",
+      "calculo",
+      "calibracao"
+    ]
+  },
+  {
+    "id": "agulhas-q078",
+    "module": "agulhas",
+    "lesson": "agulhas-06-alinhamento",
+    "difficulty": 3,
+    "weight": 2,
+    "stem": "A embarcação A marca a embarcação B aos 040° pela agulha; no mesmo instante, B marca A aos 223,5° com uma agulha sem desvios. O desvio da agulha de A é:",
+    "options": [
+      "1,75° E",
+      "3,5° W",
+      "7° E",
+      "3,5° E",
+      "3° 50' E"
+    ],
+    "answer": 3,
+    "explanation": "Recíproca da marcação de B: 223,5° − 180° = 043,5° (marcação magnética de B vista de A). Desvio = Mmg − Mag = 043,5° − 040° = +3,5° → **3,5° E** (a agulha lê menos que o magnético: desvio E). Trocar o sinal dá 3,5° W; dobrar ou dividir por dois não tem fundamento. 3° 50' E lê o 0,5° como 50', confundindo décimos de grau com minutos (0,5° = 30').",
+    "tags": [
+      "desvio",
+      "marcacoes-reciprocas",
+      "calculo",
+      "calibracao"
+    ]
+  },
+  {
+    "id": "agulhas-q079",
+    "module": "agulhas",
+    "lesson": "agulhas-07-instrumentos",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "A propriedade pela qual o eixo de rotação de um giroscópio tende a manter sua direção no espaço, quaisquer que sejam os movimentos da base, chama-se:",
+    "options": [
+      "precessão",
+      "rotação aparente",
+      "deriva mecânica",
+      "inércia giroscópica (rigidez no espaço)",
+      "desvio da giro"
+    ],
+    "answer": 3,
+    "explanation": "**Inércia giroscópica**, ou rigidez no espaço: o eixo mantém a direção no espaço apesar dos movimentos da base. Precessão é o movimento do eixo a 90° de uma força aplicada; rotação aparente é o afastamento do meridiano que se vê de bordo porque a Terra gira e o eixo não; deriva mecânica é a precessão indesejada causada por atrito e desbalanceamento; desvio da giro é o erro que sobra na leitura.",
+    "tags": [
+      "giroscopica",
+      "calibracao"
+    ]
+  },
+  {
+    "id": "agulhas-q080",
+    "module": "agulhas",
+    "lesson": "agulhas-07-instrumentos",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Quando se aplica uma força que tende a mudar a direção do eixo de rotação de um giroscópio, o eixo:",
+    "options": [
+      "move-se no mesmo sentido da força",
+      "move-se no sentido oposto ao da força",
+      "não se move, por causa da rigidez no espaço",
+      "passa a apontar para o norte magnético",
+      "move-se num plano perpendicular à força aplicada"
+    ],
+    "answer": 4,
+    "explanation": "É a **precessão**: em vez de seguir a força, o eixo se move num plano **perpendicular** a ela (gira-se a direção da força de 90° no sentido de rotação do rotor). A rigidez resiste a mudanças, mas não impede a precessão; o giroscópio não é magnético e não busca o norte magnético.",
+    "tags": [
+      "giroscopica",
+      "calibracao"
+    ]
+  },
+  {
+    "id": "agulhas-q081",
+    "module": "agulhas",
+    "lesson": "agulhas-07-instrumentos",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "A inércia giroscópica (rigidez no espaço) de um rotor é maior quando:",
+    "options": [
+      "o rotor é mais leve e gira mais depressa",
+      "o rotor é mais pesado e gira mais depressa",
+      "o rotor é mais pesado e gira mais devagar",
+      "o peso do rotor fica concentrado junto ao eixo",
+      "a embarcação navega em latitude mais alta"
+    ],
+    "answer": 1,
+    "explanation": "Os dois fatores são o **peso do rotor** e a **velocidade de rotação**: quanto maiores, maior a rigidez. Por isso o rotor tem forma de roda, com o peso **perto da borda**, e não junto ao eixo. Mais leve ou mais lento reduz a rigidez; a latitude afeta a busca do meridiano, não a rigidez do rotor.",
+    "tags": [
+      "giroscopica",
+      "calibracao"
+    ]
+  }
+]

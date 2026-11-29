@@ -1,0 +1,265 @@
+[
+ {
+  "id": "estabilidade-f001",
+  "module": "estabilidade",
+  "lesson": "estabilidade-01-flutuabilidade",
+  "front": "Princípio de Arquimedes",
+  "back": "Empuxo vertical para cima igual ao peso do volume de líquido deslocado."
+ },
+ {
+  "id": "estabilidade-f002",
+  "module": "estabilidade",
+  "lesson": "estabilidade-01-flutuabilidade",
+  "front": "Deslocamento (Δ)",
+  "back": "Peso da embarcação = peso da água deslocada. Δ = V × ρ."
+ },
+ {
+  "id": "estabilidade-f003",
+  "module": "estabilidade",
+  "lesson": "estabilidade-01-flutuabilidade",
+  "front": "Densidade da água salgada e da doce",
+  "back": "Cerca de 1,025 e 1,000 t/m³."
+ },
+ {
+  "id": "estabilidade-f004",
+  "module": "estabilidade",
+  "lesson": "estabilidade-01-flutuabilidade",
+  "front": "Calado",
+  "back": "Distância vertical da quilha até a linha d'água."
+ },
+ {
+  "id": "estabilidade-f005",
+  "module": "estabilidade",
+  "lesson": "estabilidade-01-flutuabilidade",
+  "front": "Borda-livre",
+  "back": "Distância vertical da linha d'água até o convés, na borda."
+ },
+ {
+  "id": "estabilidade-f006",
+  "module": "estabilidade",
+  "lesson": "estabilidade-01-flutuabilidade",
+  "front": "Reserva de flutuabilidade",
+  "back": "Volume estanque acima da linha d'água."
+ },
+ {
+  "id": "estabilidade-f007",
+  "module": "estabilidade",
+  "lesson": "estabilidade-01-flutuabilidade",
+  "front": "Do mar para a água doce, o calado…",
+  "back": "Aumenta (cerca de 2,5% em casco de costado reto)."
+ },
+ {
+  "id": "estabilidade-f008",
+  "module": "estabilidade",
+  "lesson": "estabilidade-02-pontos-gm",
+  "front": "Ponto B",
+  "back": "Centro de carena: centro do volume submerso, onde atua o empuxo."
+ },
+ {
+  "id": "estabilidade-f009",
+  "module": "estabilidade",
+  "lesson": "estabilidade-02-pontos-gm",
+  "front": "Ponto G",
+  "back": "Centro de gravidade: onde atua o peso total."
+ },
+ {
+  "id": "estabilidade-f010",
+  "module": "estabilidade",
+  "lesson": "estabilidade-02-pontos-gm",
+  "front": "Ponto M",
+  "back": "Metacentro: interseção da vertical por B (adernado) com a linha de centro, em pequenas inclinações."
+ },
+ {
+  "id": "estabilidade-f011",
+  "module": "estabilidade",
+  "lesson": "estabilidade-02-pontos-gm",
+  "front": "GM",
+  "back": "Altura metacêntrica: GM = KM − KG. Mede a estabilidade inicial."
+ },
+ {
+  "id": "estabilidade-f012",
+  "module": "estabilidade",
+  "lesson": "estabilidade-02-pontos-gm",
+  "front": "Condição de equilíbrio estável",
+  "back": "M acima de G (GM positivo)."
+ },
+ {
+  "id": "estabilidade-f013",
+  "module": "estabilidade",
+  "lesson": "estabilidade-02-pontos-gm",
+  "front": "Equilíbrio indiferente e instável",
+  "back": "Indiferente: M = G. Instável: M abaixo de G (GM negativo)."
+ },
+ {
+  "id": "estabilidade-f014",
+  "module": "estabilidade",
+  "lesson": "estabilidade-02-pontos-gm",
+  "front": "Esta embarcação adernada é estável ou instável?",
+  "back": "Instável: G acima de M; o braço aumenta a inclinação.",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><path d=\"M122.2 75.1 L116.1 96.3 L114.9 109 L118.3 121.9 L125.9 133.5 L137 142.7 L150.6 148.7 L165.3 150.8 L179.7 148.9 L192.3 143.1 L201.9 134 L207.7 122.5 L213.7 101.3 Z\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.8\"/><line x1=\"83.5\" y1=\"116\" x2=\"236.5\" y2=\"116\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.4\"/><line x1=\"150.6\" y1=\"148.7\" x2=\"172.7\" y2=\"71.9\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"150.6\" cy=\"148.7\" r=\"3.2\" fill=\"var(--fig-ink)\"/><text x=\"158.6\" y=\"160.7\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">K</text><circle cx=\"178.7\" cy=\"50.6\" r=\"3.2\" fill=\"var(--fig-red)\"/><text x=\"168.7\" y=\"54.6\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\" font-weight=\"700\">G</text><circle cx=\"171.2\" cy=\"129.6\" r=\"3.2\" fill=\"var(--fig-green)\"/><text x=\"179.2\" y=\"133.6\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">B</text><circle cx=\"171.2\" cy=\"76.8\" r=\"3.2\" fill=\"var(--fig-accent)\"/><text x=\"179.2\" y=\"76.8\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">M</text><line x1=\"171.2\" y1=\"129.6\" x2=\"171.2\" y2=\"76.8\" fill=\"none\" stroke=\"var(--fig-green)\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><line x1=\"178.7\" y1=\"50.6\" x2=\"171.2\" y2=\"50.6\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"2\"/><circle cx=\"171.2\" cy=\"50.6\" r=\"2.6\" fill=\"var(--fig-ink)\"/><text x=\"177.2\" y=\"44.6\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">Z</text><text x=\"160\" y=\"174\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">embarcação adernada por uma onda</text></svg>",
+   "alt": "Casco adernado com G acima de M."
+  }
+ },
+ {
+  "id": "estabilidade-f015",
+  "module": "estabilidade",
+  "lesson": "estabilidade-02-pontos-gm",
+  "front": "Estabilidade de forma × de pesos",
+  "back": "Forma: boca larga (B corre muito). Pesos: G baixo (lastro)."
+ },
+ {
+  "id": "estabilidade-f016",
+  "module": "estabilidade",
+  "lesson": "estabilidade-03-curva-gz",
+  "front": "GZ",
+  "back": "Braço de endireitamento: distância horizontal entre as verticais por G e por B."
+ },
+ {
+  "id": "estabilidade-f017",
+  "module": "estabilidade",
+  "lesson": "estabilidade-03-curva-gz",
+  "front": "Momento de endireitamento",
+  "back": "Δ × GZ."
+ },
+ {
+  "id": "estabilidade-f018",
+  "module": "estabilidade",
+  "lesson": "estabilidade-03-curva-gz",
+  "front": "GZ em pequenas inclinações",
+  "back": "GZ ≈ GM × sen θ."
+ },
+ {
+  "id": "estabilidade-f019",
+  "module": "estabilidade",
+  "lesson": "estabilidade-03-curva-gz",
+  "front": "Ângulo de perda de estabilidade",
+  "back": "Onde o GZ volta a zero na curva; além dele, o barco emborca."
+ },
+ {
+  "id": "estabilidade-f020",
+  "module": "estabilidade",
+  "lesson": "estabilidade-03-curva-gz",
+  "front": "Catamarã: estabilidade",
+  "back": "Inicial enorme (de forma); máximo em poucos graus; estável emborcado."
+ },
+ {
+  "id": "estabilidade-f021",
+  "module": "estabilidade",
+  "lesson": "estabilidade-04-pesos",
+  "front": "Para onde vai G ao embarcar um peso?",
+  "back": "Na direção do peso embarcado."
+ },
+ {
+  "id": "estabilidade-f022",
+  "module": "estabilidade",
+  "lesson": "estabilidade-04-pesos",
+  "front": "Fórmula do deslocamento de G",
+  "back": "GG' = w × d / Δ."
+ },
+ {
+  "id": "estabilidade-f023",
+  "module": "estabilidade",
+  "lesson": "estabilidade-04-pesos",
+  "front": "Banda por deslocamento transversal de G",
+  "back": "tan θ = GG' / GM."
+ },
+ {
+  "id": "estabilidade-f024",
+  "module": "estabilidade",
+  "lesson": "estabilidade-04-pesos",
+  "front": "Peso suspenso atua…",
+  "back": "No ponto de suspensão (ponta do pau de carga, turco ou retranca)."
+ },
+ {
+  "id": "estabilidade-f025",
+  "module": "estabilidade",
+  "lesson": "estabilidade-04-pesos",
+  "front": "Banda × adernamento",
+  "back": "Banda: inclinação permanente. Adernamento: temporária, por vento, onda ou guinada."
+ },
+ {
+  "id": "estabilidade-f026",
+  "module": "estabilidade",
+  "lesson": "estabilidade-04-pesos",
+  "front": "Compasso (trim)",
+  "back": "Diferença entre os calados a ré e a vante: apopado ou abicado."
+ },
+ {
+  "id": "estabilidade-f027",
+  "module": "estabilidade",
+  "lesson": "estabilidade-04-pesos",
+  "front": "Alquebramento × contra-alquebramento",
+  "back": "Alquebramento: meio do casco para cima. Contra-alquebramento: meio para baixo."
+ },
+ {
+  "id": "estabilidade-f028",
+  "module": "estabilidade",
+  "lesson": "estabilidade-05-superficie-livre-avarias",
+  "front": "Superfície livre",
+  "back": "Líquido solto em tanque parcial: equivale a subir G e reduz GM."
+ },
+ {
+  "id": "estabilidade-f029",
+  "module": "estabilidade",
+  "lesson": "estabilidade-05-superficie-livre-avarias",
+  "front": "O que mais pesa na superfície livre?",
+  "back": "A largura da superfície (ao cubo), não a quantidade de líquido."
+ },
+ {
+  "id": "estabilidade-f030",
+  "module": "estabilidade",
+  "lesson": "estabilidade-05-superficie-livre-avarias",
+  "front": "Como reduzir a superfície livre",
+  "back": "Tanques cheios ou vazios, divididos por anteparas; porão seco."
+ },
+ {
+  "id": "estabilidade-f031",
+  "module": "estabilidade",
+  "lesson": "estabilidade-05-superficie-livre-avarias",
+  "front": "Alagamento: sequência",
+  "back": "Achar a entrada, estancar (válvula, bujão), esgotar, pedir ajuda cedo."
+ },
+ {
+  "id": "estabilidade-f032",
+  "module": "estabilidade",
+  "lesson": "estabilidade-06-movimentos-carregamento",
+  "front": "Balanço, arfagem, guinada",
+  "back": "Rotação em torno dos eixos longitudinal, transversal e vertical."
+ },
+ {
+  "id": "estabilidade-f033",
+  "module": "estabilidade",
+  "lesson": "estabilidade-06-movimentos-carregamento",
+  "front": "Embarcação dura",
+  "back": "GM grande: balanço rápido, curto e seco."
+ },
+ {
+  "id": "estabilidade-f034",
+  "module": "estabilidade",
+  "lesson": "estabilidade-06-movimentos-carregamento",
+  "front": "Embarcação mole",
+  "back": "GM pequeno: balanço lento; pouca margem de estabilidade."
+ },
+ {
+  "id": "estabilidade-f035",
+  "module": "estabilidade",
+  "lesson": "estabilidade-06-movimentos-carregamento",
+  "front": "Teste de balanço simplificado (MCA, barcos de pesca < 15 m)",
+  "back": "Período em segundos ≤ boca em metros: estabilidade satisfatória."
+ },
+ {
+  "id": "estabilidade-f036",
+  "module": "estabilidade",
+  "lesson": "estabilidade-06-movimentos-carregamento",
+  "front": "Balanço sincrônico: o que fazer",
+  "back": "Mudar rumo ou velocidade."
+ },
+ {
+  "id": "estabilidade-f037",
+  "module": "estabilidade",
+  "lesson": "estabilidade-06-movimentos-carregamento",
+  "front": "Atravessar (broaching)",
+  "back": "Com mar de popa, a lancha surfa, guina e fica de través à onda; controle a velocidade."
+ }
+]

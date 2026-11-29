@@ -1,0 +1,1236 @@
+[
+  {
+    "id": "balizamento-q001",
+    "module": "balizamento",
+    "lesson": "balizamento-01-sistema-iala",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "O Sistema de Balizamento Marítimo adotado no Brasil é o da IALA:",
+    "options": [
+      "Região B, aprovado pelo Decreto nº 92.267/1986",
+      "Região B, aprovado pela Lei nº 9.537/1997 (LESTA)",
+      "Região B, aprovado pela NORMAM-211/DPC",
+      "Região A, aprovado pelo Decreto nº 92.267/1986",
+      "Região A, o mesmo usado na Europa e na Argentina"
+    ],
+    "answer": 0,
+    "explanation": "O Decreto 92.267/1986 aprovou a Região B para o balizamento marítimo e de águas interiores. A NORMAM-211 é da DPC e trata de amadores, não de balizamento. As Américas, incluindo a Argentina, estão na Região B. A Lei 9.537/1997 (LESTA) trata da segurança do tráfego aquaviário e não aprovou o sistema de balizamento.",
+    "tags": [
+      "iala",
+      "regioes"
+    ]
+  },
+  {
+    "id": "balizamento-q002",
+    "module": "balizamento",
+    "lesson": "balizamento-01-sistema-iala",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Qual é a única diferença entre as regiões A e B do sistema IALA?",
+    "options": [
+      "A cor dos sinais laterais (e de suas luzes e topes)",
+      "O formato dos sinais laterais",
+      "A cor das luzes de águas seguras e dos sinais especiais",
+      "A luz dos sinais de perigo isolado",
+      "A cor e o ritmo dos sinais cardinais"
+    ],
+    "answer": 0,
+    "explanation": "Só os laterais mudam, e apenas na cor: na Região A o encarnado fica a bombordo de quem entra; na B, a boreste. O formato (cilíndrico a bombordo, cônico a boreste) é igual. Cardinais, perigo isolado, águas seguras e especiais são idênticos. As luzes de águas seguras (brancas) e de especiais (amarelas) não mudam de uma região para a outra.",
+    "tags": [
+      "iala",
+      "regioes"
+    ]
+  },
+  {
+    "id": "balizamento-q003",
+    "module": "balizamento",
+    "lesson": "balizamento-01-sistema-iala",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Qual grupo de países usa, como o Brasil, a Região B da IALA?",
+    "options": [
+      "Estados Unidos, Japão, Coreia do Sul e Filipinas",
+      "África do Sul, Índia, China e Austrália",
+      "Portugal, Angola, Moçambique e Cabo Verde",
+      "Alemanha, Holanda, Espanha e Itália",
+      "Reino Unido, França, Austrália e Nova Zelândia"
+    ],
+    "answer": 0,
+    "explanation": "A Região B reúne as Américas, Japão, Coreia do Sul e Filipinas. Europa, África, Oceania e a maior parte da Ásia usam a Região A, inclusive os países lusófonos fora da América. Alemanha, Holanda, Espanha e Itália, como toda a Europa, estão na Região A.",
+    "tags": [
+      "iala",
+      "regioes"
+    ]
+  },
+  {
+    "id": "balizamento-q004",
+    "module": "balizamento",
+    "lesson": "balizamento-01-sistema-iala",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Num lago que não está ligado a nenhum rio, a direção convencional do balizamento, segundo a NORMAM-17, é:",
+    "options": [
+      "Da margem mais próxima para o centro do lago",
+      "No sentido horário em torno do lago",
+      "De Norte para Sul verdadeiro",
+      "Do principal acesso ao lago para o seu interior",
+      "De Sul para Norte verdadeiro"
+    ],
+    "answer": 2,
+    "explanation": "Item 0205 da NORMAM-17: em lagos não associados a rios, a direção convencional é do Norte para o Sul verdadeiro. Em rios isolados, da foz para a nascente. Sem ligação com o mar ou com rio, não há acesso de referência: a norma fixa o sentido Norte/Sul verdadeiro.",
+    "tags": [
+      "direcao-convencional"
+    ]
+  },
+  {
+    "id": "balizamento-q005",
+    "module": "balizamento",
+    "lesson": "balizamento-01-sistema-iala",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Num rio que não está ligado a baía ou estuário marítimo, a direção convencional do balizamento é:",
+    "options": [
+      "Da foz para a nascente (subindo o rio)",
+      "Definida pelo sentido da correnteza em cada trecho",
+      "De Leste para Oeste verdadeiro",
+      "Da nascente para a foz (descendo o rio)",
+      "De Norte para Sul verdadeiro"
+    ],
+    "answer": 0,
+    "explanation": "NORMAM-17, item 0205: rio não associado a baía, enseada ou estuário: sempre da foz para a nascente. Quem sobe o rio deixa o encarnado a boreste. A norma não usa o sentido Leste/Oeste: em rio isolado vale sempre da foz para a nascente.",
+    "tags": [
+      "direcao-convencional",
+      "fluvial"
+    ]
+  },
+  {
+    "id": "balizamento-q006",
+    "module": "balizamento",
+    "lesson": "balizamento-01-sistema-iala",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Esta figura compara a entrada de um porto em duas regiões IALA. O que está correto?",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"4\" y=\"22\" width=\"146\" height=\"150\" rx=\"8\" fill=\"var(--fig-shallow)\"/><rect x=\"4\" y=\"22\" width=\"34\" height=\"150\" fill=\"var(--fig-land)\"/><rect x=\"116\" y=\"22\" width=\"34\" height=\"150\" fill=\"var(--fig-land)\"/><g transform=\"translate(52,118) scale(0.55)\"><clipPath id=\"b1\"><path d=\"M-18,4V-34H18V4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b1)\"><rect x=\"-28\" y=\"-34\" width=\"56\" height=\"38.4\" fill=\"var(--fig-red)\"/></g><path d=\"M-18,4V-34H18V4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-34V-40\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><rect x=\"-7\" y=\"-54\" width=\"14\" height=\"14\" fill=\"var(--fig-red)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><g transform=\"translate(102,118) scale(0.55)\"><clipPath id=\"b2\"><path d=\"M-21,4L-3,-44H3L21,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b2)\"><rect x=\"-28\" y=\"-44\" width=\"56\" height=\"48.4\" fill=\"var(--fig-green)\"/></g><path d=\"M-21,4L-3,-44H3L21,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-44V-50\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"-8,-50 8,-50 0,-63\" fill=\"var(--fig-green)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><g transform=\"translate(52,62) scale(0.55)\"><clipPath id=\"b3\"><path d=\"M-18,4V-34H18V4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b3)\"><rect x=\"-28\" y=\"-34\" width=\"56\" height=\"38.4\" fill=\"var(--fig-red)\"/></g><path d=\"M-18,4V-34H18V4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-34V-40\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><rect x=\"-7\" y=\"-54\" width=\"14\" height=\"14\" fill=\"var(--fig-red)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><g transform=\"translate(102,62) scale(0.55)\"><clipPath id=\"b4\"><path d=\"M-21,4L-3,-44H3L21,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b4)\"><rect x=\"-28\" y=\"-44\" width=\"56\" height=\"48.4\" fill=\"var(--fig-green)\"/></g><path d=\"M-21,4L-3,-44H3L21,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-44V-50\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"-8,-50 8,-50 0,-63\" fill=\"var(--fig-green)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><path d=\"M77,166L77,40\" stroke=\"var(--fig-accent)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"77,40 80.1,47.4 73.9,47.4\" fill=\"var(--fig-accent)\"/><text x=\"77\" y=\"14\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Região A</text><rect x=\"170\" y=\"22\" width=\"146\" height=\"150\" rx=\"8\" fill=\"var(--fig-shallow)\"/><rect x=\"170\" y=\"22\" width=\"34\" height=\"150\" fill=\"var(--fig-land)\"/><rect x=\"282\" y=\"22\" width=\"34\" height=\"150\" fill=\"var(--fig-land)\"/><g transform=\"translate(218,118) scale(0.55)\"><clipPath id=\"b5\"><path d=\"M-18,4V-34H18V4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b5)\"><rect x=\"-28\" y=\"-34\" width=\"56\" height=\"38.4\" fill=\"var(--fig-green)\"/></g><path d=\"M-18,4V-34H18V4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-34V-40\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><rect x=\"-7\" y=\"-54\" width=\"14\" height=\"14\" fill=\"var(--fig-green)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><g transform=\"translate(268,118) scale(0.55)\"><clipPath id=\"b6\"><path d=\"M-21,4L-3,-44H3L21,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b6)\"><rect x=\"-28\" y=\"-44\" width=\"56\" height=\"48.4\" fill=\"var(--fig-red)\"/></g><path d=\"M-21,4L-3,-44H3L21,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-44V-50\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"-8,-50 8,-50 0,-63\" fill=\"var(--fig-red)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><g transform=\"translate(218,62) scale(0.55)\"><clipPath id=\"b7\"><path d=\"M-18,4V-34H18V4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b7)\"><rect x=\"-28\" y=\"-34\" width=\"56\" height=\"38.4\" fill=\"var(--fig-green)\"/></g><path d=\"M-18,4V-34H18V4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-34V-40\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><rect x=\"-7\" y=\"-54\" width=\"14\" height=\"14\" fill=\"var(--fig-green)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><g transform=\"translate(268,62) scale(0.55)\"><clipPath id=\"b8\"><path d=\"M-21,4L-3,-44H3L21,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b8)\"><rect x=\"-28\" y=\"-44\" width=\"56\" height=\"48.4\" fill=\"var(--fig-red)\"/></g><path d=\"M-21,4L-3,-44H3L21,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-44V-50\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"-8,-50 8,-50 0,-63\" fill=\"var(--fig-red)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><path d=\"M243,166L243,40\" stroke=\"var(--fig-accent)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"243,40 246.1,47.4 239.9,47.4\" fill=\"var(--fig-accent)\"/><text x=\"243\" y=\"14\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Região B (Brasil)</text><text x=\"160\" y=\"194\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">Seta: quem vem do mar e entra no porto</text></svg>",
+      "alt": "Duas entradas de porto. À esquerda, encarnadas cilíndricas a bombordo e verdes cônicas a boreste. À direita, verdes cilíndricas a bombordo e encarnadas cônicas a boreste."
+    },
+    "options": [
+      "Na Região B o verde fica a boreste de quem entra",
+      "Na Região B a boia cilíndrica fica a boreste",
+      "A boia cônica é sempre encarnada, nas duas regiões",
+      "Nas duas regiões a boia cônica fica a boreste; só a cor muda",
+      "Na Região A o verde fica a bombordo de quem entra"
+    ],
+    "answer": 3,
+    "explanation": "O formato acompanha o bordo: cônica a boreste, cilíndrica a bombordo, em A e em B. Na Região A a cônica de boreste é verde; na B, encarnada. Na Região B o verde fica a bombordo de quem entra; a boreste fica o encarnado.",
+    "tags": [
+      "iala",
+      "regioes",
+      "laterais"
+    ]
+  },
+  {
+    "id": "balizamento-q007",
+    "module": "balizamento",
+    "lesson": "balizamento-02-laterais",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Entrando num porto brasileiro vindo do mar, a boia cônica encarnada deve ser deixada por:",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><g transform=\"translate(160,140) scale(1.05)\"><clipPath id=\"b9\"><path d=\"M-21,4L-3,-44H3L21,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b9)\"><rect x=\"-28\" y=\"-44\" width=\"56\" height=\"48.4\" fill=\"var(--fig-red)\"/></g><path d=\"M-21,4L-3,-44H3L21,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-44V-50\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"-8,-50 8,-50 0,-63\" fill=\"var(--fig-red)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g></svg>",
+      "alt": "Boia cônica encarnada com tope em cone encarnado."
+    },
+    "options": [
+      "Bombordo, se a luz for de lampejos",
+      "Bombordo",
+      "Qualquer bordo, pois indica águas seguras",
+      "Bombordo, pois é o sinal de canal preferencial",
+      "Boreste"
+    ],
+    "answer": 4,
+    "explanation": "Na Região B o sinal de boreste é encarnado, cônico (ou pilar ou charuto) com tope em cone. \"Retornando, rubro à direita\". Não é canal preferencial, pois não tem faixa verde; e mesmo o boreste modificado é deixado por boreste.",
+    "tags": [
+      "laterais"
+    ]
+  },
+  {
+    "id": "balizamento-q008",
+    "module": "balizamento",
+    "lesson": "balizamento-02-laterais",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Que sinal é este, na Região B?",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><g transform=\"translate(160,140) scale(1.05)\"><clipPath id=\"ba\"><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#ba)\"><rect x=\"-28\" y=\"-66\" width=\"56\" height=\"70.4\" fill=\"var(--fig-green)\"/></g><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-66V-72\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><rect x=\"-7\" y=\"-86\" width=\"14\" height=\"14\" fill=\"var(--fig-green)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g></svg>",
+      "alt": "Boia pilar verde com tope em forma de cilindro verde."
+    },
+    "options": [
+      "Sinal de canal preferencial a boreste",
+      "Sinal especial",
+      "Sinal lateral de boreste",
+      "Sinal de canal preferencial a bombordo",
+      "Sinal lateral de bombordo"
+    ],
+    "answer": 4,
+    "explanation": "Verde com tope cilíndrico: lateral de bombordo, para ser deixado por bombordo seguindo a direção convencional. Boreste seria encarnado com cone. Canal preferencial a boreste seria verde com uma larga faixa encarnada, que a figura não tem.",
+    "tags": [
+      "laterais"
+    ]
+  },
+  {
+    "id": "balizamento-q009",
+    "module": "balizamento",
+    "lesson": "balizamento-02-laterais",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Pela NORMAM-17, como são numerados os sinais laterais?",
+    "options": [
+      "Verdes com números ímpares e encarnados com pares, crescendo de quem vem do mar",
+      "Encarnados com números pares e verdes com ímpares, crescendo de quem sai do porto",
+      "Verdes com números pares e encarnados com números ímpares, crescendo no sentido da direção convencional",
+      "Encarnados com números pares e verdes com ímpares, crescendo no sentido da direção convencional",
+      "Todos em sequência única, sem distinção de par ou ímpar"
+    ],
+    "answer": 2,
+    "explanation": "Itens 0302 e 0303 da NORMAM-17: bombordo (verde) com números pares, boreste (encarnado) com ímpares, em branco; a numeração segue a direção convencional. A regra \"encarnado par\" é a recomendação IALA usada nos EUA, não a brasileira. Trocar a paridade, mesmo contando no sentido da direção convencional, é aplicar a regra dos EUA.",
+    "tags": [
+      "laterais",
+      "numeracao"
+    ]
+  },
+  {
+    "id": "balizamento-q010",
+    "module": "balizamento",
+    "lesson": "balizamento-02-laterais",
+    "difficulty": 2,
+    "weight": 2,
+    "stem": "Entrando num canal à noite, você avista à proa uma luz verde com ritmo Lp(2+1). Para seguir o canal principal, você deve:",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-4 -4 330 168\"><text x=\"80\" y=\"76\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">?</text><rect x=\"88\" y=\"67\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"67\" width=\"4.6\" height=\"12\" fill=\"var(--fig-green)\"/><rect x=\"101.9\" y=\"67\" width=\"4.6\" height=\"12\" fill=\"var(--fig-green)\"/><rect x=\"134.3\" y=\"67\" width=\"4.6\" height=\"12\" fill=\"var(--fig-green)\"/><path d=\"M88,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"199\" y=\"67\" width=\"4.6\" height=\"12\" fill=\"var(--fig-green)\"/><rect x=\"212.9\" y=\"67\" width=\"4.6\" height=\"12\" fill=\"var(--fig-green)\"/><rect x=\"245.3\" y=\"67\" width=\"4.6\" height=\"12\" fill=\"var(--fig-green)\"/><path d=\"M199,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M88,93H310\" stroke=\"var(--fig-muted)\" fill=\"none\"/><path d=\"M88,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"88\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">0 s</text><path d=\"M143.5,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"143.5\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">6 s</text><path d=\"M199,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"199\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">12 s</text><path d=\"M254.5,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"254.5\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">18 s</text><path d=\"M310,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"310\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">24 s</text></svg>",
+      "alt": "Linha do tempo de uma luz verde: dois lampejos, pausa curta, um lampejo e pausa longa, repetindo a cada 12 s."
+    },
+    "options": [
+      "Deixá-la por boreste, pois o canal preferencial está a bombordo",
+      "Deixá-la por bombordo, pois o canal preferencial está a boreste",
+      "Passar por qualquer bordo, pois indica águas seguras",
+      "Deixá-la por bombordo, pois o canal preferencial está a bombordo",
+      "Passar a norte dela, pois é um cardinal"
+    ],
+    "answer": 1,
+    "explanation": "Luz verde = sinal de bombordo; ritmo (2+1) = canal preferencial. É o bombordo modificado: deixe-o por bombordo e o canal principal fica a boreste. Quem deixa o sinal por bombordo fica com o canal principal a boreste, nunca a bombordo.",
+    "tags": [
+      "canal-preferencial"
+    ]
+  },
+  {
+    "id": "balizamento-q011",
+    "module": "balizamento",
+    "lesson": "balizamento-02-laterais",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Este sinal está na ponta de uma ilha que divide o canal. O que ele indica a quem segue a direção convencional?",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><g transform=\"translate(160,140) scale(1.05)\"><clipPath id=\"bb\"><path d=\"M-21,4L-3,-44H3L21,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#bb)\"><rect x=\"-28\" y=\"-44\" width=\"56\" height=\"18.9\" fill=\"var(--fig-red)\"/><rect x=\"-28\" y=\"-25.5\" width=\"56\" height=\"15.2\" fill=\"var(--fig-green)\"/><path d=\"M-28,-25.5H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/><rect x=\"-28\" y=\"-10.8\" width=\"56\" height=\"15.2\" fill=\"var(--fig-red)\"/><path d=\"M-28,-10.8H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/></g><path d=\"M-21,4L-3,-44H3L21,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-44V-50\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"-8,-50 8,-50 0,-63\" fill=\"var(--fig-red)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g></svg>",
+      "alt": "Boia cônica encarnada com uma larga faixa horizontal verde e tope em cone encarnado."
+    },
+    "options": [
+      "Canal preferencial a bombordo; deixe o sinal por bombordo",
+      "Perigo isolado; passe por qualquer bordo",
+      "Canal preferencial a boreste; deixe o sinal por boreste",
+      "Canal preferencial a boreste; deixe o sinal por bombordo",
+      "Canal preferencial a bombordo; deixe o sinal por boreste"
+    ],
+    "answer": 4,
+    "explanation": "Encarnado predominante com faixa verde é o boreste modificado: deixe-o por boreste, e o canal preferencial fica a bombordo do sinal. Deixando-o por boreste, o canal principal fica a bombordo, não a boreste.",
+    "tags": [
+      "canal-preferencial"
+    ]
+  },
+  {
+    "id": "balizamento-q012",
+    "module": "balizamento",
+    "lesson": "balizamento-02-laterais",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Qual ritmo de luz é proibido nos sinais laterais comuns de bombordo e de boreste?",
+    "options": [
+      "Ocultação",
+      "Grupo de 3 lampejos",
+      "Grupo de 2 lampejos",
+      "Grupo de lampejos compostos (2+1)",
+      "Lampejo simples"
+    ],
+    "answer": 3,
+    "explanation": "Os laterais podem ter qualquer ritmo, exceto o (2+1), reservado ao canal preferencial (Decreto 92.267, itens 2.2.1 e 2.2.2). O grupo de 3 lampejos é permitido nos laterais, como qualquer ritmo que não seja o (2+1).",
+    "tags": [
+      "laterais",
+      "luzes"
+    ]
+  },
+  {
+    "id": "balizamento-q013",
+    "module": "balizamento",
+    "lesson": "balizamento-02-laterais",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Saindo de um porto brasileiro para o mar, você deve deixar as boias verdes por:",
+    "options": [
+      "Qualquer bordo",
+      "Bombordo",
+      "Bombordo, se forem cilíndricas",
+      "Bombordo, se tiverem luz verde",
+      "Boreste"
+    ],
+    "answer": 4,
+    "explanation": "O verde é para ser deixado por bombordo por quem segue a direção convencional (entrando). Saindo, você navega em sentido oposto e o deixa por boreste. A luz não muda o bordo: saindo, todo sinal verde fica por boreste.",
+    "tags": [
+      "laterais"
+    ]
+  },
+  {
+    "id": "balizamento-q014",
+    "module": "balizamento",
+    "lesson": "balizamento-03-cardinais",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Que sinal é este?",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><g transform=\"translate(160,140) scale(1.05)\"><clipPath id=\"bc\"><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#bc)\"><rect x=\"-28\" y=\"-66\" width=\"56\" height=\"35.4\" fill=\"var(--fig-yellow)\"/><rect x=\"-28\" y=\"-31\" width=\"56\" height=\"35.4\" fill=\"var(--fig-black)\"/><path d=\"M-28,-31H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/></g><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-66V-72\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"-8,-85 8,-85 0,-72\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><polygon points=\"-8,-103 8,-103 0,-90\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g></svg>",
+      "alt": "Boia pilar amarela em cima e preta embaixo, com dois cones pretos apontados para baixo."
+    },
+    "options": [
+      "Cardinal norte",
+      "Cardinal leste",
+      "Cardinal sul",
+      "Perigo isolado",
+      "Cardinal oeste"
+    ],
+    "answer": 2,
+    "explanation": "Dois cones com vértices para baixo e o preto embaixo: cardinal sul. As pontas apontam para o preto. O leste tem os cones unidos pelas bases e faixa amarela no meio.",
+    "tags": [
+      "cardinais"
+    ]
+  },
+  {
+    "id": "balizamento-q015",
+    "module": "balizamento",
+    "lesson": "balizamento-03-cardinais",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Você avista este sinal. De que lado dele estão as águas seguras?",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><g transform=\"translate(160,140) scale(1.05)\"><clipPath id=\"bd\"><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#bd)\"><rect x=\"-28\" y=\"-66\" width=\"56\" height=\"23.7\" fill=\"var(--fig-yellow)\"/><rect x=\"-28\" y=\"-42.7\" width=\"56\" height=\"23.7\" fill=\"var(--fig-black)\"/><path d=\"M-28,-42.7H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/><rect x=\"-28\" y=\"-19.3\" width=\"56\" height=\"23.7\" fill=\"var(--fig-yellow)\"/><path d=\"M-28,-19.3H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/></g><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-66V-72\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"-8,-72 8,-72 0,-85\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><polygon points=\"-8,-99 8,-99 0,-86\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g></svg>",
+      "alt": "Boia pilar amarela com uma larga faixa preta no meio e dois cones pretos unidos pelos vértices."
+    },
+    "options": [
+      "Em toda a volta do sinal",
+      "Ao sul do sinal",
+      "A oeste do sinal",
+      "A leste do sinal",
+      "Ao norte do sinal"
+    ],
+    "answer": 2,
+    "explanation": "Cones ponta com ponta e faixa preta no meio: cardinal oeste. O nome é o lado por onde passar: a oeste. O norte teria os dois cones apontados para cima e o preto em cima.",
+    "tags": [
+      "cardinais"
+    ]
+  },
+  {
+    "id": "balizamento-q016",
+    "module": "balizamento",
+    "lesson": "balizamento-03-cardinais",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Que sinal é este?",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><g transform=\"translate(160,140) scale(1.05)\"><clipPath id=\"be\"><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#be)\"><rect x=\"-28\" y=\"-66\" width=\"56\" height=\"23.7\" fill=\"var(--fig-black)\"/><rect x=\"-28\" y=\"-42.7\" width=\"56\" height=\"23.7\" fill=\"var(--fig-yellow)\"/><path d=\"M-28,-42.7H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/><rect x=\"-28\" y=\"-19.3\" width=\"56\" height=\"23.7\" fill=\"var(--fig-black)\"/><path d=\"M-28,-19.3H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/></g><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-66V-72\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"-8,-85 8,-85 0,-72\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><polygon points=\"-8,-86 8,-86 0,-99\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g></svg>",
+      "alt": "Boia pilar preta com uma larga faixa amarela no meio e dois cones pretos unidos pelas bases."
+    },
+    "options": [
+      "Cardinal leste",
+      "Canal preferencial",
+      "Cardinal oeste",
+      "Cardinal norte",
+      "Cardinal sul"
+    ],
+    "answer": 0,
+    "explanation": "Cones base com base (vértices para fora) e preto em cima e embaixo: cardinal leste. O sul tem os dois cones apontados para baixo e o preto só embaixo.",
+    "tags": [
+      "cardinais"
+    ]
+  },
+  {
+    "id": "balizamento-q017",
+    "module": "balizamento",
+    "lesson": "balizamento-03-cardinais",
+    "difficulty": 2,
+    "weight": 2,
+    "stem": "À noite, você vê uma luz branca com 6 lampejos rápidos seguidos de um lampejo longo, a cada 15 s. Trata-se de:",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-4 -4 330 168\"><text x=\"80\" y=\"76\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">?</text><rect x=\"88\" y=\"67\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"67\" width=\"2.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"95.4\" y=\"67\" width=\"2.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"102.8\" y=\"67\" width=\"2.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"110.2\" y=\"67\" width=\"2.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"117.6\" y=\"67\" width=\"2.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"125\" y=\"67\" width=\"2.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"132.4\" y=\"67\" width=\"14.8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"199\" y=\"67\" width=\"2.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"206.4\" y=\"67\" width=\"2.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"213.8\" y=\"67\" width=\"2.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"221.2\" y=\"67\" width=\"2.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"228.6\" y=\"67\" width=\"2.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"236\" y=\"67\" width=\"2.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"243.4\" y=\"67\" width=\"14.8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M199,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M88,93H310\" stroke=\"var(--fig-muted)\" fill=\"none\"/><path d=\"M88,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"88\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">0 s</text><path d=\"M125,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"125\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">5 s</text><path d=\"M162,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"162\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">10 s</text><path d=\"M199,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"199\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">15 s</text><path d=\"M236,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"236\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">20 s</text><path d=\"M273,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"273\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">25 s</text><path d=\"M310,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"310\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">30 s</text></svg>",
+      "alt": "Linha do tempo de luz branca: seis lampejos rápidos, um lampejo longo e eclipse, repetindo a cada 15 s."
+    },
+    "options": [
+      "Cardinal norte; passe ao norte dele",
+      "Cardinal sul; passe ao sul dele",
+      "Perigo isolado; passe por qualquer bordo",
+      "Cardinal oeste; passe a oeste dele",
+      "Cardinal leste; passe a leste dele"
+    ],
+    "answer": 1,
+    "explanation": "R(6)+LpL 15s é o cardinal sul (6 horas no relógio). O lampejo longo existe para distinguir o 6 do 3 e do 9. O leste dá grupos de 3 lampejos rápidos a cada 10 s, sem lampejo longo.",
+    "tags": [
+      "cardinais",
+      "luzes"
+    ]
+  },
+  {
+    "id": "balizamento-q018",
+    "module": "balizamento",
+    "lesson": "balizamento-03-cardinais",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "A luz do cardinal norte é:",
+    "options": [
+      "Branca, R(9) a cada 15 s",
+      "Branca, R(3) a cada 10 s",
+      "Amarela, rápida contínua",
+      "Branca, grupo de 2 lampejos",
+      "Branca, rápida ou muito rápida contínua"
+    ],
+    "answer": 4,
+    "explanation": "Norte = 12 horas: lampejos rápidos (R) ou muito rápidos (MR) sem interrupção. R(3) é o leste; Lp(2) é o perigo isolado. R(9) 15s é o oeste.",
+    "tags": [
+      "cardinais",
+      "luzes"
+    ]
+  },
+  {
+    "id": "balizamento-q019",
+    "module": "balizamento",
+    "lesson": "balizamento-03-cardinais",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Os quadrantes dos sinais cardinais são limitados por:",
+    "options": [
+      "Marcações relativas tomadas da proa da embarcação",
+      "Rumos verdadeiros do canal de acesso",
+      "Marcações verdadeiras N, E, S e W tomadas do ponto de interesse",
+      "Marcações verdadeiras NW-NE, NE-SE, SE-SW e SW-NW a partir do ponto de interesse",
+      "Marcações magnéticas N, E, S e W a partir do navio"
+    ],
+    "answer": 3,
+    "explanation": "Decreto 92.267, item 3.1.1, e IALA R1001: quadrantes limitados pelas marcações verdadeiras NW-NE, NE-SE, SE-SW, SW-NW, tomadas do ponto a ser assinalado. N, E, S e W são os centros dos quadrantes, não os seus limites.",
+    "tags": [
+      "cardinais"
+    ]
+  },
+  {
+    "id": "balizamento-q020",
+    "module": "balizamento",
+    "lesson": "balizamento-03-cardinais",
+    "difficulty": 3,
+    "weight": 2,
+    "stem": "Navegando a rumo 090°, você tem à proa um cardinal norte marcando um baixio. Para passar em segurança, você deve:",
+    "options": [
+      "Passar a leste dele, já que o rumo é 090°",
+      "Deixar o sinal por bombordo, passando ao sul dele",
+      "Deixar o sinal por qualquer bordo",
+      "Passar entre o sinal e o baixio",
+      "Deixar o sinal por boreste, passando ao norte dele"
+    ],
+    "answer": 4,
+    "explanation": "Passar ao norte do cardinal norte significa ficar ao norte dele. A rumo 090°, o sul fica à sua direita, então o sinal (ao sul de você) fica por boreste. Ao sul do sinal está o baixio. O rumo não muda o lado: um cardinal norte manda passar ao norte dele, qualquer que seja o rumo.",
+    "tags": [
+      "cardinais",
+      "aplicacao"
+    ]
+  },
+  {
+    "id": "balizamento-q021",
+    "module": "balizamento",
+    "lesson": "balizamento-03-cardinais",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "O lampejo longo do cardinal sul existe para:",
+    "options": [
+      "Indicar que o perigo é um naufrágio recente",
+      "Indicar que o sinal tem Racon",
+      "Diferenciá-lo de um sinal especial amarelo",
+      "Marcar o início do período de 10 s do leste",
+      "Evitar que o grupo de 6 seja confundido com 3 ou 9"
+    ],
+    "answer": 4,
+    "explanation": "A IALA explica: o lampejo longo (pelo menos 2 s) garante que três ou nove lampejos não sejam tomados por seis. Naufrágio recente é novo perigo, marcado por sinal duplicado e Racon \"D\", não pelo lampejo longo.",
+    "tags": [
+      "cardinais",
+      "luzes"
+    ]
+  },
+  {
+    "id": "balizamento-q022",
+    "module": "balizamento",
+    "lesson": "balizamento-04-perigo-aguas-especiais",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Que sinal é este?",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><g transform=\"translate(160,140) scale(1.05)\"><clipPath id=\"bf\"><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#bf)\"><rect x=\"-28\" y=\"-66\" width=\"56\" height=\"23.7\" fill=\"var(--fig-black)\"/><rect x=\"-28\" y=\"-42.7\" width=\"56\" height=\"23.7\" fill=\"var(--fig-red)\"/><path d=\"M-28,-42.7H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/><rect x=\"-28\" y=\"-19.3\" width=\"56\" height=\"23.7\" fill=\"var(--fig-black)\"/><path d=\"M-28,-19.3H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/></g><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-66V-72\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><circle cx=\"0\" cy=\"-79\" r=\"7\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"0\" cy=\"-93\" r=\"6\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g></svg>",
+      "alt": "Boia pilar preta com uma larga faixa horizontal encarnada e duas esferas pretas no tope."
+    },
+    "options": [
+      "Perigo isolado",
+      "Águas seguras",
+      "Cardinal leste",
+      "Cardinal norte",
+      "Canal preferencial a bombordo"
+    ],
+    "answer": 0,
+    "explanation": "Preto com faixa encarnada horizontal e duas esferas pretas: perigo isolado, com águas navegáveis em toda a volta. O cardinal leste é preto com faixa amarela e tem cones unidos pelas bases, não esferas.",
+    "tags": [
+      "perigo-isolado"
+    ]
+  },
+  {
+    "id": "balizamento-q023",
+    "module": "balizamento",
+    "lesson": "balizamento-04-perigo-aguas-especiais",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "A luz de um sinal de perigo isolado é:",
+    "options": [
+      "Encarnada, grupo de 2 lampejos",
+      "Amarela, grupo de 4 lampejos",
+      "Branca, grupo de 2 lampejos",
+      "Branca, lampejo longo a cada 10 s",
+      "Branca, isofásica"
+    ],
+    "answer": 2,
+    "explanation": "Perigo isolado: luz branca Lp(2) (período de 5 ou 10 s pela NORMAM-17). \"Duas esferas, dois lampejos\". LpL 10s branca é luz de águas seguras.",
+    "tags": [
+      "perigo-isolado",
+      "luzes"
+    ]
+  },
+  {
+    "id": "balizamento-q024",
+    "module": "balizamento",
+    "lesson": "balizamento-04-perigo-aguas-especiais",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Que sinal é este?",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><g transform=\"translate(160,140) scale(1.05)\"><clipPath id=\"bg\"><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#bg)\"><rect x=\"-28\" y=\"-66\" width=\"11.6\" height=\"70\" fill=\"var(--fig-red)\"/><rect x=\"-16.8\" y=\"-66\" width=\"11.6\" height=\"70\" fill=\"var(--fig-white)\"/><rect x=\"-5.6\" y=\"-66\" width=\"11.6\" height=\"70\" fill=\"var(--fig-red)\"/><rect x=\"5.6\" y=\"-66\" width=\"11.6\" height=\"70\" fill=\"var(--fig-white)\"/><rect x=\"16.8\" y=\"-66\" width=\"11.6\" height=\"70\" fill=\"var(--fig-red)\"/></g><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-66V-72\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><circle cx=\"0\" cy=\"-79\" r=\"7\" fill=\"var(--fig-red)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g></svg>",
+      "alt": "Boia pilar com listras verticais encarnadas e brancas e uma esfera encarnada no tope."
+    },
+    "options": [
+      "Águas seguras",
+      "Sinal especial",
+      "Perigo isolado",
+      "Marca de naufrágio de emergência",
+      "Lateral de boreste"
+    ],
+    "answer": 0,
+    "explanation": "Listras verticais encarnadas e brancas com uma esfera encarnada: águas seguras (meio de canal, aterragem). A marca de naufrágio de emergência também tem listras verticais, mas azuis e amarelas, com cruz amarela no tope.",
+    "tags": [
+      "aguas-seguras"
+    ]
+  },
+  {
+    "id": "balizamento-q025",
+    "module": "balizamento",
+    "lesson": "balizamento-04-perigo-aguas-especiais",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Qual destas luzes NÃO pode ser usada num sinal de águas seguras?",
+    "options": [
+      "Branca, Morse \"A\"",
+      "Branca, isofásica",
+      "Branca, ocultação",
+      "Branca, grupo de 2 lampejos",
+      "Branca, lampejo longo a cada 10 s"
+    ],
+    "answer": 3,
+    "explanation": "Águas seguras: Iso, Oc, LpL 10s ou Mo(A), todas brancas. Lp(2) branco é do perigo isolado. Ocultação branca também é permitida em águas seguras.",
+    "tags": [
+      "aguas-seguras",
+      "luzes"
+    ]
+  },
+  {
+    "id": "balizamento-q026",
+    "module": "balizamento",
+    "lesson": "balizamento-04-perigo-aguas-especiais",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Que sinal é este e qual a cor de sua luz?",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><g transform=\"translate(160,140) scale(1.05)\"><clipPath id=\"bh\"><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#bh)\"><rect x=\"-28\" y=\"-66\" width=\"56\" height=\"70.4\" fill=\"var(--fig-yellow)\"/></g><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-66V-72\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><path d=\"M-7,-86L7,-72M7,-86L-7,-72\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"4.6\" stroke-linecap=\"square\"/><path d=\"M-7,-86L7,-72M7,-86L-7,-72\" fill=\"none\" stroke=\"var(--fig-yellow)\" stroke-width=\"3\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g></svg>",
+      "alt": "Boia pilar amarela com tope em forma de X amarelo."
+    },
+    "options": [
+      "Cardinal; luz branca",
+      "Perigo isolado; luz branca",
+      "Novo perigo; luz azul e amarela",
+      "Sinal especial; luz amarela",
+      "Sinal especial; luz branca"
+    ],
+    "answer": 3,
+    "explanation": "Amarelo com \"X\" amarelo: sinal especial. A luz, quando houver, é amarela, com ritmo diferente dos de luz branca. O perigo isolado é preto com faixa encarnada e duas esferas pretas.",
+    "tags": [
+      "especiais"
+    ]
+  },
+  {
+    "id": "balizamento-q027",
+    "module": "balizamento",
+    "lesson": "balizamento-04-perigo-aguas-especiais",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Uma boia amarela com luz Lp(5)A 20s é, normalmente:",
+    "options": [
+      "Uma marca de naufrágio de emergência",
+      "Um cardinal norte com luz amarela",
+      "Um sinal provisório de novo perigo",
+      "Uma boia ODAS, de aquisição de dados oceânicos",
+      "Um sinal de águas seguras de aterragem"
+    ],
+    "answer": 3,
+    "explanation": "A NORMAM-17 reserva o Lp(5)A 20s às boias ODAS, um tipo de sinal especial. Novo perigo leva luz rápida ou muito rápida de cardinal ou lateral, nunca Lp(5).",
+    "tags": [
+      "especiais"
+    ]
+  },
+  {
+    "id": "balizamento-q028",
+    "module": "balizamento",
+    "lesson": "balizamento-04-perigo-aguas-especiais",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "À noite, você vê esta luz branca. Que tipo de sinal pode ser?",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-4 -4 330 168\"><text x=\"80\" y=\"76\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">?</text><rect x=\"88\" y=\"67\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"67\" width=\"22.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"132.4\" y=\"67\" width=\"22.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M132.4,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"176.8\" y=\"67\" width=\"22.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M176.8,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"221.2\" y=\"67\" width=\"22.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M221.2,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"265.6\" y=\"67\" width=\"22.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M265.6,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M88,93H310\" stroke=\"var(--fig-muted)\" fill=\"none\"/><path d=\"M88,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"88\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">0 s</text><path d=\"M143.5,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"143.5\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">5 s</text><path d=\"M199,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"199\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">10 s</text><path d=\"M254.5,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"254.5\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">15 s</text><path d=\"M310,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"310\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">20 s</text></svg>",
+      "alt": "Linha do tempo de luz branca com luz e eclipse de mesma duração, período de 4 s."
+    },
+    "options": [
+      "Lateral de boreste",
+      "Cardinal norte",
+      "Perigo isolado",
+      "Cardinal leste",
+      "Águas seguras"
+    ],
+    "answer": 4,
+    "explanation": "Luz e eclipse iguais: isofásica. Iso branca é uma das características do sinal de águas seguras. O cardinal norte pisca rápido e sem pausa, não fica 2 s aceso e 2 s apagado.",
+    "tags": [
+      "aguas-seguras",
+      "luzes"
+    ]
+  },
+  {
+    "id": "balizamento-q029",
+    "module": "balizamento",
+    "lesson": "balizamento-04-perigo-aguas-especiais",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Pela NORMAM-17, a luz amarela de um sinal especial NÃO pode ter o ritmo:",
+    "options": [
+      "Grupo de 6 lampejos, em caráter excepcional",
+      "Morse \"A\" ou \"U\"",
+      "Grupo de ocultações",
+      "Grupo de 4 lampejos",
+      "Grupo de lampejos compostos"
+    ],
+    "answer": 1,
+    "explanation": "Item 0313: Morse é permitido, exceto as letras \"A\" (águas seguras) e \"U\" (plataformas). Grupo de 4 ou 5 lampejos, ocultação em grupo e grupo composto são permitidos. O grupo de 6 lampejos é permitido em caráter excepcional.",
+    "tags": [
+      "especiais",
+      "luzes"
+    ]
+  },
+  {
+    "id": "balizamento-q030",
+    "module": "balizamento",
+    "lesson": "balizamento-05-novos-perigos",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Pela NORMAM-17, uma luz usada para balizar um novo perigo deve ser:",
+    "options": [
+      "Alternada azul e encarnada",
+      "Isofásica branca",
+      "Rápida ou muito rápida, de sinal cardinal ou lateral",
+      "Amarela, grupo de 5 lampejos a cada 20 s",
+      "Grupo de 2 lampejos brancos"
+    ],
+    "answer": 2,
+    "explanation": "Item 0314: qualquer sinal luminoso de novo perigo tem característica de cardinal ou lateral, rápida (R) ou muito rápida (MR). Lp(5)A 20s é reservada às boias ODAS.",
+    "tags": [
+      "novos-perigos"
+    ]
+  },
+  {
+    "id": "balizamento-q031",
+    "module": "balizamento",
+    "lesson": "balizamento-05-novos-perigos",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Ao balizar um novo perigo, como na figura, pelo menos um dos sinais deve ser:",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"6\" fill=\"var(--fig-shallow)\"/><ellipse cx=\"160\" cy=\"108\" rx=\"30\" ry=\"12\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-dasharray=\"3 2\"/><path d=\"M140,108H180M150,100V116M170,100V116\" stroke=\"var(--fig-ink)\" fill=\"none\"/><text x=\"160\" y=\"136\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">casco soçobrado</text><g transform=\"translate(140,64) scale(0.5)\"><clipPath id=\"bi\"><path d=\"M-6,4V-68Q-6,-72 0,-72Q6,-72 6,-68V4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#bi)\"><rect x=\"-28\" y=\"-72\" width=\"56\" height=\"38.4\" fill=\"var(--fig-black)\"/><rect x=\"-28\" y=\"-34\" width=\"56\" height=\"38.4\" fill=\"var(--fig-yellow)\"/><path d=\"M-28,-34H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/></g><path d=\"M-6,4V-68Q-6,-72 0,-72Q6,-72 6,-68V4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-72V-78\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"-8,-78 8,-78 0,-91\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><polygon points=\"-8,-96 8,-96 0,-109\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><g transform=\"translate(180,64) scale(0.5)\"><clipPath id=\"bj\"><path d=\"M-6,4V-68Q-6,-72 0,-72Q6,-72 6,-68V4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#bj)\"><rect x=\"-28\" y=\"-72\" width=\"56\" height=\"38.4\" fill=\"var(--fig-black)\"/><rect x=\"-28\" y=\"-34\" width=\"56\" height=\"38.4\" fill=\"var(--fig-yellow)\"/><path d=\"M-28,-34H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/></g><path d=\"M-6,4V-68Q-6,-72 0,-72Q6,-72 6,-68V4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-72V-78\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"-8,-78 8,-78 0,-91\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><polygon points=\"-8,-96 8,-96 0,-109\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><text x=\"160\" y=\"78\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">N duplicado (idênticos)</text><g transform=\"translate(160,190) scale(0.5)\"><clipPath id=\"bk\"><path d=\"M-6,4V-68Q-6,-72 0,-72Q6,-72 6,-68V4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#bk)\"><rect x=\"-28\" y=\"-72\" width=\"56\" height=\"38.4\" fill=\"var(--fig-yellow)\"/><rect x=\"-28\" y=\"-34\" width=\"56\" height=\"38.4\" fill=\"var(--fig-black)\"/><path d=\"M-28,-34H28\" stroke=\"var(--fig-ink)\" stroke-width=\"0.7\" fill=\"none\"/></g><path d=\"M-6,4V-68Q-6,-72 0,-72Q6,-72 6,-68V4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-72V-78\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><polygon points=\"-8,-91 8,-91 0,-78\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><polygon points=\"-8,-109 8,-109 0,-96\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><text x=\"258\" y=\"112\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-accent)\">Racon \"D\"</text><text x=\"258\" y=\"126\" font-family=\"inherit\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-accent)\">— · ·</text></svg>",
+      "alt": "Casco soçobrado com dois cardinais norte idênticos ao norte e um cardinal sul ao sul."
+    },
+    "options": [
+      "Dotado de luz alternada",
+      "Duplicado por outro idêntico em todos os aspectos",
+      "Pintado de azul e amarelo",
+      "Pintado com listras verticais encarnadas e brancas",
+      "Substituído por um sinal especial"
+    ],
+    "answer": 1,
+    "explanation": "NORMAM-17, item 0314 b: pelo menos um sinal é duplicado, e o duplicado é idêntico ao seu par. Ele pode ser retirado depois que o perigo for divulgado. Listras verticais encarnadas e brancas são de águas seguras e não marcam perigo.",
+    "tags": [
+      "novos-perigos"
+    ]
+  },
+  {
+    "id": "balizamento-q032",
+    "module": "balizamento",
+    "lesson": "balizamento-05-novos-perigos",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "O Racon usado para indicar um novo perigo transmite a letra:",
+    "options": [
+      "\"U\" (· · —)",
+      "\"T\" (—)",
+      "\"A\" (· —)",
+      "\"D\" (— · ·)",
+      "\"B\" (— · · ·)"
+    ],
+    "answer": 3,
+    "explanation": "Novo perigo: Racon \"D\" em Morse, com comprimento de 1 milha na tela do radar. \"B\" tem um ponto a mais que o \"D\" e não é a letra do novo perigo.",
+    "tags": [
+      "novos-perigos",
+      "racon"
+    ]
+  },
+  {
+    "id": "balizamento-q033",
+    "module": "balizamento",
+    "lesson": "balizamento-05-novos-perigos",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Que marca é esta?",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><g transform=\"translate(160,140) scale(1.05)\"><clipPath id=\"bl\"><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#bl)\"><rect x=\"-28\" y=\"-66\" width=\"9.7\" height=\"70\" fill=\"var(--fig-blue)\"/><rect x=\"-18.7\" y=\"-66\" width=\"9.7\" height=\"70\" fill=\"var(--fig-yellow)\"/><rect x=\"-9.3\" y=\"-66\" width=\"9.7\" height=\"70\" fill=\"var(--fig-blue)\"/><rect x=\"0\" y=\"-66\" width=\"9.7\" height=\"70\" fill=\"var(--fig-yellow)\"/><rect x=\"9.3\" y=\"-66\" width=\"9.7\" height=\"70\" fill=\"var(--fig-blue)\"/><rect x=\"18.7\" y=\"-66\" width=\"9.7\" height=\"70\" fill=\"var(--fig-yellow)\"/></g><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M0,-66V-72\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><path d=\"M0,-86V-72M-7,-79H7\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"4.6\" stroke-linecap=\"square\"/><path d=\"M0,-86V-72M-7,-79H7\" fill=\"none\" stroke=\"var(--fig-yellow)\" stroke-width=\"3\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><text x=\"160\" y=\"164\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">Az  A  Az  A  Az  A</text></svg>",
+      "alt": "Boia pilar com listras verticais azuis e amarelas e uma cruz amarela vertical no tope."
+    },
+    "options": [
+      "Sinal de águas seguras de aterragem",
+      "Marca de naufrágio de emergência da IALA",
+      "Perigo isolado",
+      "Sinal especial de área de recreação",
+      "Cardinal oeste"
+    ],
+    "answer": 1,
+    "explanation": "Listras verticais azuis e amarelas, cruz amarela e luz alternada azul e amarela: Emergency Wreck Mark (IALA R1001). O perigo isolado é preto com faixa encarnada e duas esferas pretas.",
+    "tags": [
+      "novos-perigos",
+      "naufragio"
+    ]
+  },
+  {
+    "id": "balizamento-q034",
+    "module": "balizamento",
+    "lesson": "balizamento-05-novos-perigos",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Um AIS AtoN virtual:",
+    "options": [
+      "É o AIS de uma embarcação de balizamento em serviço",
+      "É uma boia física com transmissor AIS a bordo",
+      "É uma boia física cuja mensagem sai de uma estação em terra",
+      "Só funciona como Racon na tela do radar",
+      "Aparece na tela, mas não corresponde a nenhum sinal físico"
+    ],
+    "answer": 4,
+    "explanation": "NORMAM-17, item 0219: o virtual simula um auxílio que não existe fisicamente. O real tem transmissor no sinal; o sintético tem sinal físico e mensagem de estação distante. O AIS de uma embarcação identifica o navio, não um auxílio à navegação.",
+    "tags": [
+      "ais"
+    ]
+  },
+  {
+    "id": "balizamento-q035",
+    "module": "balizamento",
+    "lesson": "balizamento-05-novos-perigos",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Este eco apareceu na tela do radar. O que é?",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 176\"><circle cx=\"130\" cy=\"92\" r=\"78\" fill=\"var(--fig-black)\"/><circle cx=\"130\" cy=\"92\" r=\"3\" fill=\"var(--fig-green)\"/><circle cx=\"130\" cy=\"92\" r=\"26\" fill=\"none\" stroke=\"var(--fig-green)\" stroke-opacity=\"0.4\"/><circle cx=\"130\" cy=\"92\" r=\"52\" fill=\"none\" stroke=\"var(--fig-green)\" stroke-opacity=\"0.4\"/><circle cx=\"160\" cy=\"62\" r=\"4\" fill=\"var(--fig-green)\"/><path d=\"M166,56L186,36M190,32L195,27M199,23L204,18\" stroke=\"var(--fig-green)\" stroke-width=\"4\" fill=\"none\"/><text x=\"214\" y=\"92\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Eco do sinal</text><text x=\"214\" y=\"110\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">e, além dele,</text><text x=\"214\" y=\"128\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">a letra D: — · ·</text></svg>",
+      "alt": "Tela de radar com um eco seguido de um traço longo e dois curtos em direção à borda."
+    },
+    "options": [
+      "Um SART de balsa salva-vidas",
+      "Interferência de outro radar",
+      "Um Racon respondendo com a letra \"D\"",
+      "Um AIS AtoN virtual",
+      "Um refletor radar passivo"
+    ],
+    "answer": 2,
+    "explanation": "O Racon responde ao pulso do radar desenhando uma letra Morse além do eco. Traço-ponto-ponto é \"D\", usado em novos perigos. O SART desenha uma linha de 12 pontos, não uma letra Morse.",
+    "tags": [
+      "racon"
+    ]
+  },
+  {
+    "id": "balizamento-q036",
+    "module": "balizamento",
+    "lesson": "balizamento-06-caracteristicas-luzes",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Uma luz em que a duração total da luz é maior que a do eclipse, dentro do período, como nesta figura, é de:",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-4 -4 330 168\"><text x=\"80\" y=\"76\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">?</text><rect x=\"88\" y=\"67\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"67\" width=\"61.7\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"162\" y=\"67\" width=\"61.7\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M162,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"236\" y=\"67\" width=\"61.7\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M236,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M88,93H310\" stroke=\"var(--fig-muted)\" fill=\"none\"/><path d=\"M88,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"88\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">0 s</text><path d=\"M162,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"162\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">6 s</text><path d=\"M236,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"236\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">12 s</text><path d=\"M310,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"310\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">18 s</text></svg>",
+      "alt": "Linha do tempo de luz acesa 5 s e apagada 1 s, repetindo."
+    },
+    "options": [
+      "Lampejos",
+      "Isofásica",
+      "Lampejo longo",
+      "Ocultação",
+      "Rápida"
+    ],
+    "answer": 3,
+    "explanation": "Carta 12000, P10.2: ocultação = emissão luminosa maior que o eclipse. Isofásica: iguais. Lampejo: luz menor que o eclipse. No lampejo longo a luz dura 2 s ou mais, mas ainda é menor que o eclipse.",
+    "tags": [
+      "luzes"
+    ]
+  },
+  {
+    "id": "balizamento-q037",
+    "module": "balizamento",
+    "lesson": "balizamento-06-caracteristicas-luzes",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Que característica tem esta luz?",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-4 -4 330 168\"><text x=\"80\" y=\"76\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">?</text><rect x=\"88\" y=\"67\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"67\" width=\"22.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"132.4\" y=\"67\" width=\"22.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M132.4,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"176.8\" y=\"67\" width=\"22.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M176.8,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"221.2\" y=\"67\" width=\"22.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M221.2,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"265.6\" y=\"67\" width=\"22.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M265.6,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M88,93H310\" stroke=\"var(--fig-muted)\" fill=\"none\"/><path d=\"M88,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"88\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">0 s</text><path d=\"M143.5,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"143.5\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">5 s</text><path d=\"M199,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"199\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">10 s</text><path d=\"M254.5,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"254.5\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">15 s</text><path d=\"M310,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"310\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">20 s</text></svg>",
+      "alt": "Linha do tempo com luz e escuro de mesma duração, 2 s cada."
+    },
+    "options": [
+      "Rápida contínua",
+      "Ocultação",
+      "Lampejos",
+      "Isofásica",
+      "Lampejo longo"
+    ],
+    "answer": 3,
+    "explanation": "Luz e eclipse de mesma duração: isofásica (Iso). Aqui com período de 4 s. Em lampejos a luz é mais curta que o eclipse.",
+    "tags": [
+      "luzes"
+    ]
+  },
+  {
+    "id": "balizamento-q038",
+    "module": "balizamento",
+    "lesson": "balizamento-06-caracteristicas-luzes",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Na carta, a legenda \"Lp(3).15s\" ao lado de um farol indica uma luz:",
+    "options": [
+      "Branca, um lampejo a cada 3 s, alcance 15 M",
+      "Amarela, grupo de 3 lampejos a cada 15 s",
+      "De qualquer cor, 3 ocultações a cada 15 s",
+      "Encarnada, 3 lampejos a cada 15 s",
+      "Branca, grupo de 3 lampejos repetido a cada 15 s"
+    ],
+    "answer": 4,
+    "explanation": "Sem letra de cor, a luz é branca (o \"B\" é omitido). Lp(3) = grupo de 3 lampejos; 15s = período. Amarela teria a letra A na legenda.",
+    "tags": [
+      "luzes",
+      "carta"
+    ]
+  },
+  {
+    "id": "balizamento-q039",
+    "module": "balizamento",
+    "lesson": "balizamento-06-caracteristicas-luzes",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Uma luz \"rápida\" (R) tem frequência de:",
+    "options": [
+      "80 a 159 lampejos por minuto",
+      "30 lampejos por minuto",
+      "160 ou mais lampejos por minuto",
+      "50 a 79 lampejos por minuto, normalmente 50 ou 60",
+      "30 a 49 lampejos por minuto, normalmente 40"
+    ],
+    "answer": 3,
+    "explanation": "Carta 12000, P10.6: rápida 50 a 79/min. Muito rápida: 80 a 159. Ultrarrápida: 160 ou mais. Abaixo de 50 lampejos por minuto a luz não é rápida.",
+    "tags": [
+      "luzes"
+    ]
+  },
+  {
+    "id": "balizamento-q040",
+    "module": "balizamento",
+    "lesson": "balizamento-06-caracteristicas-luzes",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "A abreviatura internacional \"VQ\" corresponde, na carta brasileira, a:",
+    "options": [
+      "MR",
+      "R",
+      "Oc",
+      "UR",
+      "Lp"
+    ],
+    "answer": 0,
+    "explanation": "VQ (very quick) = MR (muito rápida). Q = R; UQ = UR. Lp corresponde a Fl (flashing), lampejo simples.",
+    "tags": [
+      "luzes",
+      "abreviaturas"
+    ]
+  },
+  {
+    "id": "balizamento-q041",
+    "module": "balizamento",
+    "lesson": "balizamento-06-caracteristicas-luzes",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Que característica tem esta luz?",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-4 -4 330 168\"><text x=\"80\" y=\"76\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">?</text><rect x=\"88\" y=\"67\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"67\" width=\"22.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"199\" y=\"67\" width=\"22.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M199,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M88,93H310\" stroke=\"var(--fig-muted)\" fill=\"none\"/><path d=\"M88,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"88\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">0 s</text><path d=\"M143.5,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"143.5\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">5 s</text><path d=\"M199,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"199\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">10 s</text><path d=\"M254.5,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"254.5\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">15 s</text><path d=\"M310,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"310\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">20 s</text></svg>",
+      "alt": "Linha do tempo com um lampejo de 2 s e eclipse de 8 s, repetindo a cada 10 s."
+    },
+    "options": [
+      "Fixa e de lampejos",
+      "Lampejo longo a cada 10 s (LpL 10s)",
+      "Ocultação a cada 10 s",
+      "Lampejo simples a cada 10 s (Lp 10s)",
+      "Isofásica a cada 10 s"
+    ],
+    "answer": 1,
+    "explanation": "Lampejo de 2 s (ou mais) com eclipse maior: lampejo longo. LpL 10s branca é uma das luzes de águas seguras. Um lampejo de 2 s ou mais já é lampejo longo, não lampejo simples.",
+    "tags": [
+      "luzes"
+    ]
+  },
+  {
+    "id": "balizamento-q042",
+    "module": "balizamento",
+    "lesson": "balizamento-06-caracteristicas-luzes",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Na carta brasileira, a cor amarela de uma luz é abreviada como:",
+    "options": [
+      "A",
+      "Ama",
+      "Y",
+      "Âmb",
+      "Am"
+    ],
+    "answer": 0,
+    "explanation": "Carta 12000, P11.6: amarela = A (internacional Y). Encarnada = E, verde = V, azul = Az. Âmb é âmbar, outra cor, usada em luzes de setor de cartas multicoloridas.",
+    "tags": [
+      "luzes",
+      "abreviaturas"
+    ]
+  },
+  {
+    "id": "balizamento-q043",
+    "module": "balizamento",
+    "lesson": "balizamento-06-caracteristicas-luzes",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Na legenda \"Lp(2)V.6s 8m 4M\", o \"4M\" significa:",
+    "options": [
+      "Alcance de 4 quilômetros",
+      "Alcance de 4 milhas náuticas",
+      "Quatro minutos de período",
+      "Quatro metros de altitude do foco",
+      "Quatro lampejos por minuto"
+    ],
+    "answer": 1,
+    "explanation": "Ordem: característica, cor, período, altitude do foco (m), alcance (M, milhas). M é milha náutica, não quilômetro.",
+    "tags": [
+      "luzes",
+      "carta"
+    ]
+  },
+  {
+    "id": "balizamento-q044",
+    "module": "balizamento",
+    "lesson": "balizamento-07-farois-auxilios",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Pela NORMAM-17, a diferença entre farol e farolete está:",
+    "options": [
+      "No alcance: farol acima de 10 milhas; farolete até 10 milhas",
+      "Na cor da torre",
+      "No alcance: farol acima de 20 milhas; farolete até 20 milhas",
+      "No fato de o farolete ser sempre flutuante",
+      "Na existência de pessoal permanente"
+    ],
+    "answer": 0,
+    "explanation": "Itens 0215 e 0216: farol tem alcance superior a 10 M; farolete, igual ou inferior a 10 M. Pessoal permanente define o farol \"guarnecido\". O limite é 10 M, não 20 M.",
+    "tags": [
+      "farois"
+    ]
+  },
+  {
+    "id": "balizamento-q045",
+    "module": "balizamento",
+    "lesson": "balizamento-07-farois-auxilios",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Uma baliza é:",
+    "options": [
+      "Um farol de alcance inferior a 10 milhas",
+      "Uma boia luminosa com refletor radar",
+      "Um sinal flutuante preso por poita",
+      "Um sinal fixo cego, encimado obrigatoriamente por marca de tope",
+      "Um sinal fixo luminoso, sem marca de tope"
+    ],
+    "answer": 3,
+    "explanation": "NORMAM-17, item 0208: haste fixa, cega, com pintura determinada e marca de tope obrigatória. A baliza é cega, e a marca de tope é obrigatória.",
+    "tags": [
+      "farois"
+    ]
+  },
+  {
+    "id": "balizamento-q046",
+    "module": "balizamento",
+    "lesson": "balizamento-07-farois-auxilios",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Navegando no setor de uma luz de setor, você deixa de ver luz branca e passa a ver encarnado. Isso indica que:",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"var(--fig-shallow)\"/><path d=\"M0,0H320V34Q250,46 200,28Q160,18 120,30Q60,46 0,32Z\" fill=\"var(--fig-land)\"/><path d=\"M160,30L239.8,180.1A170,170 0 0 1 177.8,199.1Z\" fill=\"var(--fig-red)\" fill-opacity=\"0.55\"/><path d=\"M160,30L177.8,199.1A170,170 0 0 1 142.2,199.1Z\" fill=\"var(--fig-white)\" fill-opacity=\"0.9\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M160,30L142.2,199.1A170,170 0 0 1 80.2,180.1Z\" fill=\"var(--fig-green)\" fill-opacity=\"0.55\"/><circle cx=\"160\" cy=\"30\" r=\"11.5\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"30\" r=\"5\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><text x=\"214\" y=\"178\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">E</text><text x=\"106\" y=\"178\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">V</text><path d=\"M160,198L160,130\" stroke=\"var(--fig-accent)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"160,130 163.1,137.4 156.9,137.4\" fill=\"var(--fig-accent)\"/><text x=\"250\" y=\"120\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">setor branco:</text><text x=\"250\" y=\"134\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">rumo seguro</text></svg>",
+      "alt": "Farol com setor branco estreito no meio, encarnado de um lado e verde do outro."
+    },
+    "options": [
+      "A luz apagou e foi substituída pela reserva",
+      "Você saiu do setor branco e deve voltar a ele",
+      "Você está no rumo seguro",
+      "Você chegou ao ponto de guinada para o porto",
+      "Você entrou no setor que marca o canal de entrada"
+    ],
+    "answer": 1,
+    "explanation": "Na luz de setor, o setor branco cobre o rumo seguro; os setores coloridos avisam que você se afastou dele. Os setores coloridos marcam o afastamento do rumo seguro, não o canal.",
+    "tags": [
+      "setor"
+    ]
+  },
+  {
+    "id": "balizamento-q047",
+    "module": "balizamento",
+    "lesson": "balizamento-07-farois-auxilios",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Num alinhamento, quando as duas marcas aparecem uma exatamente atrás da outra, diz-se que estão:",
+    "options": [
+      "Abertas, e você está fora do eixo",
+      "Enfiadas, e você está sobre a linha do alinhamento",
+      "Cruzadas, e deve guinar",
+      "Enfiadas, e você está fora do eixo",
+      "Em setor, e você está no setor branco"
+    ],
+    "answer": 1,
+    "explanation": "Marcas enfiadas = navio sobre o eixo definido pelo alinhamento. Abertas = fora dele. Enfiadas significa sobre o eixo, nunca fora dele.",
+    "tags": [
+      "alinhamento"
+    ]
+  },
+  {
+    "id": "balizamento-q048",
+    "module": "balizamento",
+    "lesson": "balizamento-07-farois-auxilios",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Num alinhamento, a marca anterior é:",
+    "options": [
+      "A que tem luz de cor diferente da posterior",
+      "A mais distante do navegante, normalmente mais alta",
+      "A mais próxima do navegante, normalmente mais baixa",
+      "A mais próxima do navegante, normalmente mais alta",
+      "A que fica a boreste do canal"
+    ],
+    "answer": 2,
+    "explanation": "NORMAM-17, item 0207: anterior é a mais próxima de quem começa a usar o alinhamento; posterior, a mais afastada. Com luz, ambas têm a mesma cor. A anterior costuma ser a mais baixa, para que a posterior apareça por cima dela.",
+    "tags": [
+      "alinhamento"
+    ]
+  },
+  {
+    "id": "balizamento-q049",
+    "module": "balizamento",
+    "lesson": "balizamento-07-farois-auxilios",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Qual destes NÃO é um tipo de sinal de cerração de auxílio à navegação na Carta 12000?",
+    "options": [
+      "Sirene",
+      "Sino",
+      "Holofote",
+      "Diafone",
+      "Gongo"
+    ],
+    "answer": 2,
+    "explanation": "A seção R da Carta 12000 lista explosivo, diafone, sirene, buzina, sino, apito e gongo. Holofote é luz, não sinal sonoro. A sirene também é sinal de cerração da seção R.",
+    "tags": [
+      "cerracao"
+    ]
+  },
+  {
+    "id": "balizamento-q050",
+    "module": "balizamento",
+    "lesson": "balizamento-07-farois-auxilios",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "As características atualizadas de faróis, faroletes e boias luminosas, com seus sinais de cerração, são encontradas:",
+    "options": [
+      "Apenas na Carta 12000",
+      "No RIPEAM",
+      "Na NORMAM-211",
+      "Na Lista de Auxílios-Rádio da DHN",
+      "Na Lista de Faróis da DHN, atualizada pelos Avisos aos Navegantes"
+    ],
+    "answer": 4,
+    "explanation": "A Lista de Faróis detalha cada auxílio; os Avisos aos Navegantes a mantêm atualizada. A Carta 12000 só explica símbolos e abreviaturas. A Lista de Auxílios-Rádio trata de estações e serviços rádio, não das luzes e sinais de cerração.",
+    "tags": [
+      "publicacoes"
+    ]
+  },
+  {
+    "id": "balizamento-q051",
+    "module": "balizamento",
+    "lesson": "balizamento-08-fluvial-pontes",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Num vão navegável de ponte, o pilar de boreste (para quem segue a direção convencional) exibe de dia:",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-12 -4 344 188\"><rect x=\"0\" y=\"122\" width=\"320\" height=\"40\" fill=\"var(--fig-shallow)\"/><rect x=\"6\" y=\"30\" width=\"308\" height=\"16\" fill=\"var(--fig-muted)\"/><rect x=\"16\" y=\"46\" width=\"16\" height=\"112\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\"/><rect x=\"88\" y=\"46\" width=\"16\" height=\"112\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\"/><rect x=\"216\" y=\"46\" width=\"16\" height=\"112\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\"/><rect x=\"288\" y=\"46\" width=\"16\" height=\"112\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\"/><rect x=\"210\" y=\"60\" width=\"28\" height=\"28\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\"/><polygon points=\"215,83 233,83 224,65\" fill=\"var(--fig-red)\"/><rect x=\"82\" y=\"60\" width=\"28\" height=\"28\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\"/><rect x=\"88\" y=\"66\" width=\"16\" height=\"16\" fill=\"var(--fig-green)\"/><circle cx=\"160\" cy=\"62\" r=\"13\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\"/><rect x=\"148\" y=\"50\" width=\"8\" height=\"24\" fill=\"var(--fig-red)\"/><rect x=\"164\" y=\"50\" width=\"8\" height=\"24\" fill=\"var(--fig-red)\"/><path d=\"M160,176L160,132\" stroke=\"var(--fig-accent)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"160,132 163.1,139.4 156.9,139.4\" fill=\"var(--fig-accent)\"/><text x=\"160\" y=\"18\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">Vão navegável visto por quem segue a direção convencional</text></svg>",
+      "alt": "Ponte com painel de quadrado verde num pilar, painel de triângulo encarnado no outro e painel de listras encarnadas e branca no meio do vão."
+    },
+    "options": [
+      "Um painel com triângulo encarnado",
+      "Um painel com quadrado encarnado",
+      "Um painel com \"X\" amarelo",
+      "Um painel com quadrado verde",
+      "Um painel com listras encarnadas e brancas"
+    ],
+    "answer": 0,
+    "explanation": "NORMAM-17, item 0322: boreste = triângulo encarnado; bombordo = quadrado verde; melhor ponto de passagem = painel de águas seguras. O quadrado é a forma de bombordo, que é verde; boreste usa triângulo encarnado.",
+    "tags": [
+      "pontes"
+    ]
+  },
+  {
+    "id": "balizamento-q052",
+    "module": "balizamento",
+    "lesson": "balizamento-08-fluvial-pontes",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "À noite, o melhor ponto de passagem sob uma ponte é indicado por:",
+    "options": [
+      "Uma luz fixa branca em cada pilar",
+      "Uma luz rítmica branca de águas seguras no vão",
+      "Duas luzes encarnadas em linha vertical",
+      "Uma luz verde Lp(2+1)",
+      "Uma luz fixa amarela no meio do vão"
+    ],
+    "answer": 1,
+    "explanation": "Item 0322: o melhor ponto de passagem recebe luz rítmica branca de águas seguras; os pilares, luzes encarnada (boreste) e verde (bombordo). Luzes fixas brancas podem aparecer em pilares de vãos não navegáveis, contra colisão; não marcam a passagem.",
+    "tags": [
+      "pontes"
+    ]
+  },
+  {
+    "id": "balizamento-q053",
+    "module": "balizamento",
+    "lesson": "balizamento-08-fluvial-pontes",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Os vãos não navegáveis de uma ponte:",
+    "options": [
+      "Recebem painéis de triângulo encarnado e quadrado verde",
+      "Recebem painéis com \"X\" amarelo",
+      "Não recebem sinalização náutica",
+      "Recebem sinais de perigo isolado",
+      "Recebem luzes encarnadas fixas"
+    ],
+    "answer": 2,
+    "explanation": "NORMAM-17: vãos não navegáveis não exibem painéis nem luzes de auxílio à navegação; os pilares podem ter luzes fixas brancas ou refletores contra colisão. Triângulo encarnado e quadrado verde marcam os pilares do vão navegável.",
+    "tags": [
+      "pontes"
+    ]
+  },
+  {
+    "id": "balizamento-q054",
+    "module": "balizamento",
+    "lesson": "balizamento-08-fluvial-pontes",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "A extremidade de um píer que não delimita canal nenhum deve ser sinalizada à noite com:",
+    "options": [
+      "Luz verde de ocultação",
+      "Luz branca Mo(U)",
+      "Luz fixa amarela de alcance mínimo de 2 milhas",
+      "Luz fixa amarela de alcance mínimo de 10 milhas",
+      "Luz encarnada de lampejos"
+    ],
+    "answer": 2,
+    "explanation": "NORMAM-17, item 0317: obras não associadas à direção convencional recebem luzes fixas amarelas com alcance mínimo de 2 M. O alcance mínimo é de 2 M, não 10 M.",
+    "tags": [
+      "estruturas"
+    ]
+  },
+  {
+    "id": "balizamento-q055",
+    "module": "balizamento",
+    "lesson": "balizamento-08-fluvial-pontes",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "As luzes brancas de uma plataforma de petróleo piscam sincronizadas em código Morse, como na figura. Que letra é essa?",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-4 -4 330 168\"><text x=\"80\" y=\"76\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">?</text><rect x=\"88\" y=\"67\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"67\" width=\"3.7\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"96.9\" y=\"67\" width=\"3.7\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"105.8\" y=\"67\" width=\"11.8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"199\" y=\"67\" width=\"3.7\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"207.9\" y=\"67\" width=\"3.7\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"216.8\" y=\"67\" width=\"11.8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M199,64v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M88,93H310\" stroke=\"var(--fig-muted)\" fill=\"none\"/><path d=\"M88,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"88\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">0 s</text><path d=\"M125,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"125\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">5 s</text><path d=\"M162,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"162\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">10 s</text><path d=\"M199,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"199\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">15 s</text><path d=\"M236,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"236\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">20 s</text><path d=\"M273,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"273\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">25 s</text><path d=\"M310,93v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"310\" y=\"109\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">30 s</text></svg>",
+      "alt": "Linha do tempo: dois lampejos curtos e um longo, repetidos a cada 15 s."
+    },
+    "options": [
+      "\"V\" (· · · —)",
+      "\"U\" (· · —)",
+      "\"A\" (· —)",
+      "\"N\" (— ·)",
+      "\"D\" (— · ·)"
+    ],
+    "answer": 1,
+    "explanation": "Item 0318: luzes rítmicas brancas em Morse \"U\", período máximo de 30 s, mais luz fixa encarnada no tope da torre. \"A\" é de águas seguras. \"V\" tem três pontos antes do traço; a figura mostra dois.",
+    "tags": [
+      "estruturas"
+    ]
+  },
+  {
+    "id": "balizamento-q056",
+    "module": "balizamento",
+    "lesson": "balizamento-08-fluvial-pontes",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Que recomendação fazem estes painéis numa margem de rio?",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"14\" y=\"20\" width=\"84\" height=\"84\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\"/><rect x=\"22\" y=\"28\" width=\"8\" height=\"68\" fill=\"var(--fig-red)\"/><rect x=\"82\" y=\"28\" width=\"8\" height=\"68\" fill=\"var(--fig-red)\"/><path d=\"M70,92L70,36\" stroke=\"var(--fig-red)\" stroke-width=\"5\" fill=\"none\"/><polygon points=\"70,36 73.1,43.4 66.9,43.4\" fill=\"var(--fig-red)\"/><text x=\"56\" y=\"128\" font-family=\"inherit\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">1</text><rect x=\"118\" y=\"20\" width=\"84\" height=\"84\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\"/><rect x=\"126\" y=\"28\" width=\"8\" height=\"68\" fill=\"var(--fig-red)\"/><rect x=\"186\" y=\"28\" width=\"8\" height=\"68\" fill=\"var(--fig-red)\"/><path d=\"M146,94Q148,50 170,40\" stroke=\"var(--fig-red)\" stroke-width=\"5\" fill=\"none\"/><path d=\"M168,41L178,36\" stroke=\"var(--fig-red)\" stroke-width=\"5\" fill=\"none\"/><polygon points=\"178,36 172.8,42.1 170,36.5\" fill=\"var(--fig-red)\"/><text x=\"160\" y=\"128\" font-family=\"inherit\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">2</text><rect x=\"222\" y=\"20\" width=\"84\" height=\"84\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\"/><text x=\"264\" y=\"82\" font-family=\"inherit\" font-size=\"50\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-red)\">R</text><text x=\"264\" y=\"128\" font-family=\"inherit\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">3</text></svg>",
+      "alt": "Três painéis brancos: faixas laterais com seta reta junto a uma das margens; faixas laterais com seta curva; letra R."
+    },
+    "options": [
+      "O painel 2 manda mudar de margem",
+      "O painel 2 proíbe o fundeio",
+      "O painel 1 manda mudar de margem",
+      "O painel 3 indica distância percorrida",
+      "O painel 1 indica bifurcação"
+    ],
+    "answer": 0,
+    "explanation": "Seta curva entre as faixas = mudar de margem. Seta reta junto à faixa = navegar junto à margem. \"R\" = reduzir a velocidade. O painel 1, de seta reta, manda navegar junto à margem, não mudar de margem.",
+    "tags": [
+      "fluvial"
+    ]
+  }
+]

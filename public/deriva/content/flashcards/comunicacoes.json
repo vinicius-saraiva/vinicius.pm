@@ -1,0 +1,310 @@
+[
+ {
+  "id": "comunicacoes-f001",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-01-vhf-sistema",
+  "front": "Faixa do VHF marítimo",
+  "back": "156 a 174 MHz."
+ },
+ {
+  "id": "comunicacoes-f002",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-01-vhf-sistema",
+  "front": "Fórmula do alcance VHF",
+  "back": "d ≈ 2,2 (√h1 + √h2) milhas, alturas das antenas em metros."
+ },
+ {
+  "id": "comunicacoes-f003",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-01-vhf-sistema",
+  "front": "Potência mínima do VHF fixo (NORMAM-211)",
+  "back": "25 W."
+ },
+ {
+  "id": "comunicacoes-f004",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-01-vhf-sistema",
+  "front": "Autonomia do VHF portátil (NORMAM-211)",
+  "back": "Mínimo 4 h com ciclo 1 min transmitindo : 9 min escutando."
+ },
+ {
+  "id": "comunicacoes-f005",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-01-vhf-sistema",
+  "front": "Simplex × duplex",
+  "back": "Simplex: uma frequência, um fala por vez. Duplex: duas frequências, fala e ouve ao mesmo tempo."
+ },
+ {
+  "id": "comunicacoes-f006",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-01-vhf-sistema",
+  "front": "Rádio exigido para médio porte na navegação costeira",
+  "back": "VHF fixo com DSC (NORMAM-211)."
+ },
+ {
+  "id": "comunicacoes-f007",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-01-vhf-sistema",
+  "front": "Onde se licencia a estação de navio?",
+  "back": "Na ANATEL (Licença de Estação de Navio, com indicativo e MMSI)."
+ },
+ {
+  "id": "comunicacoes-f008",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-02-canais",
+  "front": "Canal 16",
+  "back": "156,800 MHz: socorro, urgência, segurança e chamada."
+ },
+ {
+  "id": "comunicacoes-f009",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-02-canais",
+  "front": "Canal 70",
+  "back": "156,525 MHz: exclusivo DSC. Nunca voz."
+ },
+ {
+  "id": "comunicacoes-f010",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-02-canais",
+  "front": "Canal 13",
+  "back": "156,650 MHz: segurança da navegação navio-navio."
+ },
+ {
+  "id": "comunicacoes-f011",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-02-canais",
+  "front": "Canal 06",
+  "back": "Navio-navio; coordenação SAR na cena, inclusive com aeronaves."
+ },
+ {
+  "id": "comunicacoes-f012",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-02-canais",
+  "front": "Canais 12 e 14",
+  "back": "Operações portuárias."
+ },
+ {
+  "id": "comunicacoes-f013",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-02-canais",
+  "front": "Canais de iates clubes no Brasil (DHN)",
+  "back": "68: iatismo. 69 e 71: pequeno porte."
+ },
+ {
+  "id": "comunicacoes-f014",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-02-canais",
+  "front": "Frequência de socorro HF no Atlântico Sul (NORMAM-211)",
+  "back": "4.125 kHz."
+ },
+ {
+  "id": "comunicacoes-f015",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-03-procedimentos",
+  "front": "Alfabeto: A, B, C, D, E",
+  "back": "Alfa, Bravo, Charlie, Delta, Echo."
+ },
+ {
+  "id": "comunicacoes-f016",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-03-procedimentos",
+  "front": "Alfabeto: F, G, H, I, J",
+  "back": "Foxtrot, Golf, Hotel, India, Juliett."
+ },
+ {
+  "id": "comunicacoes-f017",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-03-procedimentos",
+  "front": "Alfabeto: K, L, M, N, O",
+  "back": "Kilo, Lima, Mike, November, Oscar."
+ },
+ {
+  "id": "comunicacoes-f018",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-03-procedimentos",
+  "front": "Alfabeto: P, Q, R, S, T",
+  "back": "Papa, Quebec, Romeo, Sierra, Tango."
+ },
+ {
+  "id": "comunicacoes-f019",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-03-procedimentos",
+  "front": "Alfabeto: U, V, W, X, Y, Z",
+  "back": "Uniform, Victor, Whiskey, X-ray, Yankee, Zulu."
+ },
+ {
+  "id": "comunicacoes-f020",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-03-procedimentos",
+  "front": "Como falar o rumo 045° e a frequência 156,8",
+  "back": "\"Zero quatro cinco\"; \"um cinco seis vírgula oito\": algarismo por algarismo."
+ },
+ {
+  "id": "comunicacoes-f021",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-03-procedimentos",
+  "front": "Câmbio (over)",
+  "back": "Terminei; aguardo resposta."
+ },
+ {
+  "id": "comunicacoes-f022",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-03-procedimentos",
+  "front": "Terminado (out)",
+  "back": "Fim da comunicação; não espero resposta."
+ },
+ {
+  "id": "comunicacoes-f023",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-03-procedimentos",
+  "front": "Recebido (roger) × Wilco",
+  "back": "Roger: recebi. Wilco: recebi e vou cumprir."
+ },
+ {
+  "id": "comunicacoes-f024",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-03-procedimentos",
+  "front": "Repita / Correção / Soletro",
+  "back": "Say again / Correction / I spell."
+ },
+ {
+  "id": "comunicacoes-f025",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-03-procedimentos",
+  "front": "Estrutura da chamada de rotina",
+  "back": "Estação chamada, \"aqui\" + seu nome, proposta de canal de trabalho, câmbio. Conversa no canal de trabalho."
+ },
+ {
+  "id": "comunicacoes-f026",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-04-socorro",
+  "front": "MAYDAY",
+  "back": "Socorro: perigo grave e iminente; ajuda imediata. Dito 3 vezes no 16."
+ },
+ {
+  "id": "comunicacoes-f027",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-04-socorro",
+  "front": "PAN PAN",
+  "back": "Urgência: risco à segurança de pessoa ou barco, sem perigo iminente."
+ },
+ {
+  "id": "comunicacoes-f028",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-04-socorro",
+  "front": "SÉCURITÉ",
+  "back": "Segurança: aviso de navegação ou meteorologia; anuncia no 16, lê em canal de trabalho."
+ },
+ {
+  "id": "comunicacoes-f029",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-04-socorro",
+  "front": "Mnemônico da mensagem MAYDAY",
+  "back": "MIPDANIO: Mayday, Identificação, Posição, Descrição, Assistência, Número de pessoas, Informações, Over."
+ },
+ {
+  "id": "comunicacoes-f030",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-04-socorro",
+  "front": "Chamada MAYDAY (início)",
+  "back": "\"MAYDAY MAYDAY MAYDAY, aqui [nome ×3], [indicativo], [MMSI]. MAYDAY [nome], [indicativo], [MMSI]...\""
+ },
+ {
+  "id": "comunicacoes-f031",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-04-socorro",
+  "front": "Como acusar um MAYDAY",
+  "back": "\"MAYDAY [nome ×3], aqui [seu nome ×3], recebido MAYDAY\" (RECEIVED MAYDAY)."
+ },
+ {
+  "id": "comunicacoes-f032",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-04-socorro",
+  "front": "MAYDAY RELAY",
+  "back": "Retransmissão de um socorro por quem não está em perigo."
+ },
+ {
+  "id": "comunicacoes-f033",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-04-socorro",
+  "front": "SEELONCE MAYDAY / PRUDONCE / SEELONCE FEENEE",
+  "back": "Silêncio imposto / tráfego restrito pode voltar / fim do socorro."
+ },
+ {
+  "id": "comunicacoes-f034",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-04-socorro",
+  "front": "MAYDAY em inglês (núcleo)",
+  "back": "\"MAYDAY... THIS IS [name]... POSITION... I AM SINKING... I REQUIRE IMMEDIATE ASSISTANCE... [n] PERSONS ON BOARD... OVER.\""
+ },
+ {
+  "id": "comunicacoes-f035",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-05-dsc-gmdss",
+  "front": "Como enviar alerta DSC de socorro",
+  "back": "Levantar a tampa, apertar DISTRESS ~5 s; depois MAYDAY por voz no 16."
+ },
+ {
+  "id": "comunicacoes-f036",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-05-dsc-gmdss",
+  "front": "Intervalo de repetição do alerta DSC",
+  "back": "Automático a cada 3,5 a 4,5 min até confirmação."
+ },
+ {
+  "id": "comunicacoes-f037",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-05-dsc-gmdss",
+  "front": "Cancelar alerta DSC falso",
+  "back": "Reset; no 16: \"a todas as estações... cancelem meu alerta de socorro de [hora]\"; avisar o SALVAMAR."
+ },
+ {
+  "id": "comunicacoes-f038",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-05-dsc-gmdss",
+  "front": "Classe DSC típica de recreio",
+  "back": "Classe D (VHF)."
+ },
+ {
+  "id": "comunicacoes-f039",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-05-dsc-gmdss",
+  "front": "Áreas GMDSS A1, A2, A3, A4",
+  "back": "A1: VHF/DSC; A2: MF/DSC; A3: Inmarsat ~70° N–70° S; A4: polar."
+ },
+ {
+  "id": "comunicacoes-f040",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-05-dsc-gmdss",
+  "front": "NAVTEX no Brasil (NAVAREA V)",
+  "back": "Não há serviço NAVTEX; avisos via SafetyNET e site do CHM."
+ },
+ {
+  "id": "comunicacoes-f041",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-06-renec-sar",
+  "front": "RENEC",
+  "back": "Rede Nacional de Estações Costeiras do Serviço Móvel Marítimo (operada pela Embratel, segundo a DHN); socorro gratuito no 16 e 4.125 kHz."
+ },
+ {
+  "id": "comunicacoes-f042",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-06-renec-sar",
+  "front": "Telefone de emergências marítimas e fluviais",
+  "back": "185 (Marinha, gratuito)."
+ },
+ {
+  "id": "comunicacoes-f043",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-06-renec-sar",
+  "front": "Quem coordena SAR marítimo no Brasil",
+  "back": "Marinha: SALVAMAR Brasil e SALVAMAR regionais."
+ },
+ {
+  "id": "comunicacoes-f044",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-06-renec-sar",
+  "front": "Quem emite o Meteoromarinha e com que frequência",
+  "back": "CHM, duas vezes por dia, para a METAREA V."
+ }
+]

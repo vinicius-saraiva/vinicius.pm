@@ -1,0 +1,296 @@
+[
+ {
+  "id": "sobrevivencia-f001",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-01-principios-abandono",
+  "front": "Prioridades da sobrevivência",
+  "back": "Proteção, localização, água, alimento."
+ },
+ {
+  "id": "sobrevivencia-f002",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-01-principios-abandono",
+  "front": "Quando abandonar o barco?",
+  "back": "Quando ele estiver afundando sob seus pés (\"suba\" para a balsa); exceção: incêndio incontrolável."
+ },
+ {
+  "id": "sobrevivencia-f003",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-01-principios-abandono",
+  "front": "Ações antes de abandonar",
+  "back": "MAYDAY e EPIRB; colete e roupa quente; beber água; remédio contra enjoo; bolsa de abandono."
+ },
+ {
+  "id": "sobrevivencia-f004",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-01-principios-abandono",
+  "front": "Como pular na água de colete",
+  "back": "Segurar a gola, tampar nariz e boca, pernas cruzadas, pés primeiro."
+ },
+ {
+  "id": "sobrevivencia-f005",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-01-principios-abandono",
+  "front": "Última mensagem antes do abandono",
+  "back": "MAYDAY informando abandono para a balsa, pessoas e equipamentos (EPIRB, SART, VHF portátil)."
+ },
+ {
+  "id": "sobrevivencia-f006",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-02-coletes-boias",
+  "front": "Colete classe I",
+  "back": "SOLAS; navegação oceânica."
+ },
+ {
+  "id": "sobrevivencia-f007",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-02-coletes-boias",
+  "front": "Colete classe II",
+  "back": "SOLAS abrandado; navegação costeira."
+ },
+ {
+  "id": "sobrevivencia-f008",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-02-coletes-boias",
+  "front": "Colete classe III",
+  "back": "Navegação interior."
+ },
+ {
+  "id": "sobrevivencia-f009",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-02-coletes-boias",
+  "front": "Colete classe IV",
+  "back": "Uso prolongado por quem trabalha junto à borda."
+ },
+ {
+  "id": "sobrevivencia-f010",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-02-coletes-boias",
+  "front": "Colete classe V",
+  "back": "Esportes (moto aquática, esqui, kite, rafting, pesca), miúdas e médio porte na interior."
+ },
+ {
+  "id": "sobrevivencia-f011",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-02-coletes-boias",
+  "front": "Quantidade de coletes",
+  "back": "Um por pessoa a bordo, com tamanhos para crianças."
+ },
+ {
+  "id": "sobrevivencia-f012",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-02-coletes-boias",
+  "front": "Boias por porte (NORMAM-211)",
+  "back": "Miúda: 0. Médio < 12 m: 1. Médio ≥ 12 m: 2. Grande porte: 2."
+ },
+ {
+  "id": "sobrevivencia-f013",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-02-coletes-boias",
+  "front": "Retinida da boia",
+  "back": "Flutuante; 2× a altura de estivagem ou 20 m, o maior."
+ },
+ {
+  "id": "sobrevivencia-f014",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-03-pirotecnicos",
+  "front": "Foguete com paraquedas",
+  "back": "300 m; luz vermelha 30 000 cd; 40 s. Ser visto de longe."
+ },
+ {
+  "id": "sobrevivencia-f015",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-03-pirotecnicos",
+  "front": "Facho manual",
+  "back": "Luz vermelha 15 000 cd por 60 s. Guiar o socorro à noite."
+ },
+ {
+  "id": "sobrevivencia-f016",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-03-pirotecnicos",
+  "front": "Sinal fumígeno flutuante",
+  "back": "Fumaça laranja por 3 ou 15 min. Dia. Lançar a sotavento."
+ },
+ {
+  "id": "sobrevivencia-f017",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-03-pirotecnicos",
+  "front": "Pirotécnicos na navegação costeira",
+  "back": "2 foguetes, 2 fachos, 2 fumígenos."
+ },
+ {
+  "id": "sobrevivencia-f018",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-03-pirotecnicos",
+  "front": "Pirotécnicos na navegação oceânica",
+  "back": "4 foguetes, 4 fachos, 4 fumígenos."
+ },
+ {
+  "id": "sobrevivencia-f019",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-03-pirotecnicos",
+  "front": "Sinais de salvamento",
+  "back": "Sinais manuais com estrela vermelha, verde ou branca, usados nas fainas de salvamento."
+ },
+ {
+  "id": "sobrevivencia-f020",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-03-pirotecnicos",
+  "front": "Sinais de perigo: onde estão listados?",
+  "back": "Anexo IV do RIPEAM."
+ },
+ {
+  "id": "sobrevivencia-f021",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-04-balsas",
+  "front": "Balsa: dotação na navegação costeira",
+  "back": "Dispensada; recomendável bote inflável."
+ },
+ {
+  "id": "sobrevivencia-f022",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-04-balsas",
+  "front": "Balsa: dotação na navegação oceânica",
+  "back": "Balsas infláveis para 100% das pessoas a bordo."
+ },
+ {
+  "id": "sobrevivencia-f023",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-04-balsas",
+  "front": "O que infla a balsa?",
+  "back": "Puxar a boça (amarrada ao barco) até o fim: dispara o cilindro de CO₂."
+ },
+ {
+  "id": "sobrevivencia-f024",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-04-balsas",
+  "front": "Elo fraco",
+  "back": "Rompe-se depois que a balsa inflou por liberação hidrostática, soltando-a do barco que afunda."
+ },
+ {
+  "id": "sobrevivencia-f025",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-04-balsas",
+  "front": "Desemborcar a balsa",
+  "back": "Pelo lado do cilindro: subir no fundo, segurar a cinta e jogar o peso para trás."
+ },
+ {
+  "id": "sobrevivencia-f026",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-04-balsas",
+  "front": "Palamenta",
+  "back": "Conjunto de equipamentos da balsa: âncora flutuante, faca, cuia, sinais, água, ração, kit de reparo..."
+ },
+ {
+  "id": "sobrevivencia-f027",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-05-agua-fria",
+  "front": "Regra 1-10-1",
+  "back": "1 min de choque térmico; 10 min de movimento útil; ~1 h até perder a consciência."
+ },
+ {
+  "id": "sobrevivencia-f028",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-05-agua-fria",
+  "front": "Posição HELP",
+  "back": "Braços cruzados no peito, pernas juntas, joelhos ao peito, de colete."
+ },
+ {
+  "id": "sobrevivencia-f029",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-05-agua-fria",
+  "front": "Huddle (grupo)",
+  "back": "Lado a lado, abraçados, crianças e feridos no meio."
+ },
+ {
+  "id": "sobrevivencia-f030",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-05-agua-fria",
+  "front": "Nadar na água fria?",
+  "back": "Não, salvo para alcançar algo muito perto: acelera a perda de calor."
+ },
+ {
+  "id": "sobrevivencia-f031",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-05-agua-fria",
+  "front": "Graus de hipotermia",
+  "back": "Leve 35–32 °C; moderada 32–28 °C; grave < 28 °C."
+ },
+ {
+  "id": "sobrevivencia-f032",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-05-agua-fria",
+  "front": "Tratar hipotermia leve",
+  "back": "Abrigar, retirar/cobrir roupa molhada, aquecer o tronco, bebida morna doce. Sem álcool, sem esfregar."
+ },
+ {
+  "id": "sobrevivencia-f033",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-06-rotina-balsa",
+  "front": "Sequência ao embarcar na balsa",
+  "back": "Cortar a boça, afastar-se, lançar âncora flutuante, fechar e manter."
+ },
+ {
+  "id": "sobrevivencia-f034",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-06-rotina-balsa",
+  "front": "Racionamento de água",
+  "back": "Nada nas primeiras 24 h (exceto feridos/crianças); depois ~0,5 L por pessoa por dia."
+ },
+ {
+  "id": "sobrevivencia-f035",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-06-rotina-balsa",
+  "front": "Água do mar e urina",
+  "back": "Nunca: aceleram a desidratação."
+ },
+ {
+  "id": "sobrevivencia-f036",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-06-rotina-balsa",
+  "front": "Remédio contra enjoo na balsa",
+  "back": "Tomar logo ao embarcar, antes dos sintomas."
+ },
+ {
+  "id": "sobrevivencia-f037",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-07-resgate-mob",
+  "front": "Cabo do helicóptero",
+  "back": "Não tocar antes de encostar na água/convés (estática); nunca amarrar ao barco."
+ },
+ {
+  "id": "sobrevivencia-f038",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-07-resgate-mob",
+  "front": "Homem ao mar: primeiras ações",
+  "back": "Gritar e apontar, observador fixo, lançar boia, MOB no GNSS, alerta."
+ },
+ {
+  "id": "sobrevivencia-f039",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-07-resgate-mob",
+  "front": "Curva de Williamson",
+  "back": "Leme todo a um bordo; aos 60°, leme todo ao outro até o rumo recíproco. Noite/visibilidade restrita."
+ },
+ {
+  "id": "sobrevivencia-f040",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-07-resgate-mob",
+  "front": "Manobra de Anderson",
+  "back": "Uma volta: leme todo para o bordo da queda; ~250° e aproxima. Ação imediata."
+ },
+ {
+  "id": "sobrevivencia-f041",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-07-resgate-mob",
+  "front": "Manobra de Scharnow",
+  "back": "Leme todo; ~240° e leme ao outro bordo até o recíproco. Queda não percebida na hora."
+ },
+ {
+  "id": "sobrevivencia-f042",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-07-resgate-mob",
+  "front": "Quick-stop",
+  "back": "Veleiro: orçar e virar por davante sem soltar a genoa, parando perto da pessoa."
+ }
+]

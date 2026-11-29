@@ -1,0 +1,1477 @@
+{
+  "videos": [
+    {
+      "id": "v-carta-01",
+      "youtubeId": "SOEGL9FMUu0",
+      "title": "O que é a Carta Náutica e para que serve",
+      "channel": "CE NAUTICO - Centro de Ensino Náutico",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 6,
+      "module": "carta",
+      "lessons": [
+        "carta-01-mercator"
+      ],
+      "level": "base",
+      "why": "Porta de entrada curta: o que é a carta náutica, quem a publica (DHN) e para que serve antes de entrar nos detalhes da prova."
+    },
+    {
+      "id": "v-carta-02",
+      "youtubeId": "zWEg8YTOqsQ",
+      "title": "TUDO sobre a Carta Náutica da prova de Mestre Amador",
+      "channel": "CE NAUTICO - Centro de Ensino Náutico",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 27,
+      "module": "carta",
+      "lessons": [
+        "carta-04-titulo-datum",
+        "carta-02-escalas",
+        "carta-05-profundidades-fundo"
+      ],
+      "level": "base",
+      "why": "Panorama completo da carta usada na prova de Mestre-Amador: títulos, escalas, rosa de rumos, sondagens e notas, com foco no que é cobrado."
+    },
+    {
+      "id": "v-carta-03",
+      "youtubeId": "EmyInBJPpI4",
+      "title": "Preparatório - Arraes / Mestre Amador (Aula 1 -  Carta 12000)",
+      "channel": "Comandante Roberto Andrade",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 11,
+      "module": "carta",
+      "lessons": [
+        "carta-08-publicacoes",
+        "carta-06-perigos"
+      ],
+      "level": "base",
+      "why": "Introdução à Carta 12000 (INT 1), o catálogo oficial de símbolos e abreviaturas citado no item 1 do programa."
+    },
+    {
+      "id": "v-carta-04",
+      "youtubeId": "pd5RbMUoVAs",
+      "title": "Latitude: se você errar isso, não chega a lugar nenhum – Aula 09",
+      "channel": "Roda de Proa",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 18,
+      "module": "carta",
+      "lessons": [
+        "carta-03-coordenadas"
+      ],
+      "level": "base",
+      "why": "Latitude na carta de Mercator: como ler na escala lateral e por que a milha se mede ali, base de toda a plotagem."
+    },
+    {
+      "id": "v-carta-05",
+      "youtubeId": "NF0rmkASUWw",
+      "title": "Longitude: agora sim você tem um endereço no mar – Aula 10",
+      "channel": "Roda de Proa",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 16,
+      "module": "carta",
+      "lessons": [
+        "carta-03-coordenadas"
+      ],
+      "level": "base",
+      "why": "Continuação natural da aula de latitude: leitura de longitude e plotagem de um ponto por coordenadas."
+    },
+    {
+      "id": "v-carta-06",
+      "youtubeId": "blHE4wl2pig",
+      "title": "Escala na Carta Náutica: você acertaria na prova? – Aula 08",
+      "channel": "Roda de Proa",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 18,
+      "module": "carta",
+      "lessons": [
+        "carta-02-escalas"
+      ],
+      "level": "base",
+      "why": "Escala da carta e medição de distâncias com o compasso, com o tipo de pegadinha que aparece na prova."
+    },
+    {
+      "id": "v-carta-07",
+      "youtubeId": "0ikuPUYA5jA",
+      "title": "A Carta Náutica da Prova: erros que reprovam candidatos – Aula 11",
+      "channel": "Roda de Proa",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 20,
+      "module": "carta",
+      "lessons": [],
+      "level": "aprofundar",
+      "why": "Erros típicos de candidatos ao trabalhar na carta da prova; assista depois de já ter feito alguns exercícios."
+    },
+    {
+      "id": "v-carta-08",
+      "youtubeId": "cNnkZHIU_2M",
+      "title": "Carta náutica: aprenda a ler camada por camada | PSCPP | Mestre Amador",
+      "channel": "Praticagem Aberta | PSCPP",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 34,
+      "module": "carta",
+      "lessons": [
+        "carta-05-profundidades-fundo",
+        "carta-06-perigos",
+        "carta-07-luzes"
+      ],
+      "level": "aprofundar",
+      "why": "Leitura da carta 'camada por camada' (relevo, sondagens, perigos, auxílios, textos), útil para fixar a Carta 12000 com exemplos reais."
+    },
+    {
+      "id": "v-carta-09",
+      "youtubeId": "68NvI4tFLS4",
+      "title": "How To Be More Accurate With Chart Plotting Tools",
+      "channel": "Practical Navigator",
+      "country": "US",
+      "lang": "en",
+      "minutes": 8,
+      "module": "carta",
+      "lessons": [
+        "carta-03-coordenadas"
+      ],
+      "level": "mundo",
+      "why": "Técnica fina com régua paralela, compasso e lápis para ganhar precisão na plotagem; vale igual para a carta da DHN."
+    },
+    {
+      "id": "v-agulhas-01",
+      "youtubeId": "5Q9HLtbvCnc",
+      "title": "Norte Verdadeiro, Magnético e de Agulha | Navegação Mestre Amador | Aula 01",
+      "channel": "Roda de Proa",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 11,
+      "module": "agulhas",
+      "lessons": [
+        "agulhas-01-direcoes"
+      ],
+      "level": "base",
+      "why": "Os três nortes (verdadeiro, magnético e da agulha) explicados do zero: é o alicerce de toda conversão de rumos."
+    },
+    {
+      "id": "v-agulhas-02",
+      "youtubeId": "smt0Dth86AE",
+      "title": "[MESTRE AMADOR] Como Atualizar a Declinação Magnética na Carta Náutica – Aula 02",
+      "channel": "Roda de Proa",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 11,
+      "module": "agulhas",
+      "lessons": [
+        "agulhas-02-declinacao"
+      ],
+      "level": "base",
+      "why": "Atualização da declinação magnética da rosa da carta para o ano da navegação, passo a passo, como cai na prova."
+    },
+    {
+      "id": "v-agulhas-03",
+      "youtubeId": "aY9bm3qCY58",
+      "title": "Conversão de Rumos e Marcações | Exercícios de Prova Mestre Amador – Aula 03",
+      "channel": "Roda de Proa",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 18,
+      "module": "agulhas",
+      "lessons": [
+        "agulhas-04-conversao-rumos"
+      ],
+      "level": "base",
+      "why": "Exercícios de prova de conversão de rumos (Rv, Rmg, Rag) com declinação e desvio, inclusive sinais E e W."
+    },
+    {
+      "id": "v-agulhas-04",
+      "youtubeId": "GpAwBlhBSJA",
+      "title": "[MESTRE AMADOR] Marcação: Verdadeira, Magnética e Agulha, não erre mais! Aula 04",
+      "channel": "Roda de Proa",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 8,
+      "module": "agulhas",
+      "lessons": [
+        "agulhas-05-marcacoes"
+      ],
+      "level": "base",
+      "why": "A mesma lógica aplicada às marcações verdadeira, magnética e da agulha, onde muitos candidatos trocam o sinal."
+    },
+    {
+      "id": "v-agulhas-05",
+      "youtubeId": "XVKB_vbJ0uE",
+      "title": "[Mestre Amador #005] Agulhas",
+      "channel": "Arthur Romeu",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 6,
+      "module": "agulhas",
+      "lessons": [
+        "agulhas-07-instrumentos"
+      ],
+      "level": "base",
+      "why": "Resumo rápido dos tipos de agulha (magnética e giroscópica) cobrados no item 3 do programa."
+    },
+    {
+      "id": "v-agulhas-06",
+      "youtubeId": "qQWE3-fm4PI",
+      "title": "Erros e Desvios nas Agulhas Náuticas",
+      "channel": "Comandante Roberto Andrade",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 11,
+      "module": "agulhas",
+      "lessons": [
+        "agulhas-03-desvio"
+      ],
+      "level": "aprofundar",
+      "why": "Causas do desvio da agulha, curva de desvios e por que o desvio muda com a proa."
+    },
+    {
+      "id": "v-agulhas-07",
+      "youtubeId": "9MII4oOe4-A",
+      "title": "⚓️ CORRECCIÓN TOTAL - Calcular la corrección total utilizando la declinación magnética y el desvío⚓️",
+      "channel": "Atlántico Formación",
+      "country": "ES",
+      "lang": "es",
+      "minutes": 10,
+      "module": "agulhas",
+      "lessons": [
+        "agulhas-04-conversao-rumos"
+      ],
+      "level": "mundo",
+      "why": "Visão espanhola (PER): 'corrección total' = declinação + desvio, mesma regra de sinais; em espanhol, 'desvío' = desvio e 'declinación' = declinação."
+    },
+    {
+      "id": "v-agulhas-08",
+      "youtubeId": "YmALohS0kOI",
+      "title": "AusNav #2 - Compass Deviation and Swinging the Compass",
+      "channel": "aus navigation",
+      "country": "AU",
+      "lang": "en",
+      "minutes": 6,
+      "module": "agulhas",
+      "lessons": [
+        "agulhas-03-desvio",
+        "agulhas-06-alinhamento"
+      ],
+      "level": "mundo",
+      "why": "Como se determina o desvio girando a embarcação (compass swing) e se monta a tabela de desvios; em inglês 'variation' = declinação e 'deviation' = desvio."
+    },
+    {
+      "id": "v-agulhas-09",
+      "youtubeId": "xfnn4HXCy8I",
+      "title": "Gyrocompass: How Ships Navigate Using The Earth's Rotation",
+      "channel": "Casual Navigation",
+      "country": "UK",
+      "lang": "en",
+      "minutes": 8,
+      "module": "agulhas",
+      "lessons": [
+        "agulhas-07-instrumentos"
+      ],
+      "level": "mundo",
+      "why": "Animação excelente sobre como a agulha giroscópica encontra o norte verdadeiro usando a rotação da Terra."
+    },
+    {
+      "id": "v-costeira-01",
+      "youtubeId": "k94Lha0UEhU",
+      "title": "Marcação Relativa e Polar: fundamentos para a prova – Aula 05",
+      "channel": "Roda de Proa",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 8,
+      "module": "costeira",
+      "lessons": [
+        "costeira-07-especiais"
+      ],
+      "level": "base",
+      "why": "Marcação relativa e polar: a base para entender marcações pelo través, pela bochecha e pela alheta."
+    },
+    {
+      "id": "v-costeira-02",
+      "youtubeId": "uLic0FBguoU",
+      "title": "Distância, Tempo e Velocidade | Dicas de Prova Mestre Amador – Aula 07",
+      "channel": "Roda de Proa",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 9,
+      "module": "costeira",
+      "lessons": [
+        "costeira-04-dvt"
+      ],
+      "level": "base",
+      "why": "Distância, tempo e velocidade com dicas de prova; conta que aparece em quase todo problema de navegação."
+    },
+    {
+      "id": "v-costeira-03",
+      "youtubeId": "doVGMXhbmYo",
+      "title": "Marcações Simultâneas na Carta Náutica | Exercício Prático – Aula 13",
+      "channel": "Roda de Proa",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 18,
+      "module": "costeira",
+      "lessons": [
+        "costeira-02-simultaneas"
+      ],
+      "level": "base",
+      "why": "Posição por marcações simultâneas a dois ou três pontos notáveis, feita na carta."
+    },
+    {
+      "id": "v-costeira-04",
+      "youtubeId": "5MkwhIyQJ0g",
+      "title": "Marcação e Distância na Carta Náutica (Exercício Completo) – Aula 15",
+      "channel": "Roda de Proa",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 14,
+      "module": "costeira",
+      "lessons": [
+        "costeira-02-simultaneas"
+      ],
+      "level": "base",
+      "why": "Posição por marcação e distância a um mesmo ponto, exercício completo."
+    },
+    {
+      "id": "v-costeira-05",
+      "youtubeId": "vaq6228TGXQ",
+      "title": "Só tem um ponto notável? Use marcações sucessivas para resolver (Aula 34)",
+      "channel": "Roda de Proa",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 25,
+      "module": "costeira",
+      "lessons": [
+        "costeira-06-sucessivas"
+      ],
+      "level": "base",
+      "why": "Marcações sucessivas quando só há um ponto notável: transporte da LDP com o caminho percorrido."
+    },
+    {
+      "id": "v-costeira-06",
+      "youtubeId": "ytBOfrbFEWg",
+      "title": "Estima: o método mais raiz da navegação – Aula 20",
+      "channel": "Roda de Proa",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 22,
+      "module": "costeira",
+      "lessons": [
+        "costeira-05-estima"
+      ],
+      "level": "base",
+      "why": "Navegação estimada: posição estimada a partir de rumo, velocidade e tempo."
+    },
+    {
+      "id": "v-costeira-07",
+      "youtubeId": "B3EN3xgW0ds",
+      "title": "Navegação Estimada: o Triângulo de Corrente explicado – Aula 21",
+      "channel": "Roda de Proa",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 19,
+      "module": "costeira",
+      "lessons": [
+        "costeira-08-corrente"
+      ],
+      "level": "base",
+      "why": "Triângulo de corrente (rumo na superfície, rumo no fundo, corrente) explicado para a prova."
+    },
+    {
+      "id": "v-costeira-08",
+      "youtubeId": "aVHY8aA15i4",
+      "title": "AusNav #9 How to plot a Running Fix - Tutorial",
+      "channel": "aus navigation",
+      "country": "AU",
+      "lang": "en",
+      "minutes": 6,
+      "module": "costeira",
+      "lessons": [
+        "costeira-06-sucessivas"
+      ],
+      "level": "mundo",
+      "why": "Running fix (marcações sucessivas) plotado na carta de forma muito clara; mesmo método do Miguens com nomes em inglês."
+    },
+    {
+      "id": "v-costeira-09",
+      "youtubeId": "e2iebpyntoY",
+      "title": "RYA Day Skipper: Plotting a course to steer",
+      "channel": "Leith Nautical Sailing Academy",
+      "country": "UK",
+      "lang": "en",
+      "minutes": 4,
+      "module": "costeira",
+      "lessons": [
+        "costeira-08-corrente"
+      ],
+      "level": "mundo",
+      "why": "Course to steer: o triângulo de corrente ao contrário, para achar o rumo a governar. Usa almanaque e cartas britânicas (IALA A)."
+    },
+    {
+      "id": "v-mares-01",
+      "youtubeId": "SBgBmAhreSw",
+      "title": "[CAPITÃO AMADOR] MARÉS - Como ocorrem e quais os principais elementos das marés! (Aula 01)",
+      "channel": "Roda de Proa",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 12,
+      "module": "mares",
+      "lessons": [
+        "mares-01-fenomeno",
+        "mares-02-elementos"
+      ],
+      "level": "base",
+      "why": "Como as marés ocorrem e seus elementos (preamar, baixa-mar, amplitude, enchente e vazante)."
+    },
+    {
+      "id": "v-mares-02",
+      "youtubeId": "jwciHZT9SlI",
+      "title": "[CAPITÃO AMADOR] MARÉS  - Como se classificam e o que são Planos de Referência? (Aula 02)",
+      "channel": "Roda de Proa",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 23,
+      "module": "mares",
+      "lessons": [
+        "mares-03-tipos",
+        "mares-02-elementos"
+      ],
+      "level": "base",
+      "why": "Classificação das marés e planos de referência, incluindo o nível de redução das cartas brasileiras."
+    },
+    {
+      "id": "v-mares-03",
+      "youtubeId": "zvhme6NcRfs",
+      "title": "Como funciona a maré e como ler a tábua das marés | PSCPP",
+      "channel": "Praticagem Aberta | PSCPP",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 33,
+      "module": "mares",
+      "lessons": [
+        "mares-04-tabuas"
+      ],
+      "level": "base",
+      "why": "Leitura da Tábua das Marés da DHN, com exemplos práticos de horários e alturas."
+    },
+    {
+      "id": "v-mares-04",
+      "youtubeId": "DlMjOxXriU0",
+      "title": "[CAPITÃO AMADOR] MARÉ - Resolvendo 03 questões de prova! (Aula 03)",
+      "channel": "Roda de Proa",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 21,
+      "module": "mares",
+      "lessons": [],
+      "level": "aprofundar",
+      "why": "Três questões de prova sobre maré resolvidas do enunciado à resposta."
+    },
+    {
+      "id": "v-mares-05",
+      "youtubeId": "M0oIlPR7yCI",
+      "title": "[CAPITÃO AMADOR] \" Previsão das Marés \" -   Essa caiu no exame de Abril / 2022 - (Aula 04)",
+      "channel": "Roda de Proa",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 22,
+      "module": "mares",
+      "lessons": [
+        "mares-05-altura"
+      ],
+      "level": "aprofundar",
+      "why": "Previsão da altura da maré num instante qualquer, com questão que caiu em exame."
+    },
+    {
+      "id": "v-mares-06",
+      "youtubeId": "Nd3uttoBn8s",
+      "title": "[Questão Mestre Amador] Conhecimentos de Maré",
+      "channel": "Maré Alta Escola Náutica",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 4,
+      "module": "mares",
+      "lessons": [],
+      "level": "aprofundar",
+      "why": "Uma questão curta no formato da prova de Mestre-Amador sobre marés, boa para revisar."
+    },
+    {
+      "id": "v-mares-07",
+      "youtubeId": "NtjauiEkUio",
+      "title": "[CAPITÃO AMADOR] Correntes de maré, é imprescindível conhecer!   (Aula 05)",
+      "channel": "Roda de Proa",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 20,
+      "module": "mares",
+      "lessons": [
+        "mares-07-correntes"
+      ],
+      "level": "aprofundar",
+      "why": "Correntes de maré e como influenciam a navegação costeira."
+    },
+    {
+      "id": "v-mares-08",
+      "youtubeId": "rOaiJiIfIyk",
+      "title": "Easy Tidal Predictions: The Rule Of Twelfths",
+      "channel": "Refresh Maritime",
+      "country": "UK",
+      "lang": "en",
+      "minutes": 7,
+      "module": "mares",
+      "lessons": [
+        "mares-05-altura"
+      ],
+      "level": "mundo",
+      "why": "Regra dos doze avos para estimar a altura da maré; é aproximação útil, mas na prova use o método e as tábuas da DHN."
+    },
+    {
+      "id": "v-mares-09",
+      "youtubeId": "IfkwKTyYqeI",
+      "title": "RYA Day Skipper: The Height of Tide",
+      "channel": "Leith Nautical Sailing Academy",
+      "country": "UK",
+      "lang": "en",
+      "minutes": 4,
+      "module": "mares",
+      "lessons": [
+        "mares-05-altura"
+      ],
+      "level": "mundo",
+      "why": "Altura da maré pelo método britânico (curva do porto padrão); ajuda a visualizar a curva de maré. Dados e termos britânicos."
+    },
+    {
+      "id": "v-eletronica-01",
+      "youtubeId": "J9RiHN7qxbk",
+      "title": "GPS na Prova de Mestre Amador: o que você precisa saber – Aula 26",
+      "channel": "Roda de Proa",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 24,
+      "module": "eletronica",
+      "lessons": [
+        "eletronica-01-gnss-principio",
+        "eletronica-02-gnss-precisao",
+        "eletronica-03-gnss-operacao"
+      ],
+      "level": "base",
+      "why": "O que a prova cobra de GPS/GNSS: funcionamento, erros, datum e uso a bordo."
+    },
+    {
+      "id": "v-eletronica-02",
+      "youtubeId": "C3RF0iU5Lkw",
+      "title": "Radar de Navegação: princípios básicos que caem na prova – Aula 24",
+      "channel": "Roda de Proa",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 25,
+      "module": "eletronica",
+      "lessons": [
+        "eletronica-04-radar-principio",
+        "eletronica-05-radar-tela"
+      ],
+      "level": "base",
+      "why": "Princípios do radar de navegação que caem na prova: alcance, marcação, distância e ajustes."
+    },
+    {
+      "id": "v-eletronica-03",
+      "youtubeId": "WbHpoEVwmw4",
+      "title": "[Mestre Amador #010] Ecobatímetro",
+      "channel": "Arthur Romeu",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 5,
+      "module": "eletronica",
+      "lessons": [
+        "eletronica-07-ecobatimetro"
+      ],
+      "level": "base",
+      "why": "Resumo do ecobatímetro: princípio de funcionamento e cuidados de leitura."
+    },
+    {
+      "id": "v-eletronica-04",
+      "youtubeId": "26rZ-gVT5Y8",
+      "title": "[Mestre Amador #012] EPIRB",
+      "channel": "Arthur Romeu",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 3,
+      "module": "eletronica",
+      "lessons": [
+        "eletronica-09-epirb"
+      ],
+      "level": "base",
+      "why": "Resumo do EPIRB para a prova: o que é e como aciona o socorro."
+    },
+    {
+      "id": "v-eletronica-05",
+      "youtubeId": "NsuWvahbDr4",
+      "title": "[CAPITÃO AMADOR] Questão de prova sobre AIS e AIS SART, é muito comum. Prepare se bem! (Aula 08)",
+      "channel": "Roda de Proa",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 22,
+      "module": "eletronica",
+      "lessons": [
+        "eletronica-08-ais"
+      ],
+      "level": "aprofundar",
+      "why": "AIS e AIS-SART, tema comum em questões; mostra o que cada um transmite."
+    },
+    {
+      "id": "v-eletronica-06",
+      "youtubeId": "t6i4W25hE2Q",
+      "title": "[CAPITÃO AMADOR] Técnicas de Navegação Batimétrica. (Aula 12)",
+      "channel": "Roda de Proa",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 20,
+      "module": "eletronica",
+      "lessons": [
+        "eletronica-07-ecobatimetro"
+      ],
+      "level": "aprofundar",
+      "why": "Navegação batimétrica com o ecobatímetro: como usar a profundidade para confirmar a posição."
+    },
+    {
+      "id": "v-eletronica-07",
+      "youtubeId": "-g7Zd3cgJT0",
+      "title": "Mestre Amador - Simulado de Radar - 10 questões que caem na prova!",
+      "channel": "eNauti Cursos Náuticos",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 8,
+      "module": "eletronica",
+      "lessons": [],
+      "level": "aprofundar",
+      "why": "Dez questões de radar no estilo da prova para treinar depois da teoria."
+    },
+    {
+      "id": "v-eletronica-08",
+      "youtubeId": "JwmxNm3tArA",
+      "title": "Master Your Boat's Radar In Under 5 Minutes! | BoatUS",
+      "channel": "BoatUS",
+      "country": "US",
+      "lang": "en",
+      "minutes": 4,
+      "module": "eletronica",
+      "lessons": [
+        "eletronica-05-radar-tela"
+      ],
+      "level": "mundo",
+      "why": "Ajustes básicos do radar de uma lancha (ganho, sea clutter, alcance) mostrados na tela real."
+    },
+    {
+      "id": "v-eletronica-09",
+      "youtubeId": "y6s7Xm8rETM",
+      "title": "How do EPIRBs locate a sinking ship?",
+      "channel": "Casual Navigation",
+      "country": "UK",
+      "lang": "en",
+      "minutes": 5,
+      "module": "eletronica",
+      "lessons": [
+        "eletronica-09-epirb"
+      ],
+      "level": "mundo",
+      "why": "Animação clara sobre como o EPIRB é localizado pelo sistema Cospas-Sarsat."
+    },
+    {
+      "id": "v-balizamento-01",
+      "youtubeId": "PfGHXq0dliU",
+      "title": "Balizamento Náutico - Para as provas de Mestre-Amador, Arrais-Amador e Motonauta.",
+      "channel": "Navega Paraíba com o Tenente Flavio",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 29,
+      "module": "balizamento",
+      "lessons": [],
+      "level": "base",
+      "why": "Aula completa de balizamento IALA B para provas de amador, com todos os tipos de sinal."
+    },
+    {
+      "id": "v-balizamento-02",
+      "youtubeId": "7FCH60Lwlto",
+      "title": "Mestre Amador e Arrais Amador - Aula 01 - Sistema de Balizamento IALA B Bóias e Balizas",
+      "channel": "Paulo Ventos & Velas",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 8,
+      "module": "balizamento",
+      "lessons": [
+        "balizamento-01-sistema-iala",
+        "balizamento-02-laterais"
+      ],
+      "level": "base",
+      "why": "Introdução curta ao sistema IALA B: boias e balizas laterais e o sentido convencional do balizamento."
+    },
+    {
+      "id": "v-balizamento-03",
+      "youtubeId": "bTqtVKFxnqM",
+      "title": "Mestre Amador, Arrais Amador, Motoaquatica - Aula 02 - Sistema de Balizamento IALA B",
+      "channel": "Paulo Ventos & Velas",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 6,
+      "module": "balizamento",
+      "lessons": [
+        "balizamento-03-cardinais",
+        "balizamento-04-perigo-aguas-especiais"
+      ],
+      "level": "base",
+      "why": "Continuação: cardinais, perigo isolado, águas seguras e sinais especiais."
+    },
+    {
+      "id": "v-balizamento-04",
+      "youtubeId": "j_Bgtfh1ovs",
+      "title": "Simulação de balizamento",
+      "channel": "Vida no MAr - Instruções para navegação amadora",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 14,
+      "module": "balizamento",
+      "lessons": [
+        "balizamento-02-laterais"
+      ],
+      "level": "aprofundar",
+      "why": "Simulação de navegação por um canal balizado, útil para aplicar as regras na prática."
+    },
+    {
+      "id": "v-balizamento-05",
+      "youtubeId": "bw8kJeXT3fM",
+      "title": "Balizamento - TOP 23 As questões que mais cairam em prova. #arrais  #motonauta  #mestre",
+      "channel": "Navega Paraíba com o Tenente Flavio",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 23,
+      "module": "balizamento",
+      "lessons": [],
+      "level": "aprofundar",
+      "why": "As 23 questões de balizamento que mais caem, comentadas."
+    },
+    {
+      "id": "v-balizamento-06",
+      "youtubeId": "9_Gu6rEFjhg",
+      "title": "Cardinal Marks | Buoyage In Depth",
+      "channel": "Refresh Maritime",
+      "country": "UK",
+      "lang": "en",
+      "minutes": 5,
+      "module": "balizamento",
+      "lessons": [
+        "balizamento-03-cardinais"
+      ],
+      "level": "mundo",
+      "why": "Marcas cardinais em detalhe (tope, cores e ritmos de luz), que são iguais nas regiões A e B."
+    },
+    {
+      "id": "v-balizamento-07",
+      "youtubeId": "GWTXkqMsyDY",
+      "title": "Understanding Marine Buoyage - full volume - simple and easy   www.coastalsafety.com",
+      "channel": "Coastal Safety",
+      "country": "UK",
+      "lang": "en",
+      "minutes": 10,
+      "module": "balizamento",
+      "lessons": [
+        "balizamento-01-sistema-iala"
+      ],
+      "level": "mundo",
+      "why": "Visão geral do balizamento IALA. Atenção: no Reino Unido vale IALA A (encarnado a bombordo na entrada); no Brasil é IALA B, cores laterais invertidas."
+    },
+    {
+      "id": "v-balizamento-08",
+      "youtubeId": "CskLdum3D4E",
+      "title": "How to \"Read\" a Lighthouse on a Nautical Chart",
+      "channel": "Captain John's Skipper Tips",
+      "country": "US",
+      "lang": "en",
+      "minutes": 2,
+      "module": "balizamento",
+      "lessons": [
+        "balizamento-06-caracteristicas-luzes"
+      ],
+      "level": "mundo",
+      "why": "Como interpretar a característica de um farol escrita na carta (cor, ritmo, período, altura, alcance)."
+    },
+    {
+      "id": "v-balizamento-09",
+      "youtubeId": "SDSzH59oJ8k",
+      "title": "Maritime Light Characteristics",
+      "channel": "CompassSeaSchool",
+      "country": "UK",
+      "lang": "en",
+      "minutes": 27,
+      "module": "balizamento",
+      "lessons": [
+        "balizamento-06-caracteristicas-luzes"
+      ],
+      "level": "mundo",
+      "why": "Características de luzes (fixa, lampejos, ocultações, isofásica, setores) explicadas com calma."
+    },
+    {
+      "id": "v-ripeam-01",
+      "youtubeId": "hDmeRwuvdUE",
+      "title": "RIPEAM   PARTE 1 - Com questões de Exemplo",
+      "channel": "Navega Paraíba com o Tenente Flavio",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 31,
+      "module": "ripeam",
+      "lessons": [
+        "ripeam-01-estrutura-definicoes",
+        "ripeam-04-encontros",
+        "ripeam-05-hierarquia-visibilidade"
+      ],
+      "level": "base",
+      "why": "RIPEAM para provas de amador com questões de exemplo: definições, responsabilidades e regras de governo."
+    },
+    {
+      "id": "v-ripeam-02",
+      "youtubeId": "GTCGTKeo0Q0",
+      "title": "RIPEAM - REGRAS DE GOVERNO - CURSO DE ARRAIS AMADOR E MOTONAUTA - MARINHA DO BRASIL",
+      "channel": "Apoio Escola Náutica -  ARRAIS AMADOR MOTONAUTA",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 9,
+      "module": "ripeam",
+      "lessons": [
+        "ripeam-04-encontros"
+      ],
+      "level": "base",
+      "why": "Regras de governo (cruzamento, roda a roda, ultrapassagem) de forma rápida e visual."
+    },
+    {
+      "id": "v-ripeam-03",
+      "youtubeId": "vsM4LR2XMzY",
+      "title": "🟩RIPEAM - Regras de Governo e  Navegação (aula 4)",
+      "channel": "Estudos Náuticos Faroleiro Paulino",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 27,
+      "module": "ripeam",
+      "lessons": [
+        "ripeam-04-encontros"
+      ],
+      "level": "base",
+      "why": "Aula mais detalhada das regras de governo e navegação."
+    },
+    {
+      "id": "v-ripeam-04",
+      "youtubeId": "cqyZm8IjoMc",
+      "title": "[DESAFIO] Você seria capaz de identificar as luzes de navegação de um navio em movimento - RIPEAM",
+      "channel": "Roda de Proa",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 12,
+      "module": "ripeam",
+      "lessons": [
+        "ripeam-06-luzes-propulsao-vela"
+      ],
+      "level": "aprofundar",
+      "why": "Desafio de identificação de luzes de navegação de navios em movimento, ótimo para treinar luzes."
+    },
+    {
+      "id": "v-ripeam-05",
+      "youtubeId": "Jd84zIgEWCE",
+      "title": "RIPEAM  - As questões TOP 35 #arrais #motonauta #mestre",
+      "channel": "Navega Paraíba com o Tenente Flavio",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 22,
+      "module": "ripeam",
+      "lessons": [],
+      "level": "aprofundar",
+      "why": "As 35 questões de RIPEAM que mais caem, comentadas."
+    },
+    {
+      "id": "v-ripeam-06",
+      "youtubeId": "IxKf2ZB3vKQ",
+      "title": "ANIMATED NAVIGATION RULES PART 1",
+      "channel": "America's Boating Channel",
+      "country": "US",
+      "lang": "en",
+      "minutes": 7,
+      "module": "ripeam",
+      "lessons": [
+        "ripeam-04-encontros"
+      ],
+      "level": "mundo",
+      "why": "Regras de governo animadas. Os EUA têm também as Inland Rules; no mar brasileiro vale o RIPEAM (COLREG-72)."
+    },
+    {
+      "id": "v-ripeam-07",
+      "youtubeId": "9GTKeKiDRUM",
+      "title": "Ep 3: Collision Regulations: Lights and Dayshapes",
+      "channel": "Carpe Diem Sailing",
+      "country": "US",
+      "lang": "en",
+      "minutes": 12,
+      "module": "ripeam",
+      "lessons": [
+        "ripeam-06-luzes-propulsao-vela",
+        "ripeam-07-reboque-pesca",
+        "ripeam-08-restritas-fundeio"
+      ],
+      "level": "mundo",
+      "why": "Luzes e marcas diurnas organizadas por tipo de embarcação, com bons desenhos."
+    },
+    {
+      "id": "v-ripeam-08",
+      "youtubeId": "364HF22NeTs",
+      "title": "Colregs Sound Signals - Rule 34   Manoeuvring and Warning Signals",
+      "channel": "Get Lost Sailing & Powerboat Training",
+      "country": "UK",
+      "lang": "en",
+      "minutes": 6,
+      "module": "ripeam",
+      "lessons": [
+        "ripeam-09-sinais-sonoros"
+      ],
+      "level": "mundo",
+      "why": "Sinais sonoros de manobra e de advertência (Regra 34) com o som real dos apitos."
+    },
+    {
+      "id": "v-ripeam-09",
+      "youtubeId": "gqU3rA_73n4",
+      "title": "Colregs Sound Signals - Rule 35 Sound Signals in Restricted Visibility",
+      "channel": "Get Lost Sailing & Powerboat Training",
+      "country": "UK",
+      "lang": "en",
+      "minutes": 6,
+      "module": "ripeam",
+      "lessons": [
+        "ripeam-09-sinais-sonoros"
+      ],
+      "level": "mundo",
+      "why": "Sinais sonoros em visibilidade restrita (Regra 35), também com áudio."
+    },
+    {
+      "id": "v-meteorologia-01",
+      "youtubeId": "Pxd3Tx8-GiM",
+      "title": "Decifrando o mapa do tempo (carta sinótica) - Minuto Náutico - Marcio Dottori - Vídeo 454",
+      "channel": "Minuto Náutico",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 5,
+      "module": "meteorologia",
+      "lessons": [
+        "meteorologia-08-cartas-sinoticas-satelite"
+      ],
+      "level": "base",
+      "why": "Como decifrar uma carta sinótica (isóbaras, altas, baixas e frentes) em linguagem de navegador."
+    },
+    {
+      "id": "v-meteorologia-02",
+      "youtubeId": "GWcezd5NwJo",
+      "title": "Cuidado com as frentes frias - Minuto Náutico - Marcio Dottori - Vídeo 447",
+      "channel": "Minuto Náutico",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 5,
+      "module": "meteorologia",
+      "lessons": [
+        "meteorologia-06-massas-frentes"
+      ],
+      "level": "base",
+      "why": "Frentes frias na costa brasileira: sinais de aproximação e cuidados na navegação."
+    },
+    {
+      "id": "v-meteorologia-03",
+      "youtubeId": "ZxhH4D0nBLQ",
+      "title": "METEOROLOGIA",
+      "channel": "Escola Náutica Sampaio",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 26,
+      "module": "meteorologia",
+      "lessons": [
+        "meteorologia-01-atmosfera-instrumentos"
+      ],
+      "level": "base",
+      "why": "Aula geral de meteorologia para amadores: pressão, ventos, nuvens e instrumentos."
+    },
+    {
+      "id": "v-meteorologia-04",
+      "youtubeId": "ilbBbTcPuG4",
+      "title": "Mestre Amador - Simulado de Meteorologia - 10 questões que caem na prova!!",
+      "channel": "eNauti Cursos Náuticos",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 7,
+      "module": "meteorologia",
+      "lessons": [],
+      "level": "aprofundar",
+      "why": "Dez questões de meteorologia no formato da prova de Mestre-Amador."
+    },
+    {
+      "id": "v-meteorologia-05",
+      "youtubeId": "EDHd5jaoSvo",
+      "title": "Understanding synoptic charts",
+      "channel": "Bureau of Meteorology",
+      "country": "AU",
+      "lang": "en",
+      "minutes": 4,
+      "module": "meteorologia",
+      "lessons": [
+        "meteorologia-08-cartas-sinoticas-satelite",
+        "meteorologia-02-vento-circulacao"
+      ],
+      "level": "mundo",
+      "why": "Cartas sinóticas no hemisfério sul (Austrália): os ventos giram como no Brasil, horário na baixa e anti-horário na alta."
+    },
+    {
+      "id": "v-meteorologia-06",
+      "youtubeId": "naarbGHoAGU",
+      "title": "Weather fronts explained",
+      "channel": "Met Office - UK Weather",
+      "country": "UK",
+      "lang": "en",
+      "minutes": 2,
+      "module": "meteorologia",
+      "lessons": [
+        "meteorologia-06-massas-frentes"
+      ],
+      "level": "mundo",
+      "why": "Frentes frias e quentes em animação curta. Atenção: hemisfério norte, o giro dos ventos nas baixas é o inverso do nosso."
+    },
+    {
+      "id": "v-meteorologia-07",
+      "youtubeId": "G95MaIMqgAw",
+      "title": "Fog | Radiation and Advection | US Captain's Training",
+      "channel": "US Captain's Training",
+      "country": "US",
+      "lang": "en",
+      "minutes": 5,
+      "module": "meteorologia",
+      "lessons": [
+        "meteorologia-05-nevoeiros"
+      ],
+      "level": "mundo",
+      "why": "Nevoeiro de radiação e de advecção, a distinção que a prova cobra."
+    },
+    {
+      "id": "v-meteorologia-08",
+      "youtubeId": "HqUi3sTRWD0",
+      "title": "Storm Warning! | How Ships Stay Away From Bad Weather",
+      "channel": "Casual Navigation",
+      "country": "UK",
+      "lang": "en",
+      "minutes": 6,
+      "module": "meteorologia",
+      "lessons": [
+        "meteorologia-09-boletins-avisos"
+      ],
+      "level": "mundo",
+      "why": "Como navios recebem avisos de mau tempo (NAVTEX e boletins), paralelo ao Boletim ao Mar e aos avisos da Marinha."
+    },
+    {
+      "id": "v-meteorologia-09",
+      "youtubeId": "OPGHj58bttU",
+      "title": "How to prepare a yacht for heavy weather – Skip Novak's Storm Sailing",
+      "channel": "Yachting World",
+      "country": "UK",
+      "lang": "en",
+      "minutes": 6,
+      "module": "meteorologia",
+      "lessons": [
+        "meteorologia-09-boletins-avisos"
+      ],
+      "level": "mundo",
+      "why": "Skip Novak mostra como preparar o barco para mau tempo: complemento prático para quando o aviso chega."
+    },
+    {
+      "id": "v-estabilidade-01",
+      "youtubeId": "CEbfJUXQZf0",
+      "title": "[Mestre Amador #014] Noções de Estabilidade de uma Embarcação",
+      "channel": "Arthur Romeu",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 2,
+      "module": "estabilidade",
+      "lessons": [],
+      "level": "base",
+      "why": "Resumo de noções de estabilidade cobradas na prova de Mestre-Amador."
+    },
+    {
+      "id": "v-estabilidade-02",
+      "youtubeId": "PSI9KPRahjY",
+      "title": "Barcos que não afundam - Minuto Náutico - Marcio Dottori - Vídeo 448",
+      "channel": "Minuto Náutico",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 4,
+      "module": "estabilidade",
+      "lessons": [
+        "estabilidade-01-flutuabilidade"
+      ],
+      "level": "base",
+      "why": "Flutuabilidade e reserva de flutuabilidade: por que alguns barcos não afundam."
+    },
+    {
+      "id": "v-estabilidade-03",
+      "youtubeId": "2oYbFSJhHGE",
+      "title": "[Questão Mestre Amador] Noções de Estabilidade",
+      "channel": "Maré Alta Escola Náutica",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 3,
+      "module": "estabilidade",
+      "lessons": [],
+      "level": "base",
+      "why": "Uma questão de estabilidade no formato da prova, resolvida."
+    },
+    {
+      "id": "v-estabilidade-04",
+      "youtubeId": "LP7dIAnOh1o",
+      "title": "[CAPITÃO AMADOR] Estabilidade, conhecendo elementos importantes! (Aula 18)",
+      "channel": "Roda de Proa",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 16,
+      "module": "estabilidade",
+      "lessons": [
+        "estabilidade-02-pontos-gm"
+      ],
+      "level": "aprofundar",
+      "why": "Elementos da estabilidade (G, B, M, altura metacêntrica) explicados com calma."
+    },
+    {
+      "id": "v-estabilidade-05",
+      "youtubeId": "QdszHPmnTXE",
+      "title": "[CAPITÃO AMADOR] Estabilidade transversal, quando o navio emborca? (Aula 23)",
+      "channel": "Roda de Proa",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 33,
+      "module": "estabilidade",
+      "lessons": [
+        "estabilidade-03-curva-gz"
+      ],
+      "level": "aprofundar",
+      "why": "Estabilidade transversal e o ponto em que a embarcação emborca; nível acima do exigido, bom para entender."
+    },
+    {
+      "id": "v-estabilidade-06",
+      "youtubeId": "fHoi79P9IA0",
+      "title": "[CAPITÃO AMADOR] Analisando a curva de estabilidade de um veleiro.  (Aula 24)",
+      "channel": "Roda de Proa",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 27,
+      "module": "estabilidade",
+      "lessons": [
+        "estabilidade-03-curva-gz"
+      ],
+      "level": "aprofundar",
+      "why": "Leitura da curva de estabilidade de um veleiro (braço de endireitamento e ângulo de emborcamento)."
+    },
+    {
+      "id": "v-estabilidade-07",
+      "youtubeId": "DPV_VjzU9kE",
+      "title": "WHY DON'T CRUISE SHIPS TIP OVER? | An introduction to ship stability",
+      "channel": "Casual Navigation",
+      "country": "UK",
+      "lang": "en",
+      "minutes": 6,
+      "module": "estabilidade",
+      "lessons": [
+        "estabilidade-02-pontos-gm"
+      ],
+      "level": "mundo",
+      "why": "Introdução animada à estabilidade: centro de gravidade, centro de carena e metacentro."
+    },
+    {
+      "id": "v-estabilidade-08",
+      "youtubeId": "zzJVYs1kgJ4",
+      "title": "Free surface effect",
+      "channel": "RNLI",
+      "country": "UK",
+      "lang": "en",
+      "minutes": 7,
+      "module": "estabilidade",
+      "lessons": [
+        "estabilidade-05-superficie-livre-avarias"
+      ],
+      "level": "mundo",
+      "why": "Demonstração do efeito de superfície livre feita pela RNLI; mostra por que água solta no porão é perigosa."
+    },
+    {
+      "id": "v-estabilidade-09",
+      "youtubeId": "4TunR4xxzoU",
+      "title": "List vs. Loll: The Deadly Difference in Ship Stability",
+      "channel": "Casual Navigation",
+      "country": "UK",
+      "lang": "en",
+      "minutes": 13,
+      "module": "estabilidade",
+      "lessons": [
+        "estabilidade-02-pontos-gm",
+        "estabilidade-06-movimentos-carregamento"
+      ],
+      "level": "mundo",
+      "why": "Banda (list) e banda permanente por GM negativo (loll): diferença que evita a correção errada."
+    },
+    {
+      "id": "v-comunicacoes-01",
+      "youtubeId": "I-rIbfH9Ev0",
+      "title": "[CAPITÃO AMADOR] Rádio VHF, a principal forma de comunicação no mar! (Aula 15)",
+      "channel": "Roda de Proa",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 21,
+      "module": "comunicacoes",
+      "lessons": [
+        "comunicacoes-01-vhf-sistema",
+        "comunicacoes-02-canais",
+        "comunicacoes-03-procedimentos"
+      ],
+      "level": "base",
+      "why": "VHF marítimo: canais, potência, procedimento de chamada e uso do canal 16."
+    },
+    {
+      "id": "v-comunicacoes-02",
+      "youtubeId": "GzOlQCtLTR8",
+      "title": "Como pedir socorro por rádio - Minuto Náutico - Marcio Dottori - Vídeo 195",
+      "channel": "Minuto Náutico",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 3,
+      "module": "comunicacoes",
+      "lessons": [
+        "comunicacoes-04-socorro"
+      ],
+      "level": "base",
+      "why": "Como pedir socorro pelo rádio (MAYDAY) em menos de três minutos."
+    },
+    {
+      "id": "v-comunicacoes-03",
+      "youtubeId": "4jaBgipoPs8",
+      "title": "Rede RENEC do serviço móvel marítimo",
+      "channel": "Aprendendo a navegar com o Capitão José Vaz '.'",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 7,
+      "module": "comunicacoes",
+      "lessons": [
+        "comunicacoes-06-renec-sar"
+      ],
+      "level": "base",
+      "why": "A RENEC, rede de estações costeiras do Brasil, citada no item 13 do programa."
+    },
+    {
+      "id": "v-comunicacoes-04",
+      "youtubeId": "KBfYi6uTmJU",
+      "title": "[CAPITÃO AMADOR} GMDSS, 90% de chance de cair na próxima prova! (Aula 16)",
+      "channel": "Roda de Proa",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 25,
+      "module": "comunicacoes",
+      "lessons": [
+        "comunicacoes-05-dsc-gmdss"
+      ],
+      "level": "aprofundar",
+      "why": "Visão do GMDSS (DSC, áreas marítimas, EPIRB, NAVTEX) e como cai na prova."
+    },
+    {
+      "id": "v-comunicacoes-05",
+      "youtubeId": "FziiOm7naCY",
+      "title": "Aula 21- Emergência? Chame no rádio VHF",
+      "channel": "Marcelo Velejador",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 18,
+      "module": "comunicacoes",
+      "lessons": [
+        "comunicacoes-04-socorro"
+      ],
+      "level": "aprofundar",
+      "why": "Situações de emergência e chamadas no VHF, com exemplos de mensagens."
+    },
+    {
+      "id": "v-comunicacoes-06",
+      "youtubeId": "IOkMc1-VGxg",
+      "title": "📡How to send a Mayday Distress Call and Mayday Relay",
+      "channel": "CompassSeaSchool",
+      "country": "UK",
+      "lang": "en",
+      "minutes": 20,
+      "module": "comunicacoes",
+      "lessons": [
+        "comunicacoes-04-socorro"
+      ],
+      "level": "mundo",
+      "why": "MAYDAY e MAYDAY RELAY no padrão do curso britânico SRC; mesma estrutura de mensagem usada no Brasil."
+    },
+    {
+      "id": "v-comunicacoes-07",
+      "youtubeId": "yyUB5yfYROI",
+      "title": "How to Send a DSC Distress Alert and VHF MAYDAY Call | Emergency Procedure at Sea",
+      "channel": "Oceanpro Powerboat Training, South of France",
+      "country": "FR",
+      "lang": "en",
+      "minutes": 3,
+      "module": "comunicacoes",
+      "lessons": [
+        "comunicacoes-05-dsc-gmdss",
+        "comunicacoes-04-socorro"
+      ],
+      "level": "mundo",
+      "why": "Alerta de socorro por DSC (botão vermelho) seguido da mensagem MAYDAY em voz, mostrado num rádio real."
+    },
+    {
+      "id": "v-comunicacoes-08",
+      "youtubeId": "HyOKqNeBBRA",
+      "title": "How to Make a VHF DSC Routine Call | RYA Radar & Marine Radio Training",
+      "channel": "City Sailing",
+      "country": "UK",
+      "lang": "en",
+      "minutes": 3,
+      "module": "comunicacoes",
+      "lessons": [
+        "comunicacoes-05-dsc-gmdss",
+        "comunicacoes-03-procedimentos"
+      ],
+      "level": "mundo",
+      "why": "Chamada de rotina por DSC para outra estação usando o MMSI."
+    },
+    {
+      "id": "v-sobrevivencia-01",
+      "youtubeId": "1JtpO1iDkyg",
+      "title": "[Mestre Amador #016] Noções de Sobrevivência no Mar",
+      "channel": "Arthur Romeu",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 9,
+      "module": "sobrevivencia",
+      "lessons": [],
+      "level": "base",
+      "why": "Resumo de sobrevivência no mar como cobrado na prova de Mestre-Amador."
+    },
+    {
+      "id": "v-sobrevivencia-02",
+      "youtubeId": "isuryu4hdzU",
+      "title": "[Capitão Amador] Sobrevivência no Mar! (Aula 32)",
+      "channel": "Roda de Proa",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 20,
+      "module": "sobrevivencia",
+      "lessons": [
+        "sobrevivencia-01-principios-abandono"
+      ],
+      "level": "base",
+      "why": "Técnicas e procedimentos de sobrevivência no mar e equipamentos de salvatagem."
+    },
+    {
+      "id": "v-sobrevivencia-03",
+      "youtubeId": "kmJZ1T69wQg",
+      "title": "[COLETES SALVA VIDAS] Tão importante, que cada um tem que ter o seu!",
+      "channel": "Roda de Proa",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 18,
+      "module": "sobrevivencia",
+      "lessons": [
+        "sobrevivencia-02-coletes-boias"
+      ],
+      "level": "base",
+      "why": "Coletes salva-vidas: classes, uso correto e manutenção."
+    },
+    {
+      "id": "v-sobrevivencia-04",
+      "youtubeId": "yCaE7NX49XQ",
+      "title": "SALVATAGEM: COLETE SALVA VIDAS, BOIA CIRCULAR E PIROTÉCNICOS. COMO E QUANDO USAR?",
+      "channel": "Uninautica",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 23,
+      "module": "sobrevivencia",
+      "lessons": [
+        "sobrevivencia-02-coletes-boias",
+        "sobrevivencia-03-pirotecnicos"
+      ],
+      "level": "base",
+      "why": "Colete, boia circular e pirotécnicos: quando e como usar cada um."
+    },
+    {
+      "id": "v-sobrevivencia-05",
+      "youtubeId": "bHWdp6aIEzo",
+      "title": "Vídeo aula de Sobrevivência no mar com o Prof. Gilton Carvalho. Colete, assento flutuante e bote.",
+      "channel": "Prof. Gilton Carvalho",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 11,
+      "module": "sobrevivencia",
+      "lessons": [
+        "sobrevivencia-02-coletes-boias",
+        "sobrevivencia-04-balsas"
+      ],
+      "level": "aprofundar",
+      "why": "Aula de sobrevivência com colete, assento flutuante e bote."
+    },
+    {
+      "id": "v-sobrevivencia-06",
+      "youtubeId": "p1GbIQgNsvU",
+      "title": "Lançamento de Balsa Inflável: do acionamento à palamenta | Sobrevivência no Mar",
+      "channel": "Shelter Tutorias & Treinamentos",
+      "country": "BR",
+      "lang": "pt",
+      "minutes": 4,
+      "module": "sobrevivencia",
+      "lessons": [
+        "sobrevivencia-04-balsas"
+      ],
+      "level": "aprofundar",
+      "why": "Lançamento de balsa inflável, do acionamento à palamenta, em demonstração prática."
+    },
+    {
+      "id": "v-sobrevivencia-07",
+      "youtubeId": "7GZS7X74LE4",
+      "title": "Liferaft 101 - Top Tips on Liferafts From Crewsaver - for emergencies on board your boat",
+      "channel": "Royal Yachting Association - RYA",
+      "country": "UK",
+      "lang": "en",
+      "minutes": 8,
+      "module": "sobrevivencia",
+      "lessons": [
+        "sobrevivencia-04-balsas"
+      ],
+      "level": "mundo",
+      "why": "Balsa salva-vidas para barcos de recreio: tipos, estiva, lançamento e embarque (RYA com Crewsaver)."
+    },
+    {
+      "id": "v-sobrevivencia-08",
+      "youtubeId": "rH3gZuSr6Y8",
+      "title": "COLD WATER SHOCK - How to deal with Cold Water Shock with Professor Mike Tipton",
+      "channel": "Royal Yachting Association - RYA",
+      "country": "UK",
+      "lang": "en",
+      "minutes": 3,
+      "module": "sobrevivencia",
+      "lessons": [
+        "sobrevivencia-05-agua-fria"
+      ],
+      "level": "mundo",
+      "why": "Choque térmico de água fria com o Prof. Mike Tipton; águas do sul do Brasil também causam o efeito."
+    },
+    {
+      "id": "v-sobrevivencia-09",
+      "youtubeId": "Aw5Dm97Y1qw",
+      "title": "Flares - how to use them",
+      "channel": "Marine and Safety Tasmania",
+      "country": "AU",
+      "lang": "en",
+      "minutes": 4,
+      "module": "sobrevivencia",
+      "lessons": [
+        "sobrevivencia-03-pirotecnicos"
+      ],
+      "level": "mundo",
+      "why": "Como acionar pirotécnicos de mão e de fumaça com segurança (Tasmânia)."
+    }
+  ]
+}

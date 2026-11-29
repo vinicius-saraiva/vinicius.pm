@@ -1,0 +1,1602 @@
+{
+  "id": "ripeam",
+  "title": "RIPEAM",
+  "summary": "O Regulamento Internacional para Evitar Abalroamentos no Mar: regras de governo, luzes e marcas, sinais sonoros e de perigo. É o assunto com mais regras para decorar e o que mais aparece em figuras na prova.",
+  "syllabus": [
+    "16. Conhecimento e uso do RIPEAM — sinais sonoros e luminosos; regras de governo, luzes e marcas."
+  ],
+  "lessons": [
+    {
+      "id": "ripeam-01-estrutura-definicoes",
+      "title": "O RIPEAM: estrutura, aplicação e definições",
+      "minutes": 9,
+      "objectives": [
+        "Conhecer as partes e anexos do RIPEAM-72",
+        "Saber a quem e onde o regulamento se aplica e o que diz a Regra 2",
+        "Dominar as definições da Regra 3, base de todas as outras regras"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "O **RIPEAM** é o Regulamento Internacional para Evitar Abalroamentos no Mar, adotado pela IMO em **1972** (COLREG em inglês) e em vigor desde **1977**. O Brasil o promulgou pelo Decreto nº 80.068/1977, e as emendas de 1981 a 2013 foram promulgadas pelo **Decreto nº 10.901/2021**. É a mesma regra no mundo inteiro: o que você aprende aqui vale num veleiro em Angra ou num petroleiro no Canal da Mancha."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\"><rect x=\"8\" y=\"8\" width=\"304\" height=\"26\" rx=\"5\" fill=\"none\" stroke=\"var(--fig-line)\"/><rect x=\"8\" y=\"8\" width=\"30\" height=\"26\" rx=\"5\" fill=\"var(--fig-accent)\"/><text x=\"23\" y=\"26\" font-family=\"inherit\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-bg)\">A</text><text x=\"48\" y=\"26\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Generalidades</text><text x=\"304\" y=\"26\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">Regras 1 a 3</text><rect x=\"8\" y=\"38\" width=\"304\" height=\"26\" rx=\"5\" fill=\"none\" stroke=\"var(--fig-line)\"/><rect x=\"8\" y=\"38\" width=\"30\" height=\"26\" rx=\"5\" fill=\"var(--fig-accent)\"/><text x=\"23\" y=\"56\" font-family=\"inherit\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-bg)\">B</text><text x=\"48\" y=\"56\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Governo e navegação</text><text x=\"304\" y=\"56\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">Regras 4 a 19</text><rect x=\"8\" y=\"68\" width=\"304\" height=\"26\" rx=\"5\" fill=\"none\" stroke=\"var(--fig-line)\"/><rect x=\"8\" y=\"68\" width=\"30\" height=\"26\" rx=\"5\" fill=\"var(--fig-accent)\"/><text x=\"23\" y=\"86\" font-family=\"inherit\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-bg)\">C</text><text x=\"48\" y=\"86\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Luzes e marcas</text><text x=\"304\" y=\"86\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">Regras 20 a 31</text><rect x=\"8\" y=\"98\" width=\"304\" height=\"26\" rx=\"5\" fill=\"none\" stroke=\"var(--fig-line)\"/><rect x=\"8\" y=\"98\" width=\"30\" height=\"26\" rx=\"5\" fill=\"var(--fig-accent)\"/><text x=\"23\" y=\"116\" font-family=\"inherit\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-bg)\">D</text><text x=\"48\" y=\"116\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Sinais sonoros e luminosos</text><text x=\"304\" y=\"116\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">Regras 32 a 37</text><rect x=\"8\" y=\"128\" width=\"304\" height=\"26\" rx=\"5\" fill=\"none\" stroke=\"var(--fig-line)\"/><rect x=\"8\" y=\"128\" width=\"30\" height=\"26\" rx=\"5\" fill=\"var(--fig-accent)\"/><text x=\"23\" y=\"146\" font-family=\"inherit\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-bg)\">E</text><text x=\"48\" y=\"146\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Isenções</text><text x=\"304\" y=\"146\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">Regras 38</text><rect x=\"8\" y=\"158\" width=\"304\" height=\"26\" rx=\"5\" fill=\"none\" stroke=\"var(--fig-line)\"/><rect x=\"8\" y=\"158\" width=\"30\" height=\"26\" rx=\"5\" fill=\"var(--fig-accent)\"/><text x=\"23\" y=\"176\" font-family=\"inherit\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-bg)\">F</text><text x=\"48\" y=\"176\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Verificação do cumprimento</text><text x=\"304\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">Regras 39 a 41</text><text x=\"160\" y=\"200\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">Anexos I a IV: luzes, pesca, aparelhos sonoros, perigo</text></svg>",
+          "caption": "As seis partes do RIPEAM e seus anexos. A Parte F foi acrescentada em 2013 (em vigor em 2016).",
+          "alt": "Seis faixas: A Generalidades, regras 1 a 3; B Governo e navegação, 4 a 19; C Luzes e marcas, 20 a 31; D Sinais sonoros e luminosos, 32 a 37; E Isenções, 38; F Verificação do cumprimento, 39 a 41. Abaixo, anexos I a IV."
+        },
+        {
+          "type": "p",
+          "text": "A **Parte B** se divide em três seções: a **Seção I** (Regras 4 a 10) vale em qualquer condição de visibilidade; a **Seção II** (11 a 18), para embarcações **no visual uma da outra**; a **Seção III** (19), para **visibilidade restrita**. Os quatro anexos tratam do posicionamento técnico das luzes (I), sinais adicionais de pesca (II), aparelhos sonoros (III) e **sinais de perigo** (IV)."
+        },
+        {
+          "type": "h",
+          "text": "Aplicação e responsabilidade"
+        },
+        {
+          "type": "p",
+          "text": "A **Regra 1** aplica o RIPEAM a todas as embarcações **em alto-mar e em todas as águas ligadas a ele navegáveis por navios de alto-mar**. Autoridades locais podem baixar regras especiais para portos, rios e lagos, que devem se aproximar o máximo possível do RIPEAM. É o caso das normas das Capitanias para áreas de banhistas, por exemplo."
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "Regra 2: a responsabilidade",
+          "text": "Nada no RIPEAM isenta a embarcação, o proprietário, o comandante ou a tripulação das consequências de descumprir as regras ou de negligenciar qualquer precaução exigida pela **prática normal do marinheiro**. E, para evitar um perigo imediato, pode ser necessário **afastar-se das regras**."
+        },
+        {
+          "type": "p",
+          "text": "Em outras palavras: ter \"preferência\" não autoriza bater. Se a outra embarcação não manobra, você continua obrigado a fazer o possível para evitar a colisão. Nos tribunais marítimos, quase sempre as duas partes dividem a culpa."
+        },
+        {
+          "type": "h",
+          "text": "Definições da Regra 3"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Termo",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "Embarcação",
+              "Qualquer engenho usado ou capaz de ser usado como meio de transporte sobre a água, inclusive sem calado, **WIG** (nave de voo rasante) e hidroavião"
+            ],
+            [
+              "De propulsão mecânica",
+              "Movimentada por máquinas ou motores"
+            ],
+            [
+              "A vela",
+              "Sob vela, desde que a máquina, se houver, **não esteja em uso**"
+            ],
+            [
+              "Engajada na pesca",
+              "Pescando com redes, linhas, espinhel ou aparelho que **restrinja a manobra**; não inclui o corrico"
+            ],
+            [
+              "Sem governo",
+              "Incapaz de manobrar por **circunstância excepcional** (avaria de leme ou máquina)"
+            ],
+            [
+              "Com capacidade de manobra restrita",
+              "Restrita **pela natureza do seu serviço** (dragagem, cabos, mergulho, reabastecimento, remoção de minas, certos reboques)"
+            ],
+            [
+              "Restrita devido ao calado",
+              "Propulsão mecânica que, pelo calado em relação à profundidade e largura disponíveis, mal pode se desviar do rumo"
+            ],
+            [
+              "Em movimento",
+              "Não fundeada, não amarrada a terra e não encalhada"
+            ]
+          ],
+          "caption": "Regra 3 (seleção)."
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "Veleiro com motor ligado",
+          "text": "Um veleiro com o motor engrenado é **embarcação de propulsão mecânica**, mesmo com as velas içadas. De dia ele deve mostrar um **cone com o vértice para baixo** (Regra 25 e). E uma lancha que pesca de corrico **não** é \"engajada na pesca\"."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"4\" y=\"8\" width=\"100\" height=\"110\" rx=\"6\" fill=\"var(--fig-shallow)\"/><g transform=\"translate(54,78) rotate(0) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><path d=\"M54,54L54,24\" stroke=\"var(--fig-accent)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"54,24 57.1,31.4 50.9,31.4\" fill=\"var(--fig-accent)\"/><text x=\"54\" y=\"136\" font-family=\"inherit\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Em movimento</text><text x=\"54\" y=\"150\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">com seguimento</text><rect x=\"110\" y=\"8\" width=\"100\" height=\"110\" rx=\"6\" fill=\"var(--fig-shallow)\"/><g transform=\"translate(160,64) rotate(30) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><text x=\"160\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">à deriva</text><text x=\"160\" y=\"136\" font-family=\"inherit\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Em movimento</text><text x=\"160\" y=\"150\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">sem seguimento</text><rect x=\"216\" y=\"8\" width=\"100\" height=\"110\" rx=\"6\" fill=\"var(--fig-shallow)\"/><g transform=\"translate(266,58) rotate(0) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><path d=\"M266,74V100M258,96Q266,104 274,96\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"266\" y=\"114\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">fundeada</text><text x=\"266\" y=\"136\" font-family=\"inherit\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Não está em</text><text x=\"266\" y=\"150\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">movimento</text></svg>",
+          "caption": "\"Em movimento\" não é o mesmo que \"com seguimento\". Uma embarcação à deriva, sem motor, está em movimento mas sem seguimento.",
+          "alt": "Três quadros: navio com seta para a frente, em movimento com seguimento; navio parado à deriva, em movimento sem seguimento; navio com âncora, não está em movimento."
+        },
+        {
+          "type": "p",
+          "text": "A diferença importa nas luzes e nos sinais: as luzes de bordos e de alcançado de uma embarcação sem governo só aparecem **com seguimento**; o sinal sonoro de \"parada\" (dois apitos longos) é de quem está **em movimento sem seguimento**."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**No visual**: uma pode ser observada visualmente pela outra.",
+            "**Visibilidade restrita**: reduzida por nevoeiro, cerração, neve, chuva forte, tempestade de areia ou causa semelhante.",
+            "**Comprimento** e **boca**: os máximos da embarcação."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Inland Rules",
+          "text": "Nos EUA há duas regras: as **International** (COLREG) para o mar e as **Inland Rules** para águas interiores, com diferenças em sinais sonoros e luzes de empurra. Ao ler material americano, confira qual delas o texto usa. A prova brasileira cobra o RIPEAM (internacional).",
+          "country": "US"
+        }
+      ],
+      "keyPoints": [
+        "RIPEAM-72: Partes A a F e Anexos I a IV; a Parte B tem as seções I (qualquer visibilidade), II (no visual) e III (visibilidade restrita).",
+        "Regra 2: as regras não isentam da boa marinharia e podem ser afastadas para evitar perigo imediato.",
+        "Vela com motor em uso = propulsão mecânica.",
+        "Sem governo: circunstância excepcional. Manobra restrita: natureza do serviço.",
+        "Em movimento: não fundeada, não amarrada, não encalhada."
+      ],
+      "sources": [
+        {
+          "title": "RIPEAM-72: texto da Convenção em português (Decreto Legislativo nº 77/1974; promulgado pelo Decreto nº 80.068/1977)",
+          "author": "Congresso Nacional",
+          "country": "BR",
+          "url": "https://www2.camara.leg.br/legin/fed/decleg/1970-1979/decretolegislativo-77-31-outubro-1974-346396-convencao-1-pl.html"
+        },
+        {
+          "title": "Decreto nº 10.901/2021: promulga as emendas ao RIPEAM de 1981 a 2013",
+          "author": "Presidência da República",
+          "country": "BR",
+          "url": "https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/Decreto/D10901.htm"
+        },
+        {
+          "title": "COLREG: Convention on the International Regulations for Preventing Collisions at Sea, 1972",
+          "author": "IMO",
+          "country": "INT",
+          "url": "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
+        }
+      ]
+    },
+    {
+      "id": "ripeam-02-vigilancia-risco",
+      "title": "Vigilância, velocidade de segurança e risco de abalroamento",
+      "minutes": 9,
+      "objectives": [
+        "Aplicar as Regras 5 a 8 em qualquer visibilidade",
+        "Reconhecer risco de abalroamento pela marcação constante",
+        "Executar uma manobra para evitar abalroamento que a outra embarcação perceba"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A Seção I da Parte B vale **em qualquer condição de visibilidade**. São as regras de conduta: vigiar, andar devagar o bastante, avaliar o risco e manobrar bem. A maioria dos abalroamentos julgados começa com uma falha aqui, muito antes da regra de preferência."
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "Regra 5: vigilância",
+          "text": "Toda embarcação deve manter **vigilância visual e auditiva apropriada**, bem como por todos os meios disponíveis (radar, AIS, VHF), para avaliar inteiramente a situação e o risco de abalroamento."
+        },
+        {
+          "type": "p",
+          "text": "No barco de recreio, vigilância é olhar 360° com frequência, inclusive para a popa e por baixo da genoa, que esconde o setor de sotavento. O piloto automático e o plotter não fazem vigilância."
+        },
+        {
+          "type": "h",
+          "text": "Regra 6: velocidade de segurança"
+        },
+        {
+          "type": "p",
+          "text": "Toda embarcação deve navegar sempre a uma **velocidade segura**, que permita ação eficaz para evitar colisão e parar numa distância adequada. Não há número fixo: depende das circunstâncias. A regra lista os fatores:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Visibilidade; densidade do tráfego (inclusive pesqueiros).",
+            "Manobrabilidade: distância de parada e giro.",
+            "À noite, luzes de terra e reflexos das próprias luzes que atrapalham a visão.",
+            "Vento, mar, corrente e proximidade de perigos.",
+            "Calado em relação à profundidade.",
+            "Com radar: limitações do equipamento, escala em uso, retorno do mar e da chuva, alvos pequenos não detectados."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Regra 7: risco de abalroamento"
+        },
+        {
+          "type": "p",
+          "text": "Use todos os meios para saber se há risco. **Na dúvida, o risco existe.** Não tire conclusões de informação escassa, sobretudo de radar. O teste prático é a **marcação**:"
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><path d=\"M90,180L250,60\" stroke=\"var(--fig-accent)\" stroke-width=\"1\" stroke-dasharray=\"4 3\" fill=\"none\"/><circle cx=\"90\" cy=\"180\" r=\"3.5\" fill=\"var(--fig-ink)\"/><circle cx=\"250\" cy=\"60\" r=\"3.5\" fill=\"var(--fig-red)\"/><text x=\"76\" y=\"184\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">A1</text><text x=\"250\" y=\"50\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">B1</text><path d=\"M90,150L210,60\" stroke=\"var(--fig-accent)\" stroke-width=\"1\" stroke-dasharray=\"4 3\" fill=\"none\"/><circle cx=\"90\" cy=\"150\" r=\"3.5\" fill=\"var(--fig-ink)\"/><circle cx=\"210\" cy=\"60\" r=\"3.5\" fill=\"var(--fig-red)\"/><text x=\"76\" y=\"154\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">A2</text><text x=\"210\" y=\"50\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">B2</text><path d=\"M90,120L170,60\" stroke=\"var(--fig-accent)\" stroke-width=\"1\" stroke-dasharray=\"4 3\" fill=\"none\"/><circle cx=\"90\" cy=\"120\" r=\"3.5\" fill=\"var(--fig-ink)\"/><circle cx=\"170\" cy=\"60\" r=\"3.5\" fill=\"var(--fig-red)\"/><text x=\"76\" y=\"124\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">A3</text><text x=\"170\" y=\"50\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">B3</text><path d=\"M90,90L130,60\" stroke=\"var(--fig-accent)\" stroke-width=\"1\" stroke-dasharray=\"4 3\" fill=\"none\"/><circle cx=\"90\" cy=\"90\" r=\"3.5\" fill=\"var(--fig-ink)\"/><circle cx=\"130\" cy=\"60\" r=\"3.5\" fill=\"var(--fig-red)\"/><text x=\"76\" y=\"94\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">A4</text><text x=\"130\" y=\"50\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">B4</text><circle cx=\"90\" cy=\"60\" r=\"7\" fill=\"none\" stroke=\"var(--fig-red)\" stroke-width=\"1.6\"/><text x=\"70\" y=\"46\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-red)\">colisão</text><text x=\"236\" y=\"150\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Marcação constante,</text><text x=\"236\" y=\"166\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">distância diminuindo:</text><text x=\"236\" y=\"182\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">risco de abalroamento</text></svg>",
+          "caption": "Marcação constante e distância diminuindo: as linhas de visada ficam paralelas e as duas embarcações chegam juntas ao mesmo ponto.",
+          "alt": "Quatro posições sucessivas de A subindo e de B vindo da direita. As linhas tracejadas entre A1-B1, A2-B2 e assim por diante são paralelas e terminam num círculo marcado colisão."
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "Marcação constante",
+          "text": "Deve-se presumir que há risco se a **marcação** de uma embarcação que se aproxima **não varia de modo apreciável**. Mesmo com variação apreciável o risco pode existir, sobretudo com navio muito grande, reboque, ou a pouca distância."
+        },
+        {
+          "type": "example",
+          "title": "Teste da marcação",
+          "given": [
+            "Uma lancha a boreste marca 040° às 10h00, 041° às 10h03 e 040° às 10h06; a distância diminui."
+          ],
+          "steps": [
+            "A marcação praticamente não varia.",
+            "A distância diminui.",
+            "Regra 7(d)(I): presume-se risco de abalroamento."
+          ],
+          "answer": "Há risco de abalroamento. Aplique a regra de cruzamento (Regra 15) e manobre cedo."
+        },
+        {
+          "type": "callout",
+          "variant": "dica",
+          "title": "Sem agulha de marcação",
+          "text": "Alinhe a outra embarcação com um ponto fixo do seu barco (um estai, um balaústre) mantendo o rumo. Se ela continua \"parada\" contra esse ponto e cresce de tamanho, a marcação é constante."
+        },
+        {
+          "type": "h",
+          "text": "Regra 8: manobra para evitar abalroamento"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Feita com **ampla antecedência**, de forma **franca e positiva**, conforme a boa marinharia.",
+            "Alteração de rumo e/ou velocidade **grande o bastante** para ser percebida de imediato, à vista ou no radar. Evite **pequenas alterações sucessivas**.",
+            "Com espaço, a **guinada** sozinha costuma ser a manobra mais eficaz, se feita cedo e sem criar nova situação de perigo.",
+            "A manobra deve resultar numa **passagem a distância segura**, verificada até a outra estar safa.",
+            "Se preciso, **reduza a velocidade** ou pare, dando máquinas atrás."
+          ]
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\"><g transform=\"translate(80,170) rotate(0) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><text x=\"80\" y=\"194\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Pequenas guinadas</text><g transform=\"translate(240,170) rotate(0) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><text x=\"240\" y=\"194\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Guinada franca</text><path d=\"M80,150L84,120L88,92L92,64L96,36\" stroke=\"var(--fig-muted)\" stroke-width=\"2\" stroke-dasharray=\"4 3\" fill=\"none\"/><path d=\"M240,150Q244,90 296,60\" stroke=\"var(--fig-accent)\" stroke-width=\"2.4\" fill=\"none\"/><path d=\"M288,64L300,57\" stroke=\"var(--fig-accent)\" stroke-width=\"2.4\" fill=\"none\"/><polygon points=\"300,57 295.2,63.4 292.1,58\" fill=\"var(--fig-accent)\"/><text x=\"80\" y=\"14\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">outro navio não percebe</text><text x=\"240\" y=\"14\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">aparente no radar e à vista</text></svg>",
+          "caption": "Guinadas de poucos graus não são percebidas pela outra embarcação; uma guinada franca, sim.",
+          "alt": "À esquerda, navio com rastro tracejado quase reto feito de pequenas guinadas, legenda outro navio não percebe. À direita, navio com curva franca para boreste, legenda aparente no radar e à vista."
+        },
+        {
+          "type": "p",
+          "text": "A Regra 8 também traz o dever de **não impedir**: uma embarcação obrigada a não impedir a passagem de outra deve manobrar cedo para deixar espaço, e continua obrigada mesmo quando se cria risco de abalroamento."
+        },
+        {
+          "type": "p",
+          "text": "Na prática do amador: à noite, você vê uma luz verde e uma branca de um navio a bombordo, e a posição dela no seu balaústre não muda. Mesmo sendo você a embarcação com preferência (ele tem você por boreste e deve manobrar), prepare-se: chame no VHF se houver dúvida, reduza ou guine francamente se ele não manobrar. A regra de preferência não substitui a vigilância nem o bom senso da Regra 2."
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "title": "Como cai",
+          "text": "Marcação constante com distância diminuindo = risco. Manobra \"franca, ampla e antecipada\"; pequenas alterações sucessivas são erradas. Velocidade segura não tem valor fixo em nós."
+        },
+        {
+          "type": "mnemonic",
+          "text": "**Marcação parada, colisão marcada.**",
+          "explain": "Se a marcação não muda e a distância cai, vocês vão se encontrar."
+        }
+      ],
+      "keyPoints": [
+        "Regra 5: vigilância visual, auditiva e por todos os meios.",
+        "Regra 6: velocidade segura depende de visibilidade, tráfego, manobrabilidade, mar, calado e radar.",
+        "Regra 7: marcação sem variação apreciável e distância diminuindo = risco; na dúvida, existe.",
+        "Regra 8: manobra antecipada, franca e ampla; evitar pequenas alterações sucessivas; reduzir ou parar se preciso."
+      ],
+      "sources": [
+        {
+          "title": "RIPEAM-72: texto da Convenção em português (Decreto Legislativo nº 77/1974; promulgado pelo Decreto nº 80.068/1977)",
+          "author": "Congresso Nacional",
+          "country": "BR",
+          "url": "https://www2.camara.leg.br/legin/fed/decleg/1970-1979/decretolegislativo-77-31-outubro-1974-346396-convencao-1-pl.html"
+        },
+        {
+          "title": "Decreto nº 10.901/2021: promulga as emendas ao RIPEAM de 1981 a 2013",
+          "author": "Presidência da República",
+          "country": "BR",
+          "url": "https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/Decreto/D10901.htm"
+        },
+        {
+          "title": "COLREG: Convention on the International Regulations for Preventing Collisions at Sea, 1972",
+          "author": "IMO",
+          "country": "INT",
+          "url": "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
+        }
+      ]
+    },
+    {
+      "id": "ripeam-03-canais-ets",
+      "title": "Canais estreitos e esquemas de separação de tráfego",
+      "minutes": 8,
+      "objectives": [
+        "Aplicar a Regra 9 em canais estreitos",
+        "Usar os sinais de ultrapassagem e de curva",
+        "Navegar ou cruzar um esquema de separação de tráfego (Regra 10)"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Canais de acesso a portos são justamente onde o amador encontra navios grandes. As Regras 9 e 10 organizam esse convívio e são cobradas com frequência."
+        },
+        {
+          "type": "h",
+          "text": "Regra 9: canais estreitos"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Navegue **tão perto quanto seguro do limite do canal que fica a seu boreste**.",
+            "Embarcação de **menos de 20 m** ou **a vela** não deve **impedir** a passagem de quem só pode navegar com segurança dentro do canal.",
+            "Embarcação **engajada na pesca** não deve impedir a passagem de qualquer outra que navegue no canal.",
+            "Não cruze o canal se isso impedir a passagem de quem só pode navegar nele; ela pode usar o sinal de **dúvida** (5 apitos curtos).",
+            "Evite **fundear** em canal estreito."
+          ]
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"var(--fig-shallow)\"/><path d=\"M0,0H70V200H0Z\" fill=\"var(--fig-land)\"/><path d=\"M250,0H320V200H250Z\" fill=\"var(--fig-land)\"/><path d=\"M160,0V200\" stroke=\"var(--fig-muted)\" stroke-dasharray=\"6 6\" fill=\"none\"/><g transform=\"translate(215,140) rotate(0) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><text x=\"193\" y=\"146\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">A</text><path d=\"M215,116L215,80\" stroke=\"var(--fig-accent)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"215,80 218.1,87.4 211.9,87.4\" fill=\"var(--fig-accent)\"/><g transform=\"translate(105,60) rotate(180) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><text x=\"127\" y=\"66\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">B</text><path d=\"M105,84L105,120\" stroke=\"var(--fig-accent)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"105,120 101.9,112.6 108.1,112.6\" fill=\"var(--fig-accent)\"/><text x=\"160\" y=\"194\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Cada uma pelo lado de boreste do canal</text></svg>",
+          "caption": "Em canal estreito, cada embarcação se mantém junto ao limite de boreste.",
+          "alt": "Canal visto de cima com linha central tracejada. A sobe pelo lado direito; B desce pelo lado direito dela, que é o esquerdo da figura."
+        },
+        {
+          "type": "h",
+          "text": "Ultrapassagem e curvas no canal"
+        },
+        {
+          "type": "p",
+          "text": "Se a ultrapassagem só for possível com a colaboração da alcançada, a que quer ultrapassar pede com o apito e a alcançada responde (Regras 9 e e 34 c). A obrigação de se manter afastada continua sendo da que alcança (Regra 13)."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 162\"><text x=\"152\" y=\"28\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Passar por boreste</text><rect x=\"160\" y=\"20\" width=\"40\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"206\" y=\"20\" width=\"40\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"252\" y=\"20\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><text x=\"152\" y=\"56\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Passar por bombordo</text><rect x=\"160\" y=\"48\" width=\"40\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"206\" y=\"48\" width=\"40\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"252\" y=\"48\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"267\" y=\"48\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><text x=\"152\" y=\"84\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">De acordo</text><rect x=\"160\" y=\"76\" width=\"40\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"206\" y=\"76\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"221\" y=\"76\" width=\"40\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"267\" y=\"76\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><text x=\"152\" y=\"112\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Em dúvida</text><rect x=\"160\" y=\"104\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"175\" y=\"104\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"190\" y=\"104\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"205\" y=\"104\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"220\" y=\"104\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><text x=\"152\" y=\"140\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Curva sem visão</text><rect x=\"160\" y=\"132\" width=\"40\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/></svg>",
+          "caption": "Sinais em canal estreito. Barra longa: apito longo (4 a 6 s). Barra curta: apito curto (cerca de 1 s).",
+          "alt": "Sequências de apitos: dois longos e um curto, ultrapassar por boreste; dois longos e dois curtos, por bombordo; longo curto longo curto, de acordo; cinco curtos, dúvida; um longo, curva."
+        },
+        {
+          "type": "p",
+          "text": "Ao se aproximar de uma **curva** ou trecho onde outras embarcações possam estar ocultas por obstáculos, dê **um apito longo**; quem estiver do outro lado e ouvir responde com **um apito longo** (Regra 34 e)."
+        },
+        {
+          "type": "mnemonic",
+          "text": "**De acordo = letra C em Morse (— · — ·)**",
+          "explain": "Longo, curto, longo, curto. \"C\" de \"Concordo\"."
+        },
+        {
+          "type": "h",
+          "text": "Regra 10: esquemas de separação de tráfego"
+        },
+        {
+          "type": "p",
+          "text": "Os **ETS** (esquemas de separação de tráfego) são adotados pela IMO em áreas de tráfego denso: vias de mão única separadas por uma **zona de separação**. As regras principais:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Navegue na via apropriada, **no sentido geral do tráfego**, afastado da zona de separação.",
+            "Entre e saia, em geral, pelas **extremidades**; se pelo lado, com o menor ângulo possível.",
+            "Evite **cruzar** vias; se necessário, cruze com a **proa** o mais perto possível de **90°** com o sentido do tráfego.",
+            "Não use a **zona de tráfego costeiro** quando puder usar a via; embarcações de **menos de 20 m**, **a vela** e **de pesca** podem usá-la.",
+            "Embarcação de menos de 20 m, a vela ou engajada na pesca **não deve impedir** quem segue na via.",
+            "Evite fundear no ETS ou perto de suas extremidades. Quem não usa o esquema deve evitá-lo com a maior margem possível."
+          ]
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"0\" y=\"30\" width=\"320\" height=\"140\" fill=\"var(--fig-shallow)\"/><rect x=\"0\" y=\"88\" width=\"320\" height=\"24\" fill=\"var(--fig-accent)\" fill-opacity=\"0.25\"/><path d=\"M40,60L120,60\" stroke=\"var(--fig-muted)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"120,60 112.6,63.1 112.6,56.9\" fill=\"var(--fig-muted)\"/><path d=\"M280,140L200,140\" stroke=\"var(--fig-muted)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"200,140 207.4,136.9 207.4,143.1\" fill=\"var(--fig-muted)\"/><text x=\"160\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">zona de separação</text><g transform=\"translate(220,60) rotate(90) scale(0.8)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><g transform=\"translate(90,140) rotate(270) scale(0.8)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><g transform=\"translate(160,184) rotate(0) scale(0.8)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><path d=\"M160,168L160,20\" stroke=\"var(--fig-accent)\" stroke-width=\"2.2\" fill=\"none\"/><polygon points=\"160,20 163.1,27.4 156.9,27.4\" fill=\"var(--fig-accent)\"/><text x=\"236\" y=\"22\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">cruzar com proa a 90°</text><text x=\"46\" y=\"22\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">via de tráfego</text></svg>",
+          "caption": "ETS: vias de sentidos opostos separadas por uma zona. Quem cruza aponta a proa a 90° do tráfego, mesmo que a corrente o faça derivar.",
+          "alt": "Duas vias horizontais com setas opostas e uma faixa central de separação. Um barco embaixo atravessa verticalmente, com a proa perpendicular às vias."
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "Proa, não rumo no fundo",
+          "text": "A regra fala do **aproamento** perpendicular, para que os outros vejam claramente sua intenção e você passe o menor tempo na via. Com corrente, o rumo no fundo pode ficar oblíquo; isso é aceito."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Canal da Mancha",
+          "text": "O ETS de Dover, o mais movimentado do mundo, é o exemplo clássico dos cursos RYA: veleiros cruzam com proa a 90° e muitas vezes são lembrados pelo VTS de que \"não devem impedir\". No Brasil há esquemas de tráfego nas aproximações de alguns portos; confira a carta.",
+          "country": "UK"
+        },
+        {
+          "type": "example",
+          "title": "Cruzando o canal de acesso",
+          "given": [
+            "Seu veleiro de 11 m precisa atravessar o canal de acesso a Santos; um navio graneleiro desce o canal a 1 milha."
+          ],
+          "steps": [
+            "O navio só pode navegar com segurança dentro do canal.",
+            "Você tem menos de 20 m e é veleiro: não deve impedir a passagem dele (Regra 9 b e d).",
+            "Cruze só se houver tempo de sobra, o mais perpendicular possível; senão, espere fora do canal."
+          ],
+          "answer": "Aguarde ou cruze cedo e perpendicularmente; quem não deve impedir é você, mesmo que o navio esteja a seu boreste."
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "title": "Pontos que caem",
+          "text": "Manter o lado de boreste do canal; menos de 20 m e veleiros não devem impedir; cruzar ETS com proa a 90°; os apitos LLS e LLSS."
+        }
+      ],
+      "keyPoints": [
+        "Canal estreito: navegar junto ao limite de boreste; evitar fundear.",
+        "Menos de 20 m, veleiros e pesqueiros não devem impedir quem só navega no canal ou na via.",
+        "Ultrapassar por boreste: 2 longos + 1 curto; por bombordo: 2 longos + 2 curtos; de acordo: longo-curto-longo-curto.",
+        "Curva sem visão: 1 apito longo, respondido com 1 longo.",
+        "ETS: seguir o sentido da via; cruzar com proa a 90°."
+      ],
+      "sources": [
+        {
+          "title": "RIPEAM-72: texto da Convenção em português (Decreto Legislativo nº 77/1974; promulgado pelo Decreto nº 80.068/1977)",
+          "author": "Congresso Nacional",
+          "country": "BR",
+          "url": "https://www2.camara.leg.br/legin/fed/decleg/1970-1979/decretolegislativo-77-31-outubro-1974-346396-convencao-1-pl.html"
+        },
+        {
+          "title": "Decreto nº 10.901/2021: promulga as emendas ao RIPEAM de 1981 a 2013",
+          "author": "Presidência da República",
+          "country": "BR",
+          "url": "https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/Decreto/D10901.htm"
+        },
+        {
+          "title": "COLREG: Convention on the International Regulations for Preventing Collisions at Sea, 1972",
+          "author": "IMO",
+          "country": "INT",
+          "url": "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
+        }
+      ]
+    },
+    {
+      "id": "ripeam-04-encontros",
+      "title": "Encontros no visual: vela, ultrapassagem, roda a roda e cruzamento",
+      "minutes": 11,
+      "objectives": [
+        "Decidir quem manobra entre dois veleiros (Regra 12)",
+        "Identificar ultrapassagem, roda a roda e rumos cruzados (Regras 13 a 15)",
+        "Saber o que fazem a embarcação obrigada a manobrar e a que tem preferência (Regras 16 e 17)"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A Seção II vale quando as embarcações estão **no visual** uma da outra. Em cada encontro há uma **obrigada a manobrar** (give-way) e outra que **mantém rumo e velocidade** (stand-on). Esta lição cobre os casos entre embarcações da mesma categoria; a hierarquia entre categorias é a da lição seguinte."
+        },
+        {
+          "type": "h",
+          "text": "Regra 12: duas embarcações a vela"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Com o **vento de bordos diferentes**, a que recebe o vento por **bombordo** (bombordo amurado) se mantém fora do caminho.",
+            "Com o vento do **mesmo bordo**, a que está a **barlavento** se mantém fora do caminho da que está a sotavento.",
+            "Se a de bombordo amurado vê outra a barlavento e **não consegue saber** de que bordo ela recebe o vento, ela se mantém fora do caminho."
+          ]
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 194\"><rect x=\"4\" y=\"4\" width=\"152\" height=\"186\" rx=\"6\" fill=\"none\" stroke=\"var(--fig-line)\"/><rect x=\"164\" y=\"4\" width=\"152\" height=\"186\" rx=\"6\" fill=\"none\" stroke=\"var(--fig-line)\"/><path d=\"M80,14L80,44\" stroke=\"var(--fig-muted)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"80,44 76.9,36.6 83.1,36.6\" fill=\"var(--fig-muted)\"/><text x=\"102\" y=\"28\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">vento</text><g transform=\"translate(46,110) rotate(45) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/><path d=\"M0,-6L12,10\" stroke=\"var(--fig-ink)\" stroke-width=\"2.2\" fill=\"none\"/></g><text x=\"46\" y=\"150\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">BB amur.</text><g transform=\"translate(116,110) rotate(315) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/><path d=\"M0,-6L-12,10\" stroke=\"var(--fig-ink)\" stroke-width=\"2.2\" fill=\"none\"/></g><text x=\"116\" y=\"150\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">BE amur.</text><text x=\"80\" y=\"176\" font-family=\"inherit\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Bombordo amurado</text><text x=\"80\" y=\"189\" font-family=\"inherit\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">manobra</text><path d=\"M240,14L240,44\" stroke=\"var(--fig-muted)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"240,44 236.9,36.6 243.1,36.6\" fill=\"var(--fig-muted)\"/><text x=\"262\" y=\"28\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">vento</text><g transform=\"translate(240,76) rotate(90) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/><path d=\"M0,-6L12,10\" stroke=\"var(--fig-ink)\" stroke-width=\"2.2\" fill=\"none\"/></g><text x=\"240\" y=\"54\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">barlavento</text><g transform=\"translate(240,140) rotate(90) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/><path d=\"M0,-6L12,10\" stroke=\"var(--fig-ink)\" stroke-width=\"2.2\" fill=\"none\"/></g><text x=\"240\" y=\"164\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">sotavento</text><text x=\"240\" y=\"185\" font-family=\"inherit\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Barlavento manobra</text></svg>",
+          "caption": "Os dois casos da Regra 12. O bordo de barlavento é o oposto àquele em que está caçada a vela grande.",
+          "alt": "Dois quadros com vento soprando de cima. No primeiro, um veleiro bombordo amurado e outro boreste amurado; o bombordo amurado manobra. No segundo, dois veleiros com o mesmo amurado, um a barlavento e outro a sotavento; o de barlavento manobra."
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "Bordo de barlavento",
+          "text": "Para a Regra 12, o bordo de barlavento é o **oposto àquele em que está a vela grande** (num navio de velas redondas, a maior vela latina). No popa rasa, olhe a retranca: se ela está a boreste, o barco é bombordo amurado."
+        },
+        {
+          "type": "h",
+          "text": "Regra 13: ultrapassagem"
+        },
+        {
+          "type": "p",
+          "text": "Está **alcançando** quem se aproxima de outra vindo de uma direção **mais de 22,5° para ré do través** dela: à noite, só veria a **luz de alcançado**, nenhuma luz de bordo. Quem alcança se mantém fora do caminho, **qualquer que seja o tipo de embarcação** (um veleiro alcançando uma lancha é quem manobra). Na dúvida, considere-se alcançando."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 206\"><path d=\"M160,80L252.4,118.3A100,100 0 0 1 67.6,118.3Z\" fill=\"var(--fig-accent)\" fill-opacity=\"0.16\"/><path d=\"M202.5,97.6A46,46 0 0 1 117.5,97.6\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"6.6\"/><path d=\"M202.5,97.6A46,46 0 0 1 117.5,97.6\" fill=\"none\" stroke=\"var(--fig-white)\" stroke-width=\"5\"/><g transform=\"translate(160,80) rotate(0) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><path d=\"M60,80H260\" stroke=\"var(--fig-muted)\" stroke-dasharray=\"3 3\" fill=\"none\"/><text x=\"272\" y=\"84\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">través</text><text x=\"222\" y=\"150\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">22,5°</text><text x=\"98\" y=\"150\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">22,5°</text><g transform=\"translate(160,176) rotate(0) scale(0.8)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-accent)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><text x=\"214\" y=\"184\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">quem vem daqui</text><text x=\"214\" y=\"198\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">está alcançando</text></svg>",
+          "caption": "O setor de ultrapassagem coincide com o arco da luz de alcançado: 135°, de 22,5° por ante-a-ré do través de um bordo ao outro.",
+          "alt": "Navio visto de cima com a linha do través e um setor sombreado de 135° pela popa. Uma embarcação nesse setor, vinda de trás, está alcançando."
+        },
+        {
+          "type": "p",
+          "text": "Uma vez alcançando, sempre alcançando: mudanças posteriores de marcação **não** transformam a situação em cruzamento, até a ultrapassagem terminar e as embarcações estarem bem safas."
+        },
+        {
+          "type": "h",
+          "text": "Regra 14: roda a roda"
+        },
+        {
+          "type": "p",
+          "text": "Duas embarcações de **propulsão mecânica** em rumos **opostos ou quase opostos**, com risco de abalroamento: **cada uma guina para boreste** e passam bombordo com bombordo. À noite, cada uma vê as **luzes de mastro enfiadas** (ou quase) e **as duas luzes de bordos**. Na dúvida, considere roda a roda."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><g transform=\"translate(160,170) rotate(0) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><text x=\"180\" y=\"174\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">A</text><g transform=\"translate(160,40) rotate(180) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><text x=\"140\" y=\"44\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">B</text><path d=\"M160,150Q164,110 196,92\" stroke=\"var(--fig-accent)\" stroke-width=\"2.2\" fill=\"none\"/><path d=\"M190,95L200,90\" stroke=\"var(--fig-accent)\" stroke-width=\"2.2\" fill=\"none\"/><polygon points=\"200,90 194.8,96.1 192,90.5\" fill=\"var(--fig-accent)\"/><path d=\"M160,60Q156,100 124,118\" stroke=\"var(--fig-accent)\" stroke-width=\"2.2\" fill=\"none\"/><path d=\"M130,115L120,120\" stroke=\"var(--fig-accent)\" stroke-width=\"2.2\" fill=\"none\"/><polygon points=\"120,120 125.2,113.9 128,119.5\" fill=\"var(--fig-accent)\"/><text x=\"260\" y=\"110\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Ambas guinam</text><text x=\"260\" y=\"126\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">para boreste</text></svg>",
+          "caption": "Roda a roda: as duas guinam para boreste e passam por bombordo uma da outra.",
+          "alt": "Dois navios frente a frente; cada um com seta curva para a sua direita."
+        },
+        {
+          "type": "h",
+          "text": "Regra 15: rumos cruzados"
+        },
+        {
+          "type": "p",
+          "text": "Duas embarcações de **propulsão mecânica** em rumos cruzados com risco de abalroamento: **quem tem a outra por boreste** se mantém fora do caminho e, se possível, **evita cruzar a proa** dela (passa pela popa)."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><g transform=\"translate(100,160) rotate(0) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><text x=\"80\" y=\"164\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">A</text><path d=\"M100,140L100,70\" stroke=\"var(--fig-muted)\" stroke-width=\"1.4\" fill=\"none\" stroke-dasharray=\"4 3\"/><polygon points=\"100,70 103.1,77.4 96.9,77.4\" fill=\"var(--fig-muted)\"/><g transform=\"translate(230,70) rotate(270) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><text x=\"230\" y=\"100\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">B</text><path d=\"M210,70L130,70\" stroke=\"var(--fig-muted)\" stroke-width=\"1.4\" fill=\"none\" stroke-dasharray=\"4 3\"/><polygon points=\"130,70 137.4,66.9 137.4,73.1\" fill=\"var(--fig-muted)\"/><path d=\"M100,140Q108,110 150,104Q210,100 250,96\" stroke=\"var(--fig-accent)\" stroke-width=\"2.2\" fill=\"none\"/><path d=\"M244,97L256,96\" stroke=\"var(--fig-accent)\" stroke-width=\"2.2\" fill=\"none\"/><polygon points=\"256,96 248.9,99.7 248.4,93.5\" fill=\"var(--fig-accent)\"/><text x=\"150\" y=\"150\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">A vê B por boreste:</text><text x=\"150\" y=\"166\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">A manobra e passa</text><text x=\"150\" y=\"182\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">pela popa de B</text></svg>",
+          "caption": "A vê B por boreste: A é a obrigada a manobrar e passa pela popa de B.",
+          "alt": "Navio A subindo e navio B vindo da direita para a esquerda. A faz curva para boreste e passa por trás de B."
+        },
+        {
+          "type": "mnemonic",
+          "text": "**Se a boreste o encarnado aparecer, é você quem deve ceder.**",
+          "explain": "À noite, quem vê a luz encarnada (bombordo) da outra pelo seu boreste é a obrigada a manobrar. Quem vê a luz verde dela segue, atento."
+        },
+        {
+          "type": "h",
+          "text": "Regras 16 e 17: o que cada uma faz"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Obrigada a manobrar (16)",
+            "Que tem preferência (17)"
+          ],
+          "rows": [
+            [
+              "Manobra **cedo e substancialmente** para ficar bem safa",
+              "**Mantém rumo e velocidade**"
+            ],
+            [
+              "Prefere passar pela popa da outra",
+              "**Pode** manobrar sozinha assim que perceber que a outra não está manobrando"
+            ],
+            [
+              "Continua obrigada mesmo se a outra manobrar",
+              "**Deve** manobrar se a colisão não puder ser evitada só pela outra"
+            ],
+            [
+              "",
+              "Em cruzamento, se possível **não guinar para bombordo** para quem está a seu bombordo"
+            ]
+          ],
+          "caption": "Regras 16 e 17."
+        },
+        {
+          "type": "example",
+          "title": "Lancha × veleiro alcançando",
+          "given": [
+            "Seu veleiro, a 7 nós, se aproxima por 160° relativos de uma lancha de pesca de corrico que anda a 4 nós."
+          ],
+          "steps": [
+            "Você vem de mais de 22,5° por ante-a-ré do través dela: está alcançando (Regra 13).",
+            "A Regra 13 prevalece sobre a hierarquia da Regra 18.",
+            "A lancha de corrico nem é \"engajada na pesca\"."
+          ],
+          "answer": "O veleiro, que está alcançando, é quem se mantém fora do caminho."
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "title": "Pegadinhas",
+          "text": "A Regra 15 e a 14 são entre **propulsão mecânica**. Veleiro × lancha em rumos cruzados é Regra 18 (a lancha manobra), a menos que o veleiro esteja alcançando. E a que tem preferência **não fica passiva**: deve agir quando a colisão se torna inevitável pela manobra da outra."
+        }
+      ],
+      "keyPoints": [
+        "Vela × vela: bombordo amurado manobra; mesmo bordo, barlavento manobra.",
+        "Alcançando: mais de 22,5° por ante-a-ré do través; quem alcança manobra, qualquer que seja o tipo.",
+        "Roda a roda (propulsão mecânica): ambas guinam para boreste.",
+        "Cruzamento (propulsão mecânica): quem vê a outra por boreste manobra e evita cruzar a proa.",
+        "A que tem preferência mantém rumo e velocidade, pode agir se a outra não age e deve agir para evitar a colisão."
+      ],
+      "sources": [
+        {
+          "title": "RIPEAM-72: texto da Convenção em português (Decreto Legislativo nº 77/1974; promulgado pelo Decreto nº 80.068/1977)",
+          "author": "Congresso Nacional",
+          "country": "BR",
+          "url": "https://www2.camara.leg.br/legin/fed/decleg/1970-1979/decretolegislativo-77-31-outubro-1974-346396-convencao-1-pl.html"
+        },
+        {
+          "title": "Decreto nº 10.901/2021: promulga as emendas ao RIPEAM de 1981 a 2013",
+          "author": "Presidência da República",
+          "country": "BR",
+          "url": "https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/Decreto/D10901.htm"
+        },
+        {
+          "title": "COLREG: Convention on the International Regulations for Preventing Collisions at Sea, 1972",
+          "author": "IMO",
+          "country": "INT",
+          "url": "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
+        }
+      ]
+    },
+    {
+      "id": "ripeam-05-hierarquia-visibilidade",
+      "title": "Responsabilidades entre embarcações e visibilidade restrita",
+      "minutes": 8,
+      "objectives": [
+        "Aplicar a hierarquia da Regra 18",
+        "Saber como agir em visibilidade restrita (Regra 19)"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A **Regra 18** diz quem se mantém fora do caminho de quem quando as embarcações são de **tipos diferentes** e estão no visual. Ela vale \"exceto quando disposto em contrário pelas Regras 9, 10 e 13\": em canal estreito, ETS e ultrapassagem, aquelas regras mandam."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-6 -4 332 204\"><text x=\"160\" y=\"14\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">quem está acima tem preferência sobre quem está abaixo</text><rect x=\"10\" y=\"24\" width=\"300\" height=\"24\" rx=\"4\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.4\"/><text x=\"160\" y=\"41\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Sem governo  •  Manobra restrita</text><rect x=\"25\" y=\"52\" width=\"270\" height=\"24\" rx=\"4\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.4\"/><text x=\"160\" y=\"69\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Restrita pelo calado (não impedir)</text><rect x=\"40\" y=\"80\" width=\"240\" height=\"24\" rx=\"4\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\"/><text x=\"160\" y=\"97\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Engajada na pesca</text><rect x=\"55\" y=\"108\" width=\"210\" height=\"24\" rx=\"4\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\"/><text x=\"160\" y=\"125\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">A vela</text><rect x=\"70\" y=\"136\" width=\"180\" height=\"24\" rx=\"4\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\"/><text x=\"160\" y=\"153\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Propulsão mecânica</text><rect x=\"85\" y=\"164\" width=\"150\" height=\"24\" rx=\"4\" fill=\"none\" stroke=\"var(--fig-muted)\" stroke-width=\"1.4\"/><text x=\"160\" y=\"181\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Hidroavião  •  WIG</text></svg>",
+          "caption": "A escada da Regra 18: cada degrau se mantém fora do caminho dos que estão acima.",
+          "alt": "Pirâmide invertida de faixas: no topo sem governo e manobra restrita; depois restrita pelo calado, com a nota não impedir; pesca; vela; propulsão mecânica; e por último hidroavião e WIG."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Em movimento, a...",
+            "se mantém fora do caminho de"
+          ],
+          "rows": [
+            [
+              "Propulsão mecânica",
+              "Sem governo, manobra restrita, engajada na pesca, a vela"
+            ],
+            [
+              "A vela",
+              "Sem governo, manobra restrita, engajada na pesca"
+            ],
+            [
+              "Engajada na pesca",
+              "Sem governo, manobra restrita (quanto possível)"
+            ],
+            [
+              "Qualquer outra (exceto sem governo e manobra restrita)",
+              "**Evita impedir** a restrita pelo calado que exibe os sinais da Regra 28"
+            ],
+            [
+              "Hidroavião na água",
+              "Todas, em geral"
+            ],
+            [
+              "WIG decolando, pousando ou em voo rasante",
+              "Todas, e não interfere com a navegação; na água, segue as regras de propulsão mecânica"
+            ]
+          ],
+          "caption": "Regra 18."
+        },
+        {
+          "type": "mnemonic",
+          "text": "**Só Rei Chega Primeiro; Vassalo Manobra.**",
+          "explain": "Sem governo, Restrita (manobra), Calado, Pesca, Vela, Motor: da maior para a menor preferência. Hidroavião e WIG ficam fora da fila, cedendo a todos."
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "Calado: \"não impedir\" não é \"manter-se fora do caminho\"",
+          "text": "A restrita pelo calado não ganha preferência plena: as outras devem **evitar impedir** sua passagem, e ela mesma deve navegar com **cuidado redobrado**. Se o risco se instala, as regras de manobra continuam valendo."
+        },
+        {
+          "type": "p",
+          "text": "Repare que a **lancha de recreio** está no degrau de baixo: cede ao veleiro, ao pesqueiro em faina e aos navios restritos. O **veleiro** cede ao pesqueiro em faina e aos restritos, e, com menos de 20 m, não deve impedir navios em canais e ETS."
+        },
+        {
+          "type": "h",
+          "text": "Regra 19: visibilidade restrita"
+        },
+        {
+          "type": "p",
+          "text": "A Regra 19 vale para embarcações que **não estão no visual** uma da outra, navegando dentro ou perto de área de visibilidade restrita. Aqui **não existe preferência**: não há \"obrigada a manobrar\" nem \"que mantém rumo\". Todas agem para evitar a situação de muito perto."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Navegue a **velocidade segura** adaptada à visibilidade; propulsão mecânica com **máquinas prontas** para manobra imediata.",
+            "Quem detecta outra **só pelo radar** avalia se há situação de muito perto ou risco e, se houver, manobra **com antecedência**.",
+            "Se a manobra for guinada, evite: **guinar para bombordo** por embarcação **avante do través** (exceto a que está sendo alcançada); e **guinar na direção** de embarcação **no través ou por ante-a-ré** dele.",
+            "Ao ouvir **por ante-avante do través** o sinal de cerração de outra, ou não conseguir evitar situação de muito perto com embarcação avante do través: **reduza a velocidade ao mínimo de governo** e, se necessário, **pare**. Navegue com extrema cautela até o perigo passar."
+          ]
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 206\"><path d=\"M60,110H260\" stroke=\"var(--fig-muted)\" stroke-dasharray=\"3 3\" fill=\"none\"/><g transform=\"translate(160,110) rotate(0) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><g transform=\"translate(220,30) rotate(200) scale(0.7)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-muted)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><text x=\"244\" y=\"26\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">avante</text><text x=\"244\" y=\"40\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">do través</text><path d=\"M160,90Q150,60 120,48\" stroke=\"var(--fig-red)\" stroke-width=\"2\" fill=\"none\"/><text x=\"92\" y=\"34\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-red)\">evite: guinar</text><text x=\"92\" y=\"48\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-red)\">para bombordo</text><g transform=\"translate(250,150) rotate(300) scale(0.7)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-muted)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><text x=\"240\" y=\"186\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">no través ou por ante-a-ré:</text><text x=\"240\" y=\"200\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">não guine na direção dela</text><text x=\"50\" y=\"124\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">través</text></svg>",
+          "caption": "Regra 19(d): com alvo avante do través, não guine para bombordo; com alvo no través ou por ante-a-ré, não guine na direção dele.",
+          "alt": "Navio ao centro com linha de través. Um alvo avante a boreste e a advertência evite guinar para bombordo. Outro alvo por ante-a-ré e a advertência não guine na direção dela."
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "Ouviu o apito à proa?",
+          "text": "Ouviu sinal de cerração **por ante-avante do través** e não sabe onde está a outra: **reduza ao mínimo de governo**, pare se necessário, e só prossiga com extrema cautela. É a pergunta mais comum sobre a Regra 19."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Radar não é visual",
+          "text": "Os cursos RYA e da USCG insistem: um alvo visto só no radar **não está no visual**. Mesmo que pareça um cruzamento \"por boreste\", a Regra 15 não se aplica; vale a Regra 19.",
+          "country": "UK"
+        },
+        {
+          "type": "p",
+          "text": "Em visibilidade restrita, as luzes continuam acesas (Regra 20) e os sinais de cerração da Regra 35 passam a ser obrigatórios. Use também o radar, o AIS e a escuta no VHF."
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "title": "Como cai",
+          "text": "Ordem da Regra 18 (lancha cede ao veleiro; veleiro cede ao pesqueiro em faina); a exceção das Regras 9, 10 e 13; e a ausência de preferência em visibilidade restrita."
+        }
+      ],
+      "keyPoints": [
+        "Regra 18: propulsão mecânica cede a sem governo, manobra restrita, pesca e vela; vela cede a sem governo, manobra restrita e pesca; pesca cede a sem governo e manobra restrita.",
+        "Todos (menos sem governo e manobra restrita) evitam impedir a restrita pelo calado.",
+        "As Regras 9, 10 e 13 prevalecem sobre a 18.",
+        "Regra 19: não há preferência; evite guinar para bombordo por alvo avante do través e na direção de alvo no través ou por ante-a-ré.",
+        "Sinal de cerração ouvido por ante-avante do través: reduzir ao mínimo de governo e, se preciso, parar."
+      ],
+      "sources": [
+        {
+          "title": "RIPEAM-72: texto da Convenção em português (Decreto Legislativo nº 77/1974; promulgado pelo Decreto nº 80.068/1977)",
+          "author": "Congresso Nacional",
+          "country": "BR",
+          "url": "https://www2.camara.leg.br/legin/fed/decleg/1970-1979/decretolegislativo-77-31-outubro-1974-346396-convencao-1-pl.html"
+        },
+        {
+          "title": "Decreto nº 10.901/2021: promulga as emendas ao RIPEAM de 1981 a 2013",
+          "author": "Presidência da República",
+          "country": "BR",
+          "url": "https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/Decreto/D10901.htm"
+        },
+        {
+          "title": "COLREG: Convention on the International Regulations for Preventing Collisions at Sea, 1972",
+          "author": "IMO",
+          "country": "INT",
+          "url": "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
+        }
+      ]
+    },
+    {
+      "id": "ripeam-06-luzes-propulsao-vela",
+      "title": "Luzes: arcos, alcances, propulsão mecânica e vela",
+      "minutes": 11,
+      "objectives": [
+        "Conhecer os arcos e alcances das luzes (Regras 21 e 22)",
+        "Identificar uma embarcação de propulsão mecânica pelo aspecto das luzes (Regra 23)",
+        "Identificar veleiros e embarcações a remo à noite (Regra 25)"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A Parte C manda exibir as luzes **do pôr ao nascer do sol** e também de dia em **visibilidade restrita**; as **marcas** (formas pretas) são exibidas **de dia** (Regra 20). Nenhuma outra luz que possa ser confundida com as prescritas deve ser mostrada."
+        },
+        {
+          "type": "h",
+          "text": "Regra 21: definições e arcos"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Luz",
+            "Cor",
+            "Arco"
+          ],
+          "rows": [
+            [
+              "De mastro",
+              "Branca",
+              "**225°**: da proa até 22,5° por ante-a-ré do través de cada bordo"
+            ],
+            [
+              "De bordos",
+              "Verde a boreste, encarnada a bombordo",
+              "**112,5°** cada: da proa até 22,5° por ante-a-ré do través"
+            ],
+            [
+              "De alcançado",
+              "Branca",
+              "**135°**: pela popa, 67,5° para cada bordo"
+            ],
+            [
+              "De reboque",
+              "**Amarela**",
+              "135°, como a de alcançado"
+            ],
+            [
+              "Circular",
+              "Qualquer",
+              "**360°**"
+            ],
+            [
+              "Intermitente",
+              "Qualquer",
+              "120 ou mais lampejos por minuto"
+            ]
+          ],
+          "caption": "Regra 21. Em embarcação de menos de 20 m as luzes de bordos podem ser combinadas numa lanterna."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-11 -4 335 218\"><path d=\"M160,110L160,36A74,74 0 0 1 228.4,138.3Z\" fill=\"var(--fig-green)\" fill-opacity=\"0.55\"/><path d=\"M160,110L91.6,138.3A74,74 0 0 1 160,36Z\" fill=\"var(--fig-red)\" fill-opacity=\"0.55\"/><path d=\"M160,110L213.6,132.2A58,58 0 0 1 106.4,132.2Z\" fill=\"var(--fig-white)\" fill-opacity=\"1\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M76.9,144.4A90,90 0 1 1 243.1,144.4\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"6.6\"/><path d=\"M76.9,144.4A90,90 0 1 1 243.1,144.4\" fill=\"none\" stroke=\"var(--fig-white)\" stroke-width=\"5\"/><g transform=\"translate(160,110) rotate(0) scale(0.9)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><text x=\"160\" y=\"12\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">mastro 225°</text><text x=\"270\" y=\"76\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">boreste</text><text x=\"270\" y=\"90\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">112,5°</text><text x=\"50\" y=\"76\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">bombordo</text><text x=\"50\" y=\"90\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">112,5°</text><text x=\"160\" y=\"204\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">alcançado 135°</text></svg>",
+          "caption": "Os arcos fecham o círculo: 112,5 + 112,5 + 135 = 360°. A de mastro cobre o mesmo setor das duas de bordos juntas (225°).",
+          "alt": "Embarcação vista de cima. Setor verde de 112,5° à direita, encarnado de 112,5° à esquerda, branco de 135° pela popa e um arco branco externo de 225° pela proa, marcado mastro."
+        },
+        {
+          "type": "mnemonic",
+          "text": "**Encarnado à Esquerda.**",
+          "explain": "Luz encarnada no bordo esquerdo (bombordo). Verde a boreste."
+        },
+        {
+          "type": "h",
+          "text": "Regra 22: alcances mínimos"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Luz",
+            "≥ 50 m",
+            "12 a 50 m",
+            "< 12 m"
+          ],
+          "rows": [
+            [
+              "Mastro",
+              "6 M",
+              "5 M (3 M se < 20 m)",
+              "2 M"
+            ],
+            [
+              "Bordos",
+              "3 M",
+              "2 M",
+              "1 M"
+            ],
+            [
+              "Alcançado",
+              "3 M",
+              "2 M",
+              "2 M"
+            ],
+            [
+              "Reboque",
+              "3 M",
+              "2 M",
+              "2 M"
+            ],
+            [
+              "Circular",
+              "3 M",
+              "2 M",
+              "2 M"
+            ]
+          ],
+          "caption": "Visibilidade mínima das luzes (Regra 22). Objeto rebocado parcialmente submerso: luz circular branca de 3 M."
+        },
+        {
+          "type": "h",
+          "text": "Regra 23: propulsão mecânica em movimento"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Luz de mastro avante**.",
+            "**Segunda luz de mastro** a ré e mais alta: obrigatória com **50 m ou mais**; opcional abaixo disso.",
+            "**Luzes de bordos** e **luz de alcançado**.",
+            "Aerobarco sem deslocamento (colchão de ar): mais uma **circular amarela intermitente**. WIG decolando, pousando ou em voo rasante: mais uma **circular encarnada intermitente de alta intensidade**."
+          ]
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 196\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><path d=\"M120,140L128,124H192L200,140Z\" fill=\"none\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><circle cx=\"160\" cy=\"100\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"100\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"160\" cy=\"72\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"72\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"118\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"118\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-green)\"/><circle cx=\"202\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"202\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-red)\"/><text x=\"160\" y=\"190\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">De proa: mastros enfiados, dois bordos</text></svg>",
+          "caption": "Navio de 50 m ou mais visto de proa: é roda a roda (Regra 14).",
+          "alt": "Painel noturno: duas luzes brancas em linha vertical no centro, a de cima mais alta; verde à esquerda e encarnada à direita."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 196\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><path d=\"M50,140L66,124H246L264,140Z\" fill=\"none\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><circle cx=\"100\" cy=\"96\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"100\" cy=\"96\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"205\" cy=\"64\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"205\" cy=\"64\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"162\" cy=\"124\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"162\" cy=\"124\" r=\"4.2\" fill=\"var(--fig-red)\"/><text x=\"160\" y=\"190\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Pelo bombordo dele: proa à esquerda</text></svg>",
+          "caption": "Vendo a luz encarnada, você está no bombordo dele. A luz de mastro mais baixa (de vante) indica para onde ele aponta.",
+          "alt": "Painel noturno: luz branca baixa à esquerda, branca alta à direita e encarnada no meio, mais embaixo."
+        },
+        {
+          "type": "p",
+          "text": "A posição relativa das duas luzes de mastro mostra o **aproamento**: a de vante é a mais baixa. Se as duas estão \"abrindo\" para a sua esquerda, ele aponta para a sua esquerda. Pela popa você vê **só a luz de alcançado** branca; as de mastro e de bordos não aparecem."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Embarcação",
+            "Pode exibir"
+          ],
+          "rows": [
+            [
+              "< 12 m",
+              "Uma **luz circular branca** e luzes de bordos, em lugar das luzes da Regra 23(a)"
+            ],
+            [
+              "< 7 m e velocidade máxima ≤ 7 nós",
+              "Uma luz circular branca e, **se possível**, luzes de bordos"
+            ]
+          ],
+          "caption": "Pequenas embarcações de propulsão mecânica (Regra 23 d)."
+        },
+        {
+          "type": "h",
+          "text": "Regra 25: vela e remo"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Veleiro em movimento: **luzes de bordos e de alcançado**. **Nunca luz de mastro**, que o transformaria em embarcação a motor.",
+            "Com **menos de 20 m**: pode combinar as três numa **lanterna tricolor** no ou perto do tope do mastro.",
+            "Opcional: duas **circulares** no tope, **encarnada sobre verde**, além de bordos e alcançado, mas **não junto com a tricolor**.",
+            "Veleiro de **menos de 7 m** e embarcação **a remo**: se possível, as luzes acima; senão, **lanterna branca** pronta para mostrar a tempo.",
+            "Navegando a vela **com motor**: de dia, **cone com o vértice para baixo** avante."
+          ]
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"0\" y=\"0\" width=\"101.3\" height=\"132\" rx=\"8\" fill=\"var(--fig-black)\"/><path d=\"M8,116H93.3\" stroke=\"var(--fig-muted)\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"40.5\" cy=\"40\" r=\"8.3\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"40.5\" cy=\"40\" r=\"3.6\" fill=\"var(--fig-green)\"/><circle cx=\"60.8\" cy=\"40\" r=\"8.3\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"60.8\" cy=\"40\" r=\"3.6\" fill=\"var(--fig-red)\"/><text x=\"50.7\" y=\"150\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Tricolor de proa</text><rect x=\"109.3\" y=\"0\" width=\"101.3\" height=\"132\" rx=\"8\" fill=\"var(--fig-black)\"/><path d=\"M117.3,116H202.7\" stroke=\"var(--fig-muted)\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"160\" cy=\"30\" r=\"8.3\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"30\" r=\"3.6\" fill=\"var(--fig-red)\"/><circle cx=\"160\" cy=\"50\" r=\"8.3\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"50\" r=\"3.6\" fill=\"var(--fig-green)\"/><circle cx=\"139.7\" cy=\"96\" r=\"8.3\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"139.7\" cy=\"96\" r=\"3.6\" fill=\"var(--fig-green)\"/><circle cx=\"180.3\" cy=\"96\" r=\"8.3\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"180.3\" cy=\"96\" r=\"3.6\" fill=\"var(--fig-red)\"/><text x=\"160\" y=\"150\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Encarnada/verde</text><rect x=\"218.7\" y=\"0\" width=\"101.3\" height=\"132\" rx=\"8\" fill=\"var(--fig-black)\"/><path d=\"M226.7,116H312\" stroke=\"var(--fig-muted)\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"269.3\" cy=\"46\" r=\"8.3\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"269.3\" cy=\"46\" r=\"3.6\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"255.1\" cy=\"92\" r=\"8.3\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"255.1\" cy=\"92\" r=\"3.6\" fill=\"var(--fig-green)\"/><circle cx=\"283.5\" cy=\"92\" r=\"8.3\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"283.5\" cy=\"92\" r=\"3.6\" fill=\"var(--fig-red)\"/><text x=\"269.3\" y=\"150\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Lancha < 12 m</text></svg>",
+          "caption": "De proa: veleiro com tricolor; veleiro com encarnada sobre verde e luzes de bordos; lancha de menos de 12 m com circular branca e bordos.",
+          "alt": "Três painéis noturnos: verde e encarnada lado a lado no alto; encarnada sobre verde no alto com verde e encarnada embaixo; branca no alto com verde e encarnada embaixo."
+        },
+        {
+          "type": "mnemonic",
+          "text": "**Encarnado sobre verde, velejador na rede.**",
+          "explain": "As circulares opcionais do veleiro: encarnada em cima, verde embaixo (\"red over green, sailing machine\")."
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "Veleiro motorando à noite",
+          "text": "Com o motor ligado, o veleiro passa a exibir as luzes de **propulsão mecânica**: luz de mastro (branca, 225°), bordos e alcançado. Manter a tricolor acesa com o motor ligado é um erro comum e perigoso."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Inland",
+          "text": "Nas Inland Rules dos EUA, o veleiro de menos de 12 m motorando não é obrigado a mostrar o cone. No RIPEAM (internacional) a Regra 25(e) não tem exceção de tamanho.",
+          "country": "US"
+        }
+      ],
+      "keyPoints": [
+        "Mastro 225°, bordos 112,5° cada, alcançado 135°, reboque amarela 135°, circular 360°.",
+        "Alcances: mastro 6 M (≥ 50 m), 5 M (12 a 50 m; 3 M se < 20 m), 2 M (< 12 m).",
+        "Propulsão mecânica ≥ 50 m: duas luzes de mastro (a de ré mais alta), bordos e alcançado.",
+        "< 12 m: circular branca + bordos; < 7 m e ≤ 7 nós: circular branca e, se possível, bordos.",
+        "Veleiro: bordos e alcançado; tricolor só < 20 m; encarnada sobre verde opcional; motor ligado = cone com vértice para baixo."
+      ],
+      "sources": [
+        {
+          "title": "RIPEAM-72: texto da Convenção em português (Decreto Legislativo nº 77/1974; promulgado pelo Decreto nº 80.068/1977)",
+          "author": "Congresso Nacional",
+          "country": "BR",
+          "url": "https://www2.camara.leg.br/legin/fed/decleg/1970-1979/decretolegislativo-77-31-outubro-1974-346396-convencao-1-pl.html"
+        },
+        {
+          "title": "Decreto nº 10.901/2021: promulga as emendas ao RIPEAM de 1981 a 2013",
+          "author": "Presidência da República",
+          "country": "BR",
+          "url": "https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/Decreto/D10901.htm"
+        },
+        {
+          "title": "COLREG: Convention on the International Regulations for Preventing Collisions at Sea, 1972",
+          "author": "IMO",
+          "country": "INT",
+          "url": "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
+        },
+        {
+          "title": "Navigation Rules and Regulations Handbook (International e Inland)",
+          "author": "U.S. Coast Guard",
+          "country": "US",
+          "url": "https://www.navcen.uscg.gov/navigation-rules-amalgamated"
+        }
+      ]
+    },
+    {
+      "id": "ripeam-07-reboque-pesca",
+      "title": "Luzes e marcas de reboque, empurra e pesca",
+      "minutes": 9,
+      "objectives": [
+        "Reconhecer um rebocador e o reboque à noite e de dia (Regra 24)",
+        "Distinguir arrasto de outras pescas (Regra 26)"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Reboques e pesqueiros são os encontros noturnos mais traiçoeiros: o reboque tem um cabo invisível de centenas de metros, e o pesqueiro tem redes ou linhas na água. As luzes contam essa história."
+        },
+        {
+          "type": "h",
+          "text": "Regra 24: rebocando pela popa"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Em lugar da luz de mastro de vante: **duas luzes de mastro em linha vertical**; **três** se o comprimento do reboque (da popa do rebocador à popa do último rebocado) passar de **200 m**.",
+            "Luzes de bordos e luz de alcançado.",
+            "Uma **luz de reboque amarela** em linha vertical **acima da luz de alcançado**.",
+            "Reboque de mais de 200 m: de dia, uma **marca em losango** (dois cones unidos pelas bases).",
+            "A embarcação **rebocada**: luzes de bordos, luz de alcançado e, se o reboque passar de 200 m, o **losango**."
+          ]
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 196\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><path d=\"M50,140L66,124H246L264,140Z\" fill=\"none\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><circle cx=\"100\" cy=\"96\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"100\" cy=\"96\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"100\" cy=\"81\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"100\" cy=\"81\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"100\" cy=\"66\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"100\" cy=\"66\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"205\" cy=\"48\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"205\" cy=\"48\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"162\" cy=\"124\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"162\" cy=\"124\" r=\"4.2\" fill=\"var(--fig-red)\"/><text x=\"160\" y=\"190\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Três luzes de mastro: reboque > 200 m</text></svg>",
+          "caption": "Rebocador visto pelo bombordo: três luzes de mastro em linha vertical avante, mais a de mastro de ré, e a luz encarnada.",
+          "alt": "Painel noturno: três luzes brancas empilhadas à esquerda, uma branca alta à direita e uma encarnada embaixo no meio."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 196\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"160\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"160\" cy=\"111\" r=\"9.7\" fill=\"var(--fig-yellow)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"111\" r=\"4.2\" fill=\"var(--fig-yellow)\"/><text x=\"160\" y=\"190\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Pela popa: amarela sobre branca</text></svg>",
+          "caption": "Pela popa do rebocador: luz de reboque amarela acima da luz de alcançado branca.",
+          "alt": "Painel noturno: uma luz amarela logo acima de uma luz branca."
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "Nunca passe entre eles",
+          "text": "Viu as luzes de mastro empilhadas de um rebocador? Procure as luzes do rebocado **por ante-a-ré** dele e nunca cruze entre os dois: o cabo pode estar a poucos metros da superfície."
+        },
+        {
+          "type": "p",
+          "text": "**Empurrando ou rebocando a contrabordo** (sem formar unidade integrada): duas luzes de mastro em linha vertical, bordos e alcançado, **sem luz de reboque amarela**. Empurrador e empurrada **rigidamente ligados** formam uma **unidade integrada** e exibem as luzes de uma única embarcação de propulsão mecânica."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\"><path d=\"M50,140L66,124H246L262,140Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><path d=\"M14,141H306\" stroke=\"var(--fig-shallow)\" stroke-width=\"5\" fill=\"none\"/><path d=\"M150,124V22\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" fill=\"none\"/><path d=\"M150,24L128,24\" stroke=\"var(--fig-muted)\" fill=\"none\"/><polygon points=\"128,35 136,46 128,57 120,46\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.6\"/><path d=\"M128,58V68\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"160\" y=\"182\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Losango: reboque com mais de 200 m</text></svg>",
+          "caption": "Marca de reboque longo: losango, no rebocador e no último rebocado.",
+          "alt": "Embarcação de perfil com uma marca preta em forma de losango no mastro."
+        },
+        {
+          "type": "h",
+          "text": "Regra 26: pesca"
+        },
+        {
+          "type": "p",
+          "text": "A embarcação **engajada na pesca**, em movimento ou fundeada, exibe só as luzes e marcas desta regra. Há duas famílias:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            "Arrasto",
+            "Outras pescas (rede, linha, espinhel)"
+          ],
+          "rows": [
+            [
+              "Circulares",
+              "**Verde sobre branca**",
+              "**Encarnada sobre branca**"
+            ],
+            [
+              "Mastro",
+              "Uma luz de mastro **por ante-a-ré e acima** da verde (opcional se < 50 m)",
+              "Não"
+            ],
+            [
+              "Aparelho > 150 m",
+              "Não se aplica",
+              "Circular branca (ou cone com vértice para cima, de dia) **na direção do aparelho**"
+            ],
+            [
+              "Com seguimento",
+              "+ bordos e alcançado",
+              "+ bordos e alcançado"
+            ],
+            [
+              "De dia",
+              "Dois cones unidos pelos vértices",
+              "Dois cones unidos pelos vértices"
+            ]
+          ],
+          "caption": "Regra 26. Sem seguimento, nada de bordos e alcançado."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-4 -4 333 168\"><rect x=\"0\" y=\"0\" width=\"101.3\" height=\"132\" rx=\"8\" fill=\"var(--fig-black)\"/><path d=\"M8,116H93.3\" stroke=\"var(--fig-muted)\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"50.7\" cy=\"46\" r=\"8.3\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"50.7\" cy=\"46\" r=\"3.6\" fill=\"var(--fig-green)\"/><circle cx=\"50.7\" cy=\"62\" r=\"8.3\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"50.7\" cy=\"62\" r=\"3.6\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"32.4\" cy=\"98\" r=\"8.3\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"32.4\" cy=\"98\" r=\"3.6\" fill=\"var(--fig-green)\"/><circle cx=\"68.9\" cy=\"98\" r=\"8.3\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"68.9\" cy=\"98\" r=\"3.6\" fill=\"var(--fig-red)\"/><text x=\"50.7\" y=\"150\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Arrasto, de proa</text><rect x=\"109.3\" y=\"0\" width=\"101.3\" height=\"132\" rx=\"8\" fill=\"var(--fig-black)\"/><path d=\"M117.3,116H202.7\" stroke=\"var(--fig-muted)\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"160\" cy=\"46\" r=\"8.3\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"46\" r=\"3.6\" fill=\"var(--fig-red)\"/><circle cx=\"160\" cy=\"62\" r=\"8.3\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"62\" r=\"3.6\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><text x=\"160\" y=\"150\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Outra pesca</text><rect x=\"218.7\" y=\"0\" width=\"101.3\" height=\"132\" rx=\"8\" fill=\"var(--fig-black)\"/><path d=\"M226.7,116H312\" stroke=\"var(--fig-muted)\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"264.3\" cy=\"46\" r=\"8.3\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"264.3\" cy=\"46\" r=\"3.6\" fill=\"var(--fig-red)\"/><circle cx=\"264.3\" cy=\"62\" r=\"8.3\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"264.3\" cy=\"62\" r=\"3.6\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"294.7\" cy=\"84\" r=\"8.3\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"294.7\" cy=\"84\" r=\"3.6\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><text x=\"269.3\" y=\"150\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Aparelho > 150 m</text></svg>",
+          "caption": "Arrasteiro com seguimento visto de proa; pesqueiro de rede parado; pesqueiro com aparelho de mais de 150 m (a branca extra aponta o aparelho).",
+          "alt": "Três painéis: verde sobre branca com verde e encarnada embaixo; encarnada sobre branca; encarnada sobre branca com uma branca extra ao lado, mais baixa."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\"><path d=\"M50,140L66,124H246L262,140Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><path d=\"M14,141H306\" stroke=\"var(--fig-shallow)\" stroke-width=\"5\" fill=\"none\"/><path d=\"M150,124V22\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" fill=\"none\"/><path d=\"M150,24L128,24\" stroke=\"var(--fig-muted)\" fill=\"none\"/><polygon points=\"120,35 136,35 120,59 136,59\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.6\"/><path d=\"M128,60V70\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"160\" y=\"182\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Cones unidos pelos vértices: pesca</text></svg>",
+          "caption": "Marca diurna de pesca (arrasto ou outra).",
+          "alt": "Embarcação de perfil com dois cones pretos unidos pelos vértices, em forma de ampulheta, no mastro."
+        },
+        {
+          "type": "mnemonic",
+          "text": "**Verde sobre branco: arrasto no fundo. Encarnado sobre branco: rede na mão.**",
+          "explain": "Adaptação de \"green over white, trawling tonight; red over white, fishing at night\"."
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "Pesqueiro de folga",
+          "text": "Quando **não** está engajado na pesca, o pesqueiro mostra apenas as luzes de uma embarcação do seu comprimento (Regra 26 e). E quem pesca de corrico não é \"engajado na pesca\"."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Anexo II",
+          "text": "O Anexo II traz sinais adicionais para pesqueiros trabalhando perto uns dos outros (por exemplo, arrasteiros de 20 m ou mais: duas brancas ao largar a rede, branca sobre encarnada ao recolher, duas amarelas alternadas para a traineira de cerco). Raramente cai, mas aparece em águas de pesca intensa.",
+          "country": "INT"
+        },
+        {
+          "type": "example",
+          "title": "Que embarcação é?",
+          "given": [
+            "À noite, de proa, você vê: verde sobre branca circulares, uma branca mais alta atrás delas, e as luzes verde e encarnada de bordos."
+          ],
+          "steps": [
+            "Verde sobre branca: pesca de arrasto.",
+            "Branca mais alta por ante-a-ré: luz de mastro do arrasteiro (obrigatória com 50 m ou mais).",
+            "Luzes de bordos visíveis: ela tem seguimento e vem na sua direção."
+          ],
+          "answer": "Arrasteiro com seguimento, vindo de proa. Você (lancha ou veleiro) se mantém fora do caminho dele (Regra 18)."
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "title": "Como cai",
+          "text": "Figura com verde sobre branca + luzes de bordos: arrasteiro com seguimento. Encarnada sobre branca sem luzes de bordos: pescando, sem seguimento. Duas luzes de mastro em linha + amarela sobre a de alcançado: rebocador."
+        }
+      ],
+      "keyPoints": [
+        "Rebocador: 2 luzes de mastro em linha (3 se reboque > 200 m), bordos, alcançado e luz de reboque amarela acima da de alcançado.",
+        "Reboque > 200 m: losango no rebocador e no rebocado.",
+        "Empurra ou contrabordo: 2 luzes de mastro, sem luz amarela; unidade integrada = uma embarcação.",
+        "Arrasto: verde sobre branca (+ mastro por ante-a-ré e acima, opcional < 50 m). Outra pesca: encarnada sobre branca.",
+        "Pesca de dia: dois cones unidos pelos vértices; aparelho > 150 m: cone com vértice para cima na direção do aparelho."
+      ],
+      "sources": [
+        {
+          "title": "RIPEAM-72: texto da Convenção em português (Decreto Legislativo nº 77/1974; promulgado pelo Decreto nº 80.068/1977)",
+          "author": "Congresso Nacional",
+          "country": "BR",
+          "url": "https://www2.camara.leg.br/legin/fed/decleg/1970-1979/decretolegislativo-77-31-outubro-1974-346396-convencao-1-pl.html"
+        },
+        {
+          "title": "Decreto nº 10.901/2021: promulga as emendas ao RIPEAM de 1981 a 2013",
+          "author": "Presidência da República",
+          "country": "BR",
+          "url": "https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/Decreto/D10901.htm"
+        },
+        {
+          "title": "COLREG: Convention on the International Regulations for Preventing Collisions at Sea, 1972",
+          "author": "IMO",
+          "country": "INT",
+          "url": "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
+        }
+      ]
+    },
+    {
+      "id": "ripeam-08-restritas-fundeio",
+      "title": "Sem governo, manobra restrita, calado, prático, fundeio e encalhe",
+      "minutes": 11,
+      "objectives": [
+        "Reconhecer à noite e de dia as embarcações das Regras 27 a 30",
+        "Saber quais sinais dispensam as pequenas embarcações"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "As Regras 27 a 30 usam combinações de **luzes circulares** em linha vertical e **marcas** pretas. Estude-as em pares: luz à noite, marca de dia."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Situação",
+            "Luzes circulares",
+            "Marca diurna"
+          ],
+          "rows": [
+            [
+              "Sem governo",
+              "**Duas encarnadas**",
+              "**Duas esferas**"
+            ],
+            [
+              "Manobra restrita",
+              "**Encarnada, branca, encarnada**",
+              "**Esfera, losango, esfera**"
+            ],
+            [
+              "Restrita pelo calado",
+              "**Três encarnadas** (+ luzes de propulsão mecânica)",
+              "**Cilindro**"
+            ],
+            [
+              "Prático em serviço",
+              "**Branca sobre encarnada** no tope",
+              "(nenhuma prevista)"
+            ],
+            [
+              "Fundeada",
+              "Branca avante e branca a ré, mais baixa (< 50 m: uma branca)",
+              "**Uma esfera** avante"
+            ],
+            [
+              "Encalhada",
+              "Luzes de fundeio + **duas encarnadas**",
+              "**Três esferas**"
+            ],
+            [
+              "Remoção de minas",
+              "**Três verdes** (tope e laises da verga)",
+              "**Três esferas**, na mesma disposição"
+            ]
+          ],
+          "caption": "Regras 27 a 30."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"0\" y=\"0\" width=\"101.3\" height=\"132\" rx=\"8\" fill=\"var(--fig-black)\"/><path d=\"M8,116H93.3\" stroke=\"var(--fig-muted)\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"50.7\" cy=\"40\" r=\"8.3\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"50.7\" cy=\"40\" r=\"3.6\" fill=\"var(--fig-red)\"/><circle cx=\"50.7\" cy=\"56\" r=\"8.3\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"50.7\" cy=\"56\" r=\"3.6\" fill=\"var(--fig-red)\"/><circle cx=\"30.4\" cy=\"98\" r=\"8.3\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"30.4\" cy=\"98\" r=\"3.6\" fill=\"var(--fig-green)\"/><circle cx=\"70.9\" cy=\"98\" r=\"8.3\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"70.9\" cy=\"98\" r=\"3.6\" fill=\"var(--fig-red)\"/><text x=\"50.7\" y=\"150\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Sem governo</text><rect x=\"109.3\" y=\"0\" width=\"101.3\" height=\"132\" rx=\"8\" fill=\"var(--fig-black)\"/><path d=\"M117.3,116H202.7\" stroke=\"var(--fig-muted)\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"172.2\" cy=\"32\" r=\"8.3\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"172.2\" cy=\"32\" r=\"3.6\" fill=\"var(--fig-red)\"/><circle cx=\"172.2\" cy=\"48\" r=\"8.3\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"172.2\" cy=\"48\" r=\"3.6\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"172.2\" cy=\"64\" r=\"8.3\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"172.2\" cy=\"64\" r=\"3.6\" fill=\"var(--fig-red)\"/><circle cx=\"154.9\" cy=\"80\" r=\"8.3\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"154.9\" cy=\"80\" r=\"3.6\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"137.7\" cy=\"100\" r=\"8.3\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"137.7\" cy=\"100\" r=\"3.6\" fill=\"var(--fig-green)\"/><circle cx=\"182.3\" cy=\"100\" r=\"8.3\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"182.3\" cy=\"100\" r=\"3.6\" fill=\"var(--fig-red)\"/><text x=\"160\" y=\"150\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Manobra restrita</text><rect x=\"218.7\" y=\"0\" width=\"101.3\" height=\"132\" rx=\"8\" fill=\"var(--fig-black)\"/><path d=\"M226.7,116H312\" stroke=\"var(--fig-muted)\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"281.5\" cy=\"32\" r=\"8.3\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"281.5\" cy=\"32\" r=\"3.6\" fill=\"var(--fig-red)\"/><circle cx=\"281.5\" cy=\"48\" r=\"8.3\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"281.5\" cy=\"48\" r=\"3.6\" fill=\"var(--fig-red)\"/><circle cx=\"281.5\" cy=\"64\" r=\"8.3\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"281.5\" cy=\"64\" r=\"3.6\" fill=\"var(--fig-red)\"/><circle cx=\"264.3\" cy=\"80\" r=\"8.3\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"264.3\" cy=\"80\" r=\"3.6\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"264.3\" cy=\"58\" r=\"8.3\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"264.3\" cy=\"58\" r=\"3.6\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"247\" cy=\"100\" r=\"8.3\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"247\" cy=\"100\" r=\"3.6\" fill=\"var(--fig-green)\"/><circle cx=\"291.6\" cy=\"100\" r=\"8.3\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"291.6\" cy=\"100\" r=\"3.6\" fill=\"var(--fig-red)\"/><text x=\"269.3\" y=\"150\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Calado</text></svg>",
+          "caption": "Vistas de proa, com seguimento: sem governo (sem luz de mastro), manobra restrita (com mastro) e restrita pelo calado.",
+          "alt": "Três painéis: duas encarnadas em linha e luzes de bordos; encarnada-branca-encarnada ao lado de uma luz de mastro e luzes de bordos; três encarnadas ao lado de duas luzes de mastro e luzes de bordos."
+        },
+        {
+          "type": "h",
+          "text": "Sem governo (Regra 27 a)"
+        },
+        {
+          "type": "p",
+          "text": "**Duas circulares encarnadas** em linha vertical e, de dia, **duas esferas**. Com seguimento, acrescenta bordos e alcançado, mas **nunca luz de mastro**: ela não está \"navegando sob máquinas\"."
+        },
+        {
+          "type": "mnemonic",
+          "text": "**Encarnado sobre encarnado: sem governo, coitado.**",
+          "explain": "Versão de \"red over red, the captain is dead\"."
+        },
+        {
+          "type": "h",
+          "text": "Manobra restrita (Regra 27 b a f)"
+        },
+        {
+          "type": "p",
+          "text": "**Encarnada, branca, encarnada** e, de dia, **esfera, losango, esfera**. Com seguimento: luz(es) de mastro, bordos e alcançado. Fundeada: as RWR mais as luzes de fundeio. Um rebocador cujo reboque o impede de alterar o rumo soma as luzes de reboque às RWR."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Dragagem ou trabalho submarino** com obstrução: do lado da obstrução, **duas encarnadas** / **duas esferas**; do lado por onde se pode passar, **duas verdes** / **dois losangos**. Fundeada, não mostra luzes de fundeio, só essas.",
+            "**Mergulho**, em embarcação pequena: as três luzes RWR e uma **réplica rígida da bandeira \"A\"** do Código Internacional de Sinais, com pelo menos 1 m de altura.",
+            "**Remoção de minas**: **três verdes** ou **três esferas**; perigoso aproximar-se a menos de **1.000 m**.",
+            "Embarcações de menos de **12 m**, exceto as de mergulho, não são obrigadas a exibir os sinais da Regra 27."
+          ]
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\"><path d=\"M50,140L66,124H246L262,140Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><path d=\"M14,141H306\" stroke=\"var(--fig-shallow)\" stroke-width=\"5\" fill=\"none\"/><path d=\"M150,124V22\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" fill=\"none\"/><path d=\"M150,24L128,24\" stroke=\"var(--fig-muted)\" fill=\"none\"/><circle cx=\"128\" cy=\"43\" r=\"8\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.6\"/><polygon points=\"128,59 136,70 128,81 120,70\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.6\"/><circle cx=\"128\" cy=\"97\" r=\"8\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.6\"/><path d=\"M128,106V116\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"160\" y=\"182\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Esfera, losango, esfera: manobra restrita</text></svg>",
+          "caption": "Marca diurna de manobra restrita.",
+          "alt": "Embarcação de perfil com esfera, losango e esfera pretos em linha vertical no mastro."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\"><path d=\"M50,140L66,124H246L262,140Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><path d=\"M14,141H306\" stroke=\"var(--fig-shallow)\" stroke-width=\"5\" fill=\"none\"/><path d=\"M150,124V22\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" fill=\"none\"/><path d=\"M150,24L128,24\" stroke=\"var(--fig-muted)\" fill=\"none\"/><path d=\"M127,35h14l-6,12l6,12h-14z\" fill=\"var(--fig-shallow)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"119\" y=\"35\" width=\"8\" height=\"24\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M128,60V70\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"160\" y=\"182\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Bandeira \"A\": mergulho</text></svg>",
+          "caption": "Embarcação pequena com mergulhadores: réplica rígida da bandeira \"A\" (branca e azul).",
+          "alt": "Embarcação de perfil com uma bandeira branca e azul em forma de rabo de andorinha no mastro."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Bandeira de mergulho",
+          "text": "Nos EUA é comum a bandeira vermelha com faixa diagonal branca (\"diver down\"), usada por mergulhadores esportivos. Ela não substitui a bandeira \"A\" do RIPEAM, que é o sinal internacional.",
+          "country": "US"
+        },
+        {
+          "type": "h",
+          "text": "Restrita pelo calado e prático (Regras 28 e 29)"
+        },
+        {
+          "type": "p",
+          "text": "A restrita pelo calado **pode** exibir, além das luzes de propulsão mecânica, **três circulares encarnadas** ou um **cilindro**. A embarcação de **praticagem em serviço** exibe **branca sobre encarnada** no tope do mastro; em movimento, também bordos e alcançado; fundeada, também as luzes de fundeio. Fora de serviço, mostra as luzes de uma embarcação comum."
+        },
+        {
+          "type": "mnemonic",
+          "text": "**Branco sobre encarnado: prático chegando.**",
+          "explain": "\"White over red, pilot ahead.\" Três encarnadas: calado apertado, como uma \"rolha\" (o cilindro)."
+        },
+        {
+          "type": "h",
+          "text": "Fundeio e encalhe (Regra 30)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Fundeada: **circular branca avante** e outra **a ré, mais baixa**; de dia, **uma esfera** avante. Com **menos de 50 m** pode usar **uma** circular branca.",
+            "Com **100 m ou mais**, deve ainda iluminar os conveses (opcional para as menores).",
+            "Encalhada: as luzes de fundeio + **duas encarnadas** em linha; de dia, **três esferas**.",
+            "Menos de **7 m** fundeada ou encalhada fora de canal, fundeadouro ou rota usual: dispensada. Menos de **12 m** encalhada: dispensada das duas encarnadas e das três esferas."
+          ]
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 196\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><path d=\"M50,140L66,124H246L264,140Z\" fill=\"none\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><circle cx=\"160\" cy=\"46\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"46\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"160\" cy=\"61\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"61\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"70\" cy=\"100\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"70\" cy=\"100\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"246\" cy=\"120\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"246\" cy=\"120\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><text x=\"160\" y=\"190\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Fundeio + duas encarnadas: encalhada</text></svg>",
+          "caption": "Navio encalhado visto pelo través: duas luzes de fundeio (a de vante mais alta) e duas encarnadas em linha vertical.",
+          "alt": "Painel noturno: branca alta à esquerda, branca baixa à direita e duas encarnadas empilhadas no meio."
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "title": "Distratores comuns",
+          "text": "Sem governo × encalhada (as duas têm duas encarnadas; a encalhada soma as luzes de fundeio). Manobra restrita (RWR) × prático (branca sobre encarnada). Duas esferas (sem governo) × três esferas (encalhada) × uma esfera (fundeada)."
+        },
+        {
+          "type": "p",
+          "text": "Lembre que a **luz de fundeio de vante** é a mais alta, ao contrário das luzes de mastro, em que a mais alta fica a ré. Isso ajuda a saber para onde o navio fundeado está aproado."
+        },
+        {
+          "type": "p",
+          "text": "Hidroaviões e **WIG** (Regra 31) que não consigam exibir as luzes e marcas exatas mostram as mais parecidas possível."
+        }
+      ],
+      "keyPoints": [
+        "Sem governo: 2 encarnadas / 2 esferas; com seguimento, bordos e alcançado, sem mastro.",
+        "Manobra restrita: encarnada-branca-encarnada / esfera-losango-esfera.",
+        "Calado: 3 encarnadas / cilindro. Prático: branca sobre encarnada.",
+        "Fundeada: branca avante (mais alta) e branca a ré / 1 esfera. Encalhada: + 2 encarnadas / 3 esferas.",
+        "Minas: 3 verdes / 3 esferas, 1.000 m. Mergulho: bandeira \"A\" rígida."
+      ],
+      "sources": [
+        {
+          "title": "RIPEAM-72: texto da Convenção em português (Decreto Legislativo nº 77/1974; promulgado pelo Decreto nº 80.068/1977)",
+          "author": "Congresso Nacional",
+          "country": "BR",
+          "url": "https://www2.camara.leg.br/legin/fed/decleg/1970-1979/decretolegislativo-77-31-outubro-1974-346396-convencao-1-pl.html"
+        },
+        {
+          "title": "Decreto nº 10.901/2021: promulga as emendas ao RIPEAM de 1981 a 2013",
+          "author": "Presidência da República",
+          "country": "BR",
+          "url": "https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/Decreto/D10901.htm"
+        },
+        {
+          "title": "COLREG: Convention on the International Regulations for Preventing Collisions at Sea, 1972",
+          "author": "IMO",
+          "country": "INT",
+          "url": "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
+        },
+        {
+          "title": "Navigation Rules and Regulations Handbook (International e Inland)",
+          "author": "U.S. Coast Guard",
+          "country": "US",
+          "url": "https://www.navcen.uscg.gov/navigation-rules-amalgamated"
+        }
+      ]
+    },
+    {
+      "id": "ripeam-09-sinais-sonoros",
+      "title": "Sinais sonoros e luminosos e sinais de perigo",
+      "minutes": 12,
+      "objectives": [
+        "Dar e entender os sinais de manobra e advertência (Regra 34)",
+        "Reconhecer os sinais em visibilidade restrita (Regra 35)",
+        "Listar os sinais de perigo do Anexo IV"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A Parte D começa pelas definições (Regra 32): **apito curto** é um som de cerca de **1 segundo**; **apito longo**, de **4 a 6 segundos**. Pela Regra 33, embarcação de **12 m ou mais** tem **apito**; de **20 m ou mais**, apito e **sino**; de **100 m ou mais**, também **gongo**. Abaixo de 12 m, basta outro meio de fazer sinal sonoro eficaz."
+        },
+        {
+          "type": "h",
+          "text": "Regra 34: manobra e advertência (no visual)"
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 162\"><text x=\"152\" y=\"28\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Guinando p/ boreste</text><rect x=\"160\" y=\"20\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><text x=\"152\" y=\"56\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Guinando p/ bombordo</text><rect x=\"160\" y=\"48\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"175\" y=\"48\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><text x=\"152\" y=\"84\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Dando atrás</text><rect x=\"160\" y=\"76\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"175\" y=\"76\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"190\" y=\"76\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><text x=\"152\" y=\"112\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Dúvida / perigo</text><rect x=\"160\" y=\"104\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"175\" y=\"104\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"190\" y=\"104\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"205\" y=\"104\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"220\" y=\"104\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><text x=\"241\" y=\"112\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">5 ou mais</text><text x=\"152\" y=\"140\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Curva sem visão</text><rect x=\"160\" y=\"132\" width=\"40\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/></svg>",
+          "caption": "Sinais de manobra e advertência, só entre embarcações no visual.",
+          "alt": "Barras: um curto, guinando para boreste; dois curtos, para bombordo; três curtos, dando atrás; cinco ou mais curtos, dúvida; um longo, curva."
+        },
+        {
+          "type": "p",
+          "text": "Esses apitos são dados por embarcação de **propulsão mecânica** quando manobra de acordo com o RIPEAM, estando **no visual**. Podem ser acompanhados de **lampejos de luz branca circular** com o mesmo significado: cada lampejo com cerca de 1 s, intervalo de cerca de 1 s e pelo menos 10 s entre sinais sucessivos."
+        },
+        {
+          "type": "mnemonic",
+          "text": "**1 curto: boreste. 2: bombordo. 3: dando atrás. 5: \"o que você está fazendo?\"**",
+          "explain": "O 1 é a guinada \"normal\" do RIPEAM (roda a roda e cruzamento mandam guinar para boreste); o 2 é a outra; o 3 é marcha a ré; o 5 é a dúvida."
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "Cinco apitos",
+          "text": "Se uma embarcação **não entende** as intenções da outra, ou **duvida** que ela esteja manobrando o suficiente, dá **pelo menos cinco apitos curtos e rápidos** (pode reforçar com cinco lampejos)."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Inland: intenção, não ação",
+          "text": "Nas Inland Rules dos EUA, um apito curto significa \"pretendo deixá-lo por bombordo\" e pede resposta. No RIPEAM, um apito curto significa \"**estou guinando** para boreste\": anuncia uma ação já em curso, sem resposta obrigatória.",
+          "country": "US"
+        },
+        {
+          "type": "h",
+          "text": "Regra 35: visibilidade restrita"
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\"><text x=\"152\" y=\"28\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Motor c/ seguimento</text><rect x=\"160\" y=\"20\" width=\"40\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><text x=\"212\" y=\"28\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">≤ 2 min</text><text x=\"152\" y=\"56\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Motor parado</text><rect x=\"160\" y=\"48\" width=\"40\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"214\" y=\"48\" width=\"40\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><text x=\"266\" y=\"56\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">≤ 2 min</text><text x=\"152\" y=\"84\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Restritas, vela, pesca</text><rect x=\"160\" y=\"76\" width=\"40\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"206\" y=\"76\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"221\" y=\"76\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><text x=\"152\" y=\"112\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Rebocada</text><rect x=\"160\" y=\"104\" width=\"40\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"206\" y=\"104\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"221\" y=\"104\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"236\" y=\"104\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><text x=\"152\" y=\"140\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Fundeada</text><path d=\"M160,137q3,-7 6,0t6,0t6,0t6,0t6,0t6,0\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"2.2\"/><text x=\"208\" y=\"140\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">5 s, ≤ 1 min</text><text x=\"152\" y=\"168\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Encalhada</text><circle cx=\"164\" cy=\"165\" r=\"4\" fill=\"var(--fig-accent)\"/><circle cx=\"176\" cy=\"165\" r=\"4\" fill=\"var(--fig-accent)\"/><circle cx=\"188\" cy=\"165\" r=\"4\" fill=\"var(--fig-accent)\"/><path d=\"M196,165q3,-7 6,0t6,0t6,0t6,0t6,0t6,0\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"2.2\"/><circle cx=\"242\" cy=\"165\" r=\"4\" fill=\"var(--fig-accent)\"/><circle cx=\"254\" cy=\"165\" r=\"4\" fill=\"var(--fig-accent)\"/><circle cx=\"266\" cy=\"165\" r=\"4\" fill=\"var(--fig-accent)\"/></svg>",
+          "caption": "Sinais de cerração das embarcações (Regra 35). A onda é o sino tocado rapidamente; os pontos, batidas isoladas.",
+          "alt": "Barras: um longo; dois longos; um longo e dois curtos; um longo e três curtos; sino rápido; três batidas, sino rápido e três batidas."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Situação",
+            "Sinal",
+            "Intervalo"
+          ],
+          "rows": [
+            [
+              "Propulsão mecânica **com seguimento**",
+              "1 longo",
+              "≤ 2 min"
+            ],
+            [
+              "Propulsão mecânica **parada**, sem seguimento",
+              "2 longos (≈ 2 s entre eles)",
+              "≤ 2 min"
+            ],
+            [
+              "Sem governo, manobra restrita, calado, vela, pesca, rebocando ou empurrando",
+              "1 longo + 2 curtos",
+              "≤ 2 min"
+            ],
+            [
+              "Pesca e manobra restrita **fundeadas**",
+              "1 longo + 2 curtos (em vez do sino)",
+              "≤ 2 min"
+            ],
+            [
+              "**Rebocada** (a última, se guarnecida)",
+              "1 longo + 3 curtos, logo após o do rebocador",
+              "≤ 2 min"
+            ],
+            [
+              "**Fundeada**",
+              "Sino rápido por ≈ 5 s (≥ 100 m: sino avante e gongo a ré); opcional: curto-longo-curto",
+              "≤ 1 min"
+            ],
+            [
+              "**Encalhada**",
+              "3 batidas + sino rápido + 3 batidas (e gongo, se ≥ 100 m)",
+              "≤ 1 min"
+            ],
+            [
+              "Praticagem em serviço",
+              "Pode somar **4 curtos** de identificação",
+              ""
+            ]
+          ],
+          "caption": "Regra 35. Unidade integrada de empurra: sinais de propulsão mecânica."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Menos de **12 m**: dispensada dos sinais acima, mas faz outro sinal sonoro eficaz a cada 2 min no máximo.",
+            "De **12 a 20 m**: dispensada dos sinais de **sino** (fundeada e encalhada), com a mesma ressalva."
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "text": "**L-C-C é \"D\" de Dificuldade; L-C-C-C é \"B\" de Barcaça; C-C-C-C é \"H\" de prático.**",
+          "explain": "Em Morse: — · · = D (quem tem dificuldade de manobrar); — · · · = B (o rebocado); · · · · = H, que na bandeira do Código Internacional significa \"tenho prático a bordo\"."
+        },
+        {
+          "type": "h",
+          "text": "Regras 36 e 37"
+        },
+        {
+          "type": "p",
+          "text": "Para **chamar a atenção**, qualquer embarcação pode usar sinais luminosos ou sonoros que não se confundam com os do RIPEAM, ou dirigir um holofote para o perigo sem ofuscar ninguém. Devem ser evitadas **luzes intermitentes de alta intensidade ou rotativas** (estroboscópicas). Em perigo e precisando de socorro, use os sinais do **Anexo IV**."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Sinais de perigo (Anexo IV)"
+          ],
+          "rows": [
+            [
+              "Tiro de canhão ou outro explosivo a intervalos de cerca de 1 min"
+            ],
+            [
+              "Som **contínuo** de qualquer aparelho de sinalização de cerração"
+            ],
+            [
+              "Foguetes ou granadas com **estrelas encarnadas**, um de cada vez, a intervalos curtos"
+            ],
+            [
+              "**SOS** (· · · — — — · · ·) por radiotelegrafia ou outro meio"
+            ],
+            [
+              "**\"MAYDAY\"** falado em radiotelefonia"
+            ],
+            [
+              "Sinal **N.C.** do Código Internacional de Sinais"
+            ],
+            [
+              "Bandeira quadrada com **esfera** (ou algo parecido) acima ou abaixo"
+            ],
+            [
+              "Chamas a bordo (barril de alcatrão, óleo etc.)"
+            ],
+            [
+              "Foguete com **paraquedas** ou **facho manual** de luz encarnada"
+            ],
+            [
+              "Sinal de **fumaça alaranjada**"
+            ],
+            [
+              "Levantar e baixar **lenta e repetidamente os braços** estendidos"
+            ],
+            [
+              "Alerta de socorro por **DSC** (VHF canal 70 ou MF/HF, como 2187,5 kHz)"
+            ],
+            [
+              "Alerta navio-terra por **Inmarsat** ou outro serviço móvel por satélite"
+            ],
+            [
+              "Sinais de **EPIRB**"
+            ],
+            [
+              "Sinais aprovados de radiocomunicação, inclusive **SART**"
+            ]
+          ],
+          "caption": "Anexo IV, conforme a emenda IMO A.1004(25), em vigor desde 2009. Complementos: lona laranja com quadrado e círculo pretos (para aeronaves) e corante na água."
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "Não é sinal de perigo",
+          "text": "As luzes e marcas de sem governo (duas encarnadas) **não** são sinais de perigo: a Regra 27 diz isso expressamente. E usar sinal de perigo sem estar em perigo é proibido."
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "title": "Como cai",
+          "text": "Duração do apito curto e longo; 1, 2, 3 e 5 curtos; LLS e LLSS em canal; 1 longo × 2 longos × 1 longo + 2 curtos em cerração; sino de 5 s por minuto fundeado; e a lista do Anexo IV (a \"luz verde\" ou \"fumaça branca\" são distratores)."
+        }
+      ],
+      "keyPoints": [
+        "Apito curto ≈ 1 s; longo 4 a 6 s. Apito ≥ 12 m; sino ≥ 20 m; gongo ≥ 100 m.",
+        "No visual: 1 curto boreste, 2 bombordo, 3 dando atrás, 5 ou mais dúvida, 1 longo em curva.",
+        "Cerração: 1 longo (com seguimento), 2 longos (parada), longo + 2 curtos (restritas, vela, pesca, reboque), longo + 3 curtos (rebocada).",
+        "Fundeada: sino 5 s a cada minuto (≥ 100 m também gongo a ré); encalhada: 3 batidas + sino + 3 batidas; prático: 4 curtos.",
+        "Anexo IV: explosivos, som contínuo, estrelas encarnadas, SOS, MAYDAY, NC, bandeira e esfera, chamas, facho encarnado, fumaça laranja, braços, DSC, Inmarsat, EPIRB, SART."
+      ],
+      "sources": [
+        {
+          "title": "RIPEAM-72: texto da Convenção em português (Decreto Legislativo nº 77/1974; promulgado pelo Decreto nº 80.068/1977)",
+          "author": "Congresso Nacional",
+          "country": "BR",
+          "url": "https://www2.camara.leg.br/legin/fed/decleg/1970-1979/decretolegislativo-77-31-outubro-1974-346396-convencao-1-pl.html"
+        },
+        {
+          "title": "Decreto nº 10.901/2021: promulga as emendas ao RIPEAM de 1981 a 2013",
+          "author": "Presidência da República",
+          "country": "BR",
+          "url": "https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/Decreto/D10901.htm"
+        },
+        {
+          "title": "IMO Resolution A.1004(25): emenda ao Anexo IV (sinais de perigo), em vigor desde 2009",
+          "author": "IMO",
+          "country": "INT",
+          "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.1004%2825%29.pdf"
+        },
+        {
+          "title": "COLREG: Convention on the International Regulations for Preventing Collisions at Sea, 1972",
+          "author": "IMO",
+          "country": "INT",
+          "url": "https://www.imo.org/en/About/Conventions/Pages/COLREG.aspx"
+        },
+        {
+          "title": "Navigation Rules and Regulations Handbook (International e Inland)",
+          "author": "U.S. Coast Guard",
+          "country": "US",
+          "url": "https://www.navcen.uscg.gov/navigation-rules-amalgamated"
+        }
+      ]
+    }
+  ]
+}

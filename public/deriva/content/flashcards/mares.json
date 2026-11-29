@@ -1,0 +1,304 @@
+[
+ {
+  "id": "mares-f001",
+  "module": "mares",
+  "lesson": "mares-01-fenomeno",
+  "front": "Maré na Lua cheia e na Lua nova",
+  "back": "Sizígia (águas vivas): amplitude máxima."
+ },
+ {
+  "id": "mares-f002",
+  "module": "mares",
+  "lesson": "mares-01-fenomeno",
+  "front": "Maré nos quartos crescente e minguante",
+  "back": "Quadratura (águas mortas): amplitude mínima."
+ },
+ {
+  "id": "mares-f003",
+  "module": "mares",
+  "lesson": "mares-01-fenomeno",
+  "front": "Duração do dia lunar",
+  "back": "Cerca de 24 h 50 min."
+ },
+ {
+  "id": "mares-f004",
+  "module": "mares",
+  "lesson": "mares-01-fenomeno",
+  "front": "Intervalo PM–BM numa maré semidiurna",
+  "back": "Cerca de 6 h 13 min (PM a PM ≈ 12 h 25 min)."
+ },
+ {
+  "id": "mares-f005",
+  "module": "mares",
+  "lesson": "mares-01-fenomeno",
+  "front": "Por que a Lua pesa mais que o Sol?",
+  "back": "Proximidade: efeito cerca de 2,25 vezes o do Sol."
+ },
+ {
+  "id": "mares-f006",
+  "module": "mares",
+  "lesson": "mares-01-fenomeno",
+  "front": "Idade da Lua nas sizígias",
+  "back": "0 (nova), cerca de 14 (cheia) e 28-29."
+ },
+ {
+  "id": "mares-f007",
+  "module": "mares",
+  "lesson": "mares-01-fenomeno",
+  "front": "HWF&C",
+  "back": "Estabelecimento do porto: atraso médio da PM após a passagem meridiana da Lua, em sizígia."
+ },
+ {
+  "id": "mares-f008",
+  "module": "mares",
+  "lesson": "mares-02-elementos",
+  "front": "Amplitude",
+  "back": "Diferença de altura entre PM e BM consecutivas."
+ },
+ {
+  "id": "mares-f009",
+  "module": "mares",
+  "lesson": "mares-02-elementos",
+  "front": "Nível de redução nas cartas brasileiras",
+  "back": "Normalmente a média das baixa-mares de sizígia (MLWS)."
+ },
+ {
+  "id": "mares-f010",
+  "module": "mares",
+  "lesson": "mares-02-elementos",
+  "front": "Profundidade real",
+  "back": "Sondagem da carta + altura da maré."
+ },
+ {
+  "id": "mares-f011",
+  "module": "mares",
+  "lesson": "mares-02-elementos",
+  "front": "Altura da maré",
+  "back": "Distância vertical do nível de redução ao nível do mar no instante."
+ },
+ {
+  "id": "mares-f012",
+  "module": "mares",
+  "lesson": "mares-02-elementos",
+  "front": "Altitude de um farol é medida a partir de...",
+  "back": "Nível médio do mar."
+ },
+ {
+  "id": "mares-f013",
+  "module": "mares",
+  "lesson": "mares-02-elementos",
+  "front": "Estofo",
+  "back": "Período em que o nível fica praticamente parado, junto à PM ou à BM."
+ },
+ {
+  "id": "mares-f014",
+  "module": "mares",
+  "lesson": "mares-02-elementos",
+  "front": "Nível médio de uma oscilação",
+  "back": "(PM + BM) ÷ 2."
+ },
+ {
+  "id": "mares-f015",
+  "module": "mares",
+  "lesson": "mares-02-elementos",
+  "front": "Amplitude de sizígia pelo quadro da carta",
+  "back": "MHWS − MLWS."
+ },
+ {
+  "id": "mares-f016",
+  "module": "mares",
+  "lesson": "mares-03-tipos",
+  "front": "Onde a maré é semidiurna no Brasil?",
+  "back": "De Vitória (ES) para o norte."
+ },
+ {
+  "id": "mares-f017",
+  "module": "mares",
+  "lesson": "mares-03-tipos",
+  "front": "Tipo de maré da costa sul",
+  "back": "Semidiurna com desigualdades diurnas."
+ },
+ {
+  "id": "mares-f018",
+  "module": "mares",
+  "lesson": "mares-03-tipos",
+  "front": "Maré diurna",
+  "back": "Uma PM e uma BM por dia lunar."
+ },
+ {
+  "id": "mares-f019",
+  "module": "mares",
+  "lesson": "mares-03-tipos",
+  "front": "Maiores amplitudes do Brasil",
+  "back": "Golfão Maranhense e Pará (mais de 7 m em sizígias fortes no Maranhão)."
+ },
+ {
+  "id": "mares-f020",
+  "module": "mares",
+  "lesson": "mares-03-tipos",
+  "front": "Margem para curva não senoidal",
+  "back": "10% da amplitude (Miguens)."
+ },
+ {
+  "id": "mares-f021",
+  "module": "mares",
+  "lesson": "mares-04-tabuas",
+  "front": "Horário de verão e Tábuas",
+  "back": "Somar 1 hora às horas das Tábuas."
+ },
+ {
+  "id": "mares-f022",
+  "module": "mares",
+  "lesson": "mares-04-tabuas",
+  "front": "Alturas das Tábuas são referidas a...",
+  "back": "Nível de redução."
+ },
+ {
+  "id": "mares-f023",
+  "module": "mares",
+  "lesson": "mares-04-tabuas",
+  "front": "Altura negativa na Tábua",
+  "back": "Mar abaixo do nível de redução: menos água que a carta mostra."
+ },
+ {
+  "id": "mares-f024",
+  "module": "mares",
+  "lesson": "mares-04-tabuas",
+  "front": "Porto secundário",
+  "back": "Somam-se correções de hora e altura às PM e BM do porto de referência."
+ },
+ {
+  "id": "mares-f025",
+  "module": "mares",
+  "lesson": "mares-04-tabuas",
+  "front": "As Tábuas incluem vento e pressão?",
+  "back": "Não. Só a maré astronômica."
+ },
+ {
+  "id": "mares-f026",
+  "module": "mares",
+  "lesson": "mares-04-tabuas",
+  "front": "Onde obter as Tábuas",
+  "back": "Site do Centro de Hidrografia da Marinha (CHM)."
+ },
+ {
+  "id": "mares-f027",
+  "module": "mares",
+  "lesson": "mares-05-altura",
+  "front": "Regra dos doze avos",
+  "back": "1, 2, 3, 3, 2, 1 doze avos da amplitude por hora."
+ },
+ {
+  "id": "mares-f028",
+  "module": "mares",
+  "lesson": "mares-05-altura",
+  "front": "Doze avos acumulados",
+  "back": "1, 3, 6, 9, 11, 12."
+ },
+ {
+  "id": "mares-f029",
+  "module": "mares",
+  "lesson": "mares-05-altura",
+  "front": "Tabela I das Tábuas",
+  "back": "Duração + intervalo → centésimo (fração da amplitude)."
+ },
+ {
+  "id": "mares-f030",
+  "module": "mares",
+  "lesson": "mares-05-altura",
+  "front": "Tabela II das Tábuas",
+  "back": "Centésimo + amplitude → correção em metros."
+ },
+ {
+  "id": "mares-f031",
+  "module": "mares",
+  "lesson": "mares-05-altura",
+  "front": "Fórmula do cosseno",
+  "back": "fração = [1 − cos(180° × t ÷ D)] ÷ 2."
+ },
+ {
+  "id": "mares-f032",
+  "module": "mares",
+  "lesson": "mares-05-altura",
+  "front": "Partindo da PM, a correção...",
+  "back": "Subtrai-se da altura da PM; partindo da BM, soma-se."
+ },
+ {
+  "id": "mares-f033",
+  "module": "mares",
+  "lesson": "mares-06-folgas",
+  "front": "Altura de maré necessária para passar",
+  "back": "Calado + folga − sondagem."
+ },
+ {
+  "id": "mares-f034",
+  "module": "mares",
+  "lesson": "mares-06-folgas",
+  "front": "Amarra no fundeio: sobre que profundidade?",
+  "back": "Profundidade na preamar mais a altura da proa."
+ },
+ {
+  "id": "mares-f035",
+  "module": "mares",
+  "lesson": "mares-06-folgas",
+  "front": "Melhor momento para entrar numa barra rasa",
+  "back": "Na enchente, antes da preamar."
+ },
+ {
+  "id": "mares-f036",
+  "module": "mares",
+  "lesson": "mares-07-correntes",
+  "front": "Corrente de enchente",
+  "back": "Entrando, com a maré subindo."
+ },
+ {
+  "id": "mares-f037",
+  "module": "mares",
+  "lesson": "mares-07-correntes",
+  "front": "Cartas de Correntes de Maré: referência",
+  "back": "Horas antes ou depois da preamar do porto."
+ },
+ {
+  "id": "mares-f038",
+  "module": "mares",
+  "lesson": "mares-07-correntes",
+  "front": "Velocidades das Cartas de Correntes de Maré valem para...",
+  "back": "Sizígia; fora dela, aplicar o fator do ábaco."
+ },
+ {
+  "id": "mares-f039",
+  "module": "mares",
+  "lesson": "mares-07-correntes",
+  "front": "Efeito da pressão no nível do mar",
+  "back": "Cerca de 1 cm por hPa: pressão baixa eleva o nível."
+ },
+ {
+  "id": "mares-f040",
+  "module": "mares",
+  "lesson": "mares-07-correntes",
+  "front": "Maré meteorológica",
+  "back": "Diferença entre o nível observado e a maré astronômica prevista, causada por vento e pressão."
+ },
+ {
+  "id": "mares-f041",
+  "module": "mares",
+  "lesson": "mares-05-altura",
+  "front": "Que regra este gráfico representa?",
+  "back": "Regra dos doze avos: 1, 2, 3, 3, 2, 1.",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"40\" y=\"128\" width=\"34\" height=\"42\" fill=\"var(--fig-shallow)\" stroke=\"none\"/><text x=\"57\" y=\"122\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">1/12</text><text x=\"57\" y=\"184\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">1ª h</text><rect x=\"84\" y=\"86\" width=\"34\" height=\"84\" fill=\"var(--fig-shallow)\" stroke=\"none\"/><text x=\"101\" y=\"80\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">2/12</text><text x=\"101\" y=\"184\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">2ª h</text><rect x=\"128\" y=\"44\" width=\"34\" height=\"126\" fill=\"var(--fig-accent)\" stroke=\"none\"/><text x=\"145\" y=\"38\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">3/12</text><text x=\"145\" y=\"184\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">3ª h</text><rect x=\"172\" y=\"44\" width=\"34\" height=\"126\" fill=\"var(--fig-accent)\" stroke=\"none\"/><text x=\"189\" y=\"38\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">3/12</text><text x=\"189\" y=\"184\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">4ª h</text><rect x=\"216\" y=\"86\" width=\"34\" height=\"84\" fill=\"var(--fig-shallow)\" stroke=\"none\"/><text x=\"233\" y=\"80\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">2/12</text><text x=\"233\" y=\"184\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">5ª h</text><rect x=\"260\" y=\"128\" width=\"34\" height=\"42\" fill=\"var(--fig-shallow)\" stroke=\"none\"/><text x=\"277\" y=\"122\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">1/12</text><text x=\"277\" y=\"184\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">6ª h</text><line x1=\"30\" y1=\"170\" x2=\"310\" y2=\"170\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"160\" y=\"24\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Quanto a maré sobe (ou desce) em cada hora</text><text x=\"160\" y=\"196\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">acumulado: 1, 3, 6, 9, 11 e 12 doze avos</text></svg>",
+   "alt": "Barras de 1, 2, 3, 3, 2 e 1 doze avos."
+  }
+ },
+ {
+  "id": "mares-f042",
+  "module": "mares",
+  "lesson": "mares-01-fenomeno",
+  "front": "Que situação a figura mostra à esquerda?",
+  "back": "Sizígia: Sol, Terra e Lua alinhados, amplitude máxima.",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 196\"><circle cx=\"16\" cy=\"92\" r=\"12\" fill=\"var(--fig-yellow)\" stroke=\"var(--fig-yellow)\" stroke-width=\"1\"/><text x=\"16\" y=\"120\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Sol</text><ellipse cx=\"90\" cy=\"92\" rx=\"30\" ry=\"20\" fill=\"var(--fig-shallow)\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" transform=\"rotate(0 90 92)\"/><circle cx=\"90\" cy=\"92\" r=\"16\" fill=\"var(--fig-land)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><text x=\"90\" y=\"96\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Terra</text><circle cx=\"142\" cy=\"92\" r=\"6\" fill=\"var(--fig-muted)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><text x=\"142\" y=\"110\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">cheia</text><circle cx=\"38\" cy=\"92\" r=\"6\" fill=\"var(--fig-muted)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><text x=\"38\" y=\"110\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">nova</text><text x=\"80\" y=\"184\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"600\">Sizígia</text><circle cx=\"176\" cy=\"92\" r=\"12\" fill=\"var(--fig-yellow)\" stroke=\"var(--fig-yellow)\" stroke-width=\"1\"/><text x=\"176\" y=\"120\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Sol</text><ellipse cx=\"250\" cy=\"92\" rx=\"24\" ry=\"22\" fill=\"var(--fig-shallow)\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" transform=\"rotate(90 250 92)\"/><circle cx=\"250\" cy=\"92\" r=\"16\" fill=\"var(--fig-land)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><text x=\"250\" y=\"96\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Terra</text><circle cx=\"250\" cy=\"144\" r=\"6\" fill=\"var(--fig-muted)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><text x=\"250\" y=\"162\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">minguante</text><circle cx=\"250\" cy=\"40\" r=\"6\" fill=\"var(--fig-muted)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><text x=\"250\" y=\"30\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">crescente</text><text x=\"240\" y=\"184\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"600\">Quadratura</text><line x1=\"160\" y1=\"10\" x2=\"160\" y2=\"190\" stroke=\"var(--fig-line)\" stroke-width=\"1\" fill=\"none\"/></svg>",
+   "alt": "Sol, Terra e Lua alinhados e em quadratura."
+  }
+ }
+]

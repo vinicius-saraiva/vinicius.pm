@@ -1,0 +1,429 @@
+[
+ {
+  "id": "agulhas-f001",
+  "module": "agulhas",
+  "lesson": "agulhas-01-direcoes",
+  "front": "O que é rumo?",
+  "back": "Ângulo, de 000° a 360° no sentido horário, entre a direção de referência (norte) e a direção do deslocamento da embarcação."
+ },
+ {
+  "id": "agulhas-f002",
+  "module": "agulhas",
+  "lesson": "agulhas-01-direcoes",
+  "front": "O que é marcação?",
+  "back": "Ângulo entre a direção de referência e a linha de visada de um objeto. Gera uma linha de posição."
+ },
+ {
+  "id": "agulhas-f003",
+  "module": "agulhas",
+  "lesson": "agulhas-01-direcoes",
+  "front": "Quais são os três nortes?",
+  "back": "Verdadeiro (NV, geográfico), magnético (NM) e da agulha (Nag, o que a agulha de bordo indica).",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\"><line x1=\"150\" y1=\"210\" x2=\"150\" y2=\"41.4\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\" fill=\"none\"/><polygon points=\"150,35 153.6,43 146.4,43\" fill=\"var(--fig-ink)\"/><text x=\"150\" y=\"25\" font-family=\"inherit\" font-size=\"13\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">NV</text><line x1=\"150\" y1=\"210\" x2=\"106.4\" y2=\"47.1\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\" fill=\"none\"/><polygon points=\"104.7,41 110.3,47.8 103.3,49.6\" fill=\"var(--fig-accent)\"/><text x=\"106\" y=\"31.4\" font-family=\"inherit\" font-size=\"13\" text-anchor=\"end\" fill=\"var(--fig-accent)\" font-weight=\"700\">NM</text><line x1=\"150\" y1=\"210\" x2=\"123.6\" y2=\"43.5\" stroke=\"var(--fig-green)\" stroke-width=\"1.6\" fill=\"none\"/><polygon points=\"122.6,37.2 127.4,44.5 120.3,45.6\" fill=\"var(--fig-green)\"/><text x=\"111\" y=\"27.3\" font-family=\"inherit\" font-size=\"13\" text-anchor=\"start\" fill=\"var(--fig-green)\" font-weight=\"700\">Nag</text><line x1=\"150\" y1=\"210\" x2=\"273\" y2=\"139\" stroke=\"var(--fig-ink)\" stroke-width=\"2.2\" fill=\"none\"/><polygon points=\"279.9,135 273.5,143.9 269,136.1\" fill=\"var(--fig-ink)\"/><text x=\"283.9\" y=\"131\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"600\">proa</text><path d=\"M118.9,94.1 A120,120 0 0 1 150,90\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.3\"/><text x=\"129.3\" y=\"81.1\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-accent)\">Dmg 15° W</text><path d=\"M125.4,118.2 A95,95 0 0 1 135.1,116.2\" fill=\"none\" stroke=\"var(--fig-green)\" stroke-width=\"1.3\"/><text x=\"124\" y=\"132.1\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-green)\">Dag 6° E</text><text x=\"214\" y=\"200\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Rv  = 060°</text><text x=\"214\" y=\"216\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-accent)\">Rmg = 075°</text><text x=\"214\" y=\"232\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-green)\">Rag = 069°</text></svg>",
+   "alt": "Três nortes: NV, NM e Nag com uma proa."
+  }
+ },
+ {
+  "id": "agulhas-f004",
+  "module": "agulhas",
+  "lesson": "agulhas-01-direcoes",
+  "front": "Ângulo entre NV e NM?",
+  "back": "Declinação magnética (Dmg, ou Dec mg)."
+ },
+ {
+  "id": "agulhas-f005",
+  "module": "agulhas",
+  "lesson": "agulhas-01-direcoes",
+  "front": "Ângulo entre NM e Nag?",
+  "back": "Desvio da agulha (Dag)."
+ },
+ {
+  "id": "agulhas-f006",
+  "module": "agulhas",
+  "lesson": "agulhas-01-direcoes",
+  "front": "Ângulo entre NV e Nag?",
+  "back": "Variação total: Vt = Dmg + Dag."
+ },
+ {
+  "id": "agulhas-f007",
+  "module": "agulhas",
+  "lesson": "agulhas-01-direcoes",
+  "front": "Recíproca de 070°?",
+  "back": "250° (direção ± 180°)."
+ },
+ {
+  "id": "agulhas-f008",
+  "module": "agulhas",
+  "lesson": "agulhas-01-direcoes",
+  "front": "Quanto vale uma quarta da rosa?",
+  "back": "11° 15' (360° / 32)."
+ },
+ {
+  "id": "agulhas-f009",
+  "module": "agulhas",
+  "lesson": "agulhas-01-direcoes",
+  "front": "Que rumo se traça na carta?",
+  "back": "Somente o verdadeiro (e só a lápis)."
+ },
+ {
+  "id": "agulhas-f010",
+  "module": "agulhas",
+  "lesson": "agulhas-02-declinacao",
+  "front": "Declinação W significa...",
+  "back": "Norte magnético a oeste do norte verdadeiro. Nas contas, W = negativo."
+ },
+ {
+  "id": "agulhas-f011",
+  "module": "agulhas",
+  "lesson": "agulhas-02-declinacao",
+  "front": "Sinais na conversão",
+  "back": "E = positivo (+); W = negativo (−). Vale para declinação, desvio e desvio da giro."
+ },
+ {
+  "id": "agulhas-f012",
+  "module": "agulhas",
+  "lesson": "agulhas-02-declinacao",
+  "front": "Como ler `4° 15' W 2010 (8' E)`?",
+  "back": "Declinação 4° 15' W em 2010, variação anual 8' para E. Em 2011: 4° 07' W."
+ },
+ {
+  "id": "agulhas-f013",
+  "module": "agulhas",
+  "lesson": "agulhas-02-declinacao",
+  "front": "Como atualizar a declinação?",
+  "back": "Anos × variação anual. Mesmo sentido da declinação: soma. Sentido oposto: subtrai (pode trocar de lado)."
+ },
+ {
+  "id": "agulhas-f014",
+  "module": "agulhas",
+  "lesson": "agulhas-02-declinacao",
+  "front": "20° 10' W 1990 (6' W): declinação em 1993?",
+  "back": "3 × 6' = 18' W → 20° 28' W."
+ },
+ {
+  "id": "agulhas-f015",
+  "module": "agulhas",
+  "lesson": "agulhas-02-declinacao",
+  "front": "Isogônica e agônica",
+  "back": "Isogônica: pontos de mesma declinação. Agônica: declinação nula."
+ },
+ {
+  "id": "agulhas-f016",
+  "module": "agulhas",
+  "lesson": "agulhas-03-desvio",
+  "front": "O desvio da agulha depende de quê?",
+  "back": "Da proa da embarcação (dos ferros e equipamentos de bordo em relação ao campo da Terra)."
+ },
+ {
+  "id": "agulhas-f017",
+  "module": "agulhas",
+  "lesson": "agulhas-03-desvio",
+  "front": "Quando compensar a agulha?",
+  "back": "Quando os desvios excederem 3° (Miguens)."
+ },
+ {
+  "id": "agulhas-f018",
+  "module": "agulhas",
+  "lesson": "agulhas-03-desvio",
+  "front": "Onde ficam os desvios residuais?",
+  "back": "Na tabela e curva de desvios e no Certificado de Compensação da Agulha (DHN-0108)."
+ },
+ {
+  "id": "agulhas-f019",
+  "module": "agulhas",
+  "lesson": "agulhas-03-desvio",
+  "front": "Magnetismo permanente × induzido",
+  "back": "Permanente: ferros duros, adquirido na construção, muda pouco. Induzido: ferros doces, varia com a proa e o lugar."
+ },
+ {
+  "id": "agulhas-f020",
+  "module": "agulhas",
+  "lesson": "agulhas-03-desvio",
+  "front": "Lendo a curva: desvio na proa 090°?",
+  "back": "4° E (curva acima da linha zero).",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\"><rect x=\"40\" y=\"18\" width=\"268\" height=\"152\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1\"/><line x1=\"40\" y1=\"154.8\" x2=\"308\" y2=\"154.8\" stroke=\"var(--fig-line)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"35\" y=\"158.8\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">4W</text><line x1=\"40\" y1=\"124.4\" x2=\"308\" y2=\"124.4\" stroke=\"var(--fig-line)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"35\" y=\"128.4\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">2W</text><line x1=\"40\" y1=\"94\" x2=\"308\" y2=\"94\" stroke=\"var(--fig-line)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"35\" y=\"98\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">0</text><line x1=\"40\" y1=\"63.6\" x2=\"308\" y2=\"63.6\" stroke=\"var(--fig-line)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"35\" y=\"67.6\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">2E</text><line x1=\"40\" y1=\"33.2\" x2=\"308\" y2=\"33.2\" stroke=\"var(--fig-line)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"35\" y=\"37.2\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">4E</text><line x1=\"40\" y1=\"94\" x2=\"308\" y2=\"94\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"40\" y1=\"170\" x2=\"40\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><text x=\"40\" y=\"187\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">000</text><line x1=\"73.5\" y1=\"170\" x2=\"73.5\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"107\" y1=\"170\" x2=\"107\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><text x=\"107\" y=\"187\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">090</text><line x1=\"140.5\" y1=\"170\" x2=\"140.5\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"174\" y1=\"170\" x2=\"174\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><text x=\"174\" y=\"187\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">180</text><line x1=\"207.5\" y1=\"170\" x2=\"207.5\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"241\" y1=\"170\" x2=\"241\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><text x=\"241\" y=\"187\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">270</text><line x1=\"274.5\" y1=\"170\" x2=\"274.5\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"308\" y1=\"170\" x2=\"308\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><text x=\"308\" y=\"187\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">360</text><text x=\"174\" y=\"204\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">proa (rumo) da embarcação</text><path d=\"M40,78.8 C51.2,66.1 62.3,56 73.5,48.4 C84.7,40.8 95.8,30.7 107,33.2 C118.2,35.7 129.3,50.9 140.5,63.6 C151.7,76.3 162.8,96.5 174,109.2 C185.2,121.9 196.3,132 207.5,139.6 C218.7,147.2 229.8,157.3 241,154.8 C252.2,152.3 263.3,137.1 274.5,124.4 C285.7,111.7 296.8,91.5 308,78.8\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"78.8\" r=\"2.6\" fill=\"var(--fig-accent)\"/><circle cx=\"73.5\" cy=\"48.4\" r=\"2.6\" fill=\"var(--fig-accent)\"/><circle cx=\"107\" cy=\"33.2\" r=\"2.6\" fill=\"var(--fig-accent)\"/><circle cx=\"140.5\" cy=\"63.6\" r=\"2.6\" fill=\"var(--fig-accent)\"/><circle cx=\"174\" cy=\"109.2\" r=\"2.6\" fill=\"var(--fig-accent)\"/><circle cx=\"207.5\" cy=\"139.6\" r=\"2.6\" fill=\"var(--fig-accent)\"/><circle cx=\"241\" cy=\"154.8\" r=\"2.6\" fill=\"var(--fig-accent)\"/><circle cx=\"274.5\" cy=\"124.4\" r=\"2.6\" fill=\"var(--fig-accent)\"/><circle cx=\"308\" cy=\"78.8\" r=\"2.6\" fill=\"var(--fig-accent)\"/><line x1=\"107\" y1=\"170\" x2=\"107\" y2=\"33.2\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"3 3\"/><line x1=\"40\" y1=\"33.2\" x2=\"107\" y2=\"33.2\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"3 3\"/><text x=\"44\" y=\"30\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">desvio (E acima, W abaixo)</text></svg>",
+   "alt": "Curva de desvios com a proa 090 destacada."
+  }
+ },
+ {
+  "id": "agulhas-f021",
+  "module": "agulhas",
+  "lesson": "agulhas-03-desvio",
+  "front": "Com que valor se entra na tabela de desvios?",
+  "back": "Com a proa da embarcação, nunca com a marcação do objeto."
+ },
+ {
+  "id": "agulhas-f022",
+  "module": "agulhas",
+  "lesson": "agulhas-04-conversao-rumos",
+  "front": "Fórmulas de conversão (corrigir)",
+  "back": "Rmg = Rag + Dag; Rv = Rmg + Dmg; Rv = Rag + Vt."
+ },
+ {
+  "id": "agulhas-f023",
+  "module": "agulhas",
+  "lesson": "agulhas-04-conversao-rumos",
+  "front": "Subir a escada (agulha → verdadeiro)",
+  "back": "E soma, W subtrai.",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 230\"><rect x=\"30\" y=\"12\" width=\"80\" height=\"30\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\" rx=\"8\"/><text x=\"70\" y=\"33\" font-family=\"inherit\" font-size=\"14\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">Rv</text><text x=\"120\" y=\"33\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">rumo verdadeiro</text><rect x=\"30\" y=\"97\" width=\"80\" height=\"30\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\" rx=\"8\"/><text x=\"70\" y=\"118\" font-family=\"inherit\" font-size=\"14\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">Rmg</text><text x=\"120\" y=\"118\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">rumo magnético</text><rect x=\"30\" y=\"182\" width=\"80\" height=\"30\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\" rx=\"8\"/><text x=\"70\" y=\"203\" font-family=\"inherit\" font-size=\"14\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">Rag</text><text x=\"120\" y=\"203\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">rumo da agulha</text><line x1=\"70\" y1=\"48\" x2=\"70\" y2=\"97\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\" fill=\"none\"/><text x=\"78\" y=\"76.5\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-accent)\" font-weight=\"700\">Dmg</text><line x1=\"70\" y1=\"133\" x2=\"70\" y2=\"182\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\" fill=\"none\"/><text x=\"78\" y=\"161.5\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-accent)\" font-weight=\"700\">Dag</text><line x1=\"214\" y1=\"196\" x2=\"214\" y2=\"41.2\" stroke=\"var(--fig-green)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"214,34 218.1,43 209.9,43\" fill=\"var(--fig-green)\"/><text x=\"226\" y=\"70\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-green)\" font-weight=\"700\">subir</text><text x=\"226\" y=\"86\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">(corrigir)</text><text x=\"226\" y=\"102\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">E soma</text><text x=\"226\" y=\"118\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">W subtrai</text><line x1=\"296\" y1=\"34\" x2=\"296\" y2=\"188.8\" stroke=\"var(--fig-red)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"296,196 291.9,187 300.1,187\" fill=\"var(--fig-red)\"/><text x=\"292\" y=\"150\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-red)\" font-weight=\"700\">descer</text><text x=\"292\" y=\"166\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">E subtrai</text><text x=\"292\" y=\"182\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">W soma</text></svg>",
+   "alt": "Escada Rv, Rmg, Rag."
+  }
+ },
+ {
+  "id": "agulhas-f024",
+  "module": "agulhas",
+  "lesson": "agulhas-04-conversao-rumos",
+  "front": "Descer a escada (verdadeiro → agulha)",
+  "back": "E subtrai, W soma."
+ },
+ {
+  "id": "agulhas-f025",
+  "module": "agulhas",
+  "lesson": "agulhas-04-conversao-rumos",
+  "front": "Rag 085°, Dag 5° E, Dmg 20° W. Rv?",
+  "back": "Rmg 090°; Rv 070°."
+ },
+ {
+  "id": "agulhas-f026",
+  "module": "agulhas",
+  "lesson": "agulhas-04-conversao-rumos",
+  "front": "Rv 075°, Dmg 15° W, Dag 3° E. Rag?",
+  "back": "Rmg 090°; Rag 087°."
+ },
+ {
+  "id": "agulhas-f027",
+  "module": "agulhas",
+  "lesson": "agulhas-04-conversao-rumos",
+  "front": "Dmg 21° W, Dag 3° E. Vt?",
+  "back": "18° W (−21 + 3 = −18)."
+ },
+ {
+  "id": "agulhas-f028",
+  "module": "agulhas",
+  "lesson": "agulhas-04-conversao-rumos",
+  "front": "CADET",
+  "back": "Compass ADd East → True: da agulha para o verdadeiro, some o que for E."
+ },
+ {
+  "id": "agulhas-f029",
+  "module": "agulhas",
+  "lesson": "agulhas-04-conversao-rumos",
+  "front": "True Virgins Make Dull Company",
+  "back": "True, Variation, Magnetic, Deviation, Compass = Rv, Dmg, Rmg, Dag, Rag (de cima para baixo da escada)."
+ },
+ {
+  "id": "agulhas-f030",
+  "module": "agulhas",
+  "lesson": "agulhas-04-conversao-rumos",
+  "front": "Error west, compass best",
+  "back": "Com variação total W, o rumo da agulha é maior que o verdadeiro; com E (compass least), menor."
+ },
+ {
+  "id": "agulhas-f031",
+  "module": "agulhas",
+  "lesson": "agulhas-04-conversao-rumos",
+  "front": "Resultado 363° ou −5°?",
+  "back": "Some ou subtraia 360°: 003° e 355°."
+ },
+ {
+  "id": "agulhas-f032",
+  "module": "agulhas",
+  "lesson": "agulhas-05-marcacoes",
+  "front": "Desvio para converter uma marcação",
+  "back": "O da proa da embarcação no momento do marque."
+ },
+ {
+  "id": "agulhas-f033",
+  "module": "agulhas",
+  "lesson": "agulhas-05-marcacoes",
+  "front": "Marcação relativa",
+  "back": "Ângulo a partir da proa, 000° a 360° no sentido horário. Mv = Rv + Mr."
+ },
+ {
+  "id": "agulhas-f034",
+  "module": "agulhas",
+  "lesson": "agulhas-05-marcacoes",
+  "front": "Rv 040°, Mr 070°. Mv?",
+  "back": "110°.",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\"><line x1=\"130\" y1=\"140\" x2=\"130\" y2=\"36.4\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\" fill=\"none\"/><polygon points=\"130,30 133.6,38 126.4,38\" fill=\"var(--fig-ink)\"/><text x=\"130\" y=\"24\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">NV</text><line x1=\"130\" y1=\"140\" x2=\"194.3\" y2=\"63.4\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\" stroke-dasharray=\"5 3\"/><text x=\"198.3\" y=\"61.4\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">proa</text><line x1=\"130\" y1=\"140\" x2=\"271\" y2=\"191.3\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M273,187.8 Q284.3,185 282,172.3 Q269.7,176.6 273,187.8 Z\" fill=\"var(--fig-accent)\"/><circle cx=\"271\" cy=\"191.3\" r=\"2.6\" fill=\"var(--fig-ink)\"/><text x=\"279\" y=\"195.3\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">farol</text><path d=\"M165.4,97.9 A55,55 0 0 1 181.7,158.8\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.4\"/><text x=\"193.8\" y=\"127.4\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-accent)\" font-weight=\"700\">Mr 070°</text><path d=\"M130,106 A34,34 0 0 1 151.9,114\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><text x=\"124\" y=\"90\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Rv 040°</text><polygon points=\"144.1,123.1 141.3,139 125.8,157.4 113.6,147.1 129,128.7\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\"/><text x=\"316\" y=\"24\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Mv = Rv + Mr</text><text x=\"316\" y=\"40\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\" font-weight=\"700\">= 040° + 070° = 110°</text></svg>",
+   "alt": "Proa 040 e farol na relativa 070."
+  }
+ },
+ {
+  "id": "agulhas-f035",
+  "module": "agulhas",
+  "lesson": "agulhas-05-marcacoes",
+  "front": "Marcação polar",
+  "back": "A partir da proa, 0° a 180° por BE ou por BB. Por BB: Mr = 360° − valor."
+ },
+ {
+  "id": "agulhas-f036",
+  "module": "agulhas",
+  "lesson": "agulhas-05-marcacoes",
+  "front": "Rv 200°, objeto 30° por BB. Mv?",
+  "back": "170°."
+ },
+ {
+  "id": "agulhas-f037",
+  "module": "agulhas",
+  "lesson": "agulhas-05-marcacoes",
+  "front": "Taxímetro com 000° na linha de fé dá...",
+  "back": "Marcação relativa. Com o Rag na linha de fé, dá marcação da agulha."
+ },
+ {
+  "id": "agulhas-f038",
+  "module": "agulhas",
+  "lesson": "agulhas-06-alinhamento",
+  "front": "Desvio por alinhamento: fórmula",
+  "back": "Mmg = Mv − Dmg (Mv da carta); Dag = Mmg − Mag."
+ },
+ {
+  "id": "agulhas-f039",
+  "module": "agulhas",
+  "lesson": "agulhas-06-alinhamento",
+  "front": "Agulha lê menos que o magnético",
+  "back": "Desvio E. (Lê mais: desvio W.)"
+ },
+ {
+  "id": "agulhas-f040",
+  "module": "agulhas",
+  "lesson": "agulhas-06-alinhamento",
+  "front": "Métodos de determinar desvios",
+  "back": "Comparação com a giro, alinhamentos, marcação de ponto distante (≥ 6 M), azimute de astros."
+ },
+ {
+  "id": "agulhas-f041",
+  "module": "agulhas",
+  "lesson": "agulhas-06-alinhamento",
+  "front": "Tempo em cada proa na regulação",
+  "back": "3 a 4 minutos, com guinadas lentas."
+ },
+ {
+  "id": "agulhas-f042",
+  "module": "agulhas",
+  "lesson": "agulhas-07-instrumentos",
+  "front": "Partes da agulha magnética",
+  "back": "Rosa com ímãs, estilete, cuba com líquido, linha de fé, suspensão cardan, bitácula com corretores.",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\"><path d=\"M36,236 L48,128 L100,128 L112,236 Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\"/><circle cx=\"22\" cy=\"112\" r=\"11\" fill=\"var(--fig-muted)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><circle cx=\"126\" cy=\"112\" r=\"11\" fill=\"var(--fig-muted)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><rect x=\"58\" y=\"160\" width=\"32\" height=\"6\" fill=\"var(--fig-red)\"/><rect x=\"58\" y=\"172\" width=\"32\" height=\"6\" fill=\"var(--fig-red)\"/><path d=\"M28,104 L120,104\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"2\"/><path d=\"M32,80 A42,42 0 0 0 116,80 Z\" fill=\"var(--fig-shallow)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\"/><line x1=\"30\" y1=\"80\" x2=\"118\" y2=\"80\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" fill=\"none\"/><line x1=\"40\" y1=\"92\" x2=\"108\" y2=\"92\" stroke=\"var(--fig-accent)\" stroke-width=\"3\" fill=\"none\"/><rect x=\"52\" y=\"96\" width=\"18\" height=\"4\" fill=\"var(--fig-red)\"/><rect x=\"78\" y=\"96\" width=\"18\" height=\"4\" fill=\"var(--fig-ink)\"/><line x1=\"74\" y1=\"120\" x2=\"74\" y2=\"94\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"114\" y1=\"70\" x2=\"114\" y2=\"92\" stroke=\"var(--fig-green)\" stroke-width=\"2.4\" fill=\"none\"/><line x1=\"114\" y1=\"72\" x2=\"170\" y2=\"42\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"174\" y=\"46\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">linha de fé</text><line x1=\"104\" y1=\"92\" x2=\"170\" y2=\"70\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"174\" y=\"74\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">rosa</text><line x1=\"86\" y1=\"112\" x2=\"170\" y2=\"96\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"174\" y=\"100\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">cuba com líquido</text><line x1=\"92\" y1=\"98\" x2=\"170\" y2=\"120\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"174\" y=\"124\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">ímãs da rosa</text><line x1=\"120\" y1=\"104\" x2=\"170\" y2=\"144\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"174\" y=\"148\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">suspensão cardan</text><line x1=\"136\" y1=\"112\" x2=\"170\" y2=\"168\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"174\" y=\"172\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">esferas corretoras</text><line x1=\"98\" y1=\"170\" x2=\"170\" y2=\"192\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"174\" y=\"196\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">bitácula com ímãs</text><text x=\"174\" y=\"210\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">corretores</text><text x=\"34\" y=\"24\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">estilete (pino)</text><line x1=\"54\" y1=\"28\" x2=\"72\" y2=\"110\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/></svg>",
+   "alt": "Corte da agulha magnética."
+  }
+ },
+ {
+  "id": "agulhas-f043",
+  "module": "agulhas",
+  "lesson": "agulhas-07-instrumentos",
+  "front": "Linha de fé",
+  "back": "Marca na cuba alinhada com a linha proa-popa; o rumo se lê contra ela."
+ },
+ {
+  "id": "agulhas-f044",
+  "module": "agulhas",
+  "lesson": "agulhas-07-instrumentos",
+  "front": "A giro indica qual norte?",
+  "back": "O verdadeiro."
+ },
+ {
+  "id": "agulhas-f045",
+  "module": "agulhas",
+  "lesson": "agulhas-07-instrumentos",
+  "front": "Desvio da giro varia com o rumo?",
+  "back": "Não: é o mesmo em todos os rumos (o da magnética varia)."
+ },
+ {
+  "id": "agulhas-f046",
+  "module": "agulhas",
+  "lesson": "agulhas-07-instrumentos",
+  "front": "Rgi 145°, Dgi 1° W. Rv?",
+  "back": "144°."
+ },
+ {
+  "id": "agulhas-f047",
+  "module": "agulhas",
+  "lesson": "agulhas-07-instrumentos",
+  "front": "Alidade de pínulas",
+  "back": "Barra com orifício de visada e mira com retículo, girando sobre a rosa, para tirar marcações.",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\"><circle cx=\"110\" cy=\"120\" r=\"80\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\"/><line x1=\"110\" y1=\"40\" x2=\"110\" y2=\"48\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"123.9\" y1=\"41.2\" x2=\"123.2\" y2=\"45.2\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"137.4\" y1=\"44.8\" x2=\"136\" y2=\"48.6\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"150\" y1=\"50.7\" x2=\"146\" y2=\"57.6\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"161.4\" y1=\"58.7\" x2=\"158.9\" y2=\"61.8\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"171.3\" y1=\"68.6\" x2=\"168.2\" y2=\"71.1\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"179.3\" y1=\"80\" x2=\"172.4\" y2=\"84\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"185.2\" y1=\"92.6\" x2=\"181.4\" y2=\"94\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"188.8\" y1=\"106.1\" x2=\"184.8\" y2=\"106.8\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"190\" y1=\"120\" x2=\"182\" y2=\"120\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"188.8\" y1=\"133.9\" x2=\"184.8\" y2=\"133.2\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"185.2\" y1=\"147.4\" x2=\"181.4\" y2=\"146\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"179.3\" y1=\"160\" x2=\"172.4\" y2=\"156\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"171.3\" y1=\"171.4\" x2=\"168.2\" y2=\"168.9\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"161.4\" y1=\"181.3\" x2=\"158.9\" y2=\"178.2\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"150\" y1=\"189.3\" x2=\"146\" y2=\"182.4\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"137.4\" y1=\"195.2\" x2=\"136\" y2=\"191.4\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"123.9\" y1=\"198.8\" x2=\"123.2\" y2=\"194.8\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"110\" y1=\"200\" x2=\"110\" y2=\"192\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"96.1\" y1=\"198.8\" x2=\"96.8\" y2=\"194.8\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"82.6\" y1=\"195.2\" x2=\"84\" y2=\"191.4\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"70\" y1=\"189.3\" x2=\"74\" y2=\"182.4\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"58.6\" y1=\"181.3\" x2=\"61.1\" y2=\"178.2\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"48.7\" y1=\"171.4\" x2=\"51.8\" y2=\"168.9\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"40.7\" y1=\"160\" x2=\"47.6\" y2=\"156\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"34.8\" y1=\"147.4\" x2=\"38.6\" y2=\"146\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"31.2\" y1=\"133.9\" x2=\"35.2\" y2=\"133.2\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"30\" y1=\"120\" x2=\"38\" y2=\"120\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"31.2\" y1=\"106.1\" x2=\"35.2\" y2=\"106.8\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"34.8\" y1=\"92.6\" x2=\"38.6\" y2=\"94\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"40.7\" y1=\"80\" x2=\"47.6\" y2=\"84\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"48.7\" y1=\"68.6\" x2=\"51.8\" y2=\"71.1\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"58.6\" y1=\"58.7\" x2=\"61.1\" y2=\"61.8\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"70\" y1=\"50.7\" x2=\"74\" y2=\"57.6\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"82.6\" y1=\"44.8\" x2=\"84\" y2=\"48.6\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"96.1\" y1=\"41.2\" x2=\"96.8\" y2=\"45.2\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><text x=\"110\" y=\"62\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">000</text><text x=\"172\" y=\"124\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">090</text><text x=\"110\" y=\"186\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">180</text><text x=\"48\" y=\"124\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">270</text><line x1=\"44.1\" y1=\"175.3\" x2=\"175.9\" y2=\"64.7\" stroke=\"var(--fig-accent)\" stroke-width=\"5\" fill=\"none\"/><circle cx=\"44.1\" cy=\"175.3\" r=\"5\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\"/><circle cx=\"44.1\" cy=\"175.3\" r=\"1.6\" fill=\"var(--fig-ink)\"/><rect x=\"169.9\" y=\"58.7\" width=\"12\" height=\"12\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\"/><line x1=\"175.9\" y1=\"58.7\" x2=\"175.9\" y2=\"70.7\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"175.9\" y1=\"64.7\" x2=\"244.1\" y2=\"7.5\" stroke=\"var(--fig-accent)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"4 3\"/><path d=\"M240.7,10 Q249.4,4.1 243.5,-6 Q234.5,1.5 240.7,10 Z\" fill=\"var(--fig-accent)\"/><circle cx=\"240.1\" cy=\"13.5\" r=\"2.3\" fill=\"var(--fig-ink)\"/><line x1=\"110\" y1=\"28\" x2=\"110\" y2=\"40\" stroke=\"var(--fig-green)\" stroke-width=\"2.2\" fill=\"none\"/><text x=\"116\" y=\"34\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-green)\">linha de fé (proa)</text><text x=\"4\" y=\"214\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">orifício de visada</text><text x=\"185.9\" y=\"80.7\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">mira com retículo</text><text x=\"250\" y=\"186\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">lê-se a marcação</text><text x=\"250\" y=\"200\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">na graduação</text><text x=\"250\" y=\"214\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">junto ao índice</text></svg>",
+   "alt": "Alidade de pínulas sobre a rosa."
+  }
+ },
+ {
+  "id": "agulhas-f048",
+  "module": "agulhas",
+  "lesson": "agulhas-07-instrumentos",
+  "front": "Peloro",
+  "back": "Pedestal do taxímetro ou da repetidora da giro."
+ },
+ {
+  "id": "agulhas-f049",
+  "module": "agulhas",
+  "lesson": "agulhas-08-odometro-prumo",
+  "front": "Odômetro que mede velocidade no fundo",
+  "back": "Doppler (com o fundo como referência)."
+ },
+ {
+  "id": "agulhas-f050",
+  "module": "agulhas",
+  "lesson": "agulhas-08-odometro-prumo",
+  "front": "Odômetros que medem velocidade na água",
+  "back": "De superfície, de fundo tipo Pitot, eletromagnético e velocímetros."
+ },
+ {
+  "id": "agulhas-f051",
+  "module": "agulhas",
+  "lesson": "agulhas-08-odometro-prumo",
+  "front": "Corrida da milha: por que ida e volta?",
+  "back": "A média das velocidades nos dois sentidos anula a corrente."
+ },
+ {
+  "id": "agulhas-f052",
+  "module": "agulhas",
+  "lesson": "agulhas-08-odometro-prumo",
+  "front": "Marcas do prumo de mão (Miguens)",
+  "back": "Ímpares: couro. 2/4/6/8 m: 1/2/3/4 nós de merlim. 10 m: 1 pinha e filele branco; 20 m: 2 pinhas e azul; 30 m: 3 pinhas e encarnado.",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"44\" y1=\"70\" x2=\"304\" y2=\"70\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M14,61 L40,64 L40,76 L14,79 Z\" fill=\"var(--fig-muted)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><rect x=\"10\" y=\"61\" width=\"4\" height=\"18\" fill=\"var(--fig-yellow)\"/><text x=\"12\" y=\"98\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">sebo</text><rect x=\"65.8\" y=\"58\" width=\"6\" height=\"12\" fill=\"var(--fig-land)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><text x=\"68.8\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">1</text><circle cx=\"93.5\" cy=\"70\" r=\"2.6\" fill=\"var(--fig-ink)\"/><text x=\"93.5\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">2</text><rect x=\"115.3\" y=\"58\" width=\"6\" height=\"12\" fill=\"var(--fig-land)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><text x=\"118.3\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">3</text><circle cx=\"140\" cy=\"70\" r=\"2.6\" fill=\"var(--fig-ink)\"/><circle cx=\"146\" cy=\"70\" r=\"2.6\" fill=\"var(--fig-ink)\"/><text x=\"143\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">4</text><rect x=\"164.8\" y=\"58\" width=\"6\" height=\"12\" fill=\"var(--fig-land)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><text x=\"167.8\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">5</text><circle cx=\"186.6\" cy=\"70\" r=\"2.6\" fill=\"var(--fig-ink)\"/><circle cx=\"192.6\" cy=\"70\" r=\"2.6\" fill=\"var(--fig-ink)\"/><circle cx=\"198.6\" cy=\"70\" r=\"2.6\" fill=\"var(--fig-ink)\"/><text x=\"192.6\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">6</text><rect x=\"214.3\" y=\"58\" width=\"6\" height=\"12\" fill=\"var(--fig-land)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><text x=\"217.3\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">7</text><circle cx=\"233.1\" cy=\"70\" r=\"2.6\" fill=\"var(--fig-ink)\"/><circle cx=\"239.1\" cy=\"70\" r=\"2.6\" fill=\"var(--fig-ink)\"/><circle cx=\"245.1\" cy=\"70\" r=\"2.6\" fill=\"var(--fig-ink)\"/><circle cx=\"251.1\" cy=\"70\" r=\"2.6\" fill=\"var(--fig-ink)\"/><text x=\"242.1\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">8</text><rect x=\"263.9\" y=\"58\" width=\"6\" height=\"12\" fill=\"var(--fig-land)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><text x=\"266.9\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">9</text><circle cx=\"291.6\" cy=\"70\" r=\"5\" fill=\"var(--fig-ink)\"/><rect x=\"288.6\" y=\"75\" width=\"6\" height=\"14\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><text x=\"291.6\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">10</text><text x=\"44\" y=\"42\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">marcas em metros a partir do zero</text><text x=\"20\" y=\"128\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">ímpares (1, 3, 5...)</text><text x=\"140\" y=\"128\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">tira de couro</text><text x=\"20\" y=\"143\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">2 / 4 / 6 / 8</text><text x=\"140\" y=\"143\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">1 / 2 / 3 / 4 nós de merlim</text><text x=\"20\" y=\"158\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">10 m</text><text x=\"140\" y=\"158\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">1 pinha + filele branco</text><text x=\"20\" y=\"173\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">20 m</text><text x=\"140\" y=\"173\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">2 pinhas + filele azul</text><text x=\"20\" y=\"188\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">30 m</text><text x=\"140\" y=\"188\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">3 pinhas + filele encarnado</text></svg>",
+   "alt": "Linha do prumo com marcas."
+  }
+ },
+ {
+  "id": "agulhas-f053",
+  "module": "agulhas",
+  "lesson": "agulhas-08-odometro-prumo",
+  "front": "Para que serve o sebo do prumo?",
+  "back": "Trazer amostra do fundo (tença)."
+ },
+ {
+  "id": "agulhas-f054",
+  "module": "agulhas",
+  "lesson": "agulhas-08-odometro-prumo",
+  "front": "Velocidade máxima para sondar com prumo",
+  "back": "3 nós; ler com a linha a pique."
+ },
+ {
+  "id": "agulhas-f055",
+  "module": "agulhas",
+  "lesson": "agulhas-08-odometro-prumo",
+  "front": "O prumo erra para mais ou para menos?",
+  "back": "Para mais: a catenária faz indicar profundidade maior que a real."
+ },
+ {
+  "id": "agulhas-f056",
+  "module": "agulhas",
+  "lesson": "agulhas-07-instrumentos",
+  "front": "Inércia giroscópica (rigidez no espaço)",
+  "back": "O eixo do rotor mantém a direção no espaço, apesar dos movimentos da base. Cresce com o peso e a velocidade de rotação do rotor."
+ },
+ {
+  "id": "agulhas-f057",
+  "module": "agulhas",
+  "lesson": "agulhas-07-instrumentos",
+  "front": "Precessão do giroscópio",
+  "back": "Uma força que tenta mudar a direção do eixo faz o eixo se mover num plano perpendicular a ela, a 90°, e não no sentido da força."
+ }
+]

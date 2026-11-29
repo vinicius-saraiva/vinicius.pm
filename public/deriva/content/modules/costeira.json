@@ -1,0 +1,2014 @@
+{
+  "id": "costeira",
+  "title": "Navegação costeira e estimada",
+  "summary": "Linhas de posição, posição por marcações simultâneas e sucessivas, estima, corrente e vento, alcance de faróis e planejamento da derrota. É o módulo de maior peso: quase toda questão de carta da prova sai daqui.",
+  "syllabus": [
+    "2. Navegação estimada e costeira: plotagem de um ponto por coordenadas geográficas e por linhas de posição; conversão de rumos e marcações; determinação da posição de partida e chegada por marcações simultâneas e sucessivas; distância entre dois pontos; [...] influência da corrente e do vento, utilização de auxílios visuais à navegação (faróis, faroletes, boias e balizas).",
+    "12. Problemas de navegação costeira e estimada com utilização da carta e publicações náuticas."
+  ],
+  "lessons": [
+    {
+      "id": "costeira-01-ldp",
+      "title": "Navegação costeira e linhas de posição",
+      "minutes": 9,
+      "objectives": [
+        "Distinguir navegação costeira, estimada e em águas restritas",
+        "Definir linha de posição (LDP) e reconhecer cada tipo",
+        "Rotular corretamente uma LDP isolada na carta"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "O Mestre-Amador conduz a embarcação na **navegação costeira**, até 20 milhas da costa. Nela a posição é obtida principalmente por referências de terra que aparecem na carta: faróis, pontas, morros, torres, alinhamentos e profundidades. É o assunto que mais pesa na prova, porque quase toda questão de carta começa com uma posição obtida assim."
+        },
+        {
+          "type": "h",
+          "text": "Três maneiras de navegar perto da costa"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Navegação costeira**: posição determinada por pontos de terra, a distâncias de até cerca de 20 a 30 milhas. Posições a intervalos de 10 a 30 minutos, em média.",
+            "**Navegação em águas restritas**: portos, canais, barras e baías, com perigos muito próximos. Exige posições a cada poucos minutos, alinhamentos e marcações de perigo.",
+            "**Navegação estimada** (*dead reckoning*): a posição provável é calculada só com o rumo e a velocidade da embarcação, a partir da última posição conhecida. Ela corre o tempo todo, em paralelo com as outras, e é a rede de segurança quando a terra some."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "O que é uma linha de posição"
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "Definição (Miguens, cap. 4)",
+          "text": "Linha de posição (LDP) é o lugar geométrico de todas as posições que a embarcação pode ocupar, tendo feito uma certa observação, num determinado instante."
+        },
+        {
+          "type": "p",
+          "text": "Uma LDP sozinha diz *onde a embarcação pode estar*, não onde ela está. Se às 1032 você mede 5 milhas até uma ilha, sabe apenas que está em algum ponto da circunferência de 5 milhas de raio com centro na ilha. Para ter a posição é preciso cruzar duas ou mais LDP, do mesmo tipo ou de tipos diferentes."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\"><circle cx=\"80\" cy=\"22\" r=\"4\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><circle cx=\"80\" cy=\"22\" r=\"1.2\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"73\" y=\"26\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Torre</text><line x1=\"60\" y1=\"56.6\" x2=\"37.5\" y2=\"95.6\" stroke=\"var(--fig-accent)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"40.3,70.7 49.3,71.2 57.1,75.7 53.1,82.7 45.3,78.2\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/><line x1=\"49\" y1=\"75.7\" x2=\"80\" y2=\"22\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"2 3\"/><text x=\"53.3\" y=\"102\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Reta de marcação</text><polygon points=\"120.7,24 128.7,24 124.7,12\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/><polygon points=\"132.7,36 140.7,36 136.7,26\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/><line x1=\"136.7\" y1=\"30\" x2=\"187.1\" y2=\"80.4\" stroke=\"var(--fig-accent)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"168,61.3 176.5,64.2 182.8,70.5 177.2,76.2 170.8,69.8\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/><text x=\"136.7\" y=\"14\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">posterior</text><text x=\"152.7\" y=\"30\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">+ alta</text><text x=\"160\" y=\"102\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Alinhamento</text><circle cx=\"233.3\" cy=\"25\" r=\"4\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><circle cx=\"233.3\" cy=\"25\" r=\"1.2\" fill=\"var(--fig-ink)\" stroke=\"none\"/><path d=\"M289.4,40 A58,58 0 0 1 243.4,82.1\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"2\"/><line x1=\"233.3\" y1=\"25\" x2=\"274.3\" y2=\"66\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"3 3\"/><text x=\"255.3\" y=\"41\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">d</text><text x=\"266.7\" y=\"102\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Igual distância</text><circle cx=\"55\" cy=\"150\" r=\"30.8\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"132\" r=\"4\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"132\" r=\"1.2\" fill=\"var(--fig-ink)\" stroke=\"none\"/><circle cx=\"80\" cy=\"132\" r=\"4\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><circle cx=\"80\" cy=\"132\" r=\"1.2\" fill=\"var(--fig-ink)\" stroke=\"none\"/><line x1=\"65.5\" y1=\"178.9\" x2=\"30\" y2=\"132\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"2 3\"/><line x1=\"65.5\" y1=\"178.9\" x2=\"80\" y2=\"132\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"2 3\"/><polygon points=\"65.5,169.9 69.1,177.1 69.1,185.2 61.9,185.2 61.9,177.1\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/><text x=\"53.3\" y=\"212\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Segmento capaz</text><polygon points=\"114.7,155 119.7,159.2 124.7,162.9 129.7,165.5 134.7,166.9 139.7,166.7 144.7,165.1 149.7,162.2 154.7,158.4 159.7,154.1 164.7,150 169.7,146.5 174.7,144.1 179.7,143 184.7,143.5 189.7,145.4 194.7,148.5 199.7,152.5 204.7,156.7 204.7,115 114.7,115\" fill=\"var(--fig-shallow)\" stroke=\"none\"/><polyline points=\"114.7,155 119.7,159.2 124.7,162.9 129.7,165.5 134.7,166.9 139.7,166.7 144.7,165.1 149.7,162.2 154.7,158.4 159.7,154.1 164.7,150 169.7,146.5 174.7,144.1 179.7,143 184.7,143.5 189.7,145.4 194.7,148.5 199.7,152.5 204.7,156.7\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"2\"/><text x=\"158.7\" y=\"148\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">20</text><polygon points=\"185.7,143.5 178.5,147.1 170.4,147.1 170.4,139.9 178.5,139.9\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/><text x=\"160\" y=\"212\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Isóbata (sondagem)</text><path d=\"M243.3,125 l-9,-18 a10,10 0 0 1 8,-3 z\" fill=\"var(--fig-accent)\" stroke=\"none\"/><circle cx=\"243.3\" cy=\"125\" r=\"3\" fill=\"var(--fig-ink)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M223.3,165 q20,-10 30,5 q-5,15 -25,10 z\" fill=\"var(--fig-shallow)\" stroke=\"var(--fig-red)\" stroke-width=\"1.2\"/><line x1=\"243.3\" y1=\"125\" x2=\"273.3\" y2=\"200\" stroke=\"var(--fig-red)\" stroke-width=\"1.8\" fill=\"none\" stroke-dasharray=\"5 3\"/><line x1=\"250.8\" y1=\"143.8\" x2=\"256.8\" y2=\"141.3\" stroke=\"var(--fig-red)\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"255.3\" y1=\"155\" x2=\"261.3\" y2=\"152.6\" stroke=\"var(--fig-red)\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"259.8\" y1=\"166.2\" x2=\"265.8\" y2=\"163.8\" stroke=\"var(--fig-red)\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"264.3\" y1=\"177.5\" x2=\"270.3\" y2=\"175.1\" stroke=\"var(--fig-red)\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"268.8\" y1=\"188.8\" x2=\"274.8\" y2=\"186.3\" stroke=\"var(--fig-red)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"279.3\" y=\"170\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">NMT</text><text x=\"266.7\" y=\"212\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Marcação de perigo</text><line x1=\"106.7\" y1=\"5\" x2=\"106.7\" y2=\"215\" stroke=\"var(--fig-line)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"213.3\" y1=\"5\" x2=\"213.3\" y2=\"215\" stroke=\"var(--fig-line)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"5\" y1=\"110\" x2=\"315\" y2=\"110\" stroke=\"var(--fig-line)\" stroke-width=\"1\" fill=\"none\"/></svg>",
+          "caption": "As LDP mais usadas na navegação costeira.",
+          "alt": "Seis quadros: reta de marcação partindo de uma torre, alinhamento de duas marcas, arco de igual distância, circunferência de segmento capaz por dois pontos, isóbata de 20 metros e linha de marcação de perigo com hachuras."
+        },
+        {
+          "type": "h",
+          "text": "Os tipos de LDP"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Alinhamento**: duas marcas bem definidas na carta vistas uma atrás da outra. É a LDP mais precisa e não exige instrumento. A marca posterior deve ser mais alta que a anterior.",
+            "**Reta de marcação**: a direção de um objeto medida com a agulha ou a alidade. Só se traça na carta **marcação verdadeira**: corrija desvio e declinação antes.",
+            "**Circunferência de igual distância**: distância medida por radar ou por ângulo vertical. Traça-se com o compasso, aberto na escala de latitudes, centrado no objeto.",
+            "**Segmento capaz**: o ângulo horizontal entre dois pontos de terra (medido com sextante ou por diferença de marcações) define uma circunferência que passa pelos dois pontos.",
+            "**Isóbata (linha de igual profundidade)**: o ecobatímetro dá uma profundidade; a embarcação está sobre a isóbata correspondente. É uma LDP aproximada, útil sobretudo como linha de segurança.",
+            "**Reta de altura**: obtida por observação astronômica. Não é assunto do Mestre-Amador."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "Isóbata sem correção engana",
+          "text": "A profundidade lida no ecobatímetro quase sempre é medida abaixo da quilha (ou do transdutor). Para comparar com a isóbata da carta, some o calado e subtraia a altura da maré no instante. A carta mostra profundidades a partir do nível de redução."
+        },
+        {
+          "type": "h",
+          "text": "Marcação de perigo e isóbata de segurança"
+        },
+        {
+          "type": "p",
+          "text": "Algumas LDP são usadas não para saber onde você está, e sim para saber de que lado de um perigo você está. A **marcação de perigo** é uma reta de marcação traçada a partir de um objeto notável, tangente à borda segura de um perigo. Enquanto a marcação observada ficar do lado certo do valor-limite, a embarcação passa safa. A **isóbata de segurança** faz o mesmo com o ecobatímetro: não entrar em profundidade menor que um valor escolhido. Esse assunto volta na lição de planejamento da derrota."
+        },
+        {
+          "type": "h",
+          "text": "Como rotular"
+        },
+        {
+          "type": "p",
+          "text": "Na navegação costeira, uma LDP isolada recebe a **hora acima da linha, com quatro algarismos** (0630, 1415), e o **valor da marcação ou distância abaixo**. Trace só o trecho próximo da posição estimada: prolongar todas as marcações até o objeto deixa a carta poluída e induz a erro."
+        },
+        {
+          "type": "p",
+          "text": "Quando duas ou mais LDP são consideradas simultâneas e cruzam numa posição, as linhas não precisam ser rotuladas uma a uma: rotula-se apenas a posição, com a hora e a leitura do odômetro."
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "title": "Como cai",
+          "text": "A prova costuma perguntar qual LDP é a mais precisa (alinhamento), qual não exige instrumento (alinhamento), qual é traçada com o compasso (distância) e qual só tem valor em fundo de relevo regular (isóbata). Também cai a condição do alinhamento: marca posterior mais alta que a anterior."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Terminologia",
+          "text": "Em inglês: LOP (*line of position*), *transit* ou *range* (alinhamento: *transit* no Reino Unido, *range* nos EUA), *bearing*, *distance circle*, *depth contour*, *horizontal sextant angle*. O manual americano Bowditch rotula a LOP com a hora acima e a marcação abaixo, como no Brasil. Na escola inglesa (RYA) é comum rotular só a hora e desenhar uma pequena seta na ponta da linha apontando para o objeto.",
+          "country": "US"
+        },
+        {
+          "type": "mnemonic",
+          "text": "A-M-D-S-I",
+          "explain": "Alinhamento, Marcação, Distância, Segmento capaz, Isóbata: os cinco tipos de LDP costeiras. O Miguens não os ordena por precisão; diz apenas que o alinhamento é a de maior precisão e que a isóbata é uma LDP aproximada."
+        }
+      ],
+      "keyPoints": [
+        "LDP é o lugar geométrico das posições possíveis após uma observação, num instante.",
+        "Uma LDP não dá posição; são necessárias duas ou mais.",
+        "Alinhamento: a LDP mais precisa, sem instrumento; marca posterior mais alta.",
+        "Na carta só se traça marcação verdadeira.",
+        "LDP isolada: hora (4 algarismos) acima, marcação ou distância abaixo.",
+        "Isóbata é LDP aproximada; corrija calado e maré antes de usá-la."
+      ],
+      "sources": [
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. I, cap. 4 (A posição no mar. Navegação costeira), 2ª revisão 2023",
+          "author": "Altineu Pires Miguens / Diretoria de Hidrografia e Navegação",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dhn/npublicacoes"
+        },
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. I, cap. 1 (O problema geral da navegação), 2ª revisão 2023",
+          "author": "Altineu Pires Miguens / Diretoria de Hidrografia e Navegação",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dhn/npublicacoes"
+        },
+        {
+          "title": "The American Practical Navigator (Bowditch), Pub. 9: Piloting, Dead Reckoning, Tides and Tidal Currents",
+          "author": "National Geospatial-Intelligence Agency",
+          "country": "US",
+          "url": "https://msi.nga.mil/Publications/APN"
+        },
+        {
+          "title": "NORMAM-211/DPC, Anexo 5-A (programa do exame de Mestre-Amador)",
+          "author": "Diretoria de Portos e Costas",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dpc/normas"
+        }
+      ]
+    },
+    {
+      "id": "costeira-02-simultaneas",
+      "title": "Posição por marcações simultâneas",
+      "minutes": 11,
+      "objectives": [
+        "Plotar a posição por duas e por três marcações simultâneas",
+        "Escolher objetos e ângulo de cruzamento adequados",
+        "Interpretar o triângulo de incerteza e decidir o que fazer com ele",
+        "Saber a ordem correta de tomar as marcações e que hora adotar"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Com um só observador a bordo, duas marcações nunca são realmente simultâneas. Na prática, são aceitas como simultâneas quando o intervalo entre elas é o menor possível, segundos. A posição fica na interseção das retas de marcação traçadas a partir dos objetos."
+        },
+        {
+          "type": "h",
+          "text": "Passo a passo na carta"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Marque os objetos com a agulha e anote hora e odômetro.",
+            "Converta cada marcação da agulha para marcação verdadeira (desvio e declinação).",
+            "Com as réguas paralelas ou o plotador, leve cada marcação da rosa até o objeto e trace a reta **a partir do objeto, no sentido contrário** (a recíproca), só no trecho perto da estimada.",
+            "O cruzamento é a posição observada: desenhe uma pequena circunferência e escreva a hora e o odômetro."
+          ],
+          "ordered": true
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "Direção da reta",
+          "text": "Marcação é a direção **da embarcação para o objeto**. A reta, porém, é traçada a partir do objeto, que é o ponto conhecido. Se o farol marca 045°, a embarcação está a 225° do farol. Quem traça a reta com a direção errada põe a posição do outro lado do farol."
+        },
+        {
+          "type": "h",
+          "text": "Escolha dos objetos"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Identifique corretamente o objeto, na terra e na carta. Cuidado com construções novas que ainda não estão na carta.",
+            "Prefira objetos **próximos**: o mesmo erro angular gera erro linear maior quanto mais longe está o objeto (cerca de 1 milha de erro por grau a 60 milhas; 0,1 milha por grau a 6 milhas).",
+            "Busque bom **ângulo de cruzamento**. O ideal é 180°/n, sendo n o número de LDP: 90° para duas, 60° para três.",
+            "Com duas LDP, evite cruzamentos menores que 30° ou maiores que 150°.",
+            "Com duas marcações, vise um objeto pela proa (ou popa) e outro pelo través: o da proa mostra o avanço ou atraso; o do través, o caimento.",
+            "Sempre que possível use **três** LDP. Duas linhas sempre se cruzam e não denunciam erro; a terceira confirma a posição."
+          ]
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"5.2\" y1=\"104.9\" x2=\"144.8\" y2=\"95.1\" stroke=\"var(--fig-accent)\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"5.2\" y1=\"95.1\" x2=\"144.8\" y2=\"104.9\" stroke=\"var(--fig-accent)\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"12.1\" y1=\"69.3\" x2=\"137.9\" y2=\"130.7\" stroke=\"var(--fig-accent)\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"17\" y1=\"60.9\" x2=\"133\" y2=\"139.1\" stroke=\"var(--fig-accent)\" stroke-width=\"1.2\" fill=\"none\"/><polygon points=\"74.2,104.3 87.4,103.3 76.4,95.9 53.8,94.3\" fill=\"var(--fig-shallow)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><text x=\"75\" y=\"186\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Cruzamento de 30°</text><line x1=\"165.2\" y1=\"104.9\" x2=\"304.8\" y2=\"95.1\" stroke=\"var(--fig-accent)\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"165.2\" y1=\"95.1\" x2=\"304.8\" y2=\"104.9\" stroke=\"var(--fig-accent)\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"230.1\" y1=\"30.2\" x2=\"239.9\" y2=\"169.8\" stroke=\"var(--fig-accent)\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"239.9\" y1=\"30.2\" x2=\"230.1\" y2=\"169.8\" stroke=\"var(--fig-accent)\" stroke-width=\"1.2\" fill=\"none\"/><polygon points=\"231.1,104.5 238.9,103.9 239.5,96.1 230.5,95.5\" fill=\"var(--fig-shallow)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><text x=\"235\" y=\"186\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Cruzamento de 90°</text><line x1=\"160\" y1=\"20\" x2=\"160\" y2=\"190\" stroke=\"var(--fig-line)\" stroke-width=\"1\" fill=\"none\"/><text x=\"160\" y=\"12\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Mesmo erro de ±4° nas duas marcações</text></svg>",
+          "caption": "A mesma incerteza de ±4° gera uma área de incerteza alongada no cruzamento de 30° e compacta no de 90°.",
+          "alt": "Dois quadros: à esquerda, dois pares de retas cruzando em 30° formam um losango comprido; à direita, cruzando em 90°, formam um pequeno quadrado."
+        },
+        {
+          "type": "formula",
+          "text": "ângulo ideal de cruzamento = 180° ÷ n",
+          "caption": "n = número de LDP (duas: 90°; três: 60°)"
+        },
+        {
+          "type": "h",
+          "text": "Três marcações e o triângulo de incerteza"
+        },
+        {
+          "type": "p",
+          "text": "Três retas raramente passam exatamente pelo mesmo ponto. Elas formam um **triângulo de incerteza** (em inglês, *cocked hat*). As causas: marcações não simultâneas, erro de leitura, desvio da agulha errado ou não aplicado, objeto mal identificado, erro de plotagem e até erro da própria carta."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 236\"><path d=\"M105,42.1 l-9,-18 a10,10 0 0 1 8,-3 z\" fill=\"var(--fig-accent)\" stroke=\"none\"/><circle cx=\"105\" cy=\"42.1\" r=\"3\" fill=\"var(--fig-ink)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><text x=\"98\" y=\"46.1\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">A</text><line x1=\"131.3\" y1=\"96\" x2=\"156.3\" y2=\"147.2\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\" fill=\"none\"/><line x1=\"105\" y1=\"42.1\" x2=\"131.3\" y2=\"96\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"2 4\"/><circle cx=\"200.1\" cy=\"60.2\" r=\"4\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><circle cx=\"200.1\" cy=\"60.2\" r=\"1.2\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"207.1\" y=\"64.2\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">B</text><line x1=\"171.9\" y1=\"99.1\" x2=\"138.4\" y2=\"145.2\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\" fill=\"none\"/><line x1=\"200.1\" y1=\"60.2\" x2=\"171.9\" y2=\"99.1\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"2 4\"/><circle cx=\"236.9\" cy=\"143.3\" r=\"4\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><circle cx=\"236.9\" cy=\"143.3\" r=\"1.2\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"243.9\" y=\"147.3\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">C</text><line x1=\"180.6\" y1=\"122.8\" x2=\"127\" y2=\"103.3\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\" fill=\"none\"/><line x1=\"236.9\" y1=\"143.3\" x2=\"180.6\" y2=\"122.8\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"2 4\"/><polygon points=\"148.5,131.3 160.1,115.3 136.6,106.8\" fill=\"var(--fig-shallow)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><text x=\"72\" y=\"159\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">triângulo de incerteza</text><line x1=\"296\" y1=\"44\" x2=\"296\" y2=\"18\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><polygon points=\"296,18 298.7,24.4 293.3,24.4\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"296\" y=\"14\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">N</text><text x=\"8\" y=\"228\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Erros exagerados (4° a 5°) para mostrar o triângulo</text></svg>",
+          "caption": "Três marcações com pequenos erros formam o triângulo de incerteza.",
+          "alt": "Farol A ao norte-noroeste, ponto B a nordeste e ponto C a leste; três retas em magenta cruzam formando um pequeno triângulo sombreado."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Triângulo",
+            "O que fazer"
+          ],
+          "rows": [
+            [
+              "Pequeno",
+              "Adote o centro como posição"
+            ],
+            [
+              "Próximo de perigo",
+              "Adote o vértice mais próximo do perigo e obtenha outra posição logo"
+            ],
+            [
+              "Grande",
+              "Abandone e determine nova posição"
+            ]
+          ],
+          "caption": "Regra do Miguens para o triângulo de incerteza"
+        },
+        {
+          "type": "callout",
+          "variant": "dica",
+          "title": "Triângulo que se repete",
+          "text": "Triângulo grande e de tamanho parecido em várias posições seguidas costuma indicar erro sistemático, como desvio da agulha errado: todas as marcações deslocadas para o mesmo lado. Somar ou subtrair o mesmo valor às três marcações e ver o triângulo sumir confirma o diagnóstico."
+        },
+        {
+          "type": "h",
+          "text": "Em que ordem marcar e que hora anotar"
+        },
+        {
+          "type": "p",
+          "text": "As marcações de objetos perto do **través** variam depressa; as de objetos perto da **proa ou popa** variam devagar. A regra do Miguens: a hora da posição é a hora da LDP que varia **mais rapidamente**."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Procedimento usual: marque primeiro os objetos perto da proa ou popa e por último os do través; adote a hora da **última** marcação.",
+            "Se o instante do *top* não é seu (alguém dá a hora), marque primeiro os do través e depois os da proa; adote a hora da **primeira** marcação.",
+            "Com **distâncias** é o contrário: distâncias de objetos na proa ou popa variam depressa e as do través devagar."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Outras combinações de LDP"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Alinhamento + marcação**: boa precisão, e o alinhamento não precisa de instrumento.",
+            "**Marcação e distância do mesmo objeto**: as LDP cortam a 90°, condição ótima. Ideal com marcação visual e distância radar.",
+            "**Marcação de um objeto e distância de outro**: quando o objeto bom para marcar não dá bom eco radar.",
+            "**Duas distâncias**: as circunferências se cortam em dois pontos. Há ambiguidade; uma terceira LDP ou a estimada resolve.",
+            "**Marcação + profundidade**: pouco precisa; escolha uma isóbata da carta cortada o mais perpendicularmente possível.",
+            "**Segmentos capazes**: útil quando o desvio da agulha é desconhecido. Subtraindo as marcações da agulha duas a duas, o desvio se cancela e sobram os ângulos horizontais."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Escolher dois objetos para uma posição",
+          "given": [
+            "Rumo 000°",
+            "A 010°, B 095°, C 030°"
+          ],
+          "steps": [
+            "Rumo 000°. Disponíveis: farol A marcando 010°, ponta B marcando 095°, torre C marcando 030°.",
+            "Cruzamento A–C: 030° − 010° = 20°. Menor que 30°: ruim.",
+            "Cruzamento A–B: 095° − 010° = 85°. Próximo de 90°: ótimo.",
+            "Cruzamento C–B: 095° − 030° = 65°. Aceitável.",
+            "A–B também atende à dica de um objeto pela proa (A, 10° da proa) e outro pelo través (B, 95°)."
+          ],
+          "answer": "Use A e B; use C como terceira LDP de confirmação."
+        },
+        {
+          "type": "chart",
+          "exerciseKind": "marcacoes-simultaneas",
+          "label": "Plotar posição por duas e três marcações"
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Cocked hat",
+          "text": "Na escola inglesa a posição observada é um círculo com ponto no centro e a hora (*fix*); nos EUA, um círculo com a hora. O nome *cocked hat* (chapéu de três bicos) é do Reino Unido. O Bowditch e a RYA também recomendam objetos próximos, cruzamento perto de 90° (duas LDP) ou 60° (três) e três marcações sempre que possível.",
+          "country": "UK"
+        }
+      ],
+      "keyPoints": [
+        "Marcações tomadas com o menor intervalo possível são aceitas como simultâneas.",
+        "Ângulo ideal de cruzamento: 180°/n; com duas LDP, evite menos de 30° ou mais de 150°.",
+        "Prefira objetos próximos e bem identificados; três LDP sempre que possível.",
+        "Triângulo pequeno: centro; perto de perigo: vértice mais próximo do perigo; grande: refaça.",
+        "Hora da posição = hora da LDP que varia mais rapidamente (a do través, para marcações).",
+        "Marcação e distância do mesmo objeto cortam a 90°."
+      ],
+      "sources": [
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. I, cap. 4 (A posição no mar. Navegação costeira), 2ª revisão 2023",
+          "author": "Altineu Pires Miguens / Diretoria de Hidrografia e Navegação",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dhn/npublicacoes"
+        },
+        {
+          "title": "The American Practical Navigator (Bowditch), Pub. 9: Piloting, Dead Reckoning, Tides and Tidal Currents",
+          "author": "National Geospatial-Intelligence Agency",
+          "country": "US",
+          "url": "https://msi.nga.mil/Publications/APN"
+        },
+        {
+          "title": "RYA Day Skipper / Yachtmaster Shorebased: Navigation and Tidal Calculations",
+          "author": "Royal Yachting Association",
+          "country": "UK",
+          "url": "https://www.rya.org.uk"
+        }
+      ]
+    },
+    {
+      "id": "costeira-03-plotagem",
+      "title": "Plotagem, símbolos e registro",
+      "minutes": 8,
+      "objectives": [
+        "Reconhecer os símbolos de posição observada, estimada, estimada corrigida e carteada",
+        "Rotular rumo, velocidade e horas na carta",
+        "Comparar as convenções brasileira, americana e inglesa",
+        "Manter um registro de navegação útil"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Uma carta bem plotada é lida por qualquer pessoa da tripulação sem explicação. Isso exige símbolos e rótulos padronizados. A prova cobra o significado de cada símbolo e a diferença entre os tipos de posição."
+        },
+        {
+          "type": "h",
+          "text": "Tipos de posição"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Posição observada (determinada)**: obtida pelo cruzamento de duas ou mais LDP ou por GNSS. É a mais confiável.",
+            "**Posição estimada**: obtida aplicando à última posição observada o rumo na superfície e a distância percorrida na superfície. Ignora a corrente.",
+            "**Posição estimada corrigida (EC)**: aplica à estimada o efeito da corrente conhecida (rumo e velocidade no fundo).",
+            "**Posição carteada**: posição futura prevista para uma hora adiante, a partir de qualquer das anteriores. Serve para antecipar eventos: farol que vai aparecer, mudança de isóbata, perigo próximo."
+          ]
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-4 -4 337 218\"><circle cx=\"40\" cy=\"24\" r=\"6\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><circle cx=\"40\" cy=\"24\" r=\"1.2\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"49\" y=\"17\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">1030</text><text x=\"108\" y=\"28\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Posição observada (determinada)</text><text x=\"108\" y=\"42\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">circunferência; hora e odômetro ao lado</text><line x1=\"12\" y1=\"62\" x2=\"68\" y2=\"62\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><circle cx=\"40\" cy=\"62\" r=\"2.5\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"44\" y=\"56\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">1100</text><text x=\"108\" y=\"66\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Posição estimada</text><text x=\"108\" y=\"80\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">sobre a linha de rumo, com a hora</text><polygon points=\"40,93 47,100 40,107 33,100\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><text x=\"49\" y=\"93\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">1100 EC</text><text x=\"108\" y=\"104\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Posição estimada corrigida</text><text x=\"108\" y=\"118\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">losango, hora e \"EC\"</text><line x1=\"12\" y1=\"138\" x2=\"68\" y2=\"138\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\" stroke-dasharray=\"6 3\"/><line x1=\"40\" y1=\"131\" x2=\"40\" y2=\"145\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"44\" y=\"129\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">1300</text><text x=\"108\" y=\"142\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Posição carteada (futura)</text><text x=\"108\" y=\"156\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">traço cortando o rumo, com a hora</text><line x1=\"10\" y1=\"182\" x2=\"70\" y2=\"170\" stroke=\"var(--fig-accent)\" stroke-width=\"1.8\" fill=\"none\"/><text x=\"38\" y=\"170\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">0630</text><text x=\"44\" y=\"192\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">000°</text><text x=\"108\" y=\"180\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">LDP isolada</text><text x=\"108\" y=\"194\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">hora acima, marcação abaixo</text></svg>",
+          "caption": "Símbolos e rótulos usados na plotagem (convenção do Miguens).",
+          "alt": "Lista de símbolos: circunferência para posição observada; ponto sobre a linha de rumo para estimada; losango com EC para estimada corrigida; traço cortando o rumo para carteada; LDP com hora acima e marcação abaixo."
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "Símbolos do Miguens",
+          "text": "Posição observada: pequena circunferência centrada no ponto, com hora e odômetro. Estimada corrigida: losango com a hora seguida de EC. Carteada: pequeno traço cortando o rumo, com a hora. Horas sempre com quatro algarismos."
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "Símbolo da estimada",
+          "text": "O texto do Miguens descreve os símbolos da observada, da estimada corrigida e da carteada. Para a posição estimada simples, as apostilas brasileiras variam (ponto sobre o rumo com a hora, ou o semicírculo da escola americana). Na prova, o que costuma ser cobrado é a ideia: estimada vem só de rumo e velocidade; corrigida inclui a corrente."
+        },
+        {
+          "type": "h",
+          "text": "Rótulos de rumo e velocidade"
+        },
+        {
+          "type": "p",
+          "text": "A linha de rumo recebe o rumo verdadeiro em três algarismos e a velocidade, por exemplo **R 090 vel 12**, escritos ao longo da linha. Ao lado de cada posição vão a hora e, se for útil, a leitura do odômetro. Uma LDP transportada repete a identificação da original e acrescenta a nova hora: **1805-1830**."
+        },
+        {
+          "type": "h",
+          "text": "A conta das três posições"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Posição",
+            "Parte de",
+            "Usa"
+          ],
+          "rows": [
+            [
+              "Estimada",
+              "última observada",
+              "rumo e velocidade na superfície"
+            ],
+            [
+              "Estimada corrigida",
+              "estimada",
+              "vetor corrente do período"
+            ],
+            [
+              "Carteada",
+              "qualquer uma",
+              "rumo e velocidade previstos (com corrente, se conhecida)"
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Posição estimada corrigida",
+          "given": [
+            "Mesmo exemplo do Miguens, cap. 5, resolvido sem carta"
+          ],
+          "steps": [
+            "Posição observada às 0800. Rumo 120°, velocidade 7 nós. Corrente 030°, 1,0 nó.",
+            "Estimada de 0900: 7 milhas no rumo 120° a partir da posição de 0800.",
+            "Da estimada, aplique o vetor corrente: 1,0 milha (1 nó × 1 h) no rumo 030°.",
+            "O resultado é a estimada corrigida de 0900. Como 120° e 030° são perpendiculares, a distância da posição de 0800 até a EC é √(7² + 1²) = 7,07 milhas, num rumo no fundo de 120° − 8,1° ≈ 112°."
+          ],
+          "answer": "EC de 0900 a 7,1 M no 112° da posição de 0800; desenhe um losango e escreva 0900 EC."
+        },
+        {
+          "type": "h",
+          "text": "Distância e coordenadas na carta"
+        },
+        {
+          "type": "p",
+          "text": "Na carta de Mercator, distância se mede **sempre na escala de latitudes** (as margens laterais), na altura da latitude média do trecho: 1 minuto de latitude = 1 milha náutica. Nunca use a escala de longitudes, cujo minuto encolhe com a latitude. As coordenadas brasileiras se escrevem 23° 04,5' S 043° 12,0' W."
+        },
+        {
+          "type": "h",
+          "text": "Registro de navegação"
+        },
+        {
+          "type": "p",
+          "text": "Todas as observações devem ser anotadas: hora, objeto visado, marcação ou distância, odômetro, rumo e velocidade. Na Marinha o registro é feito na folha *Registro de Ocorrências da Navegação* (Folha N-2), documento legal do navio. No amador, use um caderno ou o diário de bordo: hora, posição, rumo, velocidade, odômetro, vento, mar, barômetro e ocorrências. Sem registro, não há como reconstruir a estima se o GNSS falhar."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Mesmas ideias, símbolos diferentes",
+          "text": "EUA (Bowditch/Chapman): *fix* = círculo; *DR* = semicírculo sobre a linha de rumo; *EP* (*estimated position*) = quadrado; *running fix* = círculo com R FIX. Reino Unido (RYA/Admiralty): *fix* = círculo com ponto; *DR* = pequeno traço cruzando a derrota; *EP* = triângulo com ponto. Na RYA a linha da derrota na água leva uma seta, a do fundo duas e a da corrente (*tidal stream*) três. Atenção: o *EP* inglês corresponde à nossa estimada corrigida.",
+          "country": "UK"
+        },
+        {
+          "type": "mnemonic",
+          "text": "O-E-EC-C",
+          "explain": "Observada, Estimada, Estimada Corrigida, Carteada: círculo, ponto, losango, traço. Em confiança, a estimada corrigida (que aplica a corrente) vem antes da estimada simples (Miguens); a carteada, posição futura, é a mais especulativa."
+        },
+        {
+          "type": "chart",
+          "exerciseKind": "plotar-ponto",
+          "label": "Plotar e rotular posições"
+        }
+      ],
+      "keyPoints": [
+        "Observada: circunferência; estimada corrigida: losango com EC; carteada: traço no rumo.",
+        "Estimada usa só rumo e velocidade na superfície; a corrigida soma a corrente.",
+        "Rumo rotulado em três algarismos com a velocidade: R 090 vel 12.",
+        "Distância sempre na escala de latitudes: 1' de latitude = 1 milha.",
+        "Anote hora, objeto, marcação, odômetro, rumo e velocidade de toda observação."
+      ],
+      "sources": [
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. I, cap. 5 (Navegação estimada), 2ª revisão 2023",
+          "author": "Altineu Pires Miguens / Diretoria de Hidrografia e Navegação",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dhn/npublicacoes"
+        },
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. I, cap. 4 (A posição no mar. Navegação costeira), 2ª revisão 2023",
+          "author": "Altineu Pires Miguens / Diretoria de Hidrografia e Navegação",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dhn/npublicacoes"
+        },
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. I, cap. 1 (O problema geral da navegação), 2ª revisão 2023",
+          "author": "Altineu Pires Miguens / Diretoria de Hidrografia e Navegação",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dhn/npublicacoes"
+        },
+        {
+          "title": "The American Practical Navigator (Bowditch), Pub. 9: Piloting, Dead Reckoning, Tides and Tidal Currents",
+          "author": "National Geospatial-Intelligence Agency",
+          "country": "US",
+          "url": "https://msi.nga.mil/Publications/APN"
+        },
+        {
+          "title": "RYA Day Skipper / Yachtmaster Shorebased: Navigation and Tidal Calculations",
+          "author": "Royal Yachting Association",
+          "country": "UK",
+          "url": "https://www.rya.org.uk"
+        }
+      ]
+    },
+    {
+      "id": "costeira-04-dvt",
+      "title": "Distância, velocidade e tempo",
+      "minutes": 9,
+      "objectives": [
+        "Resolver D = V × T com tempo em minutos",
+        "Aplicar as regras dos seis e dos três minutos",
+        "Calcular ETA e duração de pernadas",
+        "Medir distância entre dois pontos próximos"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Toda a navegação estimada repousa numa equação: **distância = velocidade × tempo**. Com milhas náuticas e nós ela é direta, porque 1 nó é exatamente 1 milha por hora. O erro mais comum na prova é misturar horas e minutos."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><polygon points=\"160,18 70,168 250,168\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.8\"/><line x1=\"102\" y1=\"112\" x2=\"218\" y2=\"112\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"160\" y1=\"112\" x2=\"160\" y2=\"168\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"160\" y=\"90\" font-family=\"inherit\" font-size=\"26\" text-anchor=\"middle\" fill=\"var(--fig-accent)\" font-weight=\"600\">D</text><text x=\"125\" y=\"150\" font-family=\"inherit\" font-size=\"22\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"600\">V</text><text x=\"195\" y=\"150\" font-family=\"inherit\" font-size=\"22\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"600\">T</text><text x=\"6\" y=\"30\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Tape a que procura:</text><text x=\"6\" y=\"48\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"600\">D = V × T</text><text x=\"6\" y=\"66\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"600\">V = D ÷ T</text><text x=\"6\" y=\"84\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"600\">T = D ÷ V</text><text x=\"314\" y=\"30\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">D em milhas</text><text x=\"314\" y=\"48\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">V em nós</text><text x=\"314\" y=\"66\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">T em horas</text></svg>",
+          "caption": "Triângulo D-V-T: cubra a grandeza procurada e leia a operação.",
+          "alt": "Triângulo dividido: D em cima, V e T embaixo, com as três fórmulas ao lado."
+        },
+        {
+          "type": "formula",
+          "text": "D = V × T    V = D ÷ T    T = D ÷ V",
+          "caption": "D em milhas, V em nós, T em horas"
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "Minutos não são decimais",
+          "text": "Converta minutos em horas dividindo por 60 antes de multiplicar. 1 h 24 min = 84 min = 1,4 h. Nunca escreva 1,24 h."
+        },
+        {
+          "type": "example",
+          "title": "Distância percorrida",
+          "steps": [
+            "Velocidade 12,5 nós durante 1 h 24 min.",
+            "T = 84 ÷ 60 = 1,4 h.",
+            "D = 12,5 × 1,4 = 17,5 milhas."
+          ],
+          "answer": "17,5 M"
+        },
+        {
+          "type": "example",
+          "title": "Tempo de pernada e ETA",
+          "steps": [
+            "Pernada de 17,6 M a 6,4 nós. Partida às 1340.",
+            "T = 17,6 ÷ 6,4 = 2,75 h.",
+            "0,75 h × 60 = 45 min, logo T = 2 h 45 min.",
+            "ETA = 1340 + 2 h 45 min = 1625."
+          ],
+          "answer": "ETA 1625"
+        },
+        {
+          "type": "example",
+          "title": "Velocidade no fundo entre duas posições",
+          "steps": [
+            "Posições observadas às 1012 e às 1033, distantes 4,2 M.",
+            "Intervalo: 21 min = 0,35 h.",
+            "V = 4,2 ÷ 0,35 = 12,0 nós."
+          ],
+          "answer": "12 nós no fundo"
+        },
+        {
+          "type": "h",
+          "text": "Regras práticas de bordo"
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "Seis e três minutos (Miguens, cap. 5)",
+          "text": "Regra dos seis minutos: a distância, em milhas, percorrida em 6 minutos é a velocidade em nós dividida por 10. Regra dos três minutos: a distância, em jardas, percorrida em 3 minutos é a velocidade em nós multiplicada por 100."
+        },
+        {
+          "type": "p",
+          "text": "Seis minutos são um décimo de hora, por isso a regra dos seis minutos é exata: a 14 nós, 1,4 M em 6 minutos; em 30 minutos, cinco vezes isso, 7 M. A regra dos três minutos é aproximada, porque 1 milha tem cerca de 2.025 jardas e não 2.000: a 9 nós, a conta exata dá 911 jardas em 3 minutos, e a regra dá 900. Serve para manobra, não para plotagem."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Tempo",
+            "Fração de hora",
+            "Distância a 8 nós"
+          ],
+          "rows": [
+            [
+              "6 min",
+              "0,1",
+              "0,8 M"
+            ],
+            [
+              "12 min",
+              "0,2",
+              "1,6 M"
+            ],
+            [
+              "15 min",
+              "0,25",
+              "2,0 M"
+            ],
+            [
+              "20 min",
+              "0,333",
+              "2,7 M"
+            ],
+            [
+              "30 min",
+              "0,5",
+              "4,0 M"
+            ],
+            [
+              "45 min",
+              "0,75",
+              "6,0 M"
+            ]
+          ],
+          "caption": "Frações de hora mais usadas"
+        },
+        {
+          "type": "h",
+          "text": "Distância entre dois pontos"
+        },
+        {
+          "type": "p",
+          "text": "Para distâncias costeiras, a loxodromia (linha de rumo constante, reta na carta de Mercator) é a derrota usada; a diferença para a ortodromia é desprezível. Na carta, abra o compasso entre os pontos e leve à escala de latitudes, na altura da latitude média do trecho. Pontos no mesmo meridiano: a distância é a diferença de latitude em minutos."
+        },
+        {
+          "type": "example",
+          "title": "Distância sem carta (trecho curto)",
+          "given": [
+            "Conta de conferência; na prova, meça na carta"
+          ],
+          "steps": [
+            "A: 23° 02,0' S 043° 10,0' W. B: 22° 56,0' S 043° 00,0' W.",
+            "Δφ = 6,0' para norte = 6,0 M.",
+            "Δλ = 10,0' para leste. Na latitude média (~23°), 1' de longitude vale cos 23° milha.",
+            "Apartamento = 10,0 × cos 23° = 9,2 M.",
+            "D = √(6,0² + 9,2²) = 11,0 M."
+          ],
+          "answer": "11,0 M"
+        },
+        {
+          "type": "callout",
+          "variant": "dica",
+          "title": "Compasso de pontas secas",
+          "text": "Se a carta tem 1 minuto de latitude = 1 milha, uma abertura de compasso de 10' na escala lateral é 10 milhas. Abra o compasso com uma distância redonda (5 ou 10 M) e 'caminhe' sobre a derrota para medir trechos longos."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "60 D Street",
+          "text": "Nos EUA ensina-se o mnemônico *60 D Street* (60 × D = S × T, com T em minutos): D = V × T ÷ 60. Na RYA usa-se a mesma regra dos 6 minutos. Atenção a fontes americanas de águas interiores que usam milhas terrestres (*statute miles*, 1.609 m) e *mph*: no mar e na prova, sempre milha náutica (1.852 m) e nós.",
+          "country": "US"
+        },
+        {
+          "type": "mnemonic",
+          "text": "Divida por 60 antes",
+          "explain": "Minutos nunca entram direto na conta: transforme em fração de hora. 6 min = 0,1 h é a âncora para todo o resto."
+        },
+        {
+          "type": "chart",
+          "exerciseKind": "rumo-distancia",
+          "label": "Medir rumo e distância entre dois pontos"
+        }
+      ],
+      "keyPoints": [
+        "D = V × T, com D em milhas, V em nós e T em horas.",
+        "Minutos ÷ 60 = horas; 6 min = 0,1 h.",
+        "Regra dos 6 minutos: milhas em 6 min = V ÷ 10 (exata).",
+        "Regra dos 3 minutos: jardas em 3 min ≈ V × 100 (aproximada).",
+        "Distância na escala de latitudes; 1' de latitude = 1 milha."
+      ],
+      "sources": [
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. I, cap. 5 (Navegação estimada), 2ª revisão 2023",
+          "author": "Altineu Pires Miguens / Diretoria de Hidrografia e Navegação",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dhn/npublicacoes"
+        },
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. I, cap. 1 (O problema geral da navegação), 2ª revisão 2023",
+          "author": "Altineu Pires Miguens / Diretoria de Hidrografia e Navegação",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dhn/npublicacoes"
+        },
+        {
+          "title": "The American Practical Navigator (Bowditch), Pub. 9: Piloting, Dead Reckoning, Tides and Tidal Currents",
+          "author": "National Geospatial-Intelligence Agency",
+          "country": "US",
+          "url": "https://msi.nga.mil/Publications/APN"
+        }
+      ]
+    },
+    {
+      "id": "costeira-05-estima",
+      "title": "Navegação estimada",
+      "minutes": 10,
+      "objectives": [
+        "Aplicar as seis regras da navegação estimada",
+        "Plotar uma estima com mudanças de rumo e velocidade",
+        "Entender a consistência do ponto estimado",
+        "Saber o que a estima ignora e por quê"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Navegação estimada é o método de achar a **posição provável** da embarcação usando só as características do seu movimento, a partir de uma posição conhecida: rumo verdadeiro (da agulha) e distância percorrida (do odômetro ou de V × T). Não depende de terra, céu ou satélite. Por isso é a navegação que nunca se desliga."
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "As seis regras da navegação estimada (Miguens)",
+          "text": "1) Plotar a estimada nas horas inteiras (e meias horas). 2) A cada mudança de rumo. 3) A cada mudança de velocidade. 4) No instante em que se obtém uma posição determinada. 5) No instante em que se obtém uma única LDP. 6) De cada posição determinada parte uma nova linha de rumo e uma nova estima."
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "Duas notas que caem na prova",
+          "text": "Não se ajusta a estima com uma única LDP. E uma LDP cruzando a linha de rumo **não** é posição determinada, porque a linha de rumo não é LDP: ela mostra onde você quer ir, não onde está."
+        },
+        {
+          "type": "p",
+          "text": "Em águas restritas, ou numa carta de escala grande, use intervalos menores que meia hora. A frequência acompanha a escala da carta e o risco do trecho."
+        },
+        {
+          "type": "h",
+          "text": "Exemplo de plotagem"
+        },
+        {
+          "type": "p",
+          "text": "Registro de ocorrências (adaptado do Miguens): 0800, farol ALFA marcando 270° a 6 M, rumo 090°, 15 nós. 0900, velocidade reduzida para 10 nós. 1000, rumo 145°, 15 nós. 1030, rumo 075°, 20 nós. 1115, posição determinada pelo farol BRAVO 020° a 7 M. 1130, rumo 090°, 18 nós."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Período",
+            "Rumo",
+            "Vel.",
+            "Distância"
+          ],
+          "rows": [
+            [
+              "0800–0900",
+              "090°",
+              "15 nós",
+              "15,0 M"
+            ],
+            [
+              "0900–1000",
+              "090°",
+              "10 nós",
+              "10,0 M"
+            ],
+            [
+              "1000–1030",
+              "145°",
+              "15 nós",
+              "7,5 M"
+            ],
+            [
+              "1030–1115",
+              "075°",
+              "20 nós",
+              "15,0 M"
+            ]
+          ],
+          "caption": "Pernadas da estima de 0800 a 1115"
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-11 -4 335 168\"><path d=\"M6.4,46 l-9,-18 a10,10 0 0 1 8,-3 z\" fill=\"var(--fig-accent)\" stroke=\"none\"/><circle cx=\"6.4\" cy=\"46\" r=\"3\" fill=\"var(--fig-ink)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><text x=\"6.4\" y=\"24\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">ALFA</text><line x1=\"34\" y1=\"46\" x2=\"103\" y2=\"46\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"103\" y1=\"46\" x2=\"149\" y2=\"46\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"149\" y1=\"46\" x2=\"168.8\" y2=\"74.3\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"168.8\" y1=\"74.3\" x2=\"235.4\" y2=\"56.4\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"237.8\" y1=\"62.9\" x2=\"260\" y2=\"56.9\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"260\" y1=\"56.9\" x2=\"301.4\" y2=\"56.9\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><circle cx=\"34\" cy=\"46\" r=\"4.5\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><circle cx=\"34\" cy=\"46\" r=\"1.2\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"22\" y=\"64\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">0800</text><circle cx=\"103\" cy=\"46\" r=\"2.3\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"91\" y=\"38\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">0900</text><circle cx=\"149\" cy=\"46\" r=\"2.3\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"145\" y=\"38\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">1000</text><circle cx=\"168.8\" cy=\"74.3\" r=\"2.3\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"156.8\" y=\"92.3\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">1030</text><circle cx=\"213.2\" cy=\"62.4\" r=\"2.3\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"205.2\" y=\"80.4\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">1100</text><circle cx=\"235.4\" cy=\"56.4\" r=\"2.3\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"205.4\" y=\"48.4\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">1115</text><circle cx=\"260\" cy=\"56.9\" r=\"2.3\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"248\" y=\"74.9\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">1130</text><circle cx=\"301.4\" cy=\"56.9\" r=\"2.3\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"277.4\" y=\"74.9\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">1200</text><circle cx=\"237.8\" cy=\"62.9\" r=\"5\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.5\"/><circle cx=\"237.8\" cy=\"62.9\" r=\"1.2\" fill=\"var(--fig-accent)\" stroke=\"none\"/><text x=\"239.8\" y=\"98.9\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-accent)\">1115 observada</text><path d=\"M248.8,32.6 l-9,-18 a10,10 0 0 1 8,-3 z\" fill=\"var(--fig-accent)\" stroke=\"none\"/><circle cx=\"248.8\" cy=\"32.6\" r=\"3\" fill=\"var(--fig-ink)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><text x=\"255.8\" y=\"36.6\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">BRAVO</text><line x1=\"237.8\" y1=\"62.9\" x2=\"248.8\" y2=\"32.6\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"2 3\"/><line x1=\"300\" y1=\"130\" x2=\"300\" y2=\"104\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><polygon points=\"300,104 302.7,110.4 297.3,110.4\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"300\" y=\"100\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">N</text></svg>",
+          "caption": "A estima do exemplo: estimadas a cada hora, meia hora e mudança, e nova estima a partir da posição observada de 1115.",
+          "alt": "Linha de rumo partindo do farol ALFA para leste, com pontos rotulados 0900, 1000, 1030, 1100 e 1115; a posição observada de 1115 aparece em magenta pouco ao sul, de onde parte nova linha até 1200."
+        },
+        {
+          "type": "list",
+          "items": [
+            "0800: posição observada a 6 M a leste do farol ALFA (o farol marca 270°).",
+            "0900: estimada (regra 1 e regra 3, porque a velocidade muda).",
+            "1000: estimada (regras 1 e 2).",
+            "1030: estimada (regras 1 e 2).",
+            "1100: estimada da hora inteira, sobre o rumo 075°.",
+            "1115: estimada (regra 4) e, ao lado, a posição observada. A estima antiga termina aqui.",
+            "1130: estimada a partir da observada de 1115 (regra 6), onde o rumo muda para 090°.",
+            "1200: estimada da hora inteira."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A diferença entre a estimada de 1115 e a observada de 1115 é o efeito acumulado de tudo que a estima não considerou. Na próxima lição ela vira a **corrente**."
+        },
+        {
+          "type": "h",
+          "text": "Por que a estima erra"
+        },
+        {
+          "type": "list",
+          "items": [
+            "correntes marítimas e correntes de maré;",
+            "vento (abatimento) e estado do mar;",
+            "mau governo e guinadas do timoneiro;",
+            "erro de velocidade, odômetro descalibrado, banda e trim;",
+            "desvio da agulha não detectado ou mal aplicado."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Na navegação costeira, o termo **corrente** designa a resultante de todos esses fatores."
+        },
+        {
+          "type": "h",
+          "text": "Consistência do ponto estimado"
+        },
+        {
+          "type": "p",
+          "text": "O ponto estimado é só a posição mais provável. Em situação de risco, substitua o ponto por uma **zona de probabilidade**: um círculo em volta da estimada. Empiricamente, admite-se uma consistência de **10% da distância navegada** desde a última posição observada."
+        },
+        {
+          "type": "example",
+          "title": "Zona de incerteza",
+          "given": [
+            "Regra empírica de 10% (Miguens)"
+          ],
+          "steps": [
+            "Última posição observada às 1400. Navegou 18 M sem nova posição.",
+            "Consistência = 0,1 × 18 = 1,8 M.",
+            "Uma laje a 1,5 M da estimada está dentro do círculo de incerteza."
+          ],
+          "answer": "Trate a laje como ameaça: altere o rumo ou obtenha posição antes de prosseguir."
+        },
+        {
+          "type": "callout",
+          "variant": "dica",
+          "title": "Estima como crítica do GNSS",
+          "text": "Mesmo com GNSS, mantenha a estima no papel a cada hora. Se o GNSS mostrar um salto que não combina com a estima, desconfie do equipamento antes de desconfiar da física."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "DR e EP",
+          "text": "*Dead reckoning* (DR) no inglês é exatamente a estima sem corrente. A escola inglesa chama de *EP* (*estimated position*) a posição que inclui maré e abatimento: é a nossa estimada corrigida. As seis regras do Miguens têm equivalente no Bowditch (DR a cada hora, a cada mudança de rumo ou velocidade, a cada posição e a cada LOP isolada).",
+          "country": "US"
+        },
+        {
+          "type": "mnemonic",
+          "text": "Hora, Rumo, Velocidade, Posição, LDP, Recomeça",
+          "explain": "As seis regras: hora cheia, mudou rumo, mudou velocidade, tirou posição, tirou uma só LDP, e da posição recomeça a estima."
+        },
+        {
+          "type": "chart",
+          "exerciseKind": "estima",
+          "label": "Plotar uma estima com mudanças de rumo"
+        }
+      ],
+      "keyPoints": [
+        "Estima: posição provável a partir de rumo e distância, sem referências externas.",
+        "Seis regras: hora cheia, mudança de rumo, mudança de velocidade, posição, LDP única, e recomeçar de cada posição.",
+        "Linha de rumo não é LDP; uma LDP sobre ela não é posição.",
+        "Consistência empírica: 10% da distância desde a última posição observada.",
+        "A diferença estimada × observada no mesmo instante é o efeito da corrente."
+      ],
+      "sources": [
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. I, cap. 5 (Navegação estimada), 2ª revisão 2023",
+          "author": "Altineu Pires Miguens / Diretoria de Hidrografia e Navegação",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dhn/npublicacoes"
+        },
+        {
+          "title": "The American Practical Navigator (Bowditch), Pub. 9: Piloting, Dead Reckoning, Tides and Tidal Currents",
+          "author": "National Geospatial-Intelligence Agency",
+          "country": "US",
+          "url": "https://msi.nga.mil/Publications/APN"
+        },
+        {
+          "title": "RYA Day Skipper / Yachtmaster Shorebased: Navigation and Tidal Calculations",
+          "author": "Royal Yachting Association",
+          "country": "UK",
+          "url": "https://www.rya.org.uk"
+        }
+      ]
+    },
+    {
+      "id": "costeira-06-sucessivas",
+      "title": "Posição por marcações sucessivas",
+      "minutes": 10,
+      "objectives": [
+        "Transportar uma LDP pelo rumo e pela distância navegada",
+        "Obter a posição por duas marcações sucessivas do mesmo objeto ou de objetos diferentes",
+        "Aplicar mudança de rumo e corrente no transporte",
+        "Conhecer os limites do método"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ao longo de uma costa pobre em referências, muitas vezes só se vê **um** ponto notável de cada vez. A solução é usar duas LDP obtidas em instantes diferentes: leva-se a primeira até o instante da segunda, como se a embarcação a carregasse consigo. Esse é o **transporte de LDP** e o resultado é a posição por marcações sucessivas (*running fix*)."
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "Transporte de LDP",
+          "text": "Se no instante t a embarcação estava sobre uma LDP e navegou a distância d no rumo R até o instante t', no instante t' ela está sobre a mesma LDP deslocada de d segundo R. A LDP transportada é paralela à original."
+        },
+        {
+          "type": "h",
+          "text": "Construção"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Trace a LDP do primeiro instante (ex.: 1805).",
+            "Calcule a distância navegada até o segundo instante: diferença de odômetro ou V × T.",
+            "De qualquer ponto da primeira LDP, trace um segmento na direção do rumo, com essa distância.",
+            "Pela ponta do segmento, trace uma paralela à primeira LDP: é a LDP transportada, rotulada 1805-1830.",
+            "Trace a segunda LDP (1830). O cruzamento com a transportada é a posição de 1830."
+          ],
+          "ordered": true
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\"><circle cx=\"150\" cy=\"40\" r=\"4\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><circle cx=\"150\" cy=\"40\" r=\"1.2\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"150\" y=\"31\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Torre</text><line x1=\"106.5\" y1=\"91.8\" x2=\"56.4\" y2=\"151.5\" stroke=\"var(--fig-accent)\" stroke-width=\"1.8\" fill=\"none\"/><text x=\"71.5\" y=\"97.8\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">1805</text><line x1=\"186.4\" y1=\"103\" x2=\"218.9\" y2=\"159.3\" stroke=\"var(--fig-accent)\" stroke-width=\"1.8\" fill=\"none\"/><text x=\"195.7\" y=\"105.3\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">LDP 1830</text><line x1=\"236.5\" y1=\"91.8\" x2=\"186.4\" y2=\"151.5\" stroke=\"var(--fig-accent)\" stroke-width=\"1.8\" fill=\"none\" stroke-dasharray=\"6 3\"/><text x=\"149.8\" y=\"151.6\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">1805-1830</text><line x1=\"73\" y1=\"131.8\" x2=\"203\" y2=\"131.8\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><polygon points=\"203,131.8 196.5,134.5 196.5,129.1\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"138\" y=\"165.8\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">R 090  vel 12  d = 5 M</text><line x1=\"76.5\" y1=\"127.6\" x2=\"206.5\" y2=\"127.6\" stroke=\"var(--fig-muted)\" stroke-width=\"1.2\" fill=\"none\" stroke-dasharray=\"3 3\"/><polygon points=\"206.5,127.6 200,130.4 200,124.9\" fill=\"var(--fig-muted)\" stroke=\"none\"/><circle cx=\"203\" cy=\"131.8\" r=\"5\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><circle cx=\"203\" cy=\"131.8\" r=\"1.2\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"213\" y=\"147.8\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">posição 1830</text><line x1=\"300\" y1=\"40\" x2=\"300\" y2=\"14\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><polygon points=\"300,14 302.7,20.4 297.3,20.4\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"300\" y=\"10\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">N</text></svg>",
+          "caption": "Rumo 090°, 12 nós: a torre marca 040° às 1805 e 330° às 1830. A LDP de 1805 é transportada 5 M para leste.",
+          "alt": "Torre ao norte; reta de marcação de 1805 a sudoeste, sua paralela tracejada 5 milhas a leste e a reta de 1830; o cruzamento marca a posição de 1830."
+        },
+        {
+          "type": "example",
+          "title": "Marcações sucessivas do mesmo objeto",
+          "given": [
+            "Dados do exemplo do Miguens, cap. 6"
+          ],
+          "steps": [
+            "Rumo 090°, 12 nós. 1805: torre aos 040°, odômetro 0120,0. 1830: torre aos 330°, odômetro 0125,0.",
+            "Distância navegada: 0125,0 − 0120,0 = 5,0 M (confere: 12 × 25/60 = 5,0).",
+            "Transporte a LDP de 1805 de 5 M para 090°.",
+            "Cruze com a LDP de 1830.",
+            "Sem carta: no triângulo torre–posição 1805–posição 1830, os ângulos são 50° (em 1805), 60° (em 1830) e 70° (na torre). Pela lei dos senos, a distância à torre às 1830 é 5 × sen 50° ÷ sen 70° = 4,08 M."
+          ],
+          "answer": "Posição de 1830: torre aos 330° a 4,1 M."
+        },
+        {
+          "type": "h",
+          "text": "Objetos diferentes"
+        },
+        {
+          "type": "p",
+          "text": "O método funciona igual com dois objetos: um farol marcado às 0900 pouco antes de se ocultar e um monumento marcado às 0930. Transporta-se a LDP do farol pelo rumo e pela distância navegada em 30 minutos e cruza-se com a LDP do monumento."
+        },
+        {
+          "type": "h",
+          "text": "Com mudança de rumo ou velocidade"
+        },
+        {
+          "type": "p",
+          "text": "Una as posições estimadas dos dois instantes. A LDP é transportada paralelamente a essa linha (rumo e distância do deslocamento estimado resultante), não ao último rumo."
+        },
+        {
+          "type": "h",
+          "text": "Com corrente conhecida"
+        },
+        {
+          "type": "p",
+          "text": "Aplique a corrente do intervalo à estimada do segundo instante, obtendo a estimada corrigida. Transporte a primeira LDP paralelamente à linha estimada(1) → estimada corrigida(2), pela distância entre elas."
+        },
+        {
+          "type": "example",
+          "title": "Transporte com corrente",
+          "given": [
+            "Mesmos dados do exemplo do Miguens, Fig. 6.5"
+          ],
+          "steps": [
+            "Rumo 095°, 12 nós; corrente estimada 190°, 3,0 nós. Marcações às 1215 e 1245.",
+            "Deslocamento na superfície em 30 min: 6,0 M no 095°.",
+            "Deslocamento da corrente em 30 min: 1,5 M no 190°.",
+            "Soma dos vetores (conta por componentes): 6,1 M no 109°.",
+            "Transporte a LDP de 1215 de 6,1 M no 109° e cruze com a de 1245."
+          ],
+          "answer": "Transporte de 6,1 M no 109°."
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "Limite de 30 minutos",
+          "text": "O transporte é um processo **estimado**: carrega todos os erros de rumo, velocidade e corrente do intervalo. Evite intervalos maiores que **30 minutos** na navegação costeira. A posição por marcações sucessivas é melhor que a estima pura e pior que uma boa posição por LDP simultâneas."
+        },
+        {
+          "type": "callout",
+          "variant": "dica",
+          "title": "Ângulo de cruzamento também vale aqui",
+          "text": "Escolha marcações que difiram bem entre si (ângulo de cruzamento de 30° a 150°, como nas simultâneas). Duas marcações muito parecidas dão um cruzamento raso e a posição corre ao longo da LDP."
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "title": "Como cai",
+          "text": "Pergunta típica: o que se usa para transportar a LDP? Rumo e distância navegada no intervalo. Outra: como se rotula a LDP transportada? Com a hora original e a nova (1805-1830). Outra: qual o intervalo máximo recomendado? 30 minutos."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Running fix",
+          "text": "No Reino Unido e nos EUA o método é o *running fix*. Os americanos rotulam a posição com R FIX. A RYA usa o mesmo princípio para transportar uma marcação (*transferred position line*), desenhando-a com seta dupla nas pontas.",
+          "country": "US"
+        },
+        {
+          "type": "chart",
+          "exerciseKind": "marcacoes-sucessivas",
+          "label": "Transportar uma LDP e obter a posição"
+        }
+      ],
+      "keyPoints": [
+        "Transporte de LDP: paralela à original, deslocada do rumo e da distância navegada.",
+        "Posição = cruzamento da LDP transportada com a segunda LDP.",
+        "Funciona com o mesmo objeto ou com objetos diferentes.",
+        "Com mudança de rumo ou corrente, transporte segundo o deslocamento resultante.",
+        "Evite intervalos maiores que 30 minutos; o método é estimado."
+      ],
+      "sources": [
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. I, cap. 6 (Determinação da posição por marcações sucessivas), 2ª revisão 2023",
+          "author": "Altineu Pires Miguens / Diretoria de Hidrografia e Navegação",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dhn/npublicacoes"
+        },
+        {
+          "title": "The American Practical Navigator (Bowditch), Pub. 9: Piloting, Dead Reckoning, Tides and Tidal Currents",
+          "author": "National Geospatial-Intelligence Agency",
+          "country": "US",
+          "url": "https://msi.nga.mil/Publications/APN"
+        },
+        {
+          "title": "RYA Day Skipper / Yachtmaster Shorebased: Navigation and Tidal Calculations",
+          "author": "Royal Yachting Association",
+          "country": "UK",
+          "url": "https://www.rya.org.uk"
+        }
+      ]
+    },
+    {
+      "id": "costeira-07-especiais",
+      "title": "Marcações especiais: dobrar o ângulo e través",
+      "minutes": 10,
+      "objectives": [
+        "Aplicar a regra de dobrar o ângulo na proa",
+        "Usar os pares 45°–90°, 30°–60°, 22,5°–45° e 26,5°–45°",
+        "Prever a distância no través e a hora em que o objeto ficará pelo través",
+        "Conhecer a série de Traub e o que a corrente faz com ela"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Algumas marcações sucessivas do mesmo objeto, tomadas em valores **polares** escolhidos (ângulo contado a partir da proa, para BE ou BB), dão a distância ao objeto sem traçar nada: basta o odômetro ou o relógio. São técnicas antigas, ótimas para a lancha sem radar e muito cobradas na prova."
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "Dobrar o ângulo na proa",
+          "text": "Se a segunda marcação polar é o **dobro** da primeira, a distância ao objeto no instante da segunda marcação é **igual à distância navegada** entre as duas."
+        },
+        {
+          "type": "p",
+          "text": "O motivo é geométrico: com marcações α e 2α, o ângulo no objeto também vale α, e o triângulo é isósceles. A distância navegada AB é igual à distância BO do navio ao objeto."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 208\"><line x1=\"40\" y1=\"184\" x2=\"40\" y2=\"60\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><polygon points=\"40,60 42.7,66.4 37.3,66.4\" fill=\"var(--fig-ink)\" stroke=\"none\"/><line x1=\"40\" y1=\"172\" x2=\"120\" y2=\"92\" stroke=\"var(--fig-accent)\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"40\" y1=\"92\" x2=\"120\" y2=\"92\" stroke=\"var(--fig-accent)\" stroke-width=\"1.5\" fill=\"none\"/><circle cx=\"120\" cy=\"92\" r=\"4\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><circle cx=\"120\" cy=\"92\" r=\"1.2\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"127\" y=\"96\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Farol</text><circle cx=\"40\" cy=\"172\" r=\"2.5\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"32\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">A</text><circle cx=\"40\" cy=\"92\" r=\"2.5\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"32\" y=\"96\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">B</text><text x=\"46\" y=\"164\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">45°</text><text x=\"46\" y=\"84\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">90°</text><text x=\"34\" y=\"136\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\" font-weight=\"600\">d</text><text x=\"78\" y=\"86\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-accent)\" font-weight=\"600\">d</text><text x=\"80\" y=\"200\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">45° e 90°: BO = AB</text><line x1=\"200\" y1=\"184\" x2=\"200\" y2=\"60\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><polygon points=\"200,60 202.7,66.4 197.3,66.4\" fill=\"var(--fig-ink)\" stroke=\"none\"/><line x1=\"200\" y1=\"172\" x2=\"269.3\" y2=\"52\" stroke=\"var(--fig-accent)\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"200\" y1=\"92\" x2=\"269.3\" y2=\"52\" stroke=\"var(--fig-accent)\" stroke-width=\"1.5\" fill=\"none\"/><circle cx=\"269.3\" cy=\"52\" r=\"4\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><circle cx=\"269.3\" cy=\"52\" r=\"1.2\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"276.3\" y=\"56\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Farol</text><circle cx=\"200\" cy=\"172\" r=\"2.5\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"192\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">A</text><circle cx=\"200\" cy=\"92\" r=\"2.5\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"192\" y=\"96\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">B</text><text x=\"206\" y=\"164\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">30°</text><text x=\"206\" y=\"84\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">60°</text><text x=\"194\" y=\"136\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\" font-weight=\"600\">d</text><text x=\"232.6\" y=\"66\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-accent)\" font-weight=\"600\">d</text><text x=\"240\" y=\"200\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">30° e 60°: BO = AB</text><line x1=\"160\" y1=\"10\" x2=\"160\" y2=\"185\" stroke=\"var(--fig-line)\" stroke-width=\"1\" fill=\"none\"/></svg>",
+          "caption": "Dobrar o ângulo: o triângulo navio(A)–navio(B)–objeto é isósceles.",
+          "alt": "Dois quadros: à esquerda, marcações de 45° e 90° com o farol pelo través; à direita, marcações de 30° e 60°. Em ambos, o lado navegado d é igual à distância do navio ao farol na segunda marcação."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Par de marcações polares",
+            "Distância na 2ª marcação",
+            "Distância no través"
+          ],
+          "rows": [
+            [
+              "22,5° e 45°",
+              "= d",
+              "≈ 0,71 × d (7/10)"
+            ],
+            [
+              "30° e 60°",
+              "= d",
+              "≈ 0,87 × d (7/8)"
+            ],
+            [
+              "45° e 90° (quatro quartas)",
+              "= d",
+              "= d (já está no través)"
+            ],
+            [
+              "26,5° e 45°",
+              "1,41 × d",
+              "= d (previsão)"
+            ]
+          ],
+          "caption": "d = distância navegada entre as duas marcações. Valores calculados por trigonometria."
+        },
+        {
+          "type": "h",
+          "text": "45° e 90°: a marcação de quatro quartas"
+        },
+        {
+          "type": "p",
+          "text": "Uma quarta vale 11,25°; quatro quartas, 45°. Marca-se o objeto a 45° da proa e depois pelo través (90°). A distância navegada entre as duas é a distância pelo través. É a mais usada porque dá a posição exatamente quando o objeto está pelo través, fácil de observar."
+        },
+        {
+          "type": "example",
+          "title": "Quatro quartas",
+          "given": [
+            "Marcações polares 45° e 90°"
+          ],
+          "steps": [
+            "Velocidade 8 nós. Às 0912 o farol está a 45° BE; às 0939, pelo través de BE.",
+            "Intervalo: 27 min = 0,45 h.",
+            "d = 8 × 0,45 = 3,6 M."
+          ],
+          "answer": "Às 0939 o farol está pelo través de BE a 3,6 M."
+        },
+        {
+          "type": "example",
+          "title": "Dobrar o ângulo com 30° e 60°",
+          "given": [
+            "Exemplo do Miguens, cap. 6"
+          ],
+          "steps": [
+            "Rumo 090°, 15 nós. Às 1600 a antena marca 060° (polar 30° BB), odômetro 0410,0.",
+            "Às 1622 marca 030° (polar 60° BB), odômetro 0415,5.",
+            "d = 0415,5 − 0410,0 = 5,5 M.",
+            "Posição de 1622: antena aos 030° a 5,5 M.",
+            "Se mantiver rumo, passará pelo través a 5,5 × sen 60° = 4,8 M."
+          ],
+          "answer": "Antena 030° a 5,5 M; través previsto a 4,8 M."
+        },
+        {
+          "type": "h",
+          "text": "26,5° e 45°: prevendo o través"
+        },
+        {
+          "type": "p",
+          "text": "Entre as marcações polares de 26,5° e 45° a distância navegada é igual à distância em que o objeto ficará pelo través. Dá um aviso antecipado: se essa distância é pequena demais para o perigo que o objeto assinala, ainda há tempo de abrir."
+        },
+        {
+          "type": "example",
+          "title": "Prever a distância de passagem",
+          "steps": [
+            "10 nós. O objeto passa de 26,5° para 45° da proa em 18 min.",
+            "d = 10 × 18/60 = 3,0 M.",
+            "Distância no través prevista: 3,0 M.",
+            "Do 45° até o través ainda se navega uma distância igual à do través: 3,0 M, mais 18 min."
+          ],
+          "answer": "Passará a 3,0 M, cerca de 18 min depois da marcação de 45°."
+        },
+        {
+          "type": "h",
+          "text": "Qualquer par de marcações"
+        },
+        {
+          "type": "formula",
+          "text": "d2 = d × sen M1 ÷ sen (M2 − M1)    dt = d2 × sen M2",
+          "caption": "M1 e M2 = marcações polares; d = distância navegada; d2 = distância na 2ª marcação; dt = distância no través"
+        },
+        {
+          "type": "example",
+          "title": "Par qualquer",
+          "steps": [
+            "M1 = 30°, M2 = 90° (través), d = 6,0 M.",
+            "d2 = 6,0 × sen 30° ÷ sen 60° = 6,0 × 0,5 ÷ 0,866 = 3,46 M.",
+            "Como M2 = 90°, dt = d2 = 3,5 M."
+          ],
+          "answer": "3,5 M pelo través"
+        },
+        {
+          "type": "h",
+          "text": "Série de Traub"
+        },
+        {
+          "type": "p",
+          "text": "É uma sequência de marcações polares de 14°, 16°, 18°, 22°, 27°, 34°, 45°, 63° e 90°, espaçadas de modo que, a intervalos iguais de tempo (rumo e velocidade constantes), a embarcação percorre distâncias iguais d entre marcações consecutivas. Propriedade: a distância pelo través é **2d**. Pares separados por uma marcação (14°–18°, 16°–22°, 18°–27°, 22°–34°, 27°–45°, 34°–63°, 45°–90°) têm distância navegada igual à distância pelo través."
+        },
+        {
+          "type": "example",
+          "title": "Série de Traub",
+          "steps": [
+            "12 nós. Marcações polares de 22°, 27°, 34° e 45° BE a cada 10 minutos.",
+            "d = 12 × 10/60 = 2,0 M entre marcações.",
+            "Distância pelo través: 2d = 4,0 M.",
+            "Após a de 45° faltam as de 63° e 90°: mais 2 intervalos = 20 min e 4,0 M."
+          ],
+          "answer": "Través a 4,0 M, 20 min após a marcação de 45°."
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "Corrente estraga a conta",
+          "text": "Todas essas regras supõem rumo e velocidade **no fundo** constantes. Com corrente atravessada, os resultados ficam errados. Na série de Traub, intervalos de tempo que **diminuem** indicam corrente empurrando em direção ao objeto; intervalos que **aumentam**, corrente afastando."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Doubling the angle",
+          "text": "*Doubling the angle on the bow*, *four-point bearing* (45° e 90°) e *bow and beam bearing* são os nomes em inglês. O Bowditch traz uma tabela (Table 18) com os multiplicadores para qualquer par de marcações. O par 22,5°–45° é conhecido como regra dos 7/10 e o 30°–60° como regra dos 7/8.",
+          "country": "US"
+        },
+        {
+          "type": "mnemonic",
+          "text": "Dobrou, andou, chegou",
+          "explain": "Dobrou a marcação polar, a distância andada é a distância até o objeto."
+        },
+        {
+          "type": "chart",
+          "exerciseKind": "marcacoes-sucessivas",
+          "label": "Treinar marcações de 45° e 90°"
+        }
+      ],
+      "keyPoints": [
+        "Segunda marcação polar = dobro da primeira: distância ao objeto = distância navegada.",
+        "45° e 90° (quatro quartas): distância navegada = distância pelo través.",
+        "26,5° e 45°: distância navegada = distância no través prevista.",
+        "22,5°–45°: través ≈ 7/10 de d; 30°–60°: través ≈ 7/8 de d.",
+        "Série de Traub: través a 2d; corrente invalida as distâncias."
+      ],
+      "sources": [
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. I, cap. 6 (Determinação da posição por marcações sucessivas), 2ª revisão 2023",
+          "author": "Altineu Pires Miguens / Diretoria de Hidrografia e Navegação",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dhn/npublicacoes"
+        },
+        {
+          "title": "The American Practical Navigator (Bowditch), Pub. 9: Piloting, Dead Reckoning, Tides and Tidal Currents",
+          "author": "National Geospatial-Intelligence Agency",
+          "country": "US",
+          "url": "https://msi.nga.mil/Publications/APN"
+        }
+      ]
+    },
+    {
+      "id": "costeira-08-corrente",
+      "title": "Corrente e vento: o triângulo de corrente",
+      "minutes": 12,
+      "objectives": [
+        "Distinguir rumo e velocidade na superfície e no fundo",
+        "Definir abatimento, caimento, avanço e atraso",
+        "Calcular a corrente pela comparação estimada × observada",
+        "Resolver os três problemas do triângulo de corrente",
+        "Corrigir o rumo para o abatimento e usar a regra do 1 em 60"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A embarcação anda sobre a água, e a água anda sobre o fundo. O que interessa para não encalhar é o caminho **no fundo**. O triângulo de corrente liga as três coisas e responde às perguntas da prova."
+        },
+        {
+          "type": "h",
+          "text": "Os termos (Miguens, cap. 5)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Rumo na superfície (RN)**: direção em que se governa, em relação ao Norte verdadeiro.",
+            "**Velocidade do navio (velN)**: distância percorrida em 1 hora na superfície.",
+            "**Rumo no fundo (Rfd)** e **velocidade no fundo (velfd)**: caminho e velocidade reais em relação ao fundo.",
+            "**Rumo da corrente (Rcor)**: direção **para onde** a corrente flui. **Velocidade da corrente (velcor)** em nós.",
+            "**Abatimento (abt)**: ângulo entre RN e Rfd, contado para BE ou BB a partir do rumo na superfície.",
+            "**Caimento**: componente lateral do deslocamento entre a estimada e a observada. **Avanço** (ou **atraso**): componente ao longo do rumo no fundo. Há avanço quando velfd > velN."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "Corrente vai, vento vem",
+          "text": "Corrente se designa pela direção para onde vai: corrente de 090° corre para leste. Vento é o contrário: vento de 090° vem de leste. Trocar as duas é o erro mais comum."
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "Triângulo de corrente",
+          "text": "Vetor superfície (RN, velN) + vetor corrente (Rcor, velcor) = vetor fundo (Rfd, velfd)."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"110\" y1=\"190\" x2=\"110\" y2=\"30\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"110,30 112.7,36.4 107.3,36.4\" fill=\"var(--fig-ink)\" stroke=\"none\"/><line x1=\"110\" y1=\"30\" x2=\"150\" y2=\"30\" stroke=\"var(--fig-accent)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"150,30 144.5,32.3 144.5,27.7\" fill=\"var(--fig-accent)\" stroke=\"none\"/><polygon points=\"143.4,30 137.9,32.3 137.9,27.7\" fill=\"var(--fig-accent)\" stroke=\"none\"/><polygon points=\"136.8,30 131.3,32.3 131.3,27.7\" fill=\"var(--fig-accent)\" stroke=\"none\"/><line x1=\"110\" y1=\"190\" x2=\"150\" y2=\"30\" stroke=\"var(--fig-green)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"150,30 150.9,35.9 146.4,34.8\" fill=\"var(--fig-green)\" stroke=\"none\"/><polygon points=\"148.4,36.4 149.3,42.3 144.8,41.2\" fill=\"var(--fig-green)\" stroke=\"none\"/><text x=\"102\" y=\"110\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">superfície</text><text x=\"102\" y=\"124\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">000° · 8 nós</text><text x=\"130\" y=\"22\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-accent)\">corrente 090° · 2 nós</text><text x=\"142\" y=\"108\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-green)\">fundo</text><text x=\"142\" y=\"122\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-green)\">014° · 8,2 nós</text><line x1=\"290\" y1=\"40\" x2=\"290\" y2=\"14\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><polygon points=\"290,14 292.7,20.4 287.3,20.4\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"290\" y=\"10\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">N</text><text x=\"200\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">1 seta: superfície</text><text x=\"200\" y=\"190\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-green)\">2 setas: fundo</text><text x=\"200\" y=\"162\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-accent)\">3 setas: corrente</text></svg>",
+          "caption": "Governando 000° a 8 nós com corrente de 090° a 2 nós: no fundo, 014° a 8,2 nós.",
+          "alt": "Seta preta vertical de superfície, seta magenta para a direita de corrente e seta verde diagonal de fundo fechando o triângulo."
+        },
+        {
+          "type": "h",
+          "text": "Problema 1: achar a corrente (estimada × observada)"
+        },
+        {
+          "type": "p",
+          "text": "Compare a posição estimada com a observada **do mesmo instante**. O vetor que vai da estimada para a observada é o efeito da corrente no período. Rumo da corrente = direção estimada → observada. Velocidade = distância ÷ tempo desde a última posição observada."
+        },
+        {
+          "type": "example",
+          "title": "Corrente pela diferença de posições",
+          "given": [
+            "Se o intervalo fosse 2 h, a velocidade seria a distância ÷ 2"
+          ],
+          "steps": [
+            "0800 posição observada. Rumo 090°, 10 nós.",
+            "0900: a posição observada fica 1,5 M ao sul (180°) da estimada de 0900.",
+            "Corrente: 180°, 1,5 M em 1 h = 1,5 nó.",
+            "Fundo: vetores 090°/10 + 180°/1,5 → Rfd = 099°, velfd = 10,1 nós.",
+            "Abatimento de 9° para BE (o rumo no fundo ficou à direita do governado)."
+          ],
+          "answer": "Corrente 180° 1,5 nó; fundo 099° a 10,1 nós."
+        },
+        {
+          "type": "h",
+          "text": "Problema 2: achar o rumo e a velocidade no fundo"
+        },
+        {
+          "type": "example",
+          "title": "Previsão do caminho no fundo",
+          "given": [
+            "Vetores perpendiculares dispensam a carta"
+          ],
+          "steps": [
+            "Rumo 000°, 8 nós; corrente prevista 090°, 2 nós.",
+            "Desenhe 8 M para o norte; da ponta, 2 M para leste.",
+            "Una a origem à ponta: tan(abt) = 2 ÷ 8 → abt = 14,0°.",
+            "velfd = √(8² + 2²) = 8,25 nós."
+          ],
+          "answer": "Rfd 014°, velfd 8,2 nós."
+        },
+        {
+          "type": "h",
+          "text": "Problema 3: rumo a governar (velocidade fixa)"
+        },
+        {
+          "type": "p",
+          "text": "Quer-se seguir uma derrota no fundo. Trace a derrota; da origem trace o vetor corrente de 1 hora; da ponta da corrente, abra o compasso com a velocidade da embarcação e corte a derrota. A linha da ponta da corrente ao corte é o rumo a governar; da origem ao corte, a velocidade no fundo."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 205\"><line x1=\"150\" y1=\"192\" x2=\"150\" y2=\"8.4\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"4 3\"/><text x=\"155\" y=\"13.8\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">derrota desejada</text><line x1=\"150\" y1=\"192\" x2=\"231\" y2=\"192\" stroke=\"var(--fig-accent)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"231,192 225.5,194.3 225.5,189.7\" fill=\"var(--fig-accent)\" stroke=\"none\"/><polygon points=\"224.4,192 218.9,194.3 218.9,189.7\" fill=\"var(--fig-accent)\" stroke=\"none\"/><polygon points=\"217.8,192 212.3,194.3 212.3,189.7\" fill=\"var(--fig-accent)\" stroke=\"none\"/><line x1=\"231\" y1=\"192\" x2=\"150\" y2=\"51.7\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"150,51.7 155.6,55.9 150.9,58.7\" fill=\"var(--fig-ink)\" stroke=\"none\"/><line x1=\"150\" y1=\"192\" x2=\"150\" y2=\"51.7\" stroke=\"var(--fig-green)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"150,51.7 152.3,57.2 147.7,57.2\" fill=\"var(--fig-green)\" stroke=\"none\"/><polygon points=\"150,58.3 152.3,63.8 147.7,63.8\" fill=\"var(--fig-green)\" stroke=\"none\"/><path d=\"M150,51.7 A162,162 0 0 1 216.9,30.6\" fill=\"none\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"198.5\" y=\"121.9\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">governar 330°</text><text x=\"198.5\" y=\"135.9\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">6 nós (raio)</text><text x=\"204.5\" y=\"184\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-accent)\">corrente 090° 3 nós</text><text x=\"144\" y=\"121.9\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-green)\">fundo 5,2 nós</text><circle cx=\"150\" cy=\"192\" r=\"4\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><circle cx=\"150\" cy=\"192\" r=\"1.2\" fill=\"var(--fig-ink)\" stroke=\"none\"/></svg>",
+          "caption": "Para seguir 000° com corrente de 090° a 3 nós, a 6 nós, governe 330°; no fundo, 5,2 nós.",
+          "alt": "Linha tracejada vertical da derrota; seta magenta da corrente para a direita; da ponta dela, seta preta até a derrota indicando o rumo a governar; seta verde da origem ao ponto de corte."
+        },
+        {
+          "type": "example",
+          "title": "Rumo a governar",
+          "given": [
+            "Mesma construção do Miguens, Fig. 5.17"
+          ],
+          "steps": [
+            "Derrota desejada 000°. Velocidade 6 nós. Corrente 090°, 3 nós.",
+            "A componente lateral da velocidade deve anular a corrente: 6 × sen x = 3 → sen x = 0,5 → x = 30°.",
+            "Governe 30° para o lado de onde vem a corrente, contra ela: 000° − 30° = 330°.",
+            "velfd = 6 × cos 30° = 5,20 nós."
+          ],
+          "answer": "Governar 330°; velfd 5,2 nós."
+        },
+        {
+          "type": "h",
+          "text": "Problema 4: rumo e velocidade para chegar na hora"
+        },
+        {
+          "type": "example",
+          "title": "Chegar no horário",
+          "given": [
+            "Miguens: problema c, Fig. 5.15"
+          ],
+          "steps": [
+            "Ponto de encontro 12 M ao norte, às 1130. Agora são 1000: 1,5 h.",
+            "velfd necessária = 12 ÷ 1,5 = 8 nós no rumo 000°.",
+            "Corrente 270°, 1,5 nó. Vetor superfície = vetor fundo − vetor corrente.",
+            "Componentes: norte 8; leste 0 − (−1,5) = +1,5.",
+            "RN = arctan(1,5 ÷ 8) = 011°; velN = √(8² + 1,5²) = 8,1 nós."
+          ],
+          "answer": "Governar 011° a 8,1 nós."
+        },
+        {
+          "type": "h",
+          "text": "Vento: corrigir o abatimento"
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-8 -4 332 208\"><line x1=\"130\" y1=\"186\" x2=\"130\" y2=\"30\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"130,30 132.7,36.4 127.3,36.4\" fill=\"var(--fig-ink)\" stroke=\"none\"/><line x1=\"130\" y1=\"186\" x2=\"162.9\" y2=\"31.1\" stroke=\"var(--fig-green)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"162.9,31.1 164.1,37 159.5,36\" fill=\"var(--fig-green)\" stroke=\"none\"/><polygon points=\"161.6,37.5 162.7,43.4 158.1,42.4\" fill=\"var(--fig-green)\" stroke=\"none\"/><polygon points=\"130,120.2 135.2,130.6 135.2,142.3 124.8,142.3 124.8,130.6\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/><line x1=\"20\" y1=\"60\" x2=\"60\" y2=\"60\" stroke=\"var(--fig-muted)\" stroke-width=\"1.5\" fill=\"none\"/><polygon points=\"60,60 53.6,62.7 53.6,57.3\" fill=\"var(--fig-muted)\" stroke=\"none\"/><line x1=\"20\" y1=\"95\" x2=\"60\" y2=\"95\" stroke=\"var(--fig-muted)\" stroke-width=\"1.5\" fill=\"none\"/><polygon points=\"60,95 53.6,97.7 53.6,92.3\" fill=\"var(--fig-muted)\" stroke=\"none\"/><line x1=\"20\" y1=\"130\" x2=\"60\" y2=\"130\" stroke=\"var(--fig-muted)\" stroke-width=\"1.5\" fill=\"none\"/><polygon points=\"60,130 53.6,132.7 53.6,127.3\" fill=\"var(--fig-muted)\" stroke=\"none\"/><text x=\"20\" y=\"50\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">vento</text><text x=\"124\" y=\"34\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">proa (rumo governado)</text><text x=\"168.9\" y=\"35.1\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-green)\">caminho real</text><text x=\"161.6\" y=\"86\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-accent)\">abatimento</text><path d=\"M130,90 A96,96 0 0 1 150,92.1\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.5\"/></svg>",
+          "caption": "Vento de bombordo empurra a embarcação para boreste: o caminho real fica a sotavento da proa.",
+          "alt": "Embarcação com proa ao norte, setas de vento vindo do oeste e linha verde do caminho real desviada para leste; o ângulo entre elas é o abatimento."
+        },
+        {
+          "type": "p",
+          "text": "O vento empurra a embarcação para sotavento. O ângulo entre a proa e o caminho na água cresce com vento forte, embarcação leve, borda livre alta e velocidade baixa. Para compensar, **governe para barlavento** o valor do abatimento."
+        },
+        {
+          "type": "example",
+          "title": "Compensar o abatimento",
+          "steps": [
+            "Rumo desejado 090°. Vento de norte (vem do norte, pelo través de BB). Abatimento estimado 6°.",
+            "O vento empurra para o sul: sem correção o caminho seria 096°.",
+            "Governe 6° para barlavento (para o norte): 090° − 6° = 084°."
+          ],
+          "answer": "Governar 084°."
+        },
+        {
+          "type": "h",
+          "text": "Regra do 1 em 60"
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"20\" y1=\"170\" x2=\"300\" y2=\"170\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\" stroke-dasharray=\"5 3\"/><line x1=\"20\" y1=\"170\" x2=\"300\" y2=\"81.7\" stroke=\"var(--fig-accent)\" stroke-width=\"1.8\" fill=\"none\"/><line x1=\"300\" y1=\"170\" x2=\"300\" y2=\"81.7\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"160\" y=\"188\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">distância navegada: 60 M</text><text x=\"296\" y=\"125.9\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">1 M por grau</text><text x=\"70\" y=\"160\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-accent)\">erro de 1°</text><text x=\"160\" y=\"40\" font-family=\"inherit\" font-size=\"13\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"600\">Regra do 1 em 60</text><text x=\"160\" y=\"58\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">erro (graus) = afastamento × 60 ÷ distância</text><text x=\"160\" y=\"76\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">(desenho fora de escala)</text></svg>",
+          "caption": "Um erro de 1° gera 1 milha de afastamento a cada 60 milhas.",
+          "alt": "Triângulo retângulo alongado com a derrota tracejada, a linha real em magenta e o afastamento na ponta."
+        },
+        {
+          "type": "example",
+          "title": "Voltar para a derrota",
+          "given": [
+            "Regra prática; válida para ângulos pequenos"
+          ],
+          "steps": [
+            "Após 20 M navegados, a posição está 3 M fora da derrota.",
+            "Erro de rumo = 3 × 60 ÷ 20 = 9°.",
+            "Faltam 10 M até o destino: para fechar os 3 M, mais 3 × 60 ÷ 10 = 18°.",
+            "Correção total para o destino: 9° + 18° = 27° para o lado da derrota."
+          ],
+          "answer": "Altere 27° em direção à derrota."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Set, drift e leeway",
+          "text": "*Set and drift* (EUA) = rumo e velocidade da corrente. *Leeway* (abatimento pelo vento) no inglês é só a parte do vento; no Miguens, abatimento é o ângulo total RN–Rfd, e 'corrente' engloba todos os efeitos. *Course to steer* (RYA) = rumo a governar; *COG/SOG* do GNSS = rumo e velocidade no fundo; *heading* = proa. Na RYA o triângulo usa 1 seta para a água, 2 para o fundo e 3 para a maré.",
+          "country": "UK"
+        },
+        {
+          "type": "mnemonic",
+          "text": "Corrente vai, vento vem",
+          "explain": "Rumo da corrente: para onde vai. Direção do vento: de onde vem."
+        },
+        {
+          "type": "chart",
+          "exerciseKind": "corrente",
+          "label": "Resolver o triângulo de corrente"
+        }
+      ],
+      "keyPoints": [
+        "Superfície + corrente = fundo (soma de vetores).",
+        "Rumo da corrente é para onde ela vai; vento é de onde vem.",
+        "Corrente = vetor da estimada para a observada no mesmo instante, dividido pelo tempo.",
+        "Rumo a governar: aponte contra a corrente o suficiente para anular a componente lateral.",
+        "Abatimento pelo vento: governe para barlavento.",
+        "1 em 60: 1° de erro = 1 M de afastamento a cada 60 M."
+      ],
+      "sources": [
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. I, cap. 5 (Navegação estimada), 2ª revisão 2023",
+          "author": "Altineu Pires Miguens / Diretoria de Hidrografia e Navegação",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dhn/npublicacoes"
+        },
+        {
+          "title": "The American Practical Navigator (Bowditch), Pub. 9: Piloting, Dead Reckoning, Tides and Tidal Currents",
+          "author": "National Geospatial-Intelligence Agency",
+          "country": "US",
+          "url": "https://msi.nga.mil/Publications/APN"
+        },
+        {
+          "title": "RYA Day Skipper / Yachtmaster Shorebased: Navigation and Tidal Calculations",
+          "author": "Royal Yachting Association",
+          "country": "UK",
+          "url": "https://www.rya.org.uk"
+        }
+      ]
+    },
+    {
+      "id": "costeira-09-auxilios",
+      "title": "Auxílios visuais e alcance das luzes",
+      "minutes": 11,
+      "objectives": [
+        "Diferenciar farol, farolete, boia, baliza e alinhamento",
+        "Definir alcance luminoso, nominal e geográfico",
+        "Calcular o alcance geográfico e a distância em que uma luz aparece",
+        "Usar a Lista de Faróis e os setores de luz"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Faróis, faroletes, boias e balizas são as referências do navegante costeiro. A prova cobra as definições, os tipos de alcance e uma conta simples de alcance geográfico. As cores e ritmos do balizamento IALA B ficam no módulo de balizamento."
+        },
+        {
+          "type": "h",
+          "text": "Tipos de auxílios visuais"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Farol**: estrutura fixa em ponto de coordenadas conhecidas, com luz de característica própria e **alcance luminoso noturno maior que 10 milhas**.",
+            "**Farolete**: estrutura fixa com luz de **alcance luminoso noturno menor ou igual a 10 milhas**. A diferença para o farol é convencional, só o alcance.",
+            "**Luzes de alinhamento**: par de sinais (anterior, mais baixo e próximo; posterior, mais alto e afastado) que materializa o eixo de um canal. Mantendo os dois no mesmo plano vertical, você está no eixo.",
+            "**Boias**: sinais flutuantes fundeados, luminosos ou cegos. Podem garrar ou sair de posição: não sirvam de base para uma posição precisa.",
+            "**Balizas**: sinais fixos de pequeno porte, geralmente cegos, em hastes ou estruturas leves.",
+            "**Barcas-faróis** e boias de grande porte (*lanby*): luzes em plataformas flutuantes."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Quanto à finalidade, os faróis são de **aterragem** (vistos a mais de 20 milhas, para quem chega do largo; ex.: Rasa, RJ), de **cabotagem** (pontas e cabos ao longo da costa) e **principal de porto** (ex.: Santa Cruz, na barra da Guanabara). Quanto ao regime, guarnecidos ou automáticos, estes com (SG), sem guarnição, na carta."
+        },
+        {
+          "type": "h",
+          "text": "Os três alcances"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Alcance luminoso**: maior distância em que a luz pode ser vista em função só da **intensidade** e da **visibilidade meteorológica** do momento. Obtido no diagrama da Lista de Faróis.",
+            "**Alcance nominal**: o alcance luminoso para visibilidade meteorológica de **10 milhas**. É uma referência padrão.",
+            "**Alcance geográfico**: maior distância em que a luz pode ser vista considerando só a **curvatura da Terra**, a elevação da luz e a altura do olho do observador."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "Vale o menor",
+          "text": "A luz é vista, no máximo, até o **menor** entre o alcance luminoso e o alcance geográfico. A DHN registra nas cartas apenas o menor dos dois alcances."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><path d=\"M-11.7,166.5 A900,900 0 0 1 331.7,166.5 L331.7,200 L-11.7,200 Z\" fill=\"var(--fig-shallow)\" stroke=\"none\"/><path d=\"M-11.7,166.5 A900,900 0 0 1 331.7,166.5\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><line x1=\"58.1\" y1=\"155.8\" x2=\"56.6\" y2=\"142.9\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"67.6,149.9 58.8,154.3 48.9,154.3 48.9,145.5 58.8,145.5\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/><line x1=\"261.9\" y1=\"155.8\" x2=\"264.4\" y2=\"133.9\" stroke=\"var(--fig-ink)\" stroke-width=\"3\" fill=\"none\"/><path d=\"M264.4,133.9 l-9,-18 a10,10 0 0 1 8,-3 z\" fill=\"var(--fig-accent)\" stroke=\"none\"/><circle cx=\"264.4\" cy=\"133.9\" r=\"3\" fill=\"var(--fig-ink)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><line x1=\"56.6\" y1=\"142.9\" x2=\"160\" y2=\"150\" stroke=\"var(--fig-accent)\" stroke-width=\"1.5\" fill=\"none\" stroke-dasharray=\"5 3\"/><line x1=\"160\" y1=\"150\" x2=\"264.4\" y2=\"133.9\" stroke=\"var(--fig-accent)\" stroke-width=\"1.5\" fill=\"none\" stroke-dasharray=\"5 3\"/><circle cx=\"160\" cy=\"150\" r=\"2.5\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"160\" y=\"168\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">horizonte</text><text x=\"56.6\" y=\"130.9\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">H (olho)</text><text x=\"264.4\" y=\"109.9\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">h (luz)</text><text x=\"95\" y=\"112\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-accent)\">1,93 √H</text><text x=\"228\" y=\"108\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-accent)\">1,93 √h</text><text x=\"160\" y=\"40\" font-family=\"inherit\" font-size=\"13\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"600\">D = 1,93 (√H + √h)</text><text x=\"160\" y=\"58\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">H e h em metros, D em milhas</text></svg>",
+          "caption": "O alcance geográfico soma a distância ao horizonte do observador e a da luz.",
+          "alt": "Curvatura do mar com uma embarcação à esquerda, farol à direita e as duas tangentes se encontrando no horizonte."
+        },
+        {
+          "type": "formula",
+          "text": "D = 1,93 × (√H + √h)",
+          "caption": "D em milhas; H = altura do olho; h = altitude da luz; ambos em metros, sobre o nível do mar"
+        },
+        {
+          "type": "p",
+          "text": "Essa é a fórmula que o Miguens (revisão de 2023) informa como base da Tabela de Alcance Geográfico da Lista de Faróis. No exemplo dele, olho a 7 m e luz a 60 m dão 1,93 × (2,65 + 7,75) = 20,1 M, valor da tabela."
+        },
+        {
+          "type": "example",
+          "title": "Quando o farol vai aparecer",
+          "given": [
+            "Tabela da Lista de Faróis dá o mesmo por interpolação"
+          ],
+          "steps": [
+            "Olho do observador a 3 m (lancha). Luz a 40 m de altitude. Alcance luminoso na carta: 18 M.",
+            "√3 = 1,73; √40 = 6,32.",
+            "D = 1,93 × (1,73 + 6,32) = 15,5 M.",
+            "Alcance geográfico (15,5 M) é menor que o luminoso (18 M): a luz surgirá no horizonte a cerca de 15,5 M."
+          ],
+          "answer": "≈ 15,5 M"
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "Coeficiente da fórmula",
+          "text": "Apostilas e livros usam coeficientes diferentes conforme a refração considerada e a unidade: 1,93 no Miguens/Lista de Faróis (metros), cerca de 2,0 a 2,1 em outros textos com refração padrão. Na prova, use o coeficiente que o enunciado der. Se não der, use o da tabela oficial (1,93)."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Outros coeficientes",
+          "text": "Admiralty/RYA (Reino Unido): D = 2,08 × √h, com h em metros, para cada parcela. Bowditch (EUA): D = 1,17 × √h com h em pés, ou 2,07 × √h em metros. Com 2,08, o exemplo acima daria 16,8 M. A diferença vem da refração atmosférica incluída.",
+          "country": "UK"
+        },
+        {
+          "type": "h",
+          "text": "Luz que boia e luz que mergulha"
+        },
+        {
+          "type": "p",
+          "text": "Chegando do largo, a luz surge no horizonte quando a distância fica menor que o alcance geográfico: diz-se que o farol **boiou** (*rising*). Saindo, ele **mergulha** (*dipping*). No instante em que a luz boia ou mergulha, a distância ao farol é o alcance geográfico calculado com a sua altura de olho, uma LDP de distância. Somada à marcação do farol, dá uma posição. Antes de boiar, muitas vezes se vê o **clarão** da luz no céu, que não serve para medir distância."
+        },
+        {
+          "type": "h",
+          "text": "Setores e Lista de Faróis"
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><path d=\"M40,100 L169.9,25 A150,150 0 0 1 189.2,84.3 Z\" fill=\"var(--fig-green)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M40,100 L204.1,82.8 A165,165 0 0 1 204.1,117.2 Z\" fill=\"var(--fig-yellow)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M40,100 L189.2,115.7 A150,150 0 0 1 169.9,175 Z\" fill=\"var(--fig-red)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><polygon points=\"0,20 34,30 40,100 30,180 0,190\" fill=\"var(--fig-land)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M40,100 l-9,-18 a10,10 0 0 1 8,-3 z\" fill=\"var(--fig-accent)\" stroke=\"none\"/><circle cx=\"40\" cy=\"100\" r=\"3\" fill=\"var(--fig-ink)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><text x=\"200\" y=\"58\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">verde</text><text x=\"222\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">branco: canal</text><text x=\"200\" y=\"150\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">encarnado</text><text x=\"318\" y=\"190\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Setores limitados por marcações do largo para a luz</text></svg>",
+          "caption": "Luz de setor: o setor branco indica o canal; verde e encarnado avisam de que lado se está.",
+          "alt": "Farol na costa com três setores em leque: verde acima, branco estreito no meio e encarnado abaixo."
+        },
+        {
+          "type": "p",
+          "text": "Os limites de setores de luz e de visibilidade são dados por **marcações verdadeiras tomadas do largo para o sinal** (do mar para o farol), no sentido horário. Ou seja, as marcações com que o navegante avista o farol."
+        },
+        {
+          "type": "p",
+          "text": "A **Lista de Faróis** (DH2) traz todos os sinais luminosos das cartas da DHN (faróis, faroletes, boias luminosas, luzes particulares), dividida em Costa Norte, Leste e Sul. Inclui posição, característica, altitude, alcances, descrição da estrutura e setores, além da tabela de alcance geográfico e do diagrama de alcance luminoso. Boias cegas e balizas estão na Lista de Sinais Cegos. A Lista de Faróis é editada a cada dois anos e corrigida pelos Avisos aos Navegantes."
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "title": "Como cai",
+          "text": "Pergunta clássica: um farol de alcance luminoso maior que o geográfico será visto primeiro a que distância? No alcance geográfico. Outra: qual a diferença entre farol e farolete? Alcance luminoso noturno acima ou até 10 milhas. Outra: alcance nominal é o luminoso para visibilidade de 10 milhas."
+        },
+        {
+          "type": "mnemonic",
+          "text": "L-N-G",
+          "explain": "Luminoso (intensidade e tempo), Nominal (luminoso com visibilidade de 10 M), Geográfico (curvatura da Terra). Vê-se até o menor."
+        }
+      ],
+      "keyPoints": [
+        "Farol: alcance luminoso noturno > 10 M; farolete: ≤ 10 M.",
+        "Alcance luminoso depende da intensidade e da visibilidade; nominal é para visibilidade de 10 M.",
+        "Alcance geográfico: D = 1,93 (√H + √h), em metros (Miguens/Lista de Faróis).",
+        "A luz é vista até o menor dos alcances; a carta mostra o menor.",
+        "Setores: marcações verdadeiras do largo para o sinal, no sentido horário."
+      ],
+      "sources": [
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. I, cap. 13 (Auxílios à navegação), 2ª revisão 2023",
+          "author": "Altineu Pires Miguens / Diretoria de Hidrografia e Navegação",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dhn/npublicacoes"
+        },
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. I, cap. 12 (Publicações náuticas), 2ª revisão 2023",
+          "author": "Altineu Pires Miguens / Diretoria de Hidrografia e Navegação",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dhn/npublicacoes"
+        },
+        {
+          "title": "Lista de Faróis (DH2)",
+          "author": "Centro de Hidrografia da Marinha",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/chm/dados-do-segnav-publicacoes/lista-de-farois"
+        },
+        {
+          "title": "The American Practical Navigator (Bowditch), cap. Calculations and Conversions (horizonte, regra dos doze avos)",
+          "author": "National Geospatial-Intelligence Agency",
+          "country": "US",
+          "url": "https://msi.nga.mil/Publications/APN"
+        },
+        {
+          "title": "RYA Day Skipper / Yachtmaster Shorebased: Navigation and Tidal Calculations",
+          "author": "Royal Yachting Association",
+          "country": "UK",
+          "url": "https://www.rya.org.uk"
+        }
+      ]
+    },
+    {
+      "id": "costeira-10-derrota",
+      "title": "Planejamento da derrota e linhas de perigo",
+      "minutes": 10,
+      "objectives": [
+        "Planejar uma pernada costeira com pontos de guinada e margens de segurança",
+        "Traçar e usar marcações de perigo e isóbatas de segurança",
+        "Preparar a aterragem",
+        "Manter registro e acompanhamento durante a execução"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A derrota se faz no porto, com tempo e informação. No mar, o trabalho é executar e conferir. O Miguens divide o processo em avaliação, planejamento, execução e monitoramento; para o amador, o essencial cabe numa folha."
+        },
+        {
+          "type": "h",
+          "text": "Antes de sair"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Separe as **cartas de maior escala** do trecho (nunca navegue costeiro numa carta geral), a Carta 12000, o Roteiro, a Lista de Faróis, as Tábuas das Marés e as cartas de correntes de maré.",
+            "Confira os **Avisos aos Navegantes**: cartas e publicações atualizadas.",
+            "Estude perigos, auxílios disponíveis, correntes, marés, meteorologia e portos de abrigo para uma arribada.",
+            "Trace a derrota na carta pequena e transfira, ponto a ponto, para as cartas grandes.",
+            "Registre em cada pernada o **rumo verdadeiro**, a **distância**, a velocidade de avanço e o **ETA** de cada ponto."
+          ]
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><polygon points=\"0,0 120,0 100,40 60,70 40,130 0,150\" fill=\"var(--fig-land)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><line x1=\"60\" y1=\"178\" x2=\"130\" y2=\"146\" stroke=\"var(--fig-ink)\" stroke-width=\"1.8\" fill=\"none\"/><line x1=\"65\" y1=\"188.9\" x2=\"135\" y2=\"156.9\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"3 3\"/><line x1=\"55\" y1=\"167.1\" x2=\"125\" y2=\"135.1\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"3 3\"/><line x1=\"130\" y1=\"146\" x2=\"210\" y2=\"96\" stroke=\"var(--fig-ink)\" stroke-width=\"1.8\" fill=\"none\"/><line x1=\"136.4\" y1=\"156.2\" x2=\"216.4\" y2=\"106.2\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"3 3\"/><line x1=\"123.6\" y1=\"135.8\" x2=\"203.6\" y2=\"85.8\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"3 3\"/><line x1=\"210\" y1=\"96\" x2=\"270\" y2=\"30\" stroke=\"var(--fig-ink)\" stroke-width=\"1.8\" fill=\"none\"/><line x1=\"218.9\" y1=\"104.1\" x2=\"278.9\" y2=\"38.1\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"3 3\"/><line x1=\"201.1\" y1=\"87.9\" x2=\"261.1\" y2=\"21.9\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"3 3\"/><circle cx=\"60\" cy=\"178\" r=\"4.5\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\"/><text x=\"52\" y=\"182\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">WP1</text><circle cx=\"130\" cy=\"146\" r=\"4.5\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\"/><text x=\"138\" y=\"160\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">WP2</text><circle cx=\"210\" cy=\"96\" r=\"4.5\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\"/><text x=\"218\" y=\"110\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">WP3</text><circle cx=\"270\" cy=\"30\" r=\"4.5\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\"/><text x=\"278\" y=\"44\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">WP4</text><text x=\"150\" y=\"186\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">margem de segurança</text><text x=\"176\" y=\"132\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">R 056 · 9,8 M</text><text x=\"230\" y=\"70\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">guinada no WP3</text><path d=\"M86,58 q8,6 18,2 q6,10 -4,14 q-14,0 -14,-16 z\" fill=\"var(--fig-shallow)\" stroke=\"var(--fig-red)\" stroke-width=\"1.2\"/><text x=\"82\" y=\"92\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">perigo</text></svg>",
+          "caption": "Derrota costeira com pontos de inflexão (WP), margem de segurança e perigo fora da faixa.",
+          "alt": "Costa à esquerda, quatro waypoints em linha quebrada com faixas tracejadas paralelas de margem de segurança, e um perigo próximo à costa fora da faixa."
+        },
+        {
+          "type": "h",
+          "text": "Pontos de guinada e margem de segurança"
+        },
+        {
+          "type": "p",
+          "text": "Cada **ponto de guinada** (*waypoint*) deve ficar onde a guinada é fácil de reconhecer: através de um farol, sobre um alinhamento, numa marcação redonda de uma ponta. Em torno da derrota estabeleça uma **margem de segurança**, faixa em que nenhum perigo pode entrar, coerente com a precisão dos seus meios (estima pura exige faixa larga; radar e GNSS, faixa mais estreita)."
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "Margem é decisão de planejamento",
+          "text": "A distância de afastamento dos perigos e da costa é decisão do comandante, fixada no planejamento. Tudo o que fica dentro da margem precisa ser reestudado: mude a derrota, não a margem."
+        },
+        {
+          "type": "h",
+          "text": "Marcação de perigo"
+        },
+        {
+          "type": "p",
+          "text": "Trace, a partir de um objeto notável, uma reta tangente à borda segura do perigo. Tudo o que fica de um lado é seguro; do outro, perigoso. Escreva na carta o limite: **NMT** (*não mais que*) ou **NLT** (*não menos que*) o valor da marcação. Hachure o lado perigoso."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 205\"><polygon points=\"96.4,9.6 116.8,30 120.2,81 140.6,132 130.4,186.4 0,200 0,0\" fill=\"var(--fig-land)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M130.5,137.8 q20,-6 28,12 q4,16 -20,22 q-18,-4 -8,-34 z\" fill=\"var(--fig-shallow)\" stroke=\"var(--fig-red)\" stroke-width=\"1.2\"/><text x=\"126.5\" y=\"193.8\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">baixio</text><path d=\"M110,30 l-9,-18 a10,10 0 0 1 8,-3 z\" fill=\"var(--fig-accent)\" stroke=\"none\"/><circle cx=\"110\" cy=\"30\" r=\"3\" fill=\"var(--fig-ink)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><text x=\"103\" y=\"34\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Farol</text><line x1=\"110\" y1=\"30\" x2=\"170.5\" y2=\"196.1\" stroke=\"var(--fig-red)\" stroke-width=\"1.8\" fill=\"none\" stroke-dasharray=\"6 3\"/><line x1=\"124\" y1=\"68.3\" x2=\"131.9\" y2=\"65.4\" stroke=\"var(--fig-red)\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"130.4\" y1=\"85.9\" x2=\"138.3\" y2=\"83\" stroke=\"var(--fig-red)\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"136.7\" y1=\"103.5\" x2=\"144.7\" y2=\"100.6\" stroke=\"var(--fig-red)\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"143.1\" y1=\"121.1\" x2=\"151.1\" y2=\"118.1\" stroke=\"var(--fig-red)\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"149.5\" y1=\"138.6\" x2=\"157.5\" y2=\"135.7\" stroke=\"var(--fig-red)\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"155.9\" y1=\"156.2\" x2=\"163.9\" y2=\"153.3\" stroke=\"var(--fig-red)\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"162.3\" y1=\"173.8\" x2=\"170.3\" y2=\"170.9\" stroke=\"var(--fig-red)\" stroke-width=\"1.2\" fill=\"none\"/><polygon points=\"198.3,101.6 203.1,111.2 203.1,122 193.5,122 193.5,111.2\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/><line x1=\"198.3\" y1=\"113.6\" x2=\"110\" y2=\"30\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"2 3\"/><text x=\"208.3\" y=\"117.6\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">313°: seguro</text><text x=\"314\" y=\"30\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-red)\" font-weight=\"600\">Marcação de perigo</text><text x=\"314\" y=\"46\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">farol NMT 340°</text><text x=\"314\" y=\"62\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">acima de 340°: perigo</text></svg>",
+          "caption": "Navegando para o norte, o farol deve marcar não mais que 340°. Marcação maior põe a embarcação sobre o baixio.",
+          "alt": "Costa a oeste com farol e baixio; linha vermelha tracejada saindo do farol para sul-sudeste, tangente ao baixio, com hachuras do lado da costa; embarcação a leste da linha, segura."
+        },
+        {
+          "type": "example",
+          "title": "Usar a marcação de perigo",
+          "steps": [
+            "Limite: farol NMT 340°.",
+            "Embarcação a leste da linha marca o farol aos 313°: menor que 340°, segura.",
+            "Uma posição a oeste da linha marcaria cerca de 346°: maior que 340°, perigo.",
+            "Se a marcação crescer para o limite, abra para leste até ela voltar a diminuir."
+          ],
+          "answer": "Enquanto o farol marcar menos de 340°, passa safo do baixio."
+        },
+        {
+          "type": "callout",
+          "variant": "dica",
+          "title": "NMT ou NLT?",
+          "text": "Para saber se o limite é NMT ou NLT, pergunte: indo para o lado seguro, a marcação do objeto aumenta ou diminui? Desenhe uma posição segura e meça. Não decore, construa."
+        },
+        {
+          "type": "h",
+          "text": "Isóbata de segurança e distância de perigo"
+        },
+        {
+          "type": "p",
+          "text": "Com o ecobatímetro ajustado para alarmar numa profundidade escolhida, a isóbata vira uma cerca. Escolha uma isóbata da carta que contorne os perigos com folga e corrija a leitura do ecobatímetro pelo calado e pela maré. De modo análogo, uma **distância de perigo** (círculo em volta de um farol ou ponta) define distância mínima a manter, medida por radar."
+        },
+        {
+          "type": "h",
+          "text": "Aterragem"
+        },
+        {
+          "type": "p",
+          "text": "Chegar à costa vindo do largo é o momento de maior incerteza. Planeje: qual farol de aterragem deve boiar primeiro e a que distância (alcance geográfico); que isóbatas o ecobatímetro deve mostrar; aproximar-se de forma que um erro de estima não leve direto ao perigo. Uma técnica clássica é mirar deliberadamente um lado do porto (*aim off*): ao avistar a costa, você sabe para que lado guinar."
+        },
+        {
+          "type": "h",
+          "text": "Execução e monitoramento"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Posição a intervalos regulares (10 a 30 min na costeira), por LDP visuais, radar ou GNSS.",
+            "Estima conforme as seis regras; posição carteada para antecipar faróis e perigos.",
+            "Comparação observada × estimada para obter a corrente e corrigir rumo e velocidade.",
+            "Registro de cada observação, rumo, velocidade, odômetro e ocorrência."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "APEM e clearing bearings",
+          "text": "A RYA usa a sequência APEM (*Appraisal, Planning, Execution, Monitoring*), a mesma do Miguens. *Clearing bearing* (UK) ou *danger bearing* (US) = marcação de perigo; NMT e NLT são as abreviaturas inglesas (*not more than*, *not less than*) usadas também no Brasil. *Clearing line*, *safety contour* e *aim off* são os nomes das outras técnicas.",
+          "country": "UK"
+        },
+        {
+          "type": "chart",
+          "exerciseKind": "derrota-completa",
+          "label": "Planejar e executar uma derrota costeira"
+        }
+      ],
+      "keyPoints": [
+        "Planeje no porto: cartas de maior escala, publicações e Avisos aos Navegantes.",
+        "Registre rumo verdadeiro, distância e ETA de cada pernada.",
+        "Margem de segurança: nenhum perigo dentro dela.",
+        "Marcação de perigo: reta tangente ao perigo, com limite NMT ou NLT.",
+        "Isóbata de segurança com alarme do ecobatímetro, corrigida de calado e maré."
+      ],
+      "sources": [
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. I, cap. 4 (A posição no mar. Navegação costeira), 2ª revisão 2023",
+          "author": "Altineu Pires Miguens / Diretoria de Hidrografia e Navegação",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dhn/npublicacoes"
+        },
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. I, cap. 1 (O problema geral da navegação), 2ª revisão 2023",
+          "author": "Altineu Pires Miguens / Diretoria de Hidrografia e Navegação",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dhn/npublicacoes"
+        },
+        {
+          "title": "The American Practical Navigator (Bowditch), Pub. 9: Piloting, Dead Reckoning, Tides and Tidal Currents",
+          "author": "National Geospatial-Intelligence Agency",
+          "country": "US",
+          "url": "https://msi.nga.mil/Publications/APN"
+        },
+        {
+          "title": "RYA Day Skipper / Yachtmaster Shorebased: Navigation and Tidal Calculations",
+          "author": "Royal Yachting Association",
+          "country": "UK",
+          "url": "https://www.rya.org.uk"
+        }
+      ]
+    },
+    {
+      "id": "costeira-11-problemas",
+      "title": "Problemas de carta resolvidos",
+      "minutes": 12,
+      "objectives": [
+        "Encadear conversão, plotagem, estima, corrente e alcance num só problema",
+        "Montar a solução no papel na ordem certa",
+        "Conferir o resultado com contas simples"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "As questões de carta da prova juntam, numa mesma situação, as ferramentas das lições anteriores. A regra de ouro é sempre a mesma: **converter para verdadeiro, plotar o que é conhecido, construir o que é pedido, medir e conferir**. Os problemas abaixo foram montados para resolver no papel ou sem carta."
+        },
+        {
+          "type": "callout",
+          "variant": "dica",
+          "title": "Método",
+          "text": "Antes de pegar a régua: (1) escreva os dados com unidades; (2) converta marcações e rumos da agulha para verdadeiros; (3) desenhe um rascunho com o Norte para cima; (4) só então plote. Muitos erros de prova são de leitura, não de conta."
+        },
+        {
+          "type": "h",
+          "text": "Problema 1: posição, marcação da agulha e reta na carta"
+        },
+        {
+          "type": "example",
+          "title": "Converter e traçar a LDP",
+          "given": [
+            "Regra: E soma, W subtrai, da agulha para o verdadeiro"
+          ],
+          "steps": [
+            "Marcação da agulha de um farol: 052°. Desvio da agulha para a proa: 3° W. Declinação magnética do ano: 21° W.",
+            "Marcação magnética = 052° − 3° = 049°.",
+            "Marcação verdadeira = 049° − 21° = 028°.",
+            "Na carta, a reta é traçada a partir do farol na recíproca: 028° + 180° = 208°."
+          ],
+          "answer": "Mv = 028°; a embarcação está sobre a reta que sai do farol no 208°."
+        },
+        {
+          "type": "h",
+          "text": "Problema 2: quatro quartas e posição de través"
+        },
+        {
+          "type": "example",
+          "title": "Através de um farol",
+          "given": [
+            "Marcações verdadeiras dadas"
+          ],
+          "steps": [
+            "Rumo verdadeiro 180°, 7 nós. Às 1310 o farol marca 135° (45° por BB). Às 1340 marca 090° (través de BB).",
+            "Marcações polares de 45° e 90°: distância navegada = distância pelo través.",
+            "d = 7 × 30/60 = 3,5 M.",
+            "Posição de 1340: farol aos 090° a 3,5 M. Na carta, a partir do farol, 3,5 M no 270°."
+          ],
+          "answer": "Farol 090° a 3,5 M às 1340."
+        },
+        {
+          "type": "h",
+          "text": "Problema 3: corrente pela posição observada"
+        },
+        {
+          "type": "example",
+          "title": "Rumo e velocidade da corrente",
+          "given": [
+            "Vetores perpendiculares: 045° e 135°"
+          ],
+          "steps": [
+            "0900 posição observada. Rumo 045°, 10 nós.",
+            "Estimada de 1030 (1,5 h): 15 M no 045°.",
+            "Posição observada de 1030: 2,1 M no 135° da estimada.",
+            "Corrente: rumo 135° (da estimada para a observada); velocidade 2,1 ÷ 1,5 = 1,4 nó.",
+            "Rumo no fundo: 045° + arctan(2,1 ÷ 15) = 053°. Distância no fundo 15,1 M em 1,5 h: 10,1 nós.",
+            "Abatimento de 8° para BE."
+          ],
+          "answer": "Corrente 135° 1,4 nó; fundo 053° a 10,1 nós."
+        },
+        {
+          "type": "h",
+          "text": "Problema 4: rumo a governar e ETA"
+        },
+        {
+          "type": "example",
+          "title": "Travessia com corrente de través",
+          "given": [
+            "Se governasse 000°, cairia 3 M para leste por hora"
+          ],
+          "steps": [
+            "0800, posição observada. Destino: boia 12,0 M ao norte (derrota 000°).",
+            "Velocidade da lancha: 6 nós. Corrente prevista: 090°, 3 nós.",
+            "sen x = 3 ÷ 6 = 0,5 → x = 30°. Governe contra a corrente: 330°.",
+            "velfd = 6 × cos 30° = 5,20 nós.",
+            "T = 12,0 ÷ 5,20 = 2,31 h = 2 h 19 min.",
+            "ETA = 0800 + 2 h 19 min = 1019."
+          ],
+          "answer": "Governar 330°; ETA 1019."
+        },
+        {
+          "type": "h",
+          "text": "Problema 5: quando o farol vai boiar"
+        },
+        {
+          "type": "example",
+          "title": "Alcance e tempo até avistar",
+          "given": [
+            "Luz mais fraca que o horizonte: limita o luminoso"
+          ],
+          "steps": [
+            "Olho a 4 m. Farol a 49 m de altitude, alcance luminoso 15 M (visibilidade boa).",
+            "Alcance geográfico = 1,93 × (√4 + √49) = 1,93 × 9 = 17,4 M.",
+            "Vale o menor: 15 M (o luminoso).",
+            "A embarcação está a 25 M do farol, aproando direto a ele, a 7 nós.",
+            "Tempo para reduzir de 25 para 15 M: 10 ÷ 7 = 1,43 h = 1 h 26 min."
+          ],
+          "answer": "Luz avistada a cerca de 15 M, 1 h 26 min depois."
+        },
+        {
+          "type": "h",
+          "text": "Problema 6: marcações sucessivas com mudança de velocidade"
+        },
+        {
+          "type": "example",
+          "title": "Transporte com duas velocidades",
+          "steps": [
+            "Rumo 000°. 1400: torre marca 045°. Velocidade 8 nós até 1410, depois 6 nós. 1430: torre marca 135°.",
+            "Distância: 8 × 10/60 + 6 × 20/60 = 1,33 + 2,00 = 3,33 M no 000°.",
+            "Transporte a LDP de 1400 3,33 M para o norte e cruze com a de 1430.",
+            "Marcações polares 45° e 135°: o ângulo na torre é 90° e o triângulo é retângulo isósceles.",
+            "Distância à torre às 1430 = 3,33 × sen 45° = 2,36 M."
+          ],
+          "answer": "Torre 135° a 2,4 M às 1430."
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "Sentido do vetor",
+          "text": "Nos problemas com corrente, confira o sentido do vetor: da estimada **para** a observada. Invertido, ele dá a corrente com rumo trocado em 180°, um dos distratores preferidos."
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "title": "Estime antes de medir",
+          "text": "Das 40 questões da prova (3 horas), 4 são resolvidas sobre uma carta náutica. Elas pedem um valor (rumo, distância, hora, coordenada) com alternativas próximas. Elas premiam o candidato que confere: uma estimativa de cabeça (D = V × T, regra dos 6 minutos, 1 em 60) elimina metade das opções antes de medir."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Chartwork",
+          "text": "A RYA treina os mesmos problemas com o nome *chartwork*: *EP*, *course to steer*, *running fix* e *clearing bearings*, em cartas de instrução. Nos EUA, os cursos da USCG e dos Power Squadrons usam o mnemônico *TVMDC* (*True, Variation, Magnetic, Deviation, Compass*) para converter rumos.",
+          "country": "UK"
+        },
+        {
+          "type": "chart",
+          "exerciseKind": "derrota-completa",
+          "label": "Resolver um problema completo de derrota"
+        },
+        {
+          "type": "chart",
+          "exerciseKind": "marcacao-distancia",
+          "label": "Plotar posição por marcação e distância"
+        }
+      ],
+      "keyPoints": [
+        "Converta tudo para verdadeiro antes de plotar.",
+        "LDP de marcação é traçada a partir do objeto, na recíproca.",
+        "Corrente: vetor da estimada para a observada, dividido pelo tempo.",
+        "Rumo a governar: anule a componente lateral da corrente.",
+        "Estime de cabeça antes de medir; elimina distratores."
+      ],
+      "sources": [
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. I, cap. 4 (A posição no mar. Navegação costeira), 2ª revisão 2023",
+          "author": "Altineu Pires Miguens / Diretoria de Hidrografia e Navegação",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dhn/npublicacoes"
+        },
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. I, cap. 5 (Navegação estimada), 2ª revisão 2023",
+          "author": "Altineu Pires Miguens / Diretoria de Hidrografia e Navegação",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dhn/npublicacoes"
+        },
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. I, cap. 6 (Determinação da posição por marcações sucessivas), 2ª revisão 2023",
+          "author": "Altineu Pires Miguens / Diretoria de Hidrografia e Navegação",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dhn/npublicacoes"
+        },
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. I, cap. 13 (Auxílios à navegação), 2ª revisão 2023",
+          "author": "Altineu Pires Miguens / Diretoria de Hidrografia e Navegação",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dhn/npublicacoes"
+        },
+        {
+          "title": "RYA Day Skipper / Yachtmaster Shorebased: Navigation and Tidal Calculations",
+          "author": "Royal Yachting Association",
+          "country": "UK",
+          "url": "https://www.rya.org.uk"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,520 @@
+[
+ {
+  "id": "balizamento-d001",
+  "module": "balizamento",
+  "lesson": "balizamento-01-sistema-iala",
+  "type": "tf",
+  "statement": "Na Região A da IALA, a boia lateral de boreste é cilíndrica.",
+  "answer": false,
+  "explanation": "Entre as regiões só muda a **cor** dos laterais. O formato é o mesmo nas duas: cilíndrica a bombordo, **cônica a boreste**."
+ },
+ {
+  "id": "balizamento-d002",
+  "module": "balizamento",
+  "lesson": "balizamento-01-sistema-iala",
+  "type": "tf",
+  "statement": "O Brasil adotou a Região B da IALA pelo Decreto nº 92.267, de 1986.",
+  "answer": true,
+  "explanation": "Inclusive para as águas interiores. Região B: Américas, Japão, Coreia do Sul e Filipinas."
+ },
+ {
+  "id": "balizamento-d003",
+  "module": "balizamento",
+  "lesson": "balizamento-01-sistema-iala",
+  "type": "tf",
+  "statement": "Num rio não associado a baía ou estuário, a direção convencional do balizamento é da nascente para a foz.",
+  "answer": false,
+  "explanation": "É o contrário: **da foz para a nascente** (subindo o rio). Em lago isolado, de norte para sul verdadeiro."
+ },
+ {
+  "id": "balizamento-d004",
+  "module": "balizamento",
+  "lesson": "balizamento-01-sistema-iala",
+  "type": "tf",
+  "statement": "Quem sai do porto para o mar vê as boias encarnadas por bombordo.",
+  "answer": true,
+  "explanation": "Saindo, navega-se contra a direção convencional: encarnado por bombordo, verde por boreste. O sinal é o mesmo; mudou o seu sentido."
+ },
+ {
+  "id": "balizamento-d005",
+  "module": "balizamento",
+  "lesson": "balizamento-02-laterais",
+  "type": "tf",
+  "statement": "Pela NORMAM-17, as boias encarnadas (boreste) recebem números pares.",
+  "answer": false,
+  "explanation": "A NORMAM-17 numera o **encarnado com ímpares** e o verde com pares. A IALA R1001 e os EUA fazem o contrário."
+ },
+ {
+  "id": "balizamento-d006",
+  "module": "balizamento",
+  "lesson": "balizamento-02-laterais",
+  "type": "tf",
+  "statement": "Uma boia verde com larga faixa horizontal encarnada indica canal preferencial a boreste.",
+  "answer": true,
+  "explanation": "É um sinal de bombordo modificado: deixe-o por bombordo para seguir o canal principal, que fica a boreste dele."
+ },
+ {
+  "id": "balizamento-d007",
+  "module": "balizamento",
+  "lesson": "balizamento-02-laterais",
+  "type": "tf",
+  "statement": "A luz de uma boia lateral comum pode ter o ritmo Lp(2+1).",
+  "answer": false,
+  "explanation": "O (2+1) é reservado ao **canal preferencial**. A lateral comum tem a cor do bordo e qualquer outro ritmo."
+ },
+ {
+  "id": "balizamento-d008",
+  "module": "balizamento",
+  "lesson": "balizamento-02-laterais",
+  "type": "match",
+  "prompt": "Associe o tipo de sinal ao tope",
+  "pairs": [
+   [
+    "Lateral de bombordo",
+    "Cilindro verde"
+   ],
+   [
+    "Lateral de boreste",
+    "Cone encarnado"
+   ],
+   [
+    "Perigo isolado",
+    "Duas esferas pretas"
+   ],
+   [
+    "Águas seguras",
+    "Uma esfera encarnada"
+   ],
+   [
+    "Especial",
+    "X amarelo"
+   ]
+  ],
+  "explanation": "Na baliza fixa, o tope é o elemento que fala ao navegante."
+ },
+ {
+  "id": "balizamento-d009",
+  "module": "balizamento",
+  "lesson": "balizamento-02-laterais",
+  "type": "match",
+  "prompt": "Associe o tipo de sinal à cor",
+  "pairs": [
+   [
+    "Lateral de bombordo",
+    "Verde"
+   ],
+   [
+    "Lateral de boreste",
+    "Encarnada"
+   ],
+   [
+    "Cardinal",
+    "Preto e amarelo"
+   ],
+   [
+    "Perigo isolado",
+    "Preta com faixa encarnada"
+   ],
+   [
+    "Águas seguras",
+    "Listras encarnadas e brancas"
+   ]
+  ],
+  "explanation": "Especial: amarela. Marca de naufrágio de emergência: azul e amarela."
+ },
+ {
+  "id": "balizamento-d010",
+  "module": "balizamento",
+  "lesson": "balizamento-03-cardinais",
+  "type": "tf",
+  "statement": "O cardinal norte marca um perigo situado ao norte dele.",
+  "answer": false,
+  "explanation": "O **perigo está ao sul** do cardinal norte. O nome do cardinal é o lado seguro: passe ao norte do sinal."
+ },
+ {
+  "id": "balizamento-d011",
+  "module": "balizamento",
+  "lesson": "balizamento-03-cardinais",
+  "type": "tf",
+  "statement": "Os sinais cardinais são iguais nas regiões A e B da IALA.",
+  "answer": true,
+  "explanation": "Só os laterais mudam de cor entre as regiões."
+ },
+ {
+  "id": "balizamento-d012",
+  "module": "balizamento",
+  "lesson": "balizamento-03-cardinais",
+  "type": "tf",
+  "statement": "No tope do cardinal oeste, os dois cones pretos têm os vértices unidos.",
+  "answer": true,
+  "explanation": "Ponta com ponta, como uma taça (*wineglass west*). No leste, as bases ficam unidas."
+ },
+ {
+  "id": "balizamento-d013",
+  "module": "balizamento",
+  "lesson": "balizamento-03-cardinais",
+  "type": "match",
+  "prompt": "Associe o cardinal ao tope",
+  "pairs": [
+   [
+    "Norte",
+    "Vértices para cima"
+   ],
+   [
+    "Sul",
+    "Vértices para baixo"
+   ],
+   [
+    "Leste",
+    "Bases unidas"
+   ],
+   [
+    "Oeste",
+    "Vértices unidos"
+   ]
+  ],
+  "explanation": "As pontas apontam para o preto."
+ },
+ {
+  "id": "balizamento-d014",
+  "module": "balizamento",
+  "lesson": "balizamento-03-cardinais",
+  "type": "match",
+  "prompt": "Associe o cardinal à luz rápida (R)",
+  "pairs": [
+   [
+    "Norte",
+    "R contínua"
+   ],
+   [
+    "Leste",
+    "R(3) 10s"
+   ],
+   [
+    "Sul",
+    "R(6)+LpL 15s"
+   ],
+   [
+    "Oeste",
+    "R(9) 15s"
+   ]
+  ],
+  "explanation": "O relógio: leste no 3, sul no 6, oeste no 9. O norte, no 12, pisca sem parar."
+ },
+ {
+  "id": "balizamento-d015",
+  "module": "balizamento",
+  "lesson": "balizamento-03-cardinais",
+  "type": "numeric",
+  "prompt": "Quantos lampejos tem o grupo da luz do cardinal oeste?",
+  "answer": 9,
+  "tolerance": 0,
+  "explanation": "Oeste fica no **9** do relógio: R(9) ou MR(9)."
+ },
+ {
+  "id": "balizamento-d016",
+  "module": "balizamento",
+  "lesson": "balizamento-03-cardinais",
+  "type": "numeric",
+  "prompt": "Período, em segundos, da luz muito rápida (MR) do cardinal leste?",
+  "answer": 5,
+  "tolerance": 0,
+  "unit": "s",
+  "explanation": "MR(3) a cada **5 s**. Com luz rápida, R(3) a cada 10 s."
+ },
+ {
+  "id": "balizamento-d017",
+  "module": "balizamento",
+  "lesson": "balizamento-03-cardinais",
+  "type": "order",
+  "prompt": "Ordene o ciclo da luz do cardinal sul",
+  "items": [
+   "Seis lampejos rápidos",
+   "Um lampejo longo",
+   "Eclipse até o fim do período"
+  ],
+  "explanation": "O lampejo longo (2 s ou mais) evita confundir o grupo de 6 com 3 ou 9."
+ },
+ {
+  "id": "balizamento-d018",
+  "module": "balizamento",
+  "lesson": "balizamento-04-perigo-aguas-especiais",
+  "type": "tf",
+  "statement": "O sinal de perigo isolado é pintado com listras verticais encarnadas e brancas.",
+  "answer": false,
+  "explanation": "Listras verticais encarnadas e brancas são de **águas seguras**. O perigo isolado é **preto com faixa(s) horizontal(is) encarnada(s)**."
+ },
+ {
+  "id": "balizamento-d019",
+  "module": "balizamento",
+  "lesson": "balizamento-04-perigo-aguas-especiais",
+  "type": "tf",
+  "statement": "A luz do sinal de águas seguras pode ser isofásica, de ocultação, lampejo longo a cada 10 s ou Morse \"A\".",
+  "answer": true,
+  "explanation": "Sempre branca. Perigo isolado: branca Lp(2)."
+ },
+ {
+  "id": "balizamento-d020",
+  "module": "balizamento",
+  "lesson": "balizamento-04-perigo-aguas-especiais",
+  "type": "tf",
+  "statement": "O sinal especial exibe luz branca de ritmo próprio.",
+  "answer": false,
+  "explanation": "A luz do especial é **amarela**, com ritmo diferente dos usados nas luzes brancas."
+ },
+ {
+  "id": "balizamento-d021",
+  "module": "balizamento",
+  "lesson": "balizamento-04-perigo-aguas-especiais",
+  "type": "match",
+  "prompt": "Associe a luz branca ao sinal",
+  "pairs": [
+   [
+    "R(9) 15s",
+    "Cardinal oeste"
+   ],
+   [
+    "MR(3) 5s",
+    "Cardinal leste"
+   ],
+   [
+    "Lp(2) 10s",
+    "Perigo isolado"
+   ],
+   [
+    "LpL 10s",
+    "Águas seguras"
+   ]
+  ],
+  "explanation": "Luz branca em boia só aparece em cardinal, perigo isolado ou águas seguras."
+ },
+ {
+  "id": "balizamento-d022",
+  "module": "balizamento",
+  "lesson": "balizamento-04-perigo-aguas-especiais",
+  "type": "numeric",
+  "prompt": "Período, em segundos, da luz das boias ODAS, Lp(5)A?",
+  "answer": 20,
+  "tolerance": 0,
+  "unit": "s",
+  "explanation": "Boias ODAS (dados oceânicos) usam **Lp(5)A 20s**."
+ },
+ {
+  "id": "balizamento-d023",
+  "module": "balizamento",
+  "lesson": "balizamento-05-novos-perigos",
+  "type": "tf",
+  "statement": "Um novo perigo é balizado com luzes R ou MR, e pelo menos um dos sinais é duplicado.",
+  "answer": true,
+  "explanation": "O duplicado é idêntico ao original. Pode haver Racon \"D\" com 1 milha na tela."
+ },
+ {
+  "id": "balizamento-d024",
+  "module": "balizamento",
+  "lesson": "balizamento-05-novos-perigos",
+  "type": "tf",
+  "statement": "O AIS AtoN virtual pode ser visto a olho nu pelo navegante.",
+  "answer": false,
+  "explanation": "O virtual **não existe fisicamente**: só aparece no ECDIS, no plotter ou no radar com AIS."
+ },
+ {
+  "id": "balizamento-d025",
+  "module": "balizamento",
+  "lesson": "balizamento-05-novos-perigos",
+  "type": "numeric",
+  "prompt": "Que comprimento, em milhas, tem na tela do radar o Racon \"D\" de novo perigo?",
+  "answer": 1,
+  "tolerance": 0,
+  "unit": "M",
+  "explanation": "Racon \"D\" (— · ·) com **1 milha** de comprimento na tela."
+ },
+ {
+  "id": "balizamento-d026",
+  "module": "balizamento",
+  "lesson": "balizamento-05-novos-perigos",
+  "type": "match",
+  "prompt": "Associe o tipo de AIS AtoN à descrição",
+  "pairs": [
+   [
+    "Real",
+    "Mensagem do próprio sinal"
+   ],
+   [
+    "Sintético",
+    "Sinal físico, msg distante"
+   ],
+   [
+    "Virtual",
+    "Só existe na tela"
+   ]
+  ],
+  "explanation": "O virtual marca um perigo provisoriamente, até que uma boia real seja instalada."
+ },
+ {
+  "id": "balizamento-d027",
+  "module": "balizamento",
+  "lesson": "balizamento-05-novos-perigos",
+  "type": "order",
+  "prompt": "Ordene o tratamento de um novo perigo",
+  "items": [
+   "Balizar e informar o CHM",
+   "Divulgar por Avisos aos Navegantes",
+   "Incluir nas cartas"
+  ],
+  "explanation": "A duplicação pode ser retirada quando o perigo estiver suficientemente divulgado."
+ },
+ {
+  "id": "balizamento-d028",
+  "module": "balizamento",
+  "lesson": "balizamento-06-caracteristicas-luzes",
+  "type": "tf",
+  "statement": "Numa legenda de carta, a luz branca normalmente aparece com a letra B explícita.",
+  "answer": false,
+  "explanation": "A cor **branca é omitida**: \"Lp(3).15s\" é branca. O B só aparece em luzes de setor ou alternadas."
+ },
+ {
+  "id": "balizamento-d029",
+  "module": "balizamento",
+  "lesson": "balizamento-06-caracteristicas-luzes",
+  "type": "tf",
+  "statement": "Na luz de ocultação, o tempo de luz é mais longo que o de escuro.",
+  "answer": true,
+  "explanation": "Oc: luz maior que eclipse. Iso: iguais. Lp: luz menor que eclipse."
+ },
+ {
+  "id": "balizamento-d030",
+  "module": "balizamento",
+  "lesson": "balizamento-06-caracteristicas-luzes",
+  "type": "order",
+  "prompt": "Ordene do ritmo com mais luz para o com menos luz no período",
+  "items": [
+   "Ocultação (Oc)",
+   "Isofásica (Iso)",
+   "Lampejo (Lp)"
+  ],
+  "explanation": "Oc: a luz se oculta às vezes. Lp: a luz aparece às vezes."
+ },
+ {
+  "id": "balizamento-d031",
+  "module": "balizamento",
+  "lesson": "balizamento-06-caracteristicas-luzes",
+  "type": "match",
+  "prompt": "Associe a abreviatura brasileira à internacional",
+  "pairs": [
+   [
+    "Lp",
+    "Fl"
+   ],
+   [
+    "LpL",
+    "LFl"
+   ],
+   [
+    "R",
+    "Q"
+   ],
+   [
+    "MR",
+    "VQ"
+   ],
+   [
+    "UR",
+    "UQ"
+   ]
+  ],
+  "explanation": "Na carta inglesa, R é *red*; na brasileira, R é rápida."
+ },
+ {
+  "id": "balizamento-d032",
+  "module": "balizamento",
+  "lesson": "balizamento-06-caracteristicas-luzes",
+  "type": "numeric",
+  "prompt": "Duração mínima, em segundos, de um lampejo longo (LpL)?",
+  "answer": 2,
+  "tolerance": 0,
+  "unit": "s",
+  "explanation": "LpL: lampejo de **2 s** ou mais."
+ },
+ {
+  "id": "balizamento-d033",
+  "module": "balizamento",
+  "lesson": "balizamento-07-farois-auxilios",
+  "type": "tf",
+  "statement": "Os limites dos setores de uma luz são dados como marcações tomadas da luz para o mar.",
+  "answer": false,
+  "explanation": "São **marcações vistas do mar** (do navio para a luz), em graus verdadeiros."
+ },
+ {
+  "id": "balizamento-d034",
+  "module": "balizamento",
+  "lesson": "balizamento-07-farois-auxilios",
+  "type": "tf",
+  "statement": "Baliza é uma haste fixa, cega, sempre com marca de tope.",
+  "answer": true,
+  "explanation": "Na baliza, só o tope tem significado de sistema IALA."
+ },
+ {
+  "id": "balizamento-d035",
+  "module": "balizamento",
+  "lesson": "balizamento-07-farois-auxilios",
+  "type": "match",
+  "prompt": "Associe o auxílio à definição (NORMAM-17)",
+  "pairs": [
+   [
+    "Farol",
+    "Fixo, alcance > 10 M"
+   ],
+   [
+    "Farolete",
+    "Fixo, alcance ≤ 10 M"
+   ],
+   [
+    "Barca-farol",
+    "Flutuante, alcance > 10 M"
+   ],
+   [
+    "Baliza",
+    "Haste fixa e cega"
+   ]
+  ],
+  "explanation": "Faróis guarnecidos aparecem com \"G\" na Lista de Faróis."
+ },
+ {
+  "id": "balizamento-d036",
+  "module": "balizamento",
+  "lesson": "balizamento-08-fluvial-pontes",
+  "type": "tf",
+  "statement": "Num vão de ponte, o pilar de boreste recebe painel com triângulo encarnado e luz encarnada.",
+  "answer": true,
+  "explanation": "Bombordo: quadrado verde e luz verde. Melhor ponto de passagem: painel de águas seguras e luz branca."
+ },
+ {
+  "id": "balizamento-d037",
+  "module": "balizamento",
+  "lesson": "balizamento-08-fluvial-pontes",
+  "type": "tf",
+  "statement": "Vãos de ponte não navegáveis recebem sinais especiais amarelos.",
+  "answer": false,
+  "explanation": "Vãos não navegáveis **não recebem sinal algum**. Especiais amarelos podem marcar vãos navegáveis só para embarcações miúdas."
+ },
+ {
+  "id": "balizamento-d038",
+  "module": "balizamento",
+  "lesson": "balizamento-08-fluvial-pontes",
+  "type": "tf",
+  "statement": "As plataformas de petróleo exibem luzes brancas em Morse \"A\".",
+  "answer": false,
+  "explanation": "Plataformas usam Morse **U** (· · —). Morse A (· —) é das águas seguras; por isso A e U são proibidos nas luzes especiais."
+ },
+ {
+  "id": "balizamento-d039",
+  "module": "balizamento",
+  "lesson": "balizamento-08-fluvial-pontes",
+  "type": "numeric",
+  "prompt": "Alcance mínimo, em milhas, das luzes fixas amarelas em cais e píeres não associados à direção convencional?",
+  "answer": 2,
+  "tolerance": 0,
+  "unit": "M",
+  "explanation": "Luzes fixas amarelas com alcance mínimo de **2 milhas** (NORMAM-17, item 0317)."
+ }
+]

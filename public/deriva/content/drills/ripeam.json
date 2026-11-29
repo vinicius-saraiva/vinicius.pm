@@ -1,0 +1,534 @@
+[
+ {
+  "id": "ripeam-d001",
+  "module": "ripeam",
+  "lesson": "ripeam-01-estrutura-definicoes",
+  "type": "tf",
+  "statement": "Um veleiro com o motor engrenado e as velas içadas é considerado embarcação a vela.",
+  "answer": false,
+  "explanation": "Com a máquina em uso ele é **de propulsão mecânica** (Regra 3). De dia, mostra um cone com o vértice para baixo (Regra 25 e)."
+ },
+ {
+  "id": "ripeam-d002",
+  "module": "ripeam",
+  "lesson": "ripeam-01-estrutura-definicoes",
+  "type": "tf",
+  "statement": "Uma lancha pescando de corrico é \"embarcação engajada na pesca\".",
+  "answer": false,
+  "explanation": "Engajada na pesca é a que usa aparelho que **restringe a manobra**. A definição exclui expressamente o corrico."
+ },
+ {
+  "id": "ripeam-d003",
+  "module": "ripeam",
+  "lesson": "ripeam-01-estrutura-definicoes",
+  "type": "tf",
+  "statement": "Pela Regra 2, para evitar um perigo imediato pode ser necessário afastar-se das regras.",
+  "answer": true,
+  "explanation": "E nada isenta da prática normal do marinheiro: ter preferência não autoriza bater."
+ },
+ {
+  "id": "ripeam-d004",
+  "module": "ripeam",
+  "lesson": "ripeam-01-estrutura-definicoes",
+  "type": "match",
+  "prompt": "Associe a seção da Parte B à condição",
+  "pairs": [
+   [
+    "Seção I (Regras 4 a 10)",
+    "Qualquer visibilidade"
+   ],
+   [
+    "Seção II (Regras 11 a 18)",
+    "No visual"
+   ],
+   [
+    "Seção III (Regra 19)",
+    "Visibilidade restrita"
+   ]
+  ],
+  "explanation": "Os anexos: I posicionamento das luzes, II pesca, III aparelhos sonoros, IV sinais de perigo."
+ },
+ {
+  "id": "ripeam-d005",
+  "module": "ripeam",
+  "lesson": "ripeam-01-estrutura-definicoes",
+  "type": "match",
+  "prompt": "Associe a condição à sua causa (Regra 3)",
+  "pairs": [
+   [
+    "Sem governo",
+    "Circunstância excepcional"
+   ],
+   [
+    "Manobra restrita",
+    "Natureza do serviço"
+   ],
+   [
+    "Restrita pelo calado",
+    "Calado × profundidade"
+   ]
+  ],
+  "explanation": "Sem governo: avaria de leme ou máquina. Manobra restrita: dragagem, cabos, mergulho, certos reboques."
+ },
+ {
+  "id": "ripeam-d006",
+  "module": "ripeam",
+  "lesson": "ripeam-02-vigilancia-risco",
+  "type": "tf",
+  "statement": "Se a marcação de uma embarcação que se aproxima não varia de modo apreciável, presume-se risco de abalroamento.",
+  "answer": true,
+  "explanation": "Regra 7. Na dúvida, o risco existe; com navio grande ou a pouca distância, pode haver risco mesmo com variação."
+ },
+ {
+  "id": "ripeam-d007",
+  "module": "ripeam",
+  "lesson": "ripeam-02-vigilancia-risco",
+  "type": "tf",
+  "statement": "Para evitar abalroamento, recomendam-se pequenas alterações sucessivas de rumo.",
+  "answer": false,
+  "explanation": "A Regra 8 pede manobra **antecipada, franca e ampla**, perceptível de imediato. Pequenas alterações sucessivas devem ser evitadas."
+ },
+ {
+  "id": "ripeam-d008",
+  "module": "ripeam",
+  "lesson": "ripeam-03-canais-ets",
+  "type": "tf",
+  "statement": "Em canal estreito, deve-se navegar tão perto quanto seguro do limite do canal que fica a bombordo.",
+  "answer": false,
+  "explanation": "Regra 9: junto ao limite de **boreste**."
+ },
+ {
+  "id": "ripeam-d009",
+  "module": "ripeam",
+  "lesson": "ripeam-03-canais-ets",
+  "type": "tf",
+  "statement": "Quem precisa cruzar um esquema de separação de tráfego deve fazê-lo com a proa o mais perto possível de 90° com o sentido do tráfego.",
+  "answer": true,
+  "explanation": "A regra fala do aproamento: com corrente, o rumo no fundo pode ficar oblíquo."
+ },
+ {
+  "id": "ripeam-d010",
+  "module": "ripeam",
+  "lesson": "ripeam-04-encontros",
+  "type": "tf",
+  "statement": "Duas embarcações a vela com o vento de bordos diferentes: a de boreste amurado se mantém fora do caminho.",
+  "answer": false,
+  "explanation": "Quem manobra é a de **bombordo amurado** (Regra 12). Com o vento do mesmo bordo, manobra a que está a barlavento."
+ },
+ {
+  "id": "ripeam-d011",
+  "module": "ripeam",
+  "lesson": "ripeam-04-encontros",
+  "type": "tf",
+  "statement": "Um veleiro que alcança uma lancha é quem deve se manter fora do caminho.",
+  "answer": true,
+  "explanation": "Regra 13: quem alcança manobra, qualquer que seja o tipo de embarcação. Ela prevalece sobre a Regra 18."
+ },
+ {
+  "id": "ripeam-d012",
+  "module": "ripeam",
+  "lesson": "ripeam-04-encontros",
+  "type": "tf",
+  "statement": "Em roda a roda, as duas embarcações de propulsão mecânica guinam para boreste.",
+  "answer": true,
+  "explanation": "Passam bombordo com bombordo (Regra 14)."
+ },
+ {
+  "id": "ripeam-d013",
+  "module": "ripeam",
+  "lesson": "ripeam-04-encontros",
+  "type": "tf",
+  "statement": "Em rumos cruzados entre embarcações de propulsão mecânica, manobra a que tem a outra por bombordo.",
+  "answer": false,
+  "explanation": "Manobra a que tem a outra **por boreste** (Regra 15) e, se possível, passa pela popa dela."
+ },
+ {
+  "id": "ripeam-d014",
+  "module": "ripeam",
+  "lesson": "ripeam-04-encontros",
+  "type": "numeric",
+  "prompt": "Está alcançando quem se aproxima de outra vindo de mais de quantos graus por ante-a-ré do través dela?",
+  "answer": 22.5,
+  "tolerance": 0,
+  "unit": "°",
+  "explanation": "Mais de **22,5°** por ante-a-ré do través: à noite, só veria a luz de alcançado."
+ },
+ {
+  "id": "ripeam-d015",
+  "module": "ripeam",
+  "lesson": "ripeam-05-hierarquia-visibilidade",
+  "type": "tf",
+  "statement": "Em visibilidade restrita, sem as embarcações no visual, a regra de cruzamento define quem tem preferência.",
+  "answer": false,
+  "explanation": "Na Regra 19 **não há preferência**: todas agem para evitar a situação de muito perto. Alvo visto só no radar não está no visual."
+ },
+ {
+  "id": "ripeam-d016",
+  "module": "ripeam",
+  "lesson": "ripeam-05-hierarquia-visibilidade",
+  "type": "tf",
+  "statement": "Pela Regra 18, a lancha de recreio se mantém fora do caminho de um veleiro.",
+  "answer": true,
+  "explanation": "Propulsão mecânica cede a sem governo, manobra restrita, engajada na pesca e a vela (fora canais, ETS e ultrapassagem)."
+ },
+ {
+  "id": "ripeam-d017",
+  "module": "ripeam",
+  "lesson": "ripeam-05-hierarquia-visibilidade",
+  "type": "order",
+  "prompt": "Ordene da maior para a menor preferência (Regra 18)",
+  "items": [
+   "Engajada na pesca",
+   "A vela",
+   "Propulsão mecânica"
+  ],
+  "explanation": "Vela cede à pesca em faina; propulsão mecânica cede às duas."
+ },
+ {
+  "id": "ripeam-d018",
+  "module": "ripeam",
+  "lesson": "ripeam-05-hierarquia-visibilidade",
+  "type": "order",
+  "prompt": "Ordene a conduta ao ouvir sinal de cerração por ante-avante do través (Regra 19 e)",
+  "items": [
+   "Reduzir ao mínimo de governo",
+   "Parar o seguimento, se necessário",
+   "Prosseguir com extrema cautela"
+  ],
+  "explanation": "Até que o perigo de abalroamento tenha passado."
+ },
+ {
+  "id": "ripeam-d019",
+  "module": "ripeam",
+  "lesson": "ripeam-06-luzes-propulsao-vela",
+  "type": "tf",
+  "statement": "O veleiro pode exibir a lanterna tricolor junto com as circulares encarnada sobre verde.",
+  "answer": false,
+  "explanation": "As circulares encarnada sobre verde são opcionais com bordos e alcançado, mas **não junto com a tricolor**."
+ },
+ {
+  "id": "ripeam-d020",
+  "module": "ripeam",
+  "lesson": "ripeam-06-luzes-propulsao-vela",
+  "type": "tf",
+  "statement": "Veleiro motorando à noite mantém a tricolor acesa, porque continua sendo veleiro.",
+  "answer": false,
+  "explanation": "Com motor em uso, ele exibe luzes de **propulsão mecânica**: luz de mastro, bordos e alcançado."
+ },
+ {
+  "id": "ripeam-d021",
+  "module": "ripeam",
+  "lesson": "ripeam-06-luzes-propulsao-vela",
+  "type": "tf",
+  "statement": "Embarcação de propulsão mecânica com menos de 12 m pode exibir uma circular branca e luzes de bordos.",
+  "answer": true,
+  "explanation": "Em lugar das luzes da Regra 23(a). Com menos de 7 m e até 7 nós: circular branca e, se possível, bordos."
+ },
+ {
+  "id": "ripeam-d022",
+  "module": "ripeam",
+  "lesson": "ripeam-06-luzes-propulsao-vela",
+  "type": "match",
+  "prompt": "Associe a luz ao arco (Regra 21)",
+  "pairs": [
+   [
+    "De mastro",
+    "225°"
+   ],
+   [
+    "De bordos (cada uma)",
+    "112,5°"
+   ],
+   [
+    "De alcançado",
+    "135°"
+   ],
+   [
+    "Circular",
+    "360°"
+   ]
+  ],
+  "explanation": "112,5 + 112,5 + 135 = 360°. A de reboque, amarela, também tem 135°."
+ },
+ {
+  "id": "ripeam-d023",
+  "module": "ripeam",
+  "lesson": "ripeam-06-luzes-propulsao-vela",
+  "type": "numeric",
+  "prompt": "Arco de visibilidade da luz de mastro?",
+  "answer": 225,
+  "tolerance": 0,
+  "unit": "°",
+  "explanation": "**225°**: da proa até 22,5° por ante-a-ré do través de cada bordo, o mesmo setor das duas luzes de bordos juntas (2 × 112,5°)."
+ },
+ {
+  "id": "ripeam-d024",
+  "module": "ripeam",
+  "lesson": "ripeam-06-luzes-propulsao-vela",
+  "type": "numeric",
+  "prompt": "Alcance mínimo, em milhas, da luz de mastro de embarcação com 50 m ou mais?",
+  "answer": 6,
+  "tolerance": 0,
+  "unit": "M",
+  "explanation": "Regra 22: **6 M** (≥ 50 m); 5 M de 12 a 50 m (3 M se < 20 m); 2 M abaixo de 12 m."
+ },
+ {
+  "id": "ripeam-d025",
+  "module": "ripeam",
+  "lesson": "ripeam-06-luzes-propulsao-vela",
+  "type": "numeric",
+  "prompt": "Abaixo de que comprimento, em metros, o veleiro pode usar a lanterna tricolor?",
+  "answer": 20,
+  "tolerance": 0,
+  "unit": "m",
+  "explanation": "Com menos de **20 m**, no ou perto do tope do mastro."
+ },
+ {
+  "id": "ripeam-d026",
+  "module": "ripeam",
+  "lesson": "ripeam-06-luzes-propulsao-vela",
+  "type": "order",
+  "prompt": "Ordene as luzes no sentido horário, a partir da proa",
+  "items": [
+   "Luz verde de boreste",
+   "Luz de alcançado",
+   "Luz encarnada de bombordo"
+  ],
+  "explanation": "Verde de 000° a 112,5° relativos; alcançado nos 135° da popa; encarnada de 247,5° a 360°."
+ },
+ {
+  "id": "ripeam-d027",
+  "module": "ripeam",
+  "lesson": "ripeam-07-reboque-pesca",
+  "type": "tf",
+  "statement": "Circulares verde sobre branca indicam pesqueiro pescando com rede ou linha, e não de arrasto.",
+  "answer": false,
+  "explanation": "Verde sobre branca é **arrasto**. Rede, linha ou espinhel: **encarnada sobre branca**."
+ },
+ {
+  "id": "ripeam-d028",
+  "module": "ripeam",
+  "lesson": "ripeam-07-reboque-pesca",
+  "type": "numeric",
+  "prompt": "A partir de que comprimento de reboque, em metros, o rebocador exibe três luzes de mastro em linha vertical?",
+  "answer": 200,
+  "tolerance": 0,
+  "unit": "m",
+  "explanation": "Reboque de mais de **200 m**: três luzes de mastro e, de dia, losango no rebocador e no rebocado."
+ },
+ {
+  "id": "ripeam-d029",
+  "module": "ripeam",
+  "lesson": "ripeam-07-reboque-pesca",
+  "type": "match",
+  "prompt": "Associe a situação ao sinal",
+  "pairs": [
+   [
+    "Arrasto, à noite",
+    "Verde sobre branca"
+   ],
+   [
+    "Outra pesca, à noite",
+    "Encarnada sobre branca"
+   ],
+   [
+    "Pesca, de dia",
+    "Dois cones pelos vértices"
+   ],
+   [
+    "Reboque > 200 m, de dia",
+    "Losango"
+   ]
+  ],
+  "explanation": "Com seguimento, os pesqueiros somam bordos e alcançado."
+ },
+ {
+  "id": "ripeam-d030",
+  "module": "ripeam",
+  "lesson": "ripeam-08-restritas-fundeio",
+  "type": "tf",
+  "statement": "As duas luzes circulares encarnadas da embarcação sem governo são um sinal de perigo.",
+  "answer": false,
+  "explanation": "A Regra 27 diz expressamente que **não** são sinais de perigo. Os sinais de perigo estão no Anexo IV."
+ },
+ {
+  "id": "ripeam-d031",
+  "module": "ripeam",
+  "lesson": "ripeam-08-restritas-fundeio",
+  "type": "tf",
+  "statement": "No navio fundeado, a luz branca de vante é mais alta que a de ré.",
+  "answer": true,
+  "explanation": "Ao contrário das luzes de mastro, em que a mais alta fica a ré. Ajuda a saber para onde o navio está aproado."
+ },
+ {
+  "id": "ripeam-d032",
+  "module": "ripeam",
+  "lesson": "ripeam-08-restritas-fundeio",
+  "type": "match",
+  "prompt": "Associe a situação às luzes circulares",
+  "pairs": [
+   [
+    "Sem governo",
+    "Duas encarnadas"
+   ],
+   [
+    "Manobra restrita",
+    "Encarnada, branca, encarnada"
+   ],
+   [
+    "Restrita pelo calado",
+    "Três encarnadas"
+   ],
+   [
+    "Prático em serviço",
+    "Branca sobre encarnada"
+   ],
+   [
+    "Remoção de minas",
+    "Três verdes"
+   ]
+  ],
+  "explanation": "A encalhada mostra as luzes de fundeio mais duas encarnadas."
+ },
+ {
+  "id": "ripeam-d033",
+  "module": "ripeam",
+  "lesson": "ripeam-08-restritas-fundeio",
+  "type": "match",
+  "prompt": "Associe a situação à marca diurna",
+  "pairs": [
+   [
+    "Sem governo",
+    "Duas esferas"
+   ],
+   [
+    "Manobra restrita",
+    "Esfera, losango, esfera"
+   ],
+   [
+    "Restrita pelo calado",
+    "Cilindro"
+   ],
+   [
+    "Fundeada",
+    "Uma esfera"
+   ],
+   [
+    "Encalhada",
+    "Três esferas"
+   ]
+  ],
+  "explanation": "Distrator clássico: duas esferas (sem governo) × três (encalhada) × uma (fundeada)."
+ },
+ {
+  "id": "ripeam-d034",
+  "module": "ripeam",
+  "lesson": "ripeam-08-restritas-fundeio",
+  "type": "numeric",
+  "prompt": "A menos de quantos metros é perigoso aproximar-se de embarcação em remoção de minas?",
+  "answer": 1000,
+  "tolerance": 0,
+  "unit": "m",
+  "explanation": "Três verdes ou três esferas: perigoso a menos de **1.000 m**."
+ },
+ {
+  "id": "ripeam-d035",
+  "module": "ripeam",
+  "lesson": "ripeam-09-sinais-sonoros",
+  "type": "tf",
+  "statement": "Apito curto dura cerca de 1 segundo; apito longo, de 4 a 6 segundos.",
+  "answer": true,
+  "explanation": "Definições da Regra 32."
+ },
+ {
+  "id": "ripeam-d036",
+  "module": "ripeam",
+  "lesson": "ripeam-09-sinais-sonoros",
+  "type": "tf",
+  "statement": "No RIPEAM, um apito curto significa \"pretendo deixá-lo por bombordo\" e pede resposta.",
+  "answer": false,
+  "explanation": "Isso é das Inland Rules dos EUA. No RIPEAM, um curto significa \"**estou guinando para boreste**\", ação em curso, sem resposta obrigatória."
+ },
+ {
+  "id": "ripeam-d037",
+  "module": "ripeam",
+  "lesson": "ripeam-09-sinais-sonoros",
+  "type": "tf",
+  "statement": "Sinal de fumaça alaranjada é um dos sinais de perigo do Anexo IV.",
+  "answer": true,
+  "explanation": "Também: estrelas encarnadas, facho encarnado, SOS, MAYDAY, NC, braços subindo e descendo, DSC, EPIRB, SART."
+ },
+ {
+  "id": "ripeam-d038",
+  "module": "ripeam",
+  "lesson": "ripeam-09-sinais-sonoros",
+  "type": "match",
+  "prompt": "Associe o sinal sonoro, no visual, ao significado",
+  "pairs": [
+   [
+    "1 curto",
+    "Guinando para boreste"
+   ],
+   [
+    "2 curtos",
+    "Guinando para bombordo"
+   ],
+   [
+    "3 curtos",
+    "Dando atrás"
+   ],
+   [
+    "5 ou mais curtos",
+    "Dúvida sobre intenções"
+   ],
+   [
+    "1 longo",
+    "Aproximando de curva"
+   ]
+  ],
+  "explanation": "Regra 34; podem ser acompanhados de lampejos de luz branca."
+ },
+ {
+  "id": "ripeam-d039",
+  "module": "ripeam",
+  "lesson": "ripeam-09-sinais-sonoros",
+  "type": "match",
+  "prompt": "Associe a situação ao sinal de cerração (Regra 35)",
+  "pairs": [
+   [
+    "Motor com seguimento",
+    "1 longo"
+   ],
+   [
+    "Motor parada",
+    "2 longos"
+   ],
+   [
+    "Vela, pesca ou restrita",
+    "1 longo + 2 curtos"
+   ],
+   [
+    "Rebocada",
+    "1 longo + 3 curtos"
+   ],
+   [
+    "Prático em serviço",
+    "4 curtos (identificação)"
+   ]
+  ],
+  "explanation": "Intervalo de no máximo 2 minutos. Fundeada: sino rápido por cerca de 5 s a cada minuto."
+ },
+ {
+  "id": "ripeam-d040",
+  "module": "ripeam",
+  "lesson": "ripeam-09-sinais-sonoros",
+  "type": "order",
+  "prompt": "Ordene os aparelhos sonoros exigidos conforme o comprimento cresce (Regra 33)",
+  "items": [
+   "12 m ou mais: apito",
+   "20 m ou mais: apito e sino",
+   "100 m ou mais: também gongo"
+  ],
+  "explanation": "Abaixo de 12 m basta outro meio de sinal sonoro eficaz."
+ }
+]
