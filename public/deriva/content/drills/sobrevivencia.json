@@ -1,0 +1,425 @@
+[
+ {
+  "id": "sobrevivencia-d001",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-01-principios-abandono",
+  "type": "tf",
+  "statement": "Diante de um alagamento sério, deve-se abandonar o barco para a balsa o quanto antes, mesmo que ele ainda flutue.",
+  "answer": false,
+  "explanation": "Só abandone quando o barco estiver afundando sob seus pés: \"suba\" para a balsa. O barco é mais fácil de achar e protege melhor. A exceção é o incêndio que não pode ser contido."
+ },
+ {
+  "id": "sobrevivencia-d002",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-01-principios-abandono",
+  "type": "tf",
+  "statement": "Antes de abandonar o barco, se houver tempo, convém beber água à vontade.",
+  "answer": true,
+  "explanation": "É água que você não precisará racionar depois. Também: colete, roupa quente e remédio contra enjoo."
+ },
+ {
+  "id": "sobrevivencia-d003",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-01-principios-abandono",
+  "type": "tf",
+  "statement": "Ao pular na água, o correto é mergulhar de cabeça para se afastar logo do costado.",
+  "answer": false,
+  "explanation": "Pule com os **pés primeiro**, pernas cruzadas, segurando o colete pela gola e tampando nariz e boca, olhando para o horizonte."
+ },
+ {
+  "id": "sobrevivencia-d004",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-01-principios-abandono",
+  "type": "order",
+  "prompt": "Ordene as prioridades de sobrevivência",
+  "items": [
+   "Proteção",
+   "Localização",
+   "Água",
+   "Alimento"
+  ],
+  "explanation": "Sem água, poucos dias; sem comida, semanas. Acima de tudo, a vontade de viver."
+ },
+ {
+  "id": "sobrevivencia-d005",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-02-coletes-boias",
+  "type": "tf",
+  "statement": "Na navegação costeira, a NORMAM-211 exige coletes salva-vidas classe II.",
+  "answer": true,
+  "explanation": "Oceânica: classe I (SOLAS). Costeira: classe II. Um por pessoa, com tamanhos infantis."
+ },
+ {
+  "id": "sobrevivencia-d006",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-02-coletes-boias",
+  "type": "tf",
+  "statement": "A boia circular deve ficar amarrada permanentemente ao barco, para não se perder.",
+  "answer": false,
+  "explanation": "Fica em **suporte**, sem amarração permanente, e a retinida não fica com o chicote amarrado: é para ser lançada na hora."
+ },
+ {
+  "id": "sobrevivencia-d007",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-02-coletes-boias",
+  "type": "tf",
+  "statement": "Embarcação de médio porte com 12 m ou mais deve ter 2 boias salva-vidas.",
+  "answer": true,
+  "explanation": "Médio porte < 12 m: 1 boia; ≥ 12 m e grande porte: 2; miúdas: dispensadas."
+ },
+ {
+  "id": "sobrevivencia-d008",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-02-coletes-boias",
+  "type": "numeric",
+  "prompt": "A boia fica estivada 8 m acima da linha d'água. Comprimento mínimo da retinida flutuante?",
+  "answer": 20,
+  "tolerance": 0,
+  "unit": "m",
+  "explanation": "O dobro da altura (16 m) ou **20 m**, o que for maior: 20 m."
+ },
+ {
+  "id": "sobrevivencia-d009",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-02-coletes-boias",
+  "type": "match",
+  "prompt": "Associe a classe do colete ao uso (NORMAM-211)",
+  "pairs": [
+   [
+    "Classe I",
+    "Oceânica (SOLAS)"
+   ],
+   [
+    "Classe II",
+    "Costeira"
+   ],
+   [
+    "Classe III",
+    "Interior"
+   ],
+   [
+    "Classe IV",
+    "Trabalho junto à borda"
+   ],
+   [
+    "Classe V",
+    "Atividades esportivas"
+   ]
+  ],
+  "explanation": "Quanto mais longe da costa e mais difícil o socorro, mais exigente a classe."
+ },
+ {
+  "id": "sobrevivencia-d010",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-03-pirotecnicos",
+  "type": "tf",
+  "statement": "O sinal fumígeno flutuante deve ser lançado a barlavento da balsa.",
+  "answer": false,
+  "explanation": "Lance-o a **sotavento**, para a fumaça não cobrir a balsa."
+ },
+ {
+  "id": "sobrevivencia-d011",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-03-pirotecnicos",
+  "type": "tf",
+  "statement": "O foguete com paraquedas é o pirotécnico mais indicado para indicar a posição de dia.",
+  "answer": false,
+  "explanation": "De dia, o melhor é o **fumígeno laranja**. O foguete serve para ser visto de longe, sobretudo à noite."
+ },
+ {
+  "id": "sobrevivencia-d012",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-03-pirotecnicos",
+  "type": "tf",
+  "statement": "Os pirotécnicos devem ser disparados um de cada vez, observando a reação de quem pode vê-los.",
+  "answer": true,
+  "explanation": "São poucos e curtos: só dispare com chance real de alguém ver."
+ },
+ {
+  "id": "sobrevivencia-d013",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-03-pirotecnicos",
+  "type": "match",
+  "prompt": "Associe o pirotécnico aos seus dados",
+  "pairs": [
+   [
+    "Foguete com paraquedas",
+    "300 m; 30 000 cd; 40 s"
+   ],
+   [
+    "Facho manual",
+    "15 000 cd por 60 s"
+   ],
+   [
+    "Fumígeno laranja",
+    "Fumaça por 3 ou 15 min"
+   ]
+  ],
+  "explanation": "Na costeira: 2 de cada (médio e grande porte)."
+ },
+ {
+  "id": "sobrevivencia-d014",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-03-pirotecnicos",
+  "type": "order",
+  "prompt": "Ordene o uso dos sinais numa noite, com um navio no horizonte",
+  "items": [
+   "Disparar um foguete",
+   "Sem reação, disparar o segundo foguete",
+   "Navio a poucas milhas: usar um facho",
+   "Ao amanhecer, usar os fumígenos"
+  ],
+  "explanation": "Com só seis sinais, cada um precisa contar."
+ },
+ {
+  "id": "sobrevivencia-d015",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-03-pirotecnicos",
+  "type": "numeric",
+  "prompt": "Quantos foguetes com paraquedas a NORMAM-211 exige na navegação costeira (médio e grande porte)?",
+  "answer": 2,
+  "tolerance": 0,
+  "explanation": "Costeira: **2** foguetes, 2 fachos e 2 fumígenos. Oceânica: 4 de cada."
+ },
+ {
+  "id": "sobrevivencia-d016",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-04-balsas",
+  "type": "tf",
+  "statement": "Na navegação costeira, a NORMAM-211 exige balsas para 100% das pessoas a bordo.",
+  "answer": false,
+  "explanation": "Balsas para 100% são exigidas na **oceânica**. Na costeira estão dispensadas, sendo recomendável um bote inflável."
+ },
+ {
+  "id": "sobrevivencia-d017",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-04-balsas",
+  "type": "tf",
+  "statement": "A âncora flutuante reduz a deriva da balsa e a estabiliza contra emborcamento.",
+  "answer": true,
+  "explanation": "Mantém a balsa perto da posição do alerta, onde a busca começa."
+ },
+ {
+  "id": "sobrevivencia-d018",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-04-balsas",
+  "type": "match",
+  "prompt": "Associe a parte da balsa à função",
+  "pairs": [
+   [
+    "Boça",
+    "Liga ao barco; infla a balsa"
+   ],
+   [
+    "Bolsas de lastro",
+    "Estabilizam a balsa"
+   ],
+   [
+    "Âncora flutuante",
+    "Reduz a deriva"
+   ],
+   [
+    "Dois tubos",
+    "Flutuação redundante"
+   ],
+   [
+    "Piso isolado",
+    "Protege do frio"
+   ]
+  ],
+  "explanation": "Se um tubo furar, o outro mantém a balsa."
+ },
+ {
+  "id": "sobrevivencia-d019",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-04-balsas",
+  "type": "order",
+  "prompt": "Ordene o lançamento da balsa",
+  "items": [
+   "Conferir a boça amarrada a ponto forte",
+   "Lançar o contêiner a sotavento",
+   "Puxar a boça até o fim e dar um tranco",
+   "Trazer a balsa pela boça e embarcar seco"
+  ],
+  "explanation": "O tranco dispara o cilindro de CO₂ e a balsa infla em segundos."
+ },
+ {
+  "id": "sobrevivencia-d020",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-05-agua-fria",
+  "type": "tf",
+  "statement": "Em água fria, nadar ajuda a manter o corpo aquecido até o resgate.",
+  "answer": false,
+  "explanation": "Nadar movimenta água fria junto ao corpo e **acelera** a perda de calor. Fique em HELP ou em grupo; nade só para algo muito próximo."
+ },
+ {
+  "id": "sobrevivencia-d021",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-05-agua-fria",
+  "type": "tf",
+  "statement": "No socorro à hipotermia, aquece-se o tronco, sem esfregar e sem dar álcool.",
+  "answer": true,
+  "explanation": "Retire do frio na horizontal, isole, gorro; bebida morna e doce só se consciente."
+ },
+ {
+  "id": "sobrevivencia-d022",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-05-agua-fria",
+  "type": "tf",
+  "statement": "Na hipotermia moderada, os tremores param e surgem confusão e fala arrastada.",
+  "answer": true,
+  "explanation": "Leve: tremores intensos. Moderada (32 a 28 °C): tremores param. Grave (< 28 °C): inconsciência."
+ },
+ {
+  "id": "sobrevivencia-d023",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-05-agua-fria",
+  "type": "match",
+  "prompt": "Associe o grau de hipotermia à temperatura central",
+  "pairs": [
+   [
+    "Leve",
+    "35 a 32 °C"
+   ],
+   [
+    "Moderada",
+    "32 a 28 °C"
+   ],
+   [
+    "Grave",
+    "Abaixo de 28 °C"
+   ]
+  ],
+  "explanation": "Moderada ou grave: atendimento médico."
+ },
+ {
+  "id": "sobrevivencia-d024",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-05-agua-fria",
+  "type": "match",
+  "prompt": "Regra 1-10-1: associe o tempo ao que acontece",
+  "pairs": [
+   [
+    "1 minuto",
+    "Controlar a respiração"
+   ],
+   [
+    "10 minutos",
+    "Movimento útil"
+   ],
+   [
+    "Cerca de 1 hora",
+    "Até perder a consciência"
+   ]
+  ],
+  "explanation": "O choque térmico do primeiro minuto é a primeira ameaça: o colete mantém a boca fora d'água."
+ },
+ {
+  "id": "sobrevivencia-d025",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-06-rotina-balsa",
+  "type": "tf",
+  "statement": "Pessoas sadias devem beber água já nas primeiras 24 horas na balsa.",
+  "answer": false,
+  "explanation": "**Nenhuma água nas primeiras 24 h**, exceto feridos, doentes e crianças. Depois, cerca de 0,5 L por pessoa por dia."
+ },
+ {
+  "id": "sobrevivencia-d026",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-06-rotina-balsa",
+  "type": "tf",
+  "statement": "Pequenas doses de água do mar misturadas à água potável ajudam a fazê-la render.",
+  "answer": false,
+  "explanation": "**Nunca** beba água do mar nem urina: o sal acelera a desidratação e leva a delírio e morte."
+ },
+ {
+  "id": "sobrevivencia-d027",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-06-rotina-balsa",
+  "type": "tf",
+  "statement": "O remédio contra enjoo deve ser tomado logo ao embarcar na balsa, antes dos sintomas.",
+  "answer": true,
+  "explanation": "O vômito desidrata e abate o moral."
+ },
+ {
+  "id": "sobrevivencia-d028",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-06-rotina-balsa",
+  "type": "numeric",
+  "prompt": "6 pessoas sadias na balsa, com 9 L de água. Pelo racionamento clássico, a partir do 2º dia a água dura quantos dias?",
+  "answer": 3,
+  "tolerance": 0,
+  "unit": "dias",
+  "explanation": "1º dia: nada. Depois: 6 × 0,5 L = 3 L/dia. 9 ÷ 3 = **3 dias** (até o fim do 4º dia na balsa)."
+ },
+ {
+  "id": "sobrevivencia-d029",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-06-rotina-balsa",
+  "type": "order",
+  "prompt": "Ordene as ações imediatas na balsa",
+  "items": [
+   "Cortar a boça",
+   "Afastar-se do barco",
+   "Lançar a âncora flutuante",
+   "Fechar as entradas",
+   "Manter a balsa (tubos, bomba)"
+  ],
+  "explanation": "Cortar, lançar, fechar, manter (*cut, stream, close, maintain*)."
+ },
+ {
+  "id": "sobrevivencia-d030",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-07-resgate-mob",
+  "type": "tf",
+  "statement": "No resgate por helicóptero, pode-se pegar o gancho do guincho antes que ele toque a água ou o convés.",
+  "answer": false,
+  "explanation": "**Não toque** antes de ele encostar: a eletricidade estática dá choque. E nunca amarre o cabo ao barco."
+ },
+ {
+  "id": "sobrevivencia-d031",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-07-resgate-mob",
+  "type": "tf",
+  "statement": "A curva de Williamson é indicada à noite ou quando a queda ocorreu há algum tempo, pois volta pela esteira.",
+  "answer": true,
+  "explanation": "Anderson é a mais rápida com a pessoa à vista; Scharnow, quando a queda não foi notada na hora."
+ },
+ {
+  "id": "sobrevivencia-d032",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-07-resgate-mob",
+  "type": "numeric",
+  "prompt": "Na curva de Williamson, com quantos graus de guinada se passa o leme todo para o outro bordo?",
+  "answer": 60,
+  "tolerance": 0,
+  "unit": "°",
+  "explanation": "Leme todo a um bordo; ao defasar **60°**, leme todo ao outro até o rumo recíproco."
+ },
+ {
+  "id": "sobrevivencia-d033",
+  "module": "sobrevivencia",
+  "lesson": "sobrevivencia-07-resgate-mob",
+  "type": "match",
+  "prompt": "Associe a manobra de homem ao mar à situação",
+  "pairs": [
+   [
+    "Williamson",
+    "Noite; volta pela esteira"
+   ],
+   [
+    "Anderson",
+    "Pessoa à vista; mais rápida"
+   ],
+   [
+    "Scharnow",
+    "Queda não notada na hora"
+   ],
+   [
+    "Quick-stop",
+    "Veleiro; fica perto"
+   ]
+  ],
+  "explanation": "Em qualquer manobra, quem governa segue o observador que aponta para a pessoa."
+ }
+]

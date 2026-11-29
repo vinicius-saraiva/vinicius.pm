@@ -1,0 +1,1700 @@
+[
+  {
+    "id": "carta-q001",
+    "module": "carta",
+    "lesson": "carta-01-mercator",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "A propriedade da projeção de Mercator que faz o rumo constante (loxodromia) aparecer como linha reta é:",
+    "options": [
+      "ter os meridianos convergindo para os polos",
+      "representar os círculos máximos como retas",
+      "ser conforme, com meridianos retos e paralelos entre si",
+      "ser equivalente, preservando áreas",
+      "ter os paralelos igualmente espaçados"
+    ],
+    "answer": 2,
+    "explanation": "Mercator é **conforme** e tem meridianos paralelos: a loxodromia, que corta todos os meridianos no mesmo ângulo, vira reta. Círculos máximos como retas é a gnomônica; os paralelos de Mercator **não** são igualmente espaçados (latitudes crescidas). Meridianos que convergem para os polos são da projeção cônica; em Mercator eles são retas paralelas.",
+    "tags": [
+      "mercator"
+    ]
+  },
+  {
+    "id": "carta-q002",
+    "module": "carta",
+    "lesson": "carta-01-mercator",
+    "difficulty": 1,
+    "weight": 2,
+    "stem": "Numa carta de Mercator, a distância entre dois pontos deve ser medida:",
+    "options": [
+      "na escala de longitudes, na altura do trecho medido",
+      "na escala de latitudes, sempre junto ao equador",
+      "na escala de longitudes, na borda inferior",
+      "na escala de latitudes, na altura do trecho medido",
+      "em qualquer escala, pois são iguais"
+    ],
+    "answer": 3,
+    "explanation": "Cada minuto de latitude vale 1 milha; como a escala de latitudes cresce com a latitude, mede-se **na altura (latitude média) do trecho**. A escala de longitudes não mede milhas. Mesmo na altura do trecho, a escala de longitudes dá minutos de longitude, que não são milhas.",
+    "tags": [
+      "mercator",
+      "distancia"
+    ]
+  },
+  {
+    "id": "carta-q003",
+    "module": "carta",
+    "lesson": "carta-01-mercator",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Na carta de Mercator, à medida que a latitude aumenta, os paralelos:",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-4 -4 332 230\"><rect x=\"50\" y=\"14\" width=\"250\" height=\"182\" fill=\"var(--fig-water)\" stroke=\"var(--fig-line)\" stroke-width=\"1\"/><line x1=\"50\" y1=\"14\" x2=\"50\" y2=\"196\" stroke=\"var(--fig-line)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"100\" y1=\"14\" x2=\"100\" y2=\"196\" stroke=\"var(--fig-line)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"150\" y1=\"14\" x2=\"150\" y2=\"196\" stroke=\"var(--fig-line)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"200\" y1=\"14\" x2=\"200\" y2=\"196\" stroke=\"var(--fig-line)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"250\" y1=\"14\" x2=\"250\" y2=\"196\" stroke=\"var(--fig-line)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"300\" y1=\"14\" x2=\"300\" y2=\"196\" stroke=\"var(--fig-line)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"50\" y1=\"196\" x2=\"300\" y2=\"196\" stroke=\"var(--fig-line)\" stroke-width=\"1\" fill=\"none\"/><text x=\"44\" y=\"200\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">0°</text><line x1=\"50\" y1=\"171.8\" x2=\"300\" y2=\"171.8\" stroke=\"var(--fig-line)\" stroke-width=\"1\" fill=\"none\"/><text x=\"44\" y=\"175.8\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">10°</text><line x1=\"50\" y1=\"146.7\" x2=\"300\" y2=\"146.7\" stroke=\"var(--fig-line)\" stroke-width=\"1\" fill=\"none\"/><text x=\"44\" y=\"150.7\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">20°</text><line x1=\"50\" y1=\"120.1\" x2=\"300\" y2=\"120.1\" stroke=\"var(--fig-line)\" stroke-width=\"1\" fill=\"none\"/><text x=\"44\" y=\"124.1\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">30°</text><line x1=\"50\" y1=\"90.6\" x2=\"300\" y2=\"90.6\" stroke=\"var(--fig-line)\" stroke-width=\"1\" fill=\"none\"/><text x=\"44\" y=\"94.6\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">40°</text><line x1=\"50\" y1=\"56.3\" x2=\"300\" y2=\"56.3\" stroke=\"var(--fig-line)\" stroke-width=\"1\" fill=\"none\"/><text x=\"44\" y=\"60.3\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">50°</text><line x1=\"50\" y1=\"14\" x2=\"300\" y2=\"14\" stroke=\"var(--fig-line)\" stroke-width=\"1\" fill=\"none\"/><text x=\"44\" y=\"18\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">60°</text><line x1=\"65\" y1=\"183.9\" x2=\"280\" y2=\"48.7\" stroke=\"var(--fig-accent)\" stroke-width=\"2\" fill=\"none\"/><text x=\"240\" y=\"78.7\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-accent)\">loxodromia</text><text x=\"240\" y=\"91.7\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-accent)\">= linha reta</text><line x1=\"306\" y1=\"196\" x2=\"306\" y2=\"171.8\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"303\" y1=\"196\" x2=\"309\" y2=\"196\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"303\" y1=\"171.8\" x2=\"309\" y2=\"171.8\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"302\" y=\"187.9\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">10°</text><line x1=\"306\" y1=\"56.3\" x2=\"306\" y2=\"14\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"303\" y1=\"56.3\" x2=\"309\" y2=\"56.3\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"303\" y1=\"14\" x2=\"309\" y2=\"14\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"302\" y=\"39.2\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">10°</text><text x=\"120\" y=\"214\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">meridianos paralelos e equidistantes</text><text x=\"56\" y=\"34.3\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">paralelos cada vez mais afastados</text></svg>",
+      "alt": "Reticulado de Mercator."
+    },
+    "options": [
+      "ficam cada vez mais próximos",
+      "ficam mais afastados, enquanto os meridianos se aproximam",
+      "permanecem igualmente espaçados",
+      "ficam cada vez mais afastados entre si",
+      "tornam-se curvos"
+    ],
+    "answer": 3,
+    "explanation": "São as **latitudes crescidas**: para manter os ângulos, a projeção estica as distâncias norte-sul na mesma proporção em que abre os meridianos. Os meridianos de Mercator não se aproximam: são retas paralelas, e é justamente por isso que os paralelos precisam se afastar.",
+    "tags": [
+      "mercator"
+    ]
+  },
+  {
+    "id": "carta-q004",
+    "module": "carta",
+    "lesson": "carta-01-mercator",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Uma milha náutica corresponde a:",
+    "options": [
+      "1.852 m, ou 1 minuto de arco de latitude",
+      "1.852 m, ou 1 grau de arco de latitude",
+      "1.609 m, ou 1 minuto de longitude",
+      "1.852 m, ou 1 minuto de longitude em qualquer latitude",
+      "1.000 m, ou 1 décimo de grau"
+    ],
+    "answer": 0,
+    "explanation": "1 M = **1.852 m** = 1' de latitude. O minuto de longitude só vale 1 M no equador; 1.609 m é a milha terrestre. Um grau de latitude tem 60', ou seja, 60 milhas, e não uma.",
+    "tags": [
+      "unidades"
+    ]
+  },
+  {
+    "id": "carta-q005",
+    "module": "carta",
+    "lesson": "carta-01-mercator",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Para planejar uma derrota ortodrômica (círculo máximo) usa-se carta na projeção:",
+    "options": [
+      "policônica",
+      "cônica de Lambert",
+      "de Mercator",
+      "UTM",
+      "gnomônica"
+    ],
+    "answer": 4,
+    "explanation": "Na **gnomônica**, círculos máximos são retas; a Carta 12000 lembra que as cartas para navegação ortodrômica são construídas nela. A policônica é projeção de mapas terrestres e não representa círculos máximos como retas.",
+    "tags": [
+      "projecao"
+    ]
+  },
+  {
+    "id": "carta-q006",
+    "module": "carta",
+    "lesson": "carta-01-mercator",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Segundo o Miguens, na carta náutica se trabalha:",
+    "options": [
+      "com caneta violeta para rumos e lápis para marcações",
+      "só a lápis, traçando apenas rumos e marcações verdadeiros",
+      "só a lápis, traçando apenas rumos e marcações magnéticos",
+      "a caneta, para não apagar",
+      "a lápis, traçando rumos da agulha"
+    ],
+    "answer": 1,
+    "explanation": "Trabalha-se **só a lápis** e traçam-se só valores **verdadeiros**. Tinta violeta é para correções permanentes de Avisos aos Navegantes. Valores magnéticos ainda precisam da declinação: na carta só entram os verdadeiros.",
+    "tags": [
+      "uso-da-carta"
+    ]
+  },
+  {
+    "id": "carta-q007",
+    "module": "carta",
+    "lesson": "carta-01-mercator",
+    "difficulty": 3,
+    "weight": 2,
+    "stem": "Em 23° S, quanto mede, aproximadamente, 1' de longitude ao longo do paralelo?",
+    "options": [
+      "0,92 M",
+      "0,39 M",
+      "55,2 M",
+      "1,08 M",
+      "1,00 M"
+    ],
+    "answer": 0,
+    "explanation": "O minuto de longitude vale cos(lat) milhas: cos 23° ≈ **0,92 M**. Por isso não se mede distância na escala de longitudes. 55,2 M é o valor de um grau inteiro de longitude (60 × 0,92), não de um minuto.",
+    "tags": [
+      "calculo",
+      "longitude"
+    ]
+  },
+  {
+    "id": "carta-q008",
+    "module": "carta",
+    "lesson": "carta-02-escalas",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Qual das cartas tem a MAIOR escala?",
+    "options": [
+      "1:25.000",
+      "1:100.000",
+      "1:1.000.000",
+      "1:300.000",
+      "1:50.000"
+    ],
+    "answer": 0,
+    "explanation": "Maior escala = **menor denominador**: 1:25.000. Ela cobre área menor com mais detalhe. 1:100.000 tem denominador quatro vezes maior que 1:25.000, logo escala menor.",
+    "tags": [
+      "escala"
+    ]
+  },
+  {
+    "id": "carta-q009",
+    "module": "carta",
+    "lesson": "carta-02-escalas",
+    "difficulty": 2,
+    "weight": 3,
+    "stem": "Numa carta de escala 1:25.000, um segmento de 15 mm corresponde no terreno a:",
+    "options": [
+      "375.000 m",
+      "3.750 m",
+      "37,5 m",
+      "375 m",
+      "1.667 m"
+    ],
+    "answer": 3,
+    "explanation": "1 mm = 25.000 mm = 25 m; 15 × 25 = **375 m**. 3.750 m multiplica por dez; 1.667 m inverte a conta (25.000/15 mm). 375.000 é o resultado ainda em milímetros (15 × 25.000 mm); esquecer de converter para metros dá 375 km.",
+    "tags": [
+      "escala",
+      "calculo"
+    ]
+  },
+  {
+    "id": "carta-q010",
+    "module": "carta",
+    "lesson": "carta-02-escalas",
+    "difficulty": 2,
+    "weight": 3,
+    "stem": "Na escala 1:50.000, com que comprimento aparece uma distância de 2 km?",
+    "options": [
+      "25 mm",
+      "400 mm",
+      "40 mm",
+      "80 mm",
+      "4 mm"
+    ],
+    "answer": 2,
+    "explanation": "2 km = 2.000.000 mm; 2.000.000 / 50.000 = **40 mm**. 80 mm é a conta feita na escala errada (2.000.000 / 25.000).",
+    "tags": [
+      "escala",
+      "calculo"
+    ]
+  },
+  {
+    "id": "carta-q011",
+    "module": "carta",
+    "lesson": "carta-02-escalas",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Uma carta de escala 1:300.000 é classificada pela DHN como carta:",
+    "options": [
+      "de médios trechos",
+      "geral",
+      "de grandes trechos",
+      "particular",
+      "de pequenos trechos"
+    ],
+    "answer": 4,
+    "explanation": "Pequenos trechos: entre **1:500.000 e 1:150.000**. Médios trechos: 1:1.500.000 a 1:500.000; particulares: maiores que 1:150.000. Grandes trechos vão até 1:1.500.000, escalas bem menores que 1:300.000.",
+    "tags": [
+      "classificacao"
+    ]
+  },
+  {
+    "id": "carta-q012",
+    "module": "carta",
+    "lesson": "carta-02-escalas",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "As cartas particulares têm escala:",
+    "options": [
+      "entre 1:1.500.000 e 1:500.000",
+      "maior que 1:150.000",
+      "entre 1:3.000.000 e 1:1.500.000",
+      "menor que 1:3.000.000",
+      "entre 1:500.000 e 1:150.000"
+    ],
+    "answer": 1,
+    "explanation": "Particulares: **maior que 1:150.000**, subdivididas em cartas de aproximação e de porto; com 1:25.000 ou maior, podem ser chamadas de planos. Entre 1:3.000.000 e 1:1.500.000 estão as cartas de grandes trechos.",
+    "tags": [
+      "classificacao"
+    ]
+  },
+  {
+    "id": "carta-q013",
+    "module": "carta",
+    "lesson": "carta-02-escalas",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Quando uma área é coberta por várias cartas, deve-se navegar:",
+    "options": [
+      "na carta gnomônica da área",
+      "na carta de maior escala",
+      "na carta mais antiga",
+      "em qualquer uma, desde que corrigida",
+      "na carta de menor escala, que mostra mais área"
+    ],
+    "answer": 1,
+    "explanation": "A de **maior escala** tem mais detalhe e o mesmo erro gráfico de plotagem vale menos metros. A carta gnomônica serve para planejar derrotas ortodrômicas, não para navegar junto à costa.",
+    "tags": [
+      "escala"
+    ]
+  },
+  {
+    "id": "carta-q014",
+    "module": "carta",
+    "lesson": "carta-02-escalas",
+    "difficulty": 3,
+    "weight": 3,
+    "stem": "Aproximadamente quantos milímetros mede uma milha numa carta de 1:25.000?",
+    "options": [
+      "7,4 mm",
+      "25 mm",
+      "64 mm",
+      "185 mm",
+      "74 mm"
+    ],
+    "answer": 4,
+    "explanation": "1.852.000 mm / 25.000 = **74,08 mm**. 64 mm seria a milha terrestre (1.609 m), que não se usa na carta náutica.",
+    "tags": [
+      "escala",
+      "calculo"
+    ]
+  },
+  {
+    "id": "carta-q015",
+    "module": "carta",
+    "lesson": "carta-02-escalas",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Uma carta de porto em escala 1:20.000 pode ser denominada:",
+    "options": [
+      "carta geral",
+      "plano",
+      "carta de grandes trechos",
+      "carta piloto",
+      "carta de médios trechos"
+    ],
+    "answer": 1,
+    "explanation": "Cartas de porto em escala **igual ou maior que 1:25.000** podem ser chamadas de **planos**. Médios trechos ficam entre 1:1.500.000 e 1:500.000, longe da escala de um porto.",
+    "tags": [
+      "classificacao"
+    ]
+  },
+  {
+    "id": "carta-q016",
+    "module": "carta",
+    "lesson": "carta-03-coordenadas",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Qual a forma correta de escrever uma posição na carta brasileira?",
+    "options": [
+      "23° 04,5' S  043° 12,0' W",
+      "S 23° 4.5'  W 43° 12'",
+      "-23,075  -43,2",
+      "23° 04' 30\" S  43° 12' W",
+      "23° 04,5' S  43° 12,0' W"
+    ],
+    "answer": 0,
+    "explanation": "Graus, minutos e **décimos de minuto**, decimal com vírgula e longitude com **três** algarismos nos graus. Sem o zero à esquerda (43° em vez de 043°), a longitude foge do padrão de três algarismos nos graus.",
+    "tags": [
+      "coordenadas"
+    ]
+  },
+  {
+    "id": "carta-q017",
+    "module": "carta",
+    "lesson": "carta-03-coordenadas",
+    "difficulty": 1,
+    "weight": 2,
+    "stem": "Na figura, no hemisfério sul e a oeste de Greenwich, para que lados crescem as escalas?",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 236\"><rect x=\"60\" y=\"30\" width=\"240\" height=\"156\" fill=\"var(--fig-water)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><line x1=\"48\" y1=\"30\" x2=\"60\" y2=\"30\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"46\" y=\"34\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">00'</text><line x1=\"56\" y1=\"33.1\" x2=\"60\" y2=\"33.1\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"56\" y1=\"36.2\" x2=\"60\" y2=\"36.2\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"52\" y1=\"37.8\" x2=\"60\" y2=\"37.8\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"56\" y1=\"39.4\" x2=\"60\" y2=\"39.4\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"56\" y1=\"42.5\" x2=\"60\" y2=\"42.5\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"48\" y1=\"45.6\" x2=\"60\" y2=\"45.6\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"46\" y=\"49.6\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">01'</text><line x1=\"56\" y1=\"48.7\" x2=\"60\" y2=\"48.7\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"56\" y1=\"51.8\" x2=\"60\" y2=\"51.8\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"52\" y1=\"53.4\" x2=\"60\" y2=\"53.4\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"56\" y1=\"55\" x2=\"60\" y2=\"55\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"56\" y1=\"58.1\" x2=\"60\" y2=\"58.1\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"48\" y1=\"61.2\" x2=\"60\" y2=\"61.2\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"46\" y=\"65.2\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">02'</text><line x1=\"56\" y1=\"64.3\" x2=\"60\" y2=\"64.3\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"56\" y1=\"67.4\" x2=\"60\" y2=\"67.4\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"52\" y1=\"69\" x2=\"60\" y2=\"69\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"56\" y1=\"70.6\" x2=\"60\" y2=\"70.6\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"56\" y1=\"73.7\" x2=\"60\" y2=\"73.7\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"48\" y1=\"76.8\" x2=\"60\" y2=\"76.8\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"46\" y=\"80.8\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">03'</text><line x1=\"56\" y1=\"79.9\" x2=\"60\" y2=\"79.9\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"56\" y1=\"83\" x2=\"60\" y2=\"83\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"52\" y1=\"84.6\" x2=\"60\" y2=\"84.6\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"56\" y1=\"86.2\" x2=\"60\" y2=\"86.2\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"56\" y1=\"89.3\" x2=\"60\" y2=\"89.3\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"48\" y1=\"92.4\" x2=\"60\" y2=\"92.4\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"46\" y=\"96.4\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">04'</text><line x1=\"56\" y1=\"95.5\" x2=\"60\" y2=\"95.5\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"56\" y1=\"98.6\" x2=\"60\" y2=\"98.6\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"52\" y1=\"100.2\" x2=\"60\" y2=\"100.2\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"56\" y1=\"101.8\" x2=\"60\" y2=\"101.8\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"56\" y1=\"104.9\" x2=\"60\" y2=\"104.9\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"48\" y1=\"108\" x2=\"60\" y2=\"108\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"46\" y=\"112\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">05'</text><line x1=\"56\" y1=\"111.1\" x2=\"60\" y2=\"111.1\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"56\" y1=\"114.2\" x2=\"60\" y2=\"114.2\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"52\" y1=\"115.8\" x2=\"60\" y2=\"115.8\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"56\" y1=\"117.4\" x2=\"60\" y2=\"117.4\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"56\" y1=\"120.5\" x2=\"60\" y2=\"120.5\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"48\" y1=\"123.6\" x2=\"60\" y2=\"123.6\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"46\" y=\"127.6\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">06'</text><line x1=\"56\" y1=\"126.7\" x2=\"60\" y2=\"126.7\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"56\" y1=\"129.8\" x2=\"60\" y2=\"129.8\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"52\" y1=\"131.4\" x2=\"60\" y2=\"131.4\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"56\" y1=\"133\" x2=\"60\" y2=\"133\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"56\" y1=\"136.1\" x2=\"60\" y2=\"136.1\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"48\" y1=\"139.2\" x2=\"60\" y2=\"139.2\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"46\" y=\"143.2\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">07'</text><line x1=\"56\" y1=\"142.3\" x2=\"60\" y2=\"142.3\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"56\" y1=\"145.4\" x2=\"60\" y2=\"145.4\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"52\" y1=\"147\" x2=\"60\" y2=\"147\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"56\" y1=\"148.6\" x2=\"60\" y2=\"148.6\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"56\" y1=\"151.7\" x2=\"60\" y2=\"151.7\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"48\" y1=\"154.8\" x2=\"60\" y2=\"154.8\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"46\" y=\"158.8\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">08'</text><line x1=\"56\" y1=\"157.9\" x2=\"60\" y2=\"157.9\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"56\" y1=\"161\" x2=\"60\" y2=\"161\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"52\" y1=\"162.6\" x2=\"60\" y2=\"162.6\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"56\" y1=\"164.2\" x2=\"60\" y2=\"164.2\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"56\" y1=\"167.3\" x2=\"60\" y2=\"167.3\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"48\" y1=\"170.4\" x2=\"60\" y2=\"170.4\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"46\" y=\"174.4\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">09'</text><line x1=\"56\" y1=\"173.5\" x2=\"60\" y2=\"173.5\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"56\" y1=\"176.6\" x2=\"60\" y2=\"176.6\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"52\" y1=\"178.2\" x2=\"60\" y2=\"178.2\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"56\" y1=\"179.8\" x2=\"60\" y2=\"179.8\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"56\" y1=\"182.9\" x2=\"60\" y2=\"182.9\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"48\" y1=\"186\" x2=\"60\" y2=\"186\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"46\" y=\"190\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">10'</text><line x1=\"300\" y1=\"186\" x2=\"300\" y2=\"198\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"300\" y=\"211\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">02'</text><line x1=\"295.2\" y1=\"186\" x2=\"295.2\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"290.4\" y1=\"186\" x2=\"290.4\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"288\" y1=\"186\" x2=\"288\" y2=\"194\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"285.6\" y1=\"186\" x2=\"285.6\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"280.8\" y1=\"186\" x2=\"280.8\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"276\" y1=\"186\" x2=\"276\" y2=\"198\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"271.2\" y1=\"186\" x2=\"271.2\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"266.4\" y1=\"186\" x2=\"266.4\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"264\" y1=\"186\" x2=\"264\" y2=\"194\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"261.6\" y1=\"186\" x2=\"261.6\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"256.8\" y1=\"186\" x2=\"256.8\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"252\" y1=\"186\" x2=\"252\" y2=\"198\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"252\" y=\"211\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">04'</text><line x1=\"247.2\" y1=\"186\" x2=\"247.2\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"242.4\" y1=\"186\" x2=\"242.4\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"240\" y1=\"186\" x2=\"240\" y2=\"194\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"237.6\" y1=\"186\" x2=\"237.6\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"232.8\" y1=\"186\" x2=\"232.8\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"228\" y1=\"186\" x2=\"228\" y2=\"198\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"223.2\" y1=\"186\" x2=\"223.2\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"218.4\" y1=\"186\" x2=\"218.4\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"216\" y1=\"186\" x2=\"216\" y2=\"194\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"213.6\" y1=\"186\" x2=\"213.6\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"208.8\" y1=\"186\" x2=\"208.8\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"204\" y1=\"186\" x2=\"204\" y2=\"198\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"204\" y=\"211\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">06'</text><line x1=\"199.2\" y1=\"186\" x2=\"199.2\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"194.4\" y1=\"186\" x2=\"194.4\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"192\" y1=\"186\" x2=\"192\" y2=\"194\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"189.6\" y1=\"186\" x2=\"189.6\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"184.8\" y1=\"186\" x2=\"184.8\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"180\" y1=\"186\" x2=\"180\" y2=\"198\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"175.2\" y1=\"186\" x2=\"175.2\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"170.4\" y1=\"186\" x2=\"170.4\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"168\" y1=\"186\" x2=\"168\" y2=\"194\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"165.6\" y1=\"186\" x2=\"165.6\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"160.8\" y1=\"186\" x2=\"160.8\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"156\" y1=\"186\" x2=\"156\" y2=\"198\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"156\" y=\"211\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">08'</text><line x1=\"151.2\" y1=\"186\" x2=\"151.2\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"146.4\" y1=\"186\" x2=\"146.4\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"144\" y1=\"186\" x2=\"144\" y2=\"194\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"141.6\" y1=\"186\" x2=\"141.6\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"136.8\" y1=\"186\" x2=\"136.8\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"132\" y1=\"186\" x2=\"132\" y2=\"198\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"127.2\" y1=\"186\" x2=\"127.2\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"122.4\" y1=\"186\" x2=\"122.4\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"120\" y1=\"186\" x2=\"120\" y2=\"194\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"117.6\" y1=\"186\" x2=\"117.6\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"112.8\" y1=\"186\" x2=\"112.8\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"108\" y1=\"186\" x2=\"108\" y2=\"198\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"108\" y=\"211\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">10'</text><line x1=\"103.2\" y1=\"186\" x2=\"103.2\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"98.4\" y1=\"186\" x2=\"98.4\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"96\" y1=\"186\" x2=\"96\" y2=\"194\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"93.6\" y1=\"186\" x2=\"93.6\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"88.8\" y1=\"186\" x2=\"88.8\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"84\" y1=\"186\" x2=\"84\" y2=\"198\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"79.2\" y1=\"186\" x2=\"79.2\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"74.4\" y1=\"186\" x2=\"74.4\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"72\" y1=\"186\" x2=\"72\" y2=\"194\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"69.6\" y1=\"186\" x2=\"69.6\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"64.8\" y1=\"186\" x2=\"64.8\" y2=\"190\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><line x1=\"60\" y1=\"186\" x2=\"60\" y2=\"198\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"60\" y=\"211\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">12'</text><line x1=\"60\" y1=\"100.2\" x2=\"180\" y2=\"100.2\" stroke=\"var(--fig-accent)\" stroke-width=\"1.2\" fill=\"none\" stroke-dasharray=\"4 3\"/><line x1=\"180\" y1=\"100.2\" x2=\"180\" y2=\"186\" stroke=\"var(--fig-accent)\" stroke-width=\"1.2\" fill=\"none\" stroke-dasharray=\"4 3\"/><circle cx=\"180\" cy=\"100.2\" r=\"5\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.8\"/><circle cx=\"180\" cy=\"100.2\" r=\"1.6\" fill=\"var(--fig-accent)\"/><text x=\"188\" y=\"92.2\" font-family=\"inherit\" font-size=\"13\" text-anchor=\"start\" fill=\"var(--fig-accent)\" font-weight=\"700\">A</text><text x=\"188\" y=\"122.2\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">23° 04,5' S</text><text x=\"188\" y=\"136.2\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">043° 07,0' W</text><text x=\"4\" y=\"14\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">escala de latitudes: 23° S + minutos</text><text x=\"300\" y=\"230\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">escala de longitudes: 043° W + minutos</text></svg>",
+      "alt": "Canto de carta com o ponto A plotado."
+    },
+    "options": [
+      "latitude para cima, longitude para a esquerda",
+      "latitude para baixo, longitude para a esquerda",
+      "latitude para cima, longitude para a direita",
+      "latitude para a esquerda, longitude para baixo",
+      "latitude para baixo, longitude para a direita"
+    ],
+    "answer": 1,
+    "explanation": "Ao sul do equador, a latitude S **aumenta para baixo** (para o polo sul); a oeste de Greenwich, a longitude W **aumenta para a esquerda**. A latitude se lê nas bordas laterais e a longitude nas bordas superior e inferior: as escalas não trocam de eixo.",
+    "tags": [
+      "coordenadas"
+    ]
+  },
+  {
+    "id": "carta-q018",
+    "module": "carta",
+    "lesson": "carta-03-coordenadas",
+    "difficulty": 2,
+    "weight": 3,
+    "stem": "Dois pontos estão no mesmo meridiano, em 22° 55,2' S e 23° 03,8' S. Qual a distância entre eles?",
+    "options": [
+      "86 M",
+      "8,6 M",
+      "7,9 M",
+      "8,4 M",
+      "51,4 M"
+    ],
+    "answer": 1,
+    "explanation": "No mesmo meridiano, distância = Δlat em minutos: 23° 03,8' − 22° 55,2' = **8,6'** = 8,6 M. 51,4 M subtrai só os minutos (55,2 − 03,8) e ignora que os graus são diferentes.",
+    "tags": [
+      "calculo",
+      "distancia"
+    ]
+  },
+  {
+    "id": "carta-q019",
+    "module": "carta",
+    "lesson": "carta-03-coordenadas",
+    "difficulty": 2,
+    "weight": 2,
+    "stem": "Qual a latitude média entre 22° 55,2' S e 23° 03,8' S?",
+    "options": [
+      "22° 59,0' S",
+      "23° 00,0' S",
+      "22° 29,5' S",
+      "22° 59,5' S",
+      "23° 04,3' S"
+    ],
+    "answer": 3,
+    "explanation": "(22° 55,2' + 23° 03,8') / 2 = 45° 59,0' / 2 = **22° 59,5' S**. 22° 29,5' S tira a média só dos minutos (55,2' e 03,8'), sem considerar que os graus são diferentes.",
+    "tags": [
+      "calculo"
+    ]
+  },
+  {
+    "id": "carta-q020",
+    "module": "carta",
+    "lesson": "carta-03-coordenadas",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Um décimo de minuto de latitude corresponde a cerca de:",
+    "options": [
+      "1.852 m",
+      "161 m",
+      "185 m, ou 1 amarra",
+      "100 m",
+      "18,5 m"
+    ],
+    "answer": 2,
+    "explanation": "0,1' = 0,1 M ≈ **185 m**; a Carta 12000 define amarra como 0,1 M. 161 m é um décimo da milha terrestre (1.609 m), não da milha náutica.",
+    "tags": [
+      "unidades"
+    ]
+  },
+  {
+    "id": "carta-q021",
+    "module": "carta",
+    "lesson": "carta-03-coordenadas",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Ao plotar um ponto, depois de traçar o paralelo da latitude, a longitude é transportada com o compasso a partir:",
+    "options": [
+      "da escala de latitudes, medindo a partir do paralelo mais próximo",
+      "da rosa de rumos mais próxima",
+      "da escala de longitudes, medindo a partir do meridiano mais próximo do reticulado",
+      "do meridiano central da carta, medindo em milhas na escala de latitudes",
+      "da escala linear em quilômetros"
+    ],
+    "answer": 2,
+    "explanation": "Longitude se mede na **escala de longitudes**, a partir de um meridiano do reticulado, e se marca sobre o paralelo traçado. Medir a longitude em milhas trata minuto de longitude como milha, o que só vale no equador.",
+    "tags": [
+      "plotagem"
+    ]
+  },
+  {
+    "id": "carta-q022",
+    "module": "carta",
+    "lesson": "carta-03-coordenadas",
+    "difficulty": 3,
+    "weight": 3,
+    "stem": "Dois pontos no paralelo de 23° S estão separados por 10' de longitude. A distância entre eles é de aproximadamente:",
+    "options": [
+      "10,9 M",
+      "9,2 M",
+      "23 M",
+      "10,0 M",
+      "3,9 M"
+    ],
+    "answer": 1,
+    "explanation": "Afastamento = Δlong × cos(lat) = 10 × cos 23° ≈ **9,2 M**. 10 M seria tratar minuto de longitude como milha. 3,9 M usa o seno da latitude no lugar do cosseno.",
+    "tags": [
+      "calculo",
+      "longitude"
+    ]
+  },
+  {
+    "id": "carta-q023",
+    "module": "carta",
+    "lesson": "carta-04-titulo-datum",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "As profundidades das cartas náuticas são referidas:",
+    "options": [
+      "ao nível de redução (NR)",
+      "à preamar média de sizígia",
+      "ao zero do marégrafo mais próximo",
+      "ao datum horizontal WGS-84",
+      "ao nível médio do mar"
+    ],
+    "answer": 0,
+    "explanation": "Sondagens são referidas ao **nível de redução**, plano baixo escolhido para que quase sempre haja mais água do que a carta mostra. WGS-84 é datum horizontal, das coordenadas; não é referência de profundidades.",
+    "tags": [
+      "datum-vertical"
+    ]
+  },
+  {
+    "id": "carta-q024",
+    "module": "carta",
+    "lesson": "carta-04-titulo-datum",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Nas cartas náuticas brasileiras, as altitudes em terra são contadas a partir:",
+    "options": [
+      "da preamar de sizígia",
+      "da baixa-mar média",
+      "do nível de redução",
+      "do terreno ao pé do objeto",
+      "do nível médio do mar"
+    ],
+    "answer": 4,
+    "explanation": "Altitudes: a partir do **nível médio do mar** (Miguens). Profundidades e alturas que descobrem: a partir do NR. Contada a partir do terreno é a altura do objeto (de uma torre, por exemplo), não a altitude.",
+    "tags": [
+      "datum-vertical"
+    ]
+  },
+  {
+    "id": "carta-q025",
+    "module": "carta",
+    "lesson": "carta-04-titulo-datum",
+    "difficulty": 2,
+    "weight": 3,
+    "stem": "Sondagem na carta: 2,8 m. Altura da maré no momento: 0,6 m. Calado: 1,8 m. Qual a água sob a quilha?",
+    "options": [
+      "2,2 m",
+      "1,6 m",
+      "0,4 m",
+      "3,4 m",
+      "1,0 m"
+    ],
+    "answer": 1,
+    "explanation": "Profundidade real = 2,8 + 0,6 = 3,4 m; sob a quilha = 3,4 − 1,8 = **1,6 m**. 1,0 m esquece a maré; 3,4 m esquece o calado. 0,4 m subtrai a maré em vez de somá-la (2,8 − 0,6 − 1,8).",
+    "tags": [
+      "calculo",
+      "mare"
+    ]
+  },
+  {
+    "id": "carta-q026",
+    "module": "carta",
+    "lesson": "carta-04-titulo-datum",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "A posição dada pelo GNSS está referida ao datum:",
+    "options": [
+      "SAD-69",
+      "Córrego Alegre",
+      "nível médio do mar",
+      "nível de redução",
+      "WGS-84"
+    ],
+    "answer": 4,
+    "explanation": "GNSS entrega **WGS-84**; o SIRGAS2000 coincide com ele na prática. Córrego Alegre e SAD-69 são datums antigos; NR é datum vertical. Nível médio do mar é referência vertical, das altitudes, não datum de coordenadas.",
+    "tags": [
+      "datum"
+    ]
+  },
+  {
+    "id": "carta-q027",
+    "module": "carta",
+    "lesson": "carta-04-titulo-datum",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Correções decorrentes de Aviso aos Navegantes Permanente devem ser lançadas na carta:",
+    "options": [
+      "com etiqueta adesiva amarela",
+      "a caneta vermelha",
+      "a tinta azul",
+      "a lápis",
+      "a tinta violeta"
+    ],
+    "answer": 4,
+    "explanation": "Permanentes: **tinta violeta**, sem rasuras, anotando número e ano no canto esquerdo da margem inferior. Temporários e Avisos-Rádio: a lápis. Tinta azul não é a cor das correções: o permanente se lança em violeta.",
+    "tags": [
+      "atualizacao"
+    ]
+  },
+  {
+    "id": "carta-q028",
+    "module": "carta",
+    "lesson": "carta-04-titulo-datum",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Uma correção decorrente de Aviso-Rádio deve ser feita:",
+    "options": [
+      "a tinta violeta",
+      "somente na próxima edição",
+      "não se corrige a carta por Aviso-Rádio",
+      "a lápis, apagando quando o aviso for cancelado",
+      "a tinta vermelha, para destacar o perigo"
+    ],
+    "answer": 3,
+    "explanation": "Avisos-Rádio são urgentes e temporários: **a lápis**, apagados quando cancelados (Miguens). Tinta não se usa para o que é temporário: Aviso-Rádio vai a lápis, para ser apagado.",
+    "tags": [
+      "atualizacao"
+    ]
+  },
+  {
+    "id": "carta-q029",
+    "module": "carta",
+    "lesson": "carta-04-titulo-datum",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Sobre nova edição de uma carta, é correto afirmar:",
+    "options": [
+      "mantém a anterior válida até o fim do ano",
+      "cancela a edição anterior",
+      "só altera a margem da carta",
+      "é o mesmo que reimpressão",
+      "não cancela a edição anterior"
+    ],
+    "answer": 1,
+    "explanation": "**Nova edição** cancela a anterior; **reimpressão** é nova tiragem da edição em vigor e não cancela a impressão anterior. Não há período de convivência: a edição anterior fica cancelada.",
+    "tags": [
+      "atualizacao"
+    ]
+  },
+  {
+    "id": "carta-q030",
+    "module": "carta",
+    "lesson": "carta-04-titulo-datum",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Para a cartografia náutica, a Costa Leste do Brasil vai:",
+    "options": [
+      "do Cabo Calcanhar ao Cabo Frio",
+      "de Salvador ao Rio de Janeiro",
+      "do Cabo Frio ao Arroio Chuí",
+      "do Cabo de São Roque ao Cabo de São Tomé",
+      "do Cabo Orange ao Cabo Calcanhar"
+    ],
+    "answer": 0,
+    "explanation": "Norte: Cabo Orange–Cabo Calcanhar; **Leste: Cabo Calcanhar–Cabo Frio**; Sul: Cabo Frio–Arroio Chuí. São Roque e São Tomé não são os limites usados: a Costa Leste começa no Cabo Calcanhar e termina no Cabo Frio.",
+    "tags": [
+      "titulo"
+    ]
+  },
+  {
+    "id": "carta-q031",
+    "module": "carta",
+    "lesson": "carta-05-profundidades-fundo",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Na natureza do fundo, a abreviatura `L` significa:",
+    "options": [
+      "lama",
+      "limo",
+      "lodo",
+      "laje",
+      "lajeado"
+    ],
+    "answer": 0,
+    "explanation": "Carta 12000: **L = lama**; lodo (vasa) é **Ld**. Limo não tem abreviatura própria; ervas marinhas e algas são `Erv.Mar`.",
+    "tags": [
+      "natureza-do-fundo"
+    ]
+  },
+  {
+    "id": "carta-q032",
+    "module": "carta",
+    "lesson": "carta-05-profundidades-fundo",
+    "difficulty": 2,
+    "weight": 2,
+    "stem": "Numa carta da DHN, a abreviatura `S` na natureza do fundo significa:",
+    "options": [
+      "sujo",
+      "areia",
+      "silte",
+      "pedras",
+      "seixos"
+    ],
+    "answer": 4,
+    "explanation": "Na carta brasileira **S = seixos** e areia é **A**. Em carta internacional (inglesa), S é *sand* (areia). Silte é Ld; sujo é o sinal #. Pedras é **P** na carta brasileira.",
+    "tags": [
+      "natureza-do-fundo"
+    ]
+  },
+  {
+    "id": "carta-q033",
+    "module": "carta",
+    "lesson": "carta-05-profundidades-fundo",
+    "difficulty": 2,
+    "weight": 2,
+    "stem": "`Af.Con` indica fundo de:",
+    "options": [
+      "areia e cascalho",
+      "areia fofa com coral",
+      "argila fina com cascalho",
+      "areia grossa com conchas",
+      "areia fina com conchas"
+    ],
+    "answer": 4,
+    "explanation": "A = areia; f = fina; Con = conchas. Coral é **Cor**; cascalho é **C**; argila é **Arg**. Areia grossa seria **Ag**; o `f` é de fina.",
+    "tags": [
+      "natureza-do-fundo"
+    ]
+  },
+  {
+    "id": "carta-q034",
+    "module": "carta",
+    "lesson": "carta-05-profundidades-fundo",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Qual a abreviatura brasileira de coral na natureza do fundo?",
+    "options": [
+      "Co",
+      "C",
+      "Cor",
+      "Cl",
+      "Con"
+    ],
+    "answer": 2,
+    "explanation": "Carta 12000: **Cor** (a internacional é Co). C é cascalho. Con é conchas.",
+    "tags": [
+      "natureza-do-fundo"
+    ]
+  },
+  {
+    "id": "carta-q035",
+    "module": "carta",
+    "lesson": "carta-05-profundidades-fundo",
+    "difficulty": 1,
+    "weight": 2,
+    "stem": "O que significa a sondagem mostrada na figura?",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"60\" y=\"10\" width=\"200\" height=\"140\" fill=\"var(--fig-water)\" stroke=\"var(--fig-line)\" stroke-width=\"1\" rx=\"10\"/><text x=\"162\" y=\"88\" font-family=\"inherit\" font-size=\"26\" text-anchor=\"end\" fill=\"var(--fig-ink)\" font-style=\"italic\">7</text><text x=\"163\" y=\"92\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-style=\"italic\">4</text></svg>",
+      "alt": "Sondagem 7 com o 4 subscrito."
+    },
+    "options": [
+      "profundidade de 7,4 m abaixo do NR",
+      "7 m com fundo de pedra tipo 4",
+      "profundidade de 7,4 m abaixo do nível médio do mar",
+      "altura de 7,4 m acima do NR",
+      "profundidade de 74 m"
+    ],
+    "answer": 0,
+    "explanation": "O algarismo menor, abaixo e à direita, é o **decímetro**: 7,4 m abaixo do nível de redução. Se estivesse sublinhado seria altura que descobre. Sondagens não se referem ao nível médio, e sim ao nível de redução.",
+    "tags": [
+      "sondagem"
+    ]
+  },
+  {
+    "id": "carta-q036",
+    "module": "carta",
+    "lesson": "carta-05-profundidades-fundo",
+    "difficulty": 2,
+    "weight": 2,
+    "stem": "O número sublinhado da figura, junto à costa, indica:",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"60\" y=\"10\" width=\"200\" height=\"140\" fill=\"var(--fig-water)\" stroke=\"var(--fig-line)\" stroke-width=\"1\" rx=\"10\"/><text x=\"162\" y=\"88\" font-family=\"inherit\" font-size=\"26\" text-anchor=\"end\" fill=\"var(--fig-ink)\" font-style=\"italic\">2</text><text x=\"163\" y=\"92\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-style=\"italic\">4</text><line x1=\"145.9\" y1=\"91\" x2=\"170\" y2=\"91\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/></svg>",
+      "alt": "Número 2 com 4 subscrito, sublinhado."
+    },
+    "options": [
+      "profundidade duvidosa",
+      "altura de 2,4 m acima do NR de área que cobre e descobre",
+      "altura de 2,4 m acima da preamar de sizígia",
+      "profundidade de 2,4 m",
+      "altitude de 2,4 m acima do nível médio"
+    ],
+    "answer": 1,
+    "explanation": "Número **sublinhado** = altura que descobre (estirâncio), acima do NR. A altura que descobre conta a partir do NR, não da preamar.",
+    "tags": [
+      "sondagem"
+    ]
+  },
+  {
+    "id": "carta-q037",
+    "module": "carta",
+    "lesson": "carta-05-profundidades-fundo",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Isobatimétricas são linhas que unem pontos de mesma:",
+    "options": [
+      "profundidade",
+      "declinação magnética",
+      "pressão atmosférica",
+      "altitude em terra",
+      "temperatura da água"
+    ],
+    "answer": 0,
+    "explanation": "Isobatimétricas (isóbatas) ligam pontos de **mesma profundidade**. Isogônicas: mesma declinação; isóbaras: mesma pressão; curvas de nível: altitude. Linhas de mesma temperatura são isotermas.",
+    "tags": [
+      "isobatimetrica"
+    ]
+  },
+  {
+    "id": "carta-q038",
+    "module": "carta",
+    "lesson": "carta-05-profundidades-fundo",
+    "difficulty": 1,
+    "weight": 2,
+    "stem": "Para fundear, qual tipo de fundo indicado na carta é, em geral, o MENOS recomendado?",
+    "options": [
+      "Arg (argila)",
+      "A/L (areia sobre lama)",
+      "L (lama)",
+      "R (rocha)",
+      "A (areia)"
+    ],
+    "answer": 3,
+    "explanation": "O ferro unha bem em areia e lama e mal em **rocha**, pedras e coral. Argila (`Arg`) é fundo de boa tença, como areia e lama.",
+    "tags": [
+      "natureza-do-fundo",
+      "fundeio"
+    ]
+  },
+  {
+    "id": "carta-q039",
+    "module": "carta",
+    "lesson": "carta-06-perigos",
+    "difficulty": 1,
+    "weight": 2,
+    "stem": "O símbolo da figura representa:",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"60\" y=\"10\" width=\"200\" height=\"140\" fill=\"var(--fig-water)\" stroke=\"var(--fig-line)\" stroke-width=\"1\" rx=\"10\"/><line x1=\"140.2\" y1=\"80\" x2=\"179.8\" y2=\"80\" stroke=\"var(--fig-ink)\" stroke-width=\"3.5200000000000005\" fill=\"none\"/><line x1=\"160\" y1=\"60.2\" x2=\"160\" y2=\"99.8\" stroke=\"var(--fig-ink)\" stroke-width=\"3.5200000000000005\" fill=\"none\"/><circle cx=\"171\" cy=\"91\" r=\"3.5\" fill=\"var(--fig-ink)\"/><circle cx=\"149\" cy=\"91\" r=\"3.5\" fill=\"var(--fig-ink)\"/><circle cx=\"171\" cy=\"69\" r=\"3.5\" fill=\"var(--fig-ink)\"/><circle cx=\"149\" cy=\"69\" r=\"3.5\" fill=\"var(--fig-ink)\"/></svg>",
+      "alt": "Cruz com quatro pontos."
+    },
+    "options": [
+      "rocha que cobre e descobre",
+      "rocha à flor d'água no nível de redução",
+      "casco soçobrado perigoso",
+      "obstrução de profundidade desconhecida",
+      "fundo sujo"
+    ],
+    "answer": 1,
+    "explanation": "Cruz com um ponto em cada quadrante = rocha **à flor d'água** no NR (Carta 12000, K12). Cobre e descobre é o asterisco; fundo sujo é #. Obstrução tem símbolo e abreviatura próprios (`Obst`), sem a cruz com pontos.",
+    "tags": [
+      "perigos",
+      "simbolo"
+    ]
+  },
+  {
+    "id": "carta-q040",
+    "module": "carta",
+    "lesson": "carta-06-perigos",
+    "difficulty": 2,
+    "weight": 2,
+    "stem": "O símbolo da figura representa:",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"60\" y=\"10\" width=\"200\" height=\"140\" fill=\"var(--fig-water)\" stroke=\"var(--fig-line)\" stroke-width=\"1\" rx=\"10\"/><line x1=\"146\" y1=\"60.2\" x2=\"146\" y2=\"99.8\" stroke=\"var(--fig-ink)\" stroke-width=\"3.5200000000000005\" fill=\"none\"/><line x1=\"163.1\" y1=\"70.1\" x2=\"128.9\" y2=\"89.9\" stroke=\"var(--fig-ink)\" stroke-width=\"3.5200000000000005\" fill=\"none\"/><line x1=\"163.1\" y1=\"89.9\" x2=\"128.9\" y2=\"70.1\" stroke=\"var(--fig-ink)\" stroke-width=\"3.5200000000000005\" fill=\"none\"/><text x=\"178\" y=\"72\" font-family=\"inherit\" font-size=\"16\" text-anchor=\"start\" fill=\"var(--fig-ink)\">(0</text><text x=\"197\" y=\"78\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">8</text><text x=\"206\" y=\"72\" font-family=\"inherit\" font-size=\"16\" text-anchor=\"start\" fill=\"var(--fig-ink)\">)</text></svg>",
+      "alt": "Asterisco com (0 8)."
+    },
+    "options": [
+      "rocha submersa a 0,8 m",
+      "obstrução com 0,8 m",
+      "rocha à flor d'água",
+      "rocha que cobre e descobre, 0,8 m acima do nível médio",
+      "rocha que cobre e descobre, 0,8 m acima do NR"
+    ],
+    "answer": 4,
+    "explanation": "**Asterisco** = rocha que cobre e descobre; o número entre parênteses é a altura acima do NR (K11). A altura entre parênteses conta a partir do NR, não do nível médio.",
+    "tags": [
+      "perigos",
+      "simbolo"
+    ]
+  },
+  {
+    "id": "carta-q041",
+    "module": "carta",
+    "lesson": "carta-06-perigos",
+    "difficulty": 1,
+    "weight": 2,
+    "stem": "O símbolo da figura representa:",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"60\" y=\"10\" width=\"200\" height=\"140\" fill=\"var(--fig-water)\" stroke=\"var(--fig-line)\" stroke-width=\"1\" rx=\"10\"/><circle cx=\"160\" cy=\"80\" r=\"30\" fill=\"var(--fig-shallow)\" stroke=\"var(--fig-ink)\" stroke-width=\"2.6\" stroke-dasharray=\"3 5\"/><line x1=\"144\" y1=\"80\" x2=\"176\" y2=\"80\" stroke=\"var(--fig-ink)\" stroke-width=\"3.2\" fill=\"none\"/><line x1=\"160\" y1=\"64\" x2=\"160\" y2=\"96\" stroke=\"var(--fig-ink)\" stroke-width=\"3.2\" fill=\"none\"/></svg>",
+      "alt": "Cruz em círculo pontilhado azul."
+    },
+    "options": [
+      "casco soçobrado perigoso, de profundidade desconhecida",
+      "rocha sempre descoberta",
+      "boia de amarração",
+      "rocha submersa perigosa, de profundidade desconhecida",
+      "rocha à flor d'água"
+    ],
+    "answer": 3,
+    "explanation": "Cruz simples dentro de **círculo pontilhado** (linha de perigo) = rocha submersa perigosa (K13). O casco perigoso também fica no círculo pontilhado, mas o desenho é uma linha com três traços, não uma cruz.",
+    "tags": [
+      "perigos",
+      "simbolo"
+    ]
+  },
+  {
+    "id": "carta-q042",
+    "module": "carta",
+    "lesson": "carta-06-perigos",
+    "difficulty": 1,
+    "weight": 2,
+    "stem": "O símbolo da figura representa:",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"60\" y=\"10\" width=\"200\" height=\"140\" fill=\"var(--fig-water)\" stroke=\"var(--fig-line)\" stroke-width=\"1\" rx=\"10\"/><circle cx=\"160\" cy=\"80\" r=\"32\" fill=\"var(--fig-shallow)\" stroke=\"var(--fig-ink)\" stroke-width=\"2.6\" stroke-dasharray=\"3 5\"/><line x1=\"138\" y1=\"80\" x2=\"182\" y2=\"80\" stroke=\"var(--fig-ink)\" stroke-width=\"3.2\" fill=\"none\"/><line x1=\"160\" y1=\"68\" x2=\"160\" y2=\"92\" stroke=\"var(--fig-ink)\" stroke-width=\"3.2\" fill=\"none\"/><line x1=\"150\" y1=\"72\" x2=\"150\" y2=\"88\" stroke=\"var(--fig-ink)\" stroke-width=\"3.2\" fill=\"none\"/><line x1=\"170\" y1=\"72\" x2=\"170\" y2=\"88\" stroke=\"var(--fig-ink)\" stroke-width=\"3.2\" fill=\"none\"/></svg>",
+      "alt": "Símbolo de casco dentro de círculo pontilhado."
+    },
+    "options": [
+      "casco soçobrado perigoso à navegação, profundidade desconhecida",
+      "obstrução",
+      "rocha submersa perigosa, de profundidade desconhecida",
+      "cabo submarino",
+      "casco não perigoso"
+    ],
+    "answer": 0,
+    "explanation": "Linha com três traços **dentro do círculo pontilhado** = casco perigoso (K28). Sem o círculo, não perigoso (K29). A rocha submersa perigosa é uma cruz simples no círculo pontilhado; os três traços são de casco.",
+    "tags": [
+      "perigos",
+      "simbolo"
+    ]
+  },
+  {
+    "id": "carta-q043",
+    "module": "carta",
+    "lesson": "carta-06-perigos",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "O sinal `#` na carta indica:",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"60\" y=\"10\" width=\"200\" height=\"140\" fill=\"var(--fig-water)\" stroke=\"var(--fig-line)\" stroke-width=\"1\" rx=\"10\"/><line x1=\"152.3\" y1=\"62.4\" x2=\"152.3\" y2=\"97.6\" stroke=\"var(--fig-ink)\" stroke-width=\"3.3000000000000003\" fill=\"none\"/><line x1=\"167.7\" y1=\"62.4\" x2=\"167.7\" y2=\"97.6\" stroke=\"var(--fig-ink)\" stroke-width=\"3.3000000000000003\" fill=\"none\"/><line x1=\"142.4\" y1=\"72.3\" x2=\"177.6\" y2=\"72.3\" stroke=\"var(--fig-ink)\" stroke-width=\"3.3000000000000003\" fill=\"none\"/><line x1=\"142.4\" y1=\"87.7\" x2=\"177.6\" y2=\"87.7\" stroke=\"var(--fig-ink)\" stroke-width=\"3.3000000000000003\" fill=\"none\"/></svg>",
+      "alt": "Sinal cerquilha."
+    },
+    "options": [
+      "área de fundeio proibido",
+      "fundo sujo ou restos de casco, a evitar para fundeio e arrasto",
+      "cabo submarino",
+      "profundidade não alcançada",
+      "área de fundeio recomendada"
+    ],
+    "answer": 1,
+    "explanation": "**#** = restos de casco ou fundo sujo, não perigoso à navegação mas a evitar ao fundear ou arrastar (K31). Fundeio proibido tem símbolo próprio, com ferro riscado; o # só avisa que o fundo é sujo.",
+    "tags": [
+      "perigos"
+    ]
+  },
+  {
+    "id": "carta-q044",
+    "module": "carta",
+    "lesson": "carta-06-perigos",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "A abreviatura `ED` junto a um perigo significa:",
+    "options": [
+      "extinto",
+      "existência duvidosa",
+      "em dragagem",
+      "posição duvidosa",
+      "estação de sinais"
+    ],
+    "answer": 1,
+    "explanation": "**ED** = existência duvidosa. O perigo deve ser tratado como existente. (Extinta é Exting; Estação de sinais é ES.) Posição duvidosa é **PD**: o perigo existe, mas a posição não é exata.",
+    "tags": [
+      "abreviaturas"
+    ]
+  },
+  {
+    "id": "carta-q045",
+    "module": "carta",
+    "lesson": "carta-06-perigos",
+    "difficulty": 2,
+    "weight": 2,
+    "stem": "Qual a diferença, na carta, entre um casco perigoso e um não perigoso de profundidade desconhecida?",
+    "options": [
+      "o perigoso é desenhado com traço mais grosso",
+      "o casco perigoso é cercado pela linha de perigo (círculo pontilhado)",
+      "não há diferença gráfica",
+      "o não perigoso é desenhado em magenta",
+      "o perigoso tem a abreviatura Wk"
+    ],
+    "answer": 1,
+    "explanation": "O símbolo é o mesmo; o **círculo pontilhado** (com tinta azul) marca o casco perigoso. O não perigoso é considerado com mais de 20 m de água. A espessura do traço do casco não muda; o que distingue é a linha de perigo.",
+    "tags": [
+      "perigos"
+    ]
+  },
+  {
+    "id": "carta-q046",
+    "module": "carta",
+    "lesson": "carta-06-perigos",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "`Com` junto a uma sondagem ou perigo significa:",
+    "options": [
+      "comunicado, mas não confirmado",
+      "fundo de conchas",
+      "com cuidado",
+      "comprimento",
+      "coral morto"
+    ],
+    "answer": 0,
+    "explanation": "Carta 12000, I3: **Com** = comunicado, mas não confirmado (*Rep* nas cartas inglesas). Conchas é **Con**, abreviatura da natureza do fundo.",
+    "tags": [
+      "abreviaturas"
+    ]
+  },
+  {
+    "id": "carta-q047",
+    "module": "carta",
+    "lesson": "carta-07-luzes",
+    "difficulty": 1,
+    "weight": 2,
+    "stem": "Na característica `Lp(2)B 10s 28m 17M`, o valor `28m` indica:",
+    "options": [
+      "a profundidade junto ao farol",
+      "a distância mínima para passar ao largo",
+      "a altitude do foco",
+      "a altura da torre acima do solo",
+      "o alcance da luz"
+    ],
+    "answer": 2,
+    "explanation": "Ordem: ritmo, cor, período, **altitude do foco**, alcance. 17M é o alcance nominal em milhas. A característica não traz distância de passagem: o número seguido de m é a altitude do foco.",
+    "tags": [
+      "luzes"
+    ]
+  },
+  {
+    "id": "carta-q048",
+    "module": "carta",
+    "lesson": "carta-07-luzes",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Uma luz em que o tempo aceso é MAIOR que o tempo apagado é:",
+    "options": [
+      "de lampejo longo (LpL)",
+      "isofásica (Iso)",
+      "de lampejo (Lp)",
+      "de ocultação (Oc)",
+      "rápida (R)"
+    ],
+    "answer": 3,
+    "explanation": "**Ocultação**: luz maior que eclipse. Lampejo: luz menor. Isofásica: iguais. Lampejo longo dura 2 s ou mais, mas o tempo aceso continua menor que o apagado.",
+    "tags": [
+      "luzes",
+      "ritmo"
+    ]
+  },
+  {
+    "id": "carta-q049",
+    "module": "carta",
+    "lesson": "carta-07-luzes",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Uma luz isofásica (Iso) tem:",
+    "options": [
+      "50 a 79 lampejos por minuto",
+      "tempo aceso maior que o tempo apagado",
+      "lampejos de 2 s ou mais",
+      "tempo aceso igual ao tempo apagado",
+      "luz contínua"
+    ],
+    "answer": 3,
+    "explanation": "**Iso**: duração igual de luz e escuridão. LpL é lampejo de 2 s ou mais; R, 50 a 79/min. Luz maior que o eclipse é a ocultação (Oc).",
+    "tags": [
+      "luzes",
+      "ritmo"
+    ]
+  },
+  {
+    "id": "carta-q050",
+    "module": "carta",
+    "lesson": "carta-07-luzes",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Na carta brasileira, a letra `E` numa característica de luz indica:",
+    "options": [
+      "luz especial",
+      "luz de lampejo longo",
+      "leste",
+      "cor encarnada",
+      "luz de ocultação"
+    ],
+    "answer": 3,
+    "explanation": "Cores: B branca, **E encarnada**, V verde, A amarela. Leste também é E, mas numa característica de luz é cor. Ocultação é **Oc**.",
+    "tags": [
+      "luzes",
+      "cores"
+    ]
+  },
+  {
+    "id": "carta-q051",
+    "module": "carta",
+    "lesson": "carta-07-luzes",
+    "difficulty": 2,
+    "weight": 2,
+    "stem": "Na carta brasileira, `R` numa característica de luz significa:",
+    "options": [
+      "luz encarnada",
+      "rocha",
+      "luz rotativa, de feixe giratório",
+      "luz de alcance reduzido",
+      "luz rápida (50 a 79 lampejos por minuto)"
+    ],
+    "answer": 4,
+    "explanation": "**R = rápida** (INT Q). Vermelho (encarnado) é **E**. Pegadinha para quem conhece a abreviatura inglesa R = red. Não existe abreviatura R para luz rotativa; na característica, R é sempre rápida.",
+    "tags": [
+      "luzes"
+    ]
+  },
+  {
+    "id": "carta-q052",
+    "module": "carta",
+    "lesson": "carta-07-luzes",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Uma luz `MR` repete de:",
+    "options": [
+      "80 a 159 lampejos por minuto",
+      "50 a 79 lampejos por minuto",
+      "160 ou mais lampejos por minuto",
+      "exatamente 60 lampejos por minuto",
+      "menos de 50 lampejos por minuto"
+    ],
+    "answer": 0,
+    "explanation": "MR (muito rápida): **80 a 159/min**, em geral 100 ou 120. R: 50–79; UR: 160 ou mais. 60 por minuto está na faixa da rápida (R), não da muito rápida.",
+    "tags": [
+      "luzes",
+      "ritmo"
+    ]
+  },
+  {
+    "id": "carta-q053",
+    "module": "carta",
+    "lesson": "carta-07-luzes",
+    "difficulty": 2,
+    "weight": 2,
+    "stem": "O diagrama mostra, em dois períodos, a luz acesa em amarelo. Qual o ritmo?",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"20\" y=\"54\" width=\"280\" height=\"12\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-line)\" stroke-width=\"1\"/><rect x=\"20\" y=\"54\" width=\"7\" height=\"12\" fill=\"var(--fig-yellow)\"/><rect x=\"41\" y=\"54\" width=\"7\" height=\"12\" fill=\"var(--fig-yellow)\"/><rect x=\"160\" y=\"54\" width=\"7\" height=\"12\" fill=\"var(--fig-yellow)\"/><rect x=\"181\" y=\"54\" width=\"7\" height=\"12\" fill=\"var(--fig-yellow)\"/><text x=\"14\" y=\"64\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\"></text><text x=\"20\" y=\"100\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">dois períodos; faixa amarela = luz acesa</text></svg>",
+      "alt": "Diagrama de tempo com dois clarões curtos por período."
+    },
+    "options": [
+      "lampejo longo",
+      "grupo de duas ocultações, Oc(2)",
+      "grupo de dois lampejos, Lp(2)",
+      "isofásica",
+      "ocultação"
+    ],
+    "answer": 2,
+    "explanation": "Dois clarões curtos seguidos de escuridão longa, repetidos: **Lp(2)**. Em Oc(2) a luz fica acesa a maior parte do tempo e apaga duas vezes; no diagrama ela fica apagada a maior parte do tempo.",
+    "tags": [
+      "luzes",
+      "ritmo"
+    ]
+  },
+  {
+    "id": "carta-q054",
+    "module": "carta",
+    "lesson": "carta-07-luzes",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "O alcance indicado na característica da luz na carta é o alcance:",
+    "options": [
+      "luminoso com neblina",
+      "nominal, em quilômetros",
+      "geográfico, em quilômetros",
+      "nominal, em milhas náuticas",
+      "radar, em milhas"
+    ],
+    "answer": 3,
+    "explanation": "A Carta 12000 informa: os alcances são **nominais**, em milhas náuticas. O alcance da carta é em milhas náuticas, nunca em quilômetros.",
+    "tags": [
+      "luzes"
+    ]
+  },
+  {
+    "id": "carta-q055",
+    "module": "carta",
+    "lesson": "carta-07-luzes",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Pela NORMAM-601, a estrutura com luz de alcance luminoso superior a 10 milhas chama-se:",
+    "options": [
+      "farol",
+      "sinal cego",
+      "baliza",
+      "farolete",
+      "boia luminosa"
+    ],
+    "answer": 0,
+    "explanation": "**Farol**: alcance superior a 10 milhas. **Farolete**: alcance menor. Sinal cego é o auxílio sem luz.",
+    "tags": [
+      "luzes"
+    ]
+  },
+  {
+    "id": "carta-q056",
+    "module": "carta",
+    "lesson": "carta-07-luzes",
+    "difficulty": 3,
+    "weight": 2,
+    "stem": "Na característica `Lp(3)BEV.15s21m15-11M`, `BEV` indica:",
+    "options": [
+      "luz alternada branca, encarnada e verde",
+      "luz alternada branca e encarnada, visível",
+      "luz de setores branco, encarnado e verde",
+      "luz branca, de época variável",
+      "luz branca com eclipse variável"
+    ],
+    "answer": 2,
+    "explanation": "B, E e V são as três cores, exibidas em **setores** definidos (exemplo da seção P da Carta 12000). Luz alternada leva `Alt` antes das cores; sem isso, as cores são de setores.",
+    "tags": [
+      "luzes",
+      "setores"
+    ]
+  },
+  {
+    "id": "carta-q057",
+    "module": "carta",
+    "lesson": "carta-08-publicacoes",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "A característica completa de um farol, com setores e descrição da estrutura, é encontrada:",
+    "options": [
+      "no Roteiro",
+      "na Lista de Sinais Cegos",
+      "na Lista de Auxílios-Rádio",
+      "na Lista de Faróis",
+      "nas Tábuas das Marés"
+    ],
+    "answer": 3,
+    "explanation": "A **Lista de Faróis** detalha cada sinal luminoso: posição, característica, setores, altitude, alcance, estrutura. A Lista de Sinais Cegos só traz sinais sem luz.",
+    "tags": [
+      "publicacoes"
+    ]
+  },
+  {
+    "id": "carta-q058",
+    "module": "carta",
+    "lesson": "carta-08-publicacoes",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "A descrição escrita da costa, das barras e dos portos, com instruções para entrada, está:",
+    "options": [
+      "no Catálogo de Cartas e Publicações",
+      "na Lista de Faróis",
+      "na Lista de Sinais Cegos",
+      "na Carta 12000",
+      "no Roteiro"
+    ],
+    "answer": 4,
+    "explanation": "O **Roteiro** é o guia escrito da costa, portos, fundeadouros, perigos e recursos. A Lista de Faróis descreve os sinais luminosos, não a costa e os portos.",
+    "tags": [
+      "publicacoes"
+    ]
+  },
+  {
+    "id": "carta-q059",
+    "module": "carta",
+    "lesson": "carta-08-publicacoes",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Boias e balizas sem luz são listadas:",
+    "options": [
+      "na Lista de Sinais Cegos",
+      "na Lista de Faróis",
+      "no Almanaque Náutico",
+      "na Lista de Auxílios-Rádio",
+      "nas Cartas Piloto"
+    ],
+    "answer": 0,
+    "explanation": "Sinais sem luz: **Lista de Sinais Cegos**. A Lista de Auxílios-Rádio trata de estações e serviços de rádio.",
+    "tags": [
+      "publicacoes"
+    ]
+  },
+  {
+    "id": "carta-q060",
+    "module": "carta",
+    "lesson": "carta-08-publicacoes",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "O significado de um símbolo desconhecido numa carta brasileira deve ser procurado:",
+    "options": [
+      "no Roteiro",
+      "na Carta 12000 (INT 1)",
+      "na Lista de Auxílios-Rádio",
+      "na Lista de Faróis",
+      "no Catálogo de Cartas"
+    ],
+    "answer": 1,
+    "explanation": "A **Carta 12000** é a publicação de símbolos, abreviaturas e termos das cartas náuticas. A Lista de Faróis só detalha os sinais luminosos.",
+    "tags": [
+      "publicacoes"
+    ]
+  },
+  {
+    "id": "carta-q061",
+    "module": "carta",
+    "lesson": "carta-08-publicacoes",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "As correções de cartas e publicações são divulgadas pela DHN principalmente:",
+    "options": [
+      "pelos Avisos aos Navegantes",
+      "pelas Tábuas das Marés",
+      "pela Carta 12000",
+      "pelo Catálogo de Cartas",
+      "pelo Roteiro"
+    ],
+    "answer": 0,
+    "explanation": "**Avisos aos Navegantes**: folheto quinzenal (permanentes, temporários, preliminares) e Avisos-Rádio. A Carta 12000 explica símbolos e abreviaturas; não divulga correções.",
+    "tags": [
+      "avisos"
+    ]
+  },
+  {
+    "id": "carta-q062",
+    "module": "carta",
+    "lesson": "carta-08-publicacoes",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "O Brasil é o coordenador de qual área do serviço mundial de avisos à navegação?",
+    "options": [
+      "NAVAREA II",
+      "NAVAREA IV",
+      "NAVAREA I",
+      "NAVAREA V",
+      "NAVAREA VI"
+    ],
+    "answer": 3,
+    "explanation": "O Brasil coordena a **NAVAREA V**, no Atlântico Sul. A NAVAREA II é coordenada pela França.",
+    "tags": [
+      "avisos"
+    ]
+  },
+  {
+    "id": "carta-q063",
+    "module": "carta",
+    "lesson": "carta-08-publicacoes",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Qual a principal diferença entre uma ENC e uma RNC?",
+    "options": [
+      "a ENC é vetorial, com objetos e atributos; a RNC é imagem digitalizada da carta de papel",
+      "a RNC é sempre mais atualizada",
+      "a ENC dispensa correções por Avisos aos Navegantes",
+      "não há diferença, são nomes do mesmo produto",
+      "a ENC é imagem; a RNC é vetorial"
+    ],
+    "answer": 0,
+    "explanation": "**ENC** (padrão S-57) é vetorial e permite alarmes e camadas; **RNC** é raster, uma \"foto\" da carta. A ENC também precisa ser atualizada, por arquivos de correção.",
+    "tags": [
+      "eletronica"
+    ]
+  },
+  {
+    "id": "carta-q064",
+    "module": "carta",
+    "lesson": "carta-08-publicacoes",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Para saber a hora e a altura da preamar num porto brasileiro, consulta-se:",
+    "options": [
+      "os Avisos aos Navegantes",
+      "as Cartas Piloto",
+      "a Lista de Faróis",
+      "a Carta 12000",
+      "as Tábuas das Marés"
+    ],
+    "answer": 4,
+    "explanation": "**Tábuas das Marés**: previsões de preamares e baixa-mares dos portos. Os Avisos aos Navegantes trazem correções, não previsões de maré.",
+    "tags": [
+      "publicacoes"
+    ]
+  },
+  {
+    "id": "carta-q065",
+    "module": "carta",
+    "lesson": "carta-03-coordenadas",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "O arco de meridiano compreendido entre o equador e o paralelo do lugar, contado de 0° a 90° para N ou para S, chama-se:",
+    "options": [
+      "Apartamento",
+      "Longitude",
+      "Diferença de longitude",
+      "Colatitude",
+      "Latitude"
+    ],
+    "answer": 4,
+    "explanation": "**Latitude** é a distância angular ao equador, medida ao longo do meridiano, de 0° a 90° N ou S. A longitude é contada a partir de Greenwich, ao longo do equador, de 0° a 180° E ou W. Apartamento é a distância em milhas ao longo do paralelo entre dois meridianos. Colatitude é o complemento da latitude (90° menos a latitude), contado a partir do polo.",
+    "tags": [
+      "latitude",
+      "fundamentos",
+      "calibracao"
+    ]
+  },
+  {
+    "id": "carta-q066",
+    "module": "carta",
+    "lesson": "carta-03-coordenadas",
+    "difficulty": 2,
+    "weight": 2,
+    "stem": "O ponto A está na longitude 012° 40' W e o ponto B na longitude 008° 15' E. A diferença de longitude entre A e B é:",
+    "options": [
+      "004° 25'",
+      "339° 05'",
+      "020° 55'",
+      "021° 55'",
+      "159° 05'"
+    ],
+    "answer": 2,
+    "explanation": "Longitudes em hemisférios diferentes (uma W, outra E) estão em lados opostos de Greenwich: **somam-se**. 012° 40' + 008° 15' = **020° 55'**, para E (de A para B). Subtrair (004° 25') é o erro de quem trata as duas como do mesmo lado; 339° 05' é o arco pelo outro lado da Terra, que só se usa quando a soma passa de 180°. 159° 05' é 180° menos a diferença correta, conta que não tem sentido aqui.",
+    "tags": [
+      "dlo",
+      "fundamentos",
+      "calculo",
+      "calibracao"
+    ]
+  },
+  {
+    "id": "carta-q067",
+    "module": "carta",
+    "lesson": "carta-03-coordenadas",
+    "difficulty": 3,
+    "weight": 2,
+    "stem": "Um ponto está na longitude 172° 30' E e outro na longitude 169° 50' W. A diferença de longitude entre eles, pelo menor arco, é:",
+    "options": [
+      "002° 40'",
+      "342° 20'",
+      "162° 20'",
+      "018° 20'",
+      "017° 40'"
+    ],
+    "answer": 4,
+    "explanation": "Hemisférios diferentes: soma-se, 172° 30' + 169° 50' = 342° 20'. Como passou de 180°, o menor arco cruza o antimeridiano: 360° − 342° 20' = **017° 40'**. 002° 40' é a subtração indevida; 162° 20' subtrai 180° em vez de tirar de 360°. 018° 20' esquece de emprestar 1° ao subtrair: 360° 00' − 342° 20' não é 18° e 20'.",
+    "tags": [
+      "dlo",
+      "fundamentos",
+      "calculo",
+      "calibracao"
+    ]
+  },
+  {
+    "id": "carta-q068",
+    "module": "carta",
+    "lesson": "carta-03-coordenadas",
+    "difficulty": 2,
+    "weight": 2,
+    "stem": "Dois pontos estão no mesmo meridiano: A em 23° 14,5' S e B em 22° 51,0' S. A distância entre eles é:",
+    "options": [
+      "46° 05,5'",
+      "36,5 M",
+      "23,5 M",
+      "63,5 M",
+      "21,6 M"
+    ],
+    "answer": 2,
+    "explanation": "No mesmo hemisfério, subtraem-se as latitudes: 23° 14,5' − 22° 51,0' = 0° 23,5' (é preciso 'emprestar' 1° = 60' para fazer 74,5' − 51,0'). No mesmo meridiano, a distância é a própria diferença de latitude: 1' = 1 M, logo **23,5 M**. 36,5 M sai de subtrair 51,0 − 14,5 sem emprestar; 21,6 M aplica o cosseno da latitude, que só vale para minutos de longitude; somar as latitudes não tem sentido. 63,5 M trata os minutos como decimais de grau (23,145 − 22,510 = 0,635 lido como 63,5').",
+    "tags": [
+      "dla",
+      "distancia",
+      "calculo",
+      "calibracao"
+    ]
+  },
+  {
+    "id": "carta-q069",
+    "module": "carta",
+    "lesson": "carta-03-coordenadas",
+    "difficulty": 2,
+    "weight": 2,
+    "stem": "A embarcação sai da latitude 01° 45' N e chega à latitude 02° 20' S. A diferença de latitude percorrida foi:",
+    "options": [
+      "00° 35' para o S",
+      "00° 35' para o N",
+      "04° 05' para o S",
+      "03° 65' para o S",
+      "04° 05' para o N"
+    ],
+    "answer": 2,
+    "explanation": "Latitudes em hemisférios diferentes estão em lados opostos do equador: **somam-se**. 01° 45' + 02° 20' = 03° 65' = **04° 05'**, e o sentido é para o **S**, porque a embarcação saiu do hemisfério norte e terminou no sul. 00° 35' é a subtração indevida; '03° 65'' não está errado em valor, mas não é forma válida (65' = 1° 05'). 00° 35' para o N junta a subtração indevida com o sentido errado.",
+    "tags": [
+      "dla",
+      "fundamentos",
+      "calculo",
+      "calibracao"
+    ]
+  },
+  {
+    "id": "carta-q070",
+    "module": "carta",
+    "lesson": "carta-03-coordenadas",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Uma embarcação que navega exatamente sobre um paralelo, sem mudar de latitude, está no rumo:",
+    "options": [
+      "Qualquer rumo, desde que constante",
+      "000° ou 180°",
+      "135° ou 315°",
+      "045° ou 225°",
+      "090° ou 270°"
+    ],
+    "answer": 4,
+    "explanation": "O paralelo é a linha de **latitude constante**, orientada de leste a oeste. Seguir um paralelo é navegar no rumo **090° (E) ou 270° (W)**. Rumos 000°/180° seguem um meridiano; um rumo constante qualquer é uma loxodromia, que muda de latitude. 135° e 315° são rumos intercardinais, que mudam de latitude e de longitude.",
+    "tags": [
+      "paralelo",
+      "fundamentos",
+      "calibracao"
+    ]
+  },
+  {
+    "id": "carta-q071",
+    "module": "carta",
+    "lesson": "carta-03-coordenadas",
+    "difficulty": 2,
+    "weight": 2,
+    "stem": "A diferença de longitude entre os pontos de longitudes 043° 12,0' W e 041° 58,5' W é:",
+    "options": [
+      "85° 10,5'",
+      "01° 53,5'",
+      "01° 13,5'",
+      "02° 46,5'",
+      "01° 46,5'"
+    ],
+    "answer": 2,
+    "explanation": "Mesmo hemisfério (as duas W): **subtrai-se**. 043° 12,0' − 041° 58,5': empresta-se 1° (60') para fazer 72,0' − 58,5' = 13,5', e 42° − 41° = 1°. Resultado **01° 13,5'** = 73,5' de longitude. Atenção: esses 73,5' de longitude **não** são 73,5 milhas; para distância, mede-se na escala de latitudes. 01° 46,5' subtrai os minutos ao contrário (58,5 − 12,0) para não ter de emprestar.",
+    "tags": [
+      "dlo",
+      "calculo",
+      "calibracao"
+    ]
+  },
+  {
+    "id": "carta-q072",
+    "module": "carta",
+    "lesson": "carta-08-publicacoes",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "O Roteiro publicado pela DHN é mantido atualizado por meio:",
+    "options": [
+      "Da Lista de Auxílios-Rádio",
+      "De nova edição obrigatória a cada ano",
+      "Dos Avisos aos Navegantes",
+      "Da Lista de Faróis",
+      "Do Catálogo de Cartas e Publicações"
+    ],
+    "answer": 2,
+    "explanation": "O Roteiro é publicado em volumes por trecho da costa e atualizado pelos **Avisos aos Navegantes** (folheto quinzenal e avisos-rádio), como as cartas. O Catálogo só lista cartas e publicações; a Lista de Auxílios-Rádio trata de estações e serviços de rádio. A Lista de Faróis tem atualização própria e não atualiza o Roteiro.",
+    "tags": [
+      "roteiro",
+      "avisos-aos-navegantes",
+      "publicacoes",
+      "calibracao"
+    ]
+  },
+  {
+    "id": "carta-q073",
+    "module": "carta",
+    "lesson": "carta-08-publicacoes",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "No Folheto Quinzenal de Avisos aos Navegantes, os avisos identificados pelas letras (T) e (P) são, respectivamente:",
+    "options": [
+      "Avisos permanentes e provisórios",
+      "Avisos temporários e permanentes",
+      "Avisos de tráfego e de perigo",
+      "Avisos temporários e preliminares",
+      "Avisos preliminares e temporários"
+    ],
+    "answer": 3,
+    "explanation": "O folheto traz os **Avisos Permanentes** (correções definitivas, sem letra), os **Temporários (T)** e os **Preliminares (P)**, e repete os Avisos-Rádio em vigor. Permanente não leva letra; não existem avisos 'de tráfego' ou 'de perigo' nessa classificação. Preliminares e temporários estão na ordem trocada: T é temporário e P é preliminar.",
+    "tags": [
+      "avisos-aos-navegantes",
+      "publicacoes",
+      "calibracao"
+    ]
+  },
+  {
+    "id": "carta-q074",
+    "module": "carta",
+    "lesson": "carta-08-publicacoes",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Antes de contar com a correção diferencial DGPS numa área da costa, o navegante deve verificar se a estação de referência está operando consultando:",
+    "options": [
+      "A Lista de Faróis",
+      "As Tábuas das Marés",
+      "A Lista de Auxílios-Rádio e os Avisos aos Navegantes",
+      "O Catálogo de Cartas e Publicações",
+      "A Carta 12000"
+    ],
+    "answer": 2,
+    "explanation": "As estações DGPS brasileiras usam portadoras de radiofaróis; a relação e a situação de cada uma estão na **Lista de Auxílios-Rádio**, e as avarias ou desativações saem nos **Avisos aos Navegantes**. A Lista de Faróis trata de sinais luminosos; a Carta 12000, de símbolos. O Catálogo só lista cartas e publicações à venda.",
+    "tags": [
+      "publicacoes",
+      "dgps",
+      "calibracao"
+    ]
+  },
+  {
+    "id": "carta-q075",
+    "module": "carta",
+    "lesson": "carta-07-luzes",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Ao lado do símbolo de um ponto notável em terra, a carta náutica brasileira traz a abreviatura `Chm`. Ela significa:",
+    "options": [
+      "Cume",
+      "Chaminé",
+      "Capela",
+      "Chapada",
+      "Charco"
+    ],
+    "answer": 1,
+    "explanation": "Pelo índice de abreviaturas da Carta 12000 (INT 1), `Chm` = **chaminé** (seção E 22). Cume é `Cme`; capela é `Cap`. Pontos notáveis como chaminés, igrejas e monumentos servem para marcações visuais. Chapada não tem abreviatura no índice da Carta 12000.",
+    "tags": [
+      "abreviaturas",
+      "carta-12000",
+      "pontos-notaveis",
+      "calibracao"
+    ]
+  },
+  {
+    "id": "carta-q076",
+    "module": "carta",
+    "lesson": "carta-07-luzes",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Na carta náutica brasileira, qual abreviatura identifica uma **igreja** usada como ponto notável?",
+    "options": [
+      "`Tr`",
+      "`Cap`",
+      "`Ig`",
+      "`Ita.`",
+      "`Mon`"
+    ],
+    "answer": 2,
+    "explanation": "Pela Carta 12000, **`Ig` = igreja**. `Ita.` é ilhota (ilhéu), `Cap` é capela e `Mon` é monumento (coluna, obelisco, estátua). A prova cobra essas abreviaturas como fato decorado. `Tr` é torre.",
+    "tags": [
+      "abreviaturas",
+      "carta-12000",
+      "pontos-notaveis",
+      "calibracao"
+    ]
+  },
+  {
+    "id": "carta-q077",
+    "module": "carta",
+    "lesson": "carta-02-escalas",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "Um trecho da costa é coberto por três cartas da DHN, nas escalas 1:300.000, 1:80.000 e 1:25.000. Para entrar numa baía com pedras próximas ao canal, deve-se usar a carta de:",
+    "options": [
+      "1:300.000, porque mostra mais área ao redor",
+      "1:80.000, porque tem escala linear em quilômetros",
+      "1:80.000, porque é a escala intermediária",
+      "1:25.000, a de maior escala",
+      "Qualquer uma, pois todas mostram os mesmos perigos"
+    ],
+    "answer": 3,
+    "explanation": "Regra de ouro: navegue na carta de **maior escala** (menor denominador): 1:25.000. Ela mostra mais detalhe do fundo e dos perigos, e o mesmo erro de lápis vale menos metros. A de 1:300.000 omite detalhes; nem todas as cartas mostram os mesmos perigos. Escala intermediária não é critério: entre cartas da mesma área vale sempre a de maior escala.",
+    "tags": [
+      "escala",
+      "carta-de-maior-escala",
+      "calibracao"
+    ]
+  },
+  {
+    "id": "carta-q078",
+    "module": "carta",
+    "lesson": "carta-03-coordenadas",
+    "difficulty": 1,
+    "weight": 1,
+    "stem": "O instrumento usado para traçar na carta arcos de distância maiores que a abertura máxima de um compasso comum, como na posição por distâncias radar, é o:",
+    "options": [
+      "estaciógrafo",
+      "transferidor",
+      "cintel",
+      "compasso de ponta seca",
+      "plotador paralelo"
+    ],
+    "answer": 2,
+    "explanation": "O **cintel** traça arcos de distância maiores que a abertura do compasso comum; sem ele, distâncias radar grandes não podem ser plotadas (Miguens, cap. 11). O estaciógrafo plota a posição por ângulos horizontais; o transferidor mede ângulos; o compasso de ponta seca é justamente o que tem abertura limitada; o plotador paralelo transporta direções.",
+    "tags": [
+      "instrumentos",
+      "plotagem",
+      "calibracao"
+    ]
+  },
+  {
+    "id": "carta-q079",
+    "module": "carta",
+    "lesson": "carta-03-coordenadas",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "O estaciógrafo (*station pointer*) serve para plotar na carta a posição obtida:",
+    "options": [
+      "por duas distâncias radar",
+      "por uma marcação e uma distância do mesmo ponto",
+      "por marcações sucessivas de um mesmo ponto",
+      "por dois ângulos horizontais medidos entre três pontos de terra",
+      "pelo rumo e pela velocidade desde a última posição"
+    ],
+    "answer": 3,
+    "explanation": "O estaciógrafo tem três braços: o central no zero e os laterais abertos nos **dois ângulos horizontais** medidos entre três pontos de terra. Ajustado sobre a carta com cada braço passando por um ponto, a posição fica no centro (segmentos capazes). Distâncias radar se plotam com compasso ou cintel; marcação e distância, com régua e compasso; marcações sucessivas são outro método de LDP; rumo e velocidade dão a posição estimada.",
+    "tags": [
+      "instrumentos",
+      "plotagem",
+      "calibracao"
+    ]
+  },
+  {
+    "id": "carta-q080",
+    "module": "carta",
+    "lesson": "carta-03-coordenadas",
+    "difficulty": 2,
+    "weight": 1,
+    "stem": "Para transportar uma direção da rosa de rumos até um ponto da carta, o Miguens recomenda preferir a régua paralela ao par de esquadros porque:",
+    "options": [
+      "os esquadros só servem para medir distâncias",
+      "a régua paralela corrige a declinação automaticamente",
+      "os esquadros só podem ser usados com caneta",
+      "qualquer régua paralela dispensa a rosa de rumos",
+      "os esquadros escorregam com mais facilidade e se afastam da direção original"
+    ],
+    "answer": 4,
+    "explanation": "Um par de esquadros pode transportar direções, mas **escorrega** e se afasta da direção original; por isso o Miguens prefere a régua paralela ou os plotadores. Esquadros não medem distâncias (isso é do compasso); nenhuma régua aplica a declinação; na carta se trabalha a lápis; só alguns modelos de régua paralela graduada (tipo *Captain Fields*) dispensam levar a régua até a rosa.",
+    "tags": [
+      "instrumentos",
+      "plotagem",
+      "calibracao"
+    ]
+  }
+]

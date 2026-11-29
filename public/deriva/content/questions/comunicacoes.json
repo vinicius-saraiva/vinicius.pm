@@ -1,0 +1,632 @@
+[
+ {
+  "id": "comunicacoes-q001",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-01-vhf-sistema",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "O alcance das comunicações em VHF marítimo depende principalmente:",
+  "options": [
+   "Da hora do dia, pela reflexão na ionosfera",
+   "Do canal escolhido, pois os canais mais altos alcançam mais",
+   "Da salinidade da água",
+   "Da altura das antenas, pois a propagação é praticamente em linha de visada",
+   "Somente da potência do transmissor"
+  ],
+  "answer": 3,
+  "explanation": "Em VHF as ondas se propagam em linha reta, pouco além do horizonte. Elevar a antena aumenta muito o alcance; a potência ajuda pouco. Reflexão ionosférica é característica de HF. Todos os canais do VHF marítimo ficam perto de 156–162 MHz e se propagam igual; o canal não muda o alcance.",
+  "tags": [
+   "vhf",
+   "alcance"
+  ]
+ },
+ {
+  "id": "comunicacoes-q002",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-01-vhf-sistema",
+  "difficulty": 2,
+  "weight": 3,
+  "stem": "Usando d ≈ 2,2 (√h1 + √h2), em milhas com alturas em metros, o alcance aproximado entre uma lancha com antena a 4 m e outra com antena a 9 m é:",
+  "options": [
+   "4,4 milhas",
+   "6,6 milhas",
+   "7,9 milhas",
+   "11 milhas",
+   "28,6 milhas"
+  ],
+  "answer": 3,
+  "explanation": "d = 2,2 × (√4 + √9) = 2,2 × (2 + 3) = 11 milhas. 6,6 e 4,4 consideram só uma antena; 28,6 soma as alturas (2,2 × 13) sem extrair as raízes. 7,9 soma as alturas antes de extrair a raiz (2,2 × √13).",
+  "tags": [
+   "vhf",
+   "calculo"
+  ]
+ },
+ {
+  "id": "comunicacoes-q003",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-01-vhf-sistema",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Segundo a NORMAM-211, o transceptor fixo de VHF deve ter potência mínima de:",
+  "options": [
+   "1 W",
+   "5 W",
+   "25 W",
+   "50 W",
+   "100 W"
+  ],
+  "answer": 2,
+  "explanation": "A NORMAM-211 (item 4.23.2) exige VHF fixo com potência mínima de 25 W. 5 W é típico de portátil, 1 W é a baixa potência, 100 W é comum em HF. 50 W não é exigência da norma; o mínimo do fixo é 25 W.",
+  "tags": [
+   "normam",
+   "equipamento"
+  ]
+ },
+ {
+  "id": "comunicacoes-q004",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-01-vhf-sistema",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "O controle de squelch (SQL) do rádio VHF serve para:",
+  "options": [
+   "Eliminar o ruído de fundo quando não há sinal",
+   "Alternar entre 25 W e 1 W",
+   "Enviar um alerta digital de socorro",
+   "Escutar dois canais ao mesmo tempo",
+   "Ajustar o volume do alto-falante"
+  ],
+  "answer": 0,
+  "explanation": "O squelch corta o chiado; ajustado demais corta sinais fracos. H/L muda potência; dual watch escuta dois canais; a tecla DISTRESS envia o alerta DSC. O volume é outro controle: o squelch não muda o volume, só corta o chiado quando não há sinal.",
+  "tags": [
+   "controles"
+  ]
+ },
+ {
+  "id": "comunicacoes-q005",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-01-vhf-sistema",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Enquanto a embarcação estiver navegando, a NORMAM-211 determina que o VHF permaneça:",
+  "options": [
+   "Ligado e em escuta permanente no canal 16, ou no 70 se for DSC",
+   "Ligado apenas quando houver necessidade de transmitir",
+   "Ligado e em escuta permanente no canal 13, de segurança da navegação",
+   "Desligado para economizar bateria, salvo em mau tempo",
+   "Sintonizado no canal da marina de origem"
+  ],
+  "answer": 0,
+  "explanation": "Item 4.23.4: escuta permanente no 16 ou no 70 no caso de DSC. Ficar só no canal da marina impede ouvir chamadas de socorro. O 13 é para comunicação passadiço a passadiço; a escuta obrigatória é no 16, ou no 70 com DSC.",
+  "tags": [
+   "escuta",
+   "normam"
+  ]
+ },
+ {
+  "id": "comunicacoes-q006",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-02-canais",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "O canal 16 do VHF marítimo (156,8 MHz) destina-se a:",
+  "options": [
+   "Conversas de rotina entre embarcações",
+   "Exclusivamente chamada seletiva digital",
+   "Operações portuárias",
+   "Socorro, urgência e segurança, sem uso para chamada",
+   "Socorro, urgência, segurança e chamada"
+  ],
+  "answer": 4,
+  "explanation": "Canal 16: socorro, urgência, segurança e chamada. O 70 é só DSC; 12 e 14 são portuários; rotina vai para canais de trabalho. O 16 também é canal de chamada; a conversa é que segue em canal de trabalho.",
+  "tags": [
+   "canal-16"
+  ]
+ },
+ {
+  "id": "comunicacoes-q007",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-02-canais",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "O canal 70 do VHF marítimo é reservado para:",
+  "options": [
+   "Chamada seletiva digital (DSC) e voz de socorro",
+   "Comunicações de voz de socorro",
+   "Chamada seletiva digital (DSC), sem uso de voz",
+   "Comunicação com aeronaves SAR",
+   "Previsões meteorológicas"
+  ],
+  "answer": 2,
+  "explanation": "O 70 (156,525 MHz) é exclusivo do DSC; a voz de socorro é no 16. O 06 é usado na cena com aeronaves SAR. No 70 não se fala: depois do alerta DSC, a voz vai para o 16.",
+  "tags": [
+   "canal-70",
+   "dsc"
+  ]
+ },
+ {
+  "id": "comunicacoes-q008",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-02-canais",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "O canal de VHF internacionalmente destinado à segurança da navegação entre navios (passadiço a passadiço) é o:",
+  "options": [
+   "70",
+   "12",
+   "68",
+   "16",
+   "13"
+  ],
+  "answer": 4,
+  "explanation": "Canal 13 (156,650 MHz). O 16 é socorro e chamada; 70 é DSC; 68 é usado no Brasil pelo iatismo. O 12 é de operações portuárias.",
+  "tags": [
+   "canal-13"
+  ]
+ },
+ {
+  "id": "comunicacoes-q009",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-02-canais",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Segundo o Roteiro da DHN, o canal de VHF usado pelos iates clubes brasileiros para iatismo é o:",
+  "options": [
+   "87B",
+   "16",
+   "68",
+   "22A",
+   "9"
+  ],
+  "answer": 2,
+  "explanation": "A DHN indica o canal 68 para iatismo e 69/71 para pequeno porte. O 9 é canal de chamada de recreio nos EUA; o 22A é da Guarda Costeira americana; 87B é AIS. O 16 é de socorro e chamada, não canal de trabalho do iatismo.",
+  "tags": [
+   "iate-clube",
+   "brasil"
+  ]
+ },
+ {
+  "id": "comunicacoes-q010",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-02-canais",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Um navegante recém-chegado com um rádio comprado nos EUA quer operar no Brasil. Ele deve:",
+  "options": [
+   "Fazer as chamadas de rotina no 70",
+   "Usar o canal 22A para falar com a Marinha",
+   "Colocar o rádio no modo de canais internacionais (INT)",
+   "Colocar o rádio no modo USA, que já inclui os canais internacionais",
+   "Usar o canal 9 para chamadas de rotina"
+  ],
+  "answer": 2,
+  "explanation": "Rádios americanos têm canais \"A\" diferentes da tabela internacional; no Brasil vale a tabela internacional (modo INT). Canal 9 e 22A são práticas dos EUA; o 70 não aceita voz. No modo USA alguns canais mudam de função em relação à tabela internacional; no Brasil o modo é INT.",
+  "tags": [
+   "canais",
+   "mundo"
+  ]
+ },
+ {
+  "id": "comunicacoes-q011",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-03-procedimentos",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Na fonia marítima, a palavra \"câmbio\" (over) significa:",
+  "options": [
+   "Aguarde um momento, que já respondo",
+   "Recebi sua mensagem",
+   "Vou cumprir a instrução",
+   "Encerrei a comunicação e não espero resposta",
+   "Terminei minha fala e aguardo resposta"
+  ],
+  "answer": 4,
+  "explanation": "Câmbio pede resposta. \"Terminado\" (out) encerra; \"recebido\" (roger) confirma recebimento; \"wilco\" indica que vai cumprir. Para pedir espera usa-se \"aguarde\" (stand by).",
+  "tags": [
+   "prowords"
+  ]
+ },
+ {
+  "id": "comunicacoes-q012",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-03-procedimentos",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Pelo alfabeto fonético internacional, o indicativo \"PQ\" é soletrado:",
+  "options": [
+   "Peter Queen",
+   "Paulo Queijo",
+   "Papa Kilo",
+   "Papa Quebec",
+   "Pedro Quebec"
+  ],
+  "answer": 3,
+  "explanation": "P = Papa, Q = Quebec. As palavras são padronizadas (Apêndice 14 do Regulamento de Radiocomunicações); improvisar nomes gera confusão. Kilo é a letra K. Pedro não é palavra do alfabeto fonético: P é Papa.",
+  "tags": [
+   "alfabeto"
+  ]
+ },
+ {
+  "id": "comunicacoes-q013",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-03-procedimentos",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "A sequência correta de uma chamada de rotina a uma marina é:",
+  "options": [
+   "Chamar no 16, identificar-se e conversar no próprio 16, se a conversa for curta",
+   "Transmitir a mensagem completa no 16 para que todos ouçam",
+   "Chamar no 13 e conversar nele",
+   "Chamar no 16 ou no canal da marina, identificar-se, combinar um canal de trabalho e conversar nele",
+   "Chamar no 70 por voz e aguardar"
+  ],
+  "answer": 3,
+  "explanation": "O 16 é para chamada curta; a conversa segue em canal de trabalho. O 70 não aceita voz e o 13 é para segurança da navegação entre navios. Mesmo curta, a conversa não fica no 16: combina-se um canal de trabalho.",
+  "tags": [
+   "rotina"
+  ]
+ },
+ {
+  "id": "comunicacoes-q014",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-03-procedimentos",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "O operador responde \"recebido\" (roger) a uma instrução. Isso significa que ele:",
+  "options": [
+   "Não entendeu e pede que se fale mais devagar",
+   "Pede que a mensagem seja repetida",
+   "Vai cumprir a instrução",
+   "Recebeu a mensagem, sem necessariamente concordar ou cumprir",
+   "Encerra a comunicação"
+  ],
+  "answer": 3,
+  "explanation": "Roger = recebido. Para \"vou cumprir\" usa-se wilco; para repetição, \"repita\" (say again); para encerrar, \"terminado\" (out). Para isso se pede \"fale mais devagar\"; roger só confirma o recebimento.",
+  "tags": [
+   "prowords"
+  ]
+ },
+ {
+  "id": "comunicacoes-q015",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-03-procedimentos",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Na sequência do alfabeto fonético, as letras W, X e Y correspondem a:",
+  "options": [
+   "Washington, Xavier, York",
+   "William, X-ray, Yoke",
+   "Whisky, Xerox, Yellow",
+   "Whiskey, X-ray, Yankee",
+   "Whiskey, X-ray, Yellow"
+  ],
+  "answer": 3,
+  "explanation": "Whiskey, X-ray, Yankee, conforme o alfabeto padronizado da UIT/ICAO. Y é Yankee; Yellow não faz parte do alfabeto.",
+  "tags": [
+   "alfabeto"
+  ]
+ },
+ {
+  "id": "comunicacoes-q016",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-04-socorro",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "A ordem de prioridade das mensagens radiotelefônicas, da maior para a menor, é:",
+  "options": [
+   "PAN PAN, MAYDAY, SÉCURITÉ",
+   "MAYDAY, SÉCURITÉ, PAN PAN",
+   "SÉCURITÉ, PAN PAN, MAYDAY",
+   "SÉCURITÉ, MAYDAY, PAN PAN",
+   "MAYDAY, PAN PAN, SÉCURITÉ"
+  ],
+  "answer": 4,
+  "explanation": "Socorro (MAYDAY) > urgência (PAN PAN) > segurança (SÉCURITÉ). Segurança é a menor das três prioridades, nunca a maior.",
+  "tags": [
+   "prioridade"
+  ]
+ },
+ {
+  "id": "comunicacoes-q017",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-04-socorro",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Uma lancha está com motor parado, à deriva a 5 milhas da costa, sem perigo imediato e com vento empurrando para o largo. O sinal adequado é:",
+  "options": [
+   "MAYDAY",
+   "PAN PAN",
+   "MAYDAY RELAY",
+   "SÉCURITÉ",
+   "SEELONCE MAYDAY"
+  ],
+  "answer": 1,
+  "explanation": "Há risco à segurança do barco, mas não perigo grave e iminente: urgência (PAN PAN). MAYDAY é para perigo grave e iminente; SÉCURITÉ para avisos de navegação ou meteorologia; MAYDAY RELAY é retransmissão por terceiro. SEELONCE MAYDAY impõe silêncio durante um socorro em andamento; não é chamada de quem precisa de ajuda.",
+  "tags": [
+   "pan-pan"
+  ]
+ },
+ {
+  "id": "comunicacoes-q018",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-04-socorro",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Para avisar as embarcações sobre um contêiner à deriva próximo à barra, o navegante deve usar:",
+  "options": [
+   "SÉCURITÉ, anunciado no 16 e lido em canal de trabalho",
+   "MAYDAY no 16",
+   "Chamada de rotina à marina",
+   "PAN PAN no 70",
+   "SÉCURITÉ, anunciado e lido inteiro no 70"
+  ],
+  "answer": 0,
+  "explanation": "Aviso de perigo à navegação é mensagem de segurança: SÉCURITÉ, com anúncio no 16 e texto num canal de trabalho. O 70 não aceita voz.",
+  "tags": [
+   "securite"
+  ]
+ },
+ {
+  "id": "comunicacoes-q019",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-04-socorro",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Na mensagem de socorro, após \"MAYDAY\" e a identificação, o elemento seguinte é:",
+  "options": [
+   "O tipo de embarcação",
+   "A natureza do perigo",
+   "A hora local",
+   "A posição",
+   "O número de pessoas a bordo"
+  ],
+  "answer": 3,
+  "explanation": "A ordem padronizada (MIPDANIO) é: MAYDAY, identificação, posição, natureza do perigo, assistência, número de pessoas, outras informações, câmbio. A posição vem primeiro porque, se a transmissão cair, é o dado mais valioso. A natureza do perigo vem logo depois da posição.",
+  "tags": [
+   "mayday"
+  ]
+ },
+ {
+  "id": "comunicacoes-q020",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-04-socorro",
+  "difficulty": 3,
+  "weight": 2,
+  "stem": "Um veleiro ouve um MAYDAY de uma lancha; a lancha não recebe resposta de ninguém e o veleiro está longe demais para ajudar. O veleiro deve:",
+  "options": [
+   "Transmitir MAYDAY em seu próprio nome",
+   "Transmitir um MAYDAY RELAY com as informações da lancha",
+   "Transmitir PAN PAN em nome da lancha",
+   "Enviar SEELONCE FEENEE",
+   "Manter silêncio para não interferir"
+  ],
+  "answer": 1,
+  "explanation": "MAYDAY RELAY é a retransmissão por quem não está em perigo, quando o barco em perigo não foi atendido ou não pode transmitir. Transmitir MAYDAY em nome próprio confundiria o SAR; SEELONCE FEENEE encerra o tráfego de socorro. PAN PAN rebaixaria um socorro a urgência; a retransmissão de socorro é MAYDAY RELAY.",
+  "tags": [
+   "mayday-relay"
+  ]
+ },
+ {
+  "id": "comunicacoes-q021",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-04-socorro",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "A expressão SEELONCE FEENEE significa:",
+  "options": [
+   "Tráfego restrito pode recomeçar",
+   "Fim do tráfego de socorro; o canal volta ao uso normal",
+   "Pedido de repetição",
+   "Silêncio imposto durante o socorro",
+   "Socorro retransmitido por uma terceira estação"
+  ],
+  "answer": 1,
+  "explanation": "SEELONCE MAYDAY/DISTRESS impõe silêncio; PRUDONCE libera tráfego restrito; SEELONCE FEENEE encerra o socorro. Socorro retransmitido por terceiro é MAYDAY RELAY.",
+  "tags": [
+   "silencio"
+  ]
+ },
+ {
+  "id": "comunicacoes-q022",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-05-dsc-gmdss",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Ao pressionar a tecla DISTRESS de um VHF com DSC, a embarcação:",
+  "options": [
+   "Envia um alerta digital no canal 16 com MMSI e posição, repetido automaticamente até confirmação",
+   "Transmite automaticamente uma mensagem de voz no 16",
+   "Ativa a EPIRB de bordo",
+   "Liga para o telefone 185",
+   "Envia um alerta digital no canal 70 com MMSI e posição, repetido automaticamente até confirmação"
+  ],
+  "answer": 4,
+  "explanation": "O DSC envia mensagem digital no 70 com MMSI e posição (se ligado ao GNSS) e repete a cada 3,5 a 4,5 minutos. Depois o operador deve transmitir o MAYDAY por voz no 16. O alerta DSC sai no 70, não no 16.",
+  "tags": [
+   "dsc"
+  ]
+ },
+ {
+  "id": "comunicacoes-q023",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-05-dsc-gmdss",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Para que o alerta DSC de socorro informe a posição automaticamente, é necessário que:",
+  "options": [
+   "O rádio esteja ligado a um receptor GNSS",
+   "O squelch esteja no mínimo",
+   "O rádio esteja em alta potência",
+   "O dual watch esteja ativado",
+   "O canal 16 esteja selecionado"
+  ],
+  "answer": 0,
+  "explanation": "A posição do alerta vem do GNSS conectado ao rádio. Sem ele, o alerta vai sem posição ou com posição digitada antiga. O canal selecionado não importa: o alerta sai sempre no 70, e a posição vem do GNSS.",
+  "tags": [
+   "dsc",
+   "gnss"
+  ]
+ },
+ {
+  "id": "comunicacoes-q024",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-05-dsc-gmdss",
+  "difficulty": 3,
+  "weight": 2,
+  "stem": "Após enviar por engano um alerta DSC de socorro, o procedimento correto é:",
+  "options": [
+   "Interromper o alerta e cancelá-lo por voz no 16 a todas as estações, informando MMSI e hora, e avisar o SALVAMAR",
+   "Aguardar a confirmação do alerta e só então explicar o engano",
+   "Enviar outro alerta DSC de socorro para anular o primeiro",
+   "Transmitir SEELONCE MAYDAY no 70",
+   "Desligar o rádio e não comentar o ocorrido"
+  ],
+  "answer": 0,
+  "explanation": "Cancela-se por voz no 16 (\"a todas as estações... cancelem meu alerta de socorro de [hora]\") e avisa-se o centro de salvamento. Outro alerta agravaria; o 70 não aceita voz. Esperar a confirmação mobiliza o SAR à toa: o cancelamento é imediato.",
+  "tags": [
+   "alarme-falso",
+   "dsc"
+  ]
+ },
+ {
+  "id": "comunicacoes-q025",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-05-dsc-gmdss",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "A área marítima A1 do GMDSS corresponde à região:",
+  "options": [
+   "Coberta por estação costeira de MF com DSC",
+   "Coberta por estação costeira de VHF com DSC",
+   "Polar, fora da cobertura dos satélites geoestacionários",
+   "Coberta por estação costeira de HF com DSC",
+   "Coberta por satélites geoestacionários Inmarsat"
+  ],
+  "answer": 1,
+  "explanation": "A1: VHF/DSC (~20–30 milhas). A2: MF/DSC. A3: Inmarsat (~70° N a 70° S). A4: o restante (polar). O HF/DSC serve às áreas A3 e A4; a A1 é a do VHF.",
+  "tags": [
+   "gmdss"
+  ]
+ },
+ {
+  "id": "comunicacoes-q026",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-05-dsc-gmdss",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Sobre a difusão de informações de segurança marítima na NAVAREA V (Brasil), é correto afirmar, conforme o relatório brasileiro à OHI de 2024:",
+  "options": [
+   "Não há serviço NAVTEX; os avisos são difundidos pelo SafetyNET e publicados pelo CHM",
+   "Os avisos são difundidos apenas pelo canal 70",
+   "O Brasil não emite avisos-rádio",
+   "Os avisos são difundidos por NAVTEX apenas no litoral sudeste",
+   "Todos os avisos são difundidos por NAVTEX em 518 kHz"
+  ],
+  "answer": 0,
+  "explanation": "O relatório da NAVAREA V informa que não há NAVTEX na área; avisos vão pelo SafetyNET (Inmarsat) e são publicados pelo CHM. O 70 é para DSC. Não há NAVTEX em nenhum trecho da NAVAREA V, segundo o relatório.",
+  "tags": [
+   "msi",
+   "navtex"
+  ]
+ },
+ {
+  "id": "comunicacoes-q027",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-06-renec-sar",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "No Brasil, o número de telefone para emergências marítimas e fluviais é:",
+  "options": [
+   "193",
+   "199",
+   "192",
+   "190",
+   "185"
+  ],
+  "answer": 4,
+  "explanation": "185 é o número da Marinha para emergências marítimas e fluviais, gratuito. 190 é a polícia, 193 os bombeiros e 192 o SAMU. 199 é a Defesa Civil.",
+  "tags": [
+   "185"
+  ]
+ },
+ {
+  "id": "comunicacoes-q028",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-06-renec-sar",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "A coordenação das operações de busca e salvamento marítimo no Brasil cabe:",
+  "options": [
+   "Às marinas e iates clubes",
+   "À Embratel",
+   "À Marinha do Brasil, por meio do SALVAMAR Brasil e dos SALVAMAR regionais",
+   "À ANATEL",
+   "Ao Corpo de Bombeiros, por meio do 193"
+  ],
+  "answer": 2,
+  "explanation": "O SAR marítimo é da Marinha (SALVAMAR Brasil no Comando de Operações Navais e SALVAMAR regionais nos Distritos Navais). A ANATEL regula o espectro; a RENEC/Embratel retransmite alertas. O 193 é dos bombeiros; a coordenação do SAR marítimo é da Marinha.",
+  "tags": [
+   "salvamar"
+  ]
+ },
+ {
+  "id": "comunicacoes-q029",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-06-renec-sar",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Segundo a DHN, o tráfego de segurança prestado pela RENEC inclui:",
+  "options": [
+   "Registro de EPIRB",
+   "Recepção gratuita de chamadas de perigo no canal 16 e em 4.125 kHz e difusão do Meteoromarinha e avisos-rádio",
+   "Somente ligações telefônicas pagas para terra",
+   "Coordenação das operações de busca e salvamento",
+   "Emissão de licença de estação de navio"
+  ],
+  "answer": 1,
+  "explanation": "A RENEC presta tráfego comercial pago e, em colaboração com a Marinha, tráfego de segurança gratuito: escuta de socorro (16 e 4.125 kHz) e difusão de meteorologia e avisos. Registro de EPIRB é no BRMCC; licença, na ANATEL. A coordenação do SAR é do SALVAMAR; a RENEC recebe e retransmite.",
+  "tags": [
+   "renec"
+  ]
+ },
+ {
+  "id": "comunicacoes-q030",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-06-renec-sar",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "O boletim Meteoromarinha é elaborado pelo:",
+  "options": [
+   "BRMCC",
+   "INPE",
+   "Centro de Hidrografia da Marinha (CHM)",
+   "SALVAMAR Brasil",
+   "INMET"
+  ],
+  "answer": 2,
+  "explanation": "O CHM elabora o Meteoromarinha para a METAREA V, duas vezes por dia, e os avisos-rádio náuticos. O INPE faz previsões do tempo, mas o Meteoromarinha é do CHM.",
+  "tags": [
+   "meteoromarinha"
+  ]
+ },
+ {
+  "id": "comunicacoes-q031",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-06-renec-sar",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Na navegação em HF, a frequência de socorro e chamada no Atlântico Sul indicada na NORMAM-211 é:",
+  "options": [
+   "156,8 MHz",
+   "4.125 kHz",
+   "2.182 kHz",
+   "6.215 kHz",
+   "8.291,1 kHz"
+  ],
+  "answer": 1,
+  "explanation": "A NORMAM-211 indica 4.125 kHz para chamada e escuta no Atlântico Sul. 2.182 kHz é a frequência clássica de socorro em MF; 8.291,1 kHz é apoio a regatas; 156,8 MHz é o canal 16 de VHF. 6.215 kHz é uma das frequências alternativas que a norma admite conforme a propagação, não a de chamada e escuta.",
+  "tags": [
+   "hf"
+  ]
+ }
+]

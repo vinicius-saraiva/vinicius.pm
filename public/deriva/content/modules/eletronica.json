@@ -1,0 +1,1756 @@
+{
+  "id": "eletronica",
+  "title": "GNSS, radar, ecobatímetro, AIS e EPIRB",
+  "summary": "Como funcionam e como se usam os equipamentos eletrônicos de bordo: posição por satélite, radar, ecobatímetro, AIS e radiobalizas. Cai em contas simples (tempo de eco, horizonte radar, ETA) e em perguntas de conceito e limitação.",
+  "syllabus": [
+    "4. Operação dos sistemas de navegação por satélite (GNSS/DGNSS).",
+    "9. Conceitos básicos de funcionamento e utilização do radar na navegação.",
+    "10. Conceitos básicos de funcionamento e utilização do ecobatímetro.",
+    "14. Conhecimento básico do funcionamento do EPIRB e AIS."
+  ],
+  "lessons": [
+    {
+      "id": "eletronica-01-gnss-principio",
+      "title": "GNSS: como o receptor calcula a posição",
+      "minutes": 9,
+      "objectives": [
+        "Explicar a posição por trilateração com pseudodistâncias",
+        "Saber por que são necessários ao menos 4 satélites",
+        "Distinguir GPS, GLONASS, Galileo e BeiDou e os três segmentos do sistema"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**GNSS** (*Global Navigation Satellite System*) é o nome genérico dos sistemas de navegação por satélite. O GPS americano é o mais conhecido, mas o receptor moderno do seu barco quase sempre usa várias constelações ao mesmo tempo. O programa do Mestre-Amador pede a \"operação dos sistemas de navegação por satélite (GNSS/DGNSS)\": entender o princípio ajuda a saber quando confiar e quando desconfiar da tela."
+        },
+        {
+          "type": "h",
+          "text": "Distância a partir do tempo"
+        },
+        {
+          "type": "p",
+          "text": "Cada satélite transmite continuamente um sinal de rádio com a hora exata da transmissão (marcada por relógios atômicos) e a sua própria posição na órbita (as *efemérides*). O receptor mede quanto tempo o sinal levou para chegar e multiplica pela velocidade da luz. O resultado é a distância ao satélite."
+        },
+        {
+          "type": "formula",
+          "text": "distância = c × t   (c ≈ 300 000 km/s)",
+          "caption": "O sinal de um satélite GPS a cerca de 20 200 km leva só uns 0,067 s para chegar."
+        },
+        {
+          "type": "p",
+          "text": "Uma distância a um satélite coloca você em algum ponto de uma esfera centrada nele. Duas esferas se cortam num círculo; três esferas se cortam em dois pontos, um deles absurdo (no espaço ou dentro da Terra). É a **trilateração**: posição por distâncias, e não por ângulos como na marcação visual."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"51\" y=\"25\" width=\"18\" height=\"10\" rx=\"0\" fill=\"var(--fig-muted)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><line x1=\"43\" y1=\"30\" x2=\"51\" y2=\"30\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"69\" y1=\"30\" x2=\"77\" y2=\"30\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><rect x=\"151\" y=\"13\" width=\"18\" height=\"10\" rx=\"0\" fill=\"var(--fig-muted)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><line x1=\"143\" y1=\"18\" x2=\"151\" y2=\"18\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"169\" y1=\"18\" x2=\"177\" y2=\"18\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><rect x=\"253\" y=\"29\" width=\"18\" height=\"10\" rx=\"0\" fill=\"var(--fig-muted)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><line x1=\"245\" y1=\"34\" x2=\"253\" y2=\"34\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"271\" y1=\"34\" x2=\"279\" y2=\"34\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><circle cx=\"60\" cy=\"30\" r=\"159.45218719101973\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"60\" y1=\"35\" x2=\"165\" y2=\"150\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"2 3\"/><circle cx=\"160\" cy=\"18\" r=\"132.09466302617983\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"160\" y1=\"23\" x2=\"165\" y2=\"150\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"2 3\"/><circle cx=\"262\" cy=\"34\" r=\"151.21177202850313\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"262\" y1=\"39\" x2=\"165\" y2=\"150\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"2 3\"/><circle cx=\"165\" cy=\"150\" r=\"5\" fill=\"var(--fig-accent)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><text x=\"175\" y=\"170\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">posição</text><text x=\"160\" y=\"195\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">cada esfera: distância = c × tempo de trânsito</text><text x=\"60\" y=\"15\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">sat. 1</text><text x=\"200\" y=\"12\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">sat. 2</text><text x=\"262\" y=\"19\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">sat. 3</text></svg>",
+          "caption": "Trilateração: cada satélite define uma esfera de distância; a posição está na interseção.",
+          "alt": "Três satélites no alto, cada um com um círculo tracejado de raio igual à distância até o barco; os círculos se cruzam no ponto da posição."
+        },
+        {
+          "type": "h",
+          "text": "Por que quatro satélites"
+        },
+        {
+          "type": "p",
+          "text": "O relógio do receptor é barato, de quartzo, e não está sincronizado com os relógios atômicos dos satélites. Um erro de apenas 1 microssegundo vira cerca de 300 m de erro de distância. Por isso a distância medida chama-se **pseudodistância** (*pseudorange*): ela contém o erro do relógio do receptor."
+        },
+        {
+          "type": "p",
+          "text": "O receptor resolve isso tratando o erro do seu relógio como uma quarta incógnita. São quatro incógnitas (latitude, longitude, altitude e erro de relógio), logo são necessárias **quatro pseudodistâncias**, ou seja, no mínimo **4 satélites** para uma posição 3D. Com mais satélites, o receptor faz um ajuste e melhora a precisão."
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "Decore",
+          "text": "Posição GNSS = trilateração por pseudodistâncias. Mínimo de **4 satélites** para posição tridimensional e correção do relógio do receptor. Com 3 satélites, só posição 2D, fixando a altitude (no mar, o nível do mar)."
+        },
+        {
+          "type": "example",
+          "title": "Erro de relógio em metros",
+          "given": [
+            "Erro de sincronismo do receptor: 1 µs (0,000 001 s)",
+            "c ≈ 299 792 km/s"
+          ],
+          "steps": [
+            "Erro de distância = c × Δt",
+            "= 299 792 458 m/s × 0,000 001 s",
+            "≈ 300 m"
+          ],
+          "answer": "Cerca de 300 m por microssegundo. Por isso o erro do relógio precisa ser calculado como incógnita."
+        },
+        {
+          "type": "h",
+          "text": "Os três segmentos"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Segmento espacial**: os satélites. O GPS tem cerca de 31 satélites operacionais em órbitas médias (~20 200 km), em 6 planos orbitais, com período de quase 12 horas.",
+            "**Segmento de controle**: estações em terra que rastreiam os satélites, corrigem órbitas e relógios e enviam novas efemérides.",
+            "**Segmento do usuário**: o seu receptor, que só recebe. GNSS não transmite nada a partir do barco, por isso funciona com qualquer número de usuários."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "As constelações"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Sistema",
+            "Operador",
+            "Observação"
+          ],
+          "rows": [
+            [
+              "GPS",
+              "EUA",
+              "O primeiro e a referência; datum WGS-84"
+            ],
+            [
+              "GLONASS",
+              "Rússia",
+              "Órbita ~19 100 km; boa cobertura em altas latitudes"
+            ],
+            [
+              "Galileo",
+              "União Europeia",
+              "Civil; também retransmite alertas de balizas 406 MHz (link de retorno)"
+            ],
+            [
+              "BeiDou",
+              "China",
+              "Constelação global com satélites MEO, GEO e IGSO"
+            ]
+          ],
+          "caption": "Receptores multiconstelação veem mais satélites e têm melhor geometria."
+        },
+        {
+          "type": "p",
+          "text": "Para o navegante, a vantagem prática de várias constelações é ter mais satélites à vista, inclusive quando o costão, a ilha ou o mastro bloqueia parte do céu. A posição fica mais estável e o HDOP (próxima lição) melhora."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Nomes que você vai ver no manual",
+          "text": "Manuais em inglês usam *fix* (posição), *2D/3D fix*, *satellites in view* e *in use*. Alguns receptores mostram \"GPS\" mesmo quando usam GLONASS e Galileo junto. O GPS também tem a sigla oficial NAVSTAR. A Índia (NavIC) e o Japão (QZSS) têm sistemas regionais que não cobrem o Brasil.",
+          "country": "US"
+        },
+        {
+          "type": "h",
+          "text": "O que a posição GNSS é e o que não é"
+        },
+        {
+          "type": "p",
+          "text": "A posição é calculada no sistema geodésico do GNSS (WGS-84 para o GPS). Ela é tão boa quanto a geometria dos satélites, o estado dos sinais e a configuração do receptor. A agulha e o odômetro continuam necessários: o GNSS não dá a proa do barco quando ele está parado, e perde o sinal por pane elétrica, antena avariada ou interferência."
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "title": "Como cai",
+          "text": "A prova gosta de perguntar o número mínimo de satélites (4 para posição 3D), o princípio (medida de tempo de trânsito, logo de distância) e o nome do sistema dos EUA (GPS/NAVSTAR) versus o russo (GLONASS) e o europeu (Galileo)."
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "Pegadinha",
+          "text": "Não confunda trilateração (distâncias) com triangulação (ângulos). O GNSS não mede ângulos aos satélites."
+        }
+      ],
+      "keyPoints": [
+        "O receptor mede o tempo de trânsito do sinal e calcula a distância (c × t).",
+        "A distância contém o erro do relógio do receptor: é uma pseudodistância.",
+        "Quatro incógnitas (lat, long, alt, relógio) exigem no mínimo 4 satélites.",
+        "Constelações: GPS (EUA), GLONASS (Rússia), Galileo (UE), BeiDou (China).",
+        "Segmentos: espacial, de controle e do usuário; o receptor só recebe."
+      ],
+      "sources": [
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. III (navegação eletrônica e radar)",
+          "author": "Altineu Pires Miguens (DHN)",
+          "country": "BR"
+        },
+        {
+          "title": "The American Practical Navigator (Bowditch), Pub. 9",
+          "author": "NGA",
+          "country": "US",
+          "url": "https://msi.nga.mil/Publications/APN"
+        },
+        {
+          "title": "GPS Accuracy",
+          "author": "GPS.gov (governo dos EUA)",
+          "country": "US",
+          "url": "https://www.gps.gov/systems/gps/performance/accuracy/"
+        }
+      ]
+    },
+    {
+      "id": "eletronica-02-gnss-precisao",
+      "title": "Precisão do GNSS, DGNSS, SBAS e datum",
+      "minutes": 10,
+      "objectives": [
+        "Listar as fontes de erro do GNSS e interpretar o HDOP",
+        "Explicar o princípio do DGNSS e do SBAS e a situação no Brasil",
+        "Evitar o erro clássico de datum ao plotar posições na carta"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Um receptor moderno costuma dar posições com erro de poucos metros. Isso é muito melhor do que a carta em várias áreas da costa. O perigo está justamente aí: a posição é precisa, mas pode estar num sistema de referência diferente do da carta, ou degradada por geometria ruim sem que o navegante perceba."
+        },
+        {
+          "type": "h",
+          "text": "Fontes de erro"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Ionosfera e troposfera**: o sinal atrasa ao atravessar a atmosfera. É o maior erro natural para receptores de uma frequência.",
+            "**Erros de órbita e de relógio do satélite**: pequenos, corrigidos pelo segmento de controle.",
+            "**Multicaminho**: o sinal chega refletido em superestrutura, mastro, costão ou casco de navio próximo.",
+            "**Ruído do receptor** e antena mal instalada (à sombra do mastro ou do radar).",
+            "**Geometria dos satélites** (DOP): multiplica todos os erros acima.",
+            "**Interferência e bloqueio** (*jamming*) e falsificação de sinal (*spoofing*): ocorrem em algumas regiões do mundo e mostram que o GNSS pode falhar sem aviso."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "dica",
+          "title": "Disponibilidade seletiva",
+          "text": "Até maio de 2000 os EUA degradavam de propósito o sinal civil do GPS (*Selective Availability*), com erros de 100 m. Hoje isso não existe mais, e livros antigos que falam em \"precisão de 100 m\" estão desatualizados."
+        },
+        {
+          "type": "h",
+          "text": "HDOP: a geometria importa"
+        },
+        {
+          "type": "p",
+          "text": "**DOP** (*Dilution of Precision*) é um número que diz quanto a geometria dos satélites amplia o erro das medidas. **HDOP** é a diluição horizontal, a que interessa no mar. Satélites espalhados pelo céu cortam as linhas de posição em ângulos abertos e dão HDOP baixo. Satélites agrupados numa parte do céu cortam em ângulo fechado e dão HDOP alto."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"4\" y=\"36\" width=\"12\" height=\"8\" rx=\"0\" fill=\"var(--fig-muted)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><line x1=\"10\" y1=\"44\" x2=\"80\" y2=\"130\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"2 3\"/><rect x=\"144\" y=\"36\" width=\"12\" height=\"8\" rx=\"0\" fill=\"var(--fig-muted)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><line x1=\"150\" y1=\"44\" x2=\"80\" y2=\"130\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"2 3\"/><path d=\"M70 130 L80 120 L90 130 L80 140 Z\" fill=\"var(--fig-accent)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><text x=\"80\" y=\"192\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">HDOP baixo (bom)</text><rect x=\"220\" y=\"36\" width=\"12\" height=\"8\" rx=\"0\" fill=\"var(--fig-muted)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><line x1=\"226\" y1=\"44\" x2=\"240\" y2=\"130\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"2 3\"/><rect x=\"248\" y=\"36\" width=\"12\" height=\"8\" rx=\"0\" fill=\"var(--fig-muted)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><line x1=\"254\" y1=\"44\" x2=\"240\" y2=\"130\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"2 3\"/><path d=\"M236 85 L244 85 L244 175 L236 175 Z\" fill=\"var(--fig-accent)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><text x=\"240\" y=\"192\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">HDOP alto (ruim)</text><line x1=\"160\" y1=\"20\" x2=\"160\" y2=\"180\" stroke=\"var(--fig-line)\" stroke-width=\"1\" fill=\"none\"/><text x=\"80\" y=\"20\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">satélites espalhados</text><text x=\"240\" y=\"20\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">satélites agrupados</text></svg>",
+          "caption": "HDOP: com satélites espalhados, a área de incerteza é pequena; agrupados, ela se alonga.",
+          "alt": "Dois painéis. À esquerda, dois satélites afastados com área de erro pequena em losango. À direita, dois satélites juntos com área de erro alongada."
+        },
+        {
+          "type": "formula",
+          "text": "erro de posição ≈ HDOP × erro da medida (UERE)",
+          "caption": "HDOP 1 a 2: excelente. Acima de 4 a 5: desconfie."
+        },
+        {
+          "type": "example",
+          "title": "Estimando o erro",
+          "given": [
+            "Erro típico de cada pseudodistância (UERE): 4 m",
+            "HDOP mostrado no receptor: 1,5"
+          ],
+          "steps": [
+            "Erro horizontal ≈ HDOP × UERE",
+            "≈ 1,5 × 4 m = 6 m"
+          ],
+          "answer": "Cerca de 6 m. Se o HDOP subir para 3,0, o mesmo erro de medida vira cerca de 12 m."
+        },
+        {
+          "type": "p",
+          "text": "É a mesma lógica das marcações visuais: duas marcações cruzando a 90° dão posição melhor que duas cruzando a 20°."
+        },
+        {
+          "type": "h",
+          "text": "Precisão anunciada"
+        },
+        {
+          "type": "p",
+          "text": "O padrão de desempenho do serviço civil do GPS garante erros horizontais da ordem de poucos metros em 95% do tempo, e receptores multiconstelação costumam ficar abaixo disso em céu aberto. Para a navegação costeira isso basta, desde que a carta esteja no mesmo datum."
+        },
+        {
+          "type": "h",
+          "text": "DGNSS: correção diferencial"
+        },
+        {
+          "type": "p",
+          "text": "Uma **estação de referência** em terra, de posição conhecida com exatidão, recebe os mesmos satélites e compara a posição calculada com a verdadeira. A diferença é transmitida aos usuários próximos como correção. Como os erros atmosféricos são quase iguais para receptores na mesma região, a correção remove boa parte deles e o erro cai para 1 a 3 m."
+        },
+        {
+          "type": "p",
+          "text": "No Brasil, a Marinha instalou estações de referência DGPS usando as portadoras de alguns **radiofaróis marítimos** (faixa de MF). A lista oficial e a situação de cada estação estão na **Lista de Auxílios-Rádio** do CHM e nos Avisos aos Navegantes; notícias da DHN registram radiofaróis com DGPS que ficaram inoperantes e foram restabelecidos. Para usar, o receptor precisa de uma entrada para receptor de radiofarol (*beacon receiver*), item pouco comum em barcos de recreio."
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "Confirme antes de contar com o DGPS",
+          "text": "Não presuma que há sinal DGPS na sua área. Consulte a Lista de Auxílios-Rádio e os Avisos aos Navegantes em vigor: estações podem estar inoperantes por avaria ou terem sido desativadas."
+        },
+        {
+          "type": "h",
+          "text": "SBAS"
+        },
+        {
+          "type": "p",
+          "text": "**SBAS** (*Satellite-Based Augmentation System*) leva a correção diferencial por satélites geoestacionários, na mesma frequência do GPS. Exemplos: WAAS (América do Norte), EGNOS (Europa), MSAS (Japão), GAGAN (Índia). Muitos receptores náuticos mostram \"WAAS\" ou \"D\" quando recebem correção. No Brasil não há SBAS operacional para o navegante até a data desta lição; um \"D\" na tela pode significar correção de um SBAS de outra região, de valor duvidoso aqui."
+        },
+        {
+          "type": "h",
+          "text": "Datum: o erro clássico"
+        },
+        {
+          "type": "p",
+          "text": "A latitude e a longitude só fazem sentido referidas a um **datum geodésico**. O GPS calcula em **WGS-84**. As cartas brasileiras atuais usam **SIRGAS 2000**, que para fins de navegação coincide com o WGS-84. Cartas antigas usam **Córrego Alegre** ou **SAD-69**, com diferenças que podem passar de 50 m."
+        },
+        {
+          "type": "p",
+          "text": "O erro clássico: plotar a posição do GPS (WGS-84) numa carta em outro datum sem aplicar a correção indicada na própria carta, ou deixar o receptor configurado num datum diferente do da carta. A posição parece perfeita e está deslocada dezenas de metros, o suficiente para encostar numa laje."
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "Regra prática",
+          "text": "Leia o datum no título da carta. Configure o receptor no mesmo datum ou aplique a nota \"Posições obtidas por satélite\" da carta. Não confunda com o **nível de redução**, que é o datum vertical das profundidades (lição de ecobatímetro e módulo de marés)."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "UKHO e NOAA",
+          "text": "As cartas do Almirantado britânico trazem a nota *Satellite-Derived Positions* com o deslocamento em minutos para levar uma posição WGS-84 à carta. A NOAA usa NAD-83, praticamente igual ao WGS-84. A ideia é a mesma: o datum da posição e o da carta precisam bater.",
+          "country": "UK"
+        }
+      ],
+      "keyPoints": [
+        "Maiores erros: atmosfera, multicaminho e geometria ruim (HDOP alto).",
+        "Erro ≈ HDOP × erro de medida; HDOP baixo (1–2) é bom.",
+        "DGNSS: estação de referência em posição conhecida transmite correções; no Brasil via radiofaróis, confira a Lista de Auxílios-Rádio.",
+        "SBAS (WAAS, EGNOS) usa satélites geoestacionários; não há SBAS operacional no Brasil.",
+        "GPS usa WGS-84; confira o datum da carta (SIRGAS 2000 ≈ WGS-84; Córrego Alegre e SAD-69 diferem)."
+      ],
+      "sources": [
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. III (navegação eletrônica e radar)",
+          "author": "Altineu Pires Miguens (DHN)",
+          "country": "BR"
+        },
+        {
+          "title": "Lista de Auxílios-Rádio (DGPS, radiofaróis, estações costeiras)",
+          "author": "Centro de Hidrografia da Marinha / DHN",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/chm"
+        },
+        {
+          "title": "GPS Accuracy",
+          "author": "GPS.gov (governo dos EUA)",
+          "country": "US",
+          "url": "https://www.gps.gov/systems/gps/performance/accuracy/"
+        },
+        {
+          "title": "The American Practical Navigator (Bowditch), Pub. 9",
+          "author": "NGA",
+          "country": "US",
+          "url": "https://msi.nga.mil/Publications/APN"
+        }
+      ]
+    },
+    {
+      "id": "eletronica-03-gnss-operacao",
+      "title": "Operando o receptor GNSS a bordo",
+      "minutes": 11,
+      "objectives": [
+        "Usar waypoints, rotas e GOTO",
+        "Ler COG, SOG, BRG, DTG, XTE, TTG e ETA e distinguir COG/SOG de proa e velocidade na água",
+        "Usar MOB e alarme de fundeio e saber o que não confiar ao GNSS"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Na prova e no mar, o que importa é ler a tela do receptor sem confusão. Os aparelhos usam siglas em inglês. Esta lição traduz cada uma e mostra como elas se relacionam com a navegação estimada que você faz na carta."
+        },
+        {
+          "type": "h",
+          "text": "Waypoints, rotas e GOTO"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Waypoint (WP)**: ponto com coordenadas gravadas, como a entrada de um canal ou o través de uma ponta.",
+            "**Rota**: sequência ordenada de waypoints; o receptor passa ao próximo quando você chega a cada um.",
+            "**GOTO**: navegação direta da posição atual a um único waypoint."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "Waypoint em cima do perigo",
+          "text": "Nunca coloque um waypoint sobre uma boia, farolete ou laje. Com o piloto automático acoplado, o barco vai exatamente até ele. Coloque o waypoint em águas livres, a uma distância segura do auxílio, e confira na carta se a perna inteira passa longe de perigos."
+        },
+        {
+          "type": "h",
+          "text": "As siglas da tela"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Sigla",
+            "Nome",
+            "O que é"
+          ],
+          "rows": [
+            [
+              "COG",
+              "Course Over Ground",
+              "Rumo no fundo: direção real do movimento"
+            ],
+            [
+              "SOG",
+              "Speed Over Ground",
+              "Velocidade no fundo"
+            ],
+            [
+              "BRG",
+              "Bearing",
+              "Marcação verdadeira do waypoint"
+            ],
+            [
+              "DTG",
+              "Distance To Go",
+              "Distância até o waypoint"
+            ],
+            [
+              "XTE",
+              "Cross Track Error",
+              "Afastamento lateral da derrota planejada"
+            ],
+            [
+              "TTG",
+              "Time To Go",
+              "Tempo para chegar (DTG ÷ SOG)"
+            ],
+            [
+              "ETA",
+              "Estimated Time of Arrival",
+              "Hora estimada de chegada"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "Sigla",
+            "Inglês",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "CTS",
+              "Course To Steer",
+              "Rumo a governar: o receptor calcula para seguir ou voltar à derrota até o waypoint"
+            ],
+            [
+              "HDG",
+              "Heading",
+              "Proa: para onde o barco aponta. Vem da agulha ou de bússola eletrônica, não do GNSS"
+            ],
+            [
+              "WPT",
+              "Waypoint",
+              "Ponto gravado de destino ou de passagem"
+            ],
+            [
+              "UTC",
+              "Coordinated Universal Time",
+              "Tempo universal coordenado (hora de Greenwich). Brasília = UTC − 3"
+            ],
+            [
+              "HDOP",
+              "Horizontal Dilution Of Precision",
+              "Fator de qualidade da geometria; quanto menor, melhor (lição 02)"
+            ],
+            [
+              "MOB",
+              "Man Overboard",
+              "Homem ao mar: grava a posição da queda"
+            ]
+          ],
+          "caption": "Outras siglas que aparecem na tela e na prova. Alguns receptores mostram TRK (track) no lugar de COG."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"30\" y1=\"170\" x2=\"290\" y2=\"40\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><circle cx=\"30\" cy=\"170\" r=\"5\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><circle cx=\"290\" cy=\"40\" r=\"5\" fill=\"var(--fig-accent)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><text x=\"20\" y=\"190\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">WP anterior</text><text x=\"300\" y=\"30\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">WP destino</text><line x1=\"137.3312629199899\" y1=\"116.33436854000504\" x2=\"123.02042786399126\" y2=\"87.71269842800774\" stroke=\"var(--fig-red)\" stroke-width=\"1.5\" fill=\"none\" stroke-dasharray=\"3 2\"/><text x=\"122.17584539199058\" y=\"108.02353348400639\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-red)\" font-weight=\"600\">XTE</text><line x1=\"123.02042786399126\" y1=\"87.71269842800774\" x2=\"290\" y2=\"40\" stroke=\"var(--fig-accent)\" stroke-width=\"1.2\" fill=\"none\" stroke-dasharray=\"5 3\"/><polygon points=\"290.0,40.0 284.5,44.4 283.1,39.2\" fill=\"var(--fig-accent)\" stroke=\"none\" stroke-width=\"1\"/><text x=\"205\" y=\"128\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-accent)\" font-weight=\"600\">BRG / DTG</text><line x1=\"123.02042786399126\" y1=\"87.71269842800774\" x2=\"153.02042786399124\" y2=\"37.71269842800774\" stroke=\"var(--fig-muted)\" stroke-width=\"1.5\" fill=\"none\"/><polygon points=\"153.0,37.7 152.0,44.6 147.4,41.8\" fill=\"var(--fig-muted)\" stroke=\"none\" stroke-width=\"1\"/><line x1=\"123.02042786399126\" y1=\"87.71269842800774\" x2=\"173.02042786399124\" y2=\"52.71269842800774\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"173.0,52.7 169.3,58.6 166.2,54.2\" fill=\"var(--fig-ink)\" stroke=\"none\" stroke-width=\"1\"/><text x=\"133.02042786399124\" y=\"32.71269842800774\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">proa (HDG)</text><text x=\"178.02042786399124\" y=\"59.71269842800774\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">COG/SOG</text><polygon points=\"123,82 118,94 128,94\" fill=\"var(--fig-ink)\" stroke=\"none\" stroke-width=\"1\"/></svg>",
+          "caption": "XTE é a distância lateral à perna planejada. BRG e DTG apontam do barco ao waypoint. A proa difere do COG por causa de corrente e vento.",
+          "alt": "Linha da perna entre dois waypoints; o barco está fora dela, com um traço marcado XTE; seta tracejada do barco ao waypoint de destino marcada BRG/DTG; duas setas no barco, proa e COG, em direções diferentes."
+        },
+        {
+          "type": "h",
+          "text": "COG/SOG não são proa e velocidade"
+        },
+        {
+          "type": "p",
+          "text": "O GNSS mede o deslocamento do barco em relação ao fundo. A agulha mede para onde a proa aponta, e o odômetro de superfície mede a velocidade em relação à água. A diferença entre eles é exatamente o efeito de **corrente** e **vento** (caimento e abatimento) que você calcula no triângulo de velocidades."
+        },
+        {
+          "type": "example",
+          "title": "Proa e COG diferentes",
+          "given": [
+            "Proa verdadeira 000°, velocidade na água 6,0 nós",
+            "Corrente para 090° com 2,0 nós"
+          ],
+          "steps": [
+            "Some os vetores: norte 6,0 e leste 2,0",
+            "SOG = √(6,0² + 2,0²) = 6,3 nós",
+            "COG = arctg(2,0 / 6,0) = 018°"
+          ],
+          "answer": "O receptor mostra COG 018° e SOG 6,3 nós, enquanto a agulha mostra 000°. A diferença de 18° é o caimento causado pela corrente."
+        },
+        {
+          "type": "callout",
+          "variant": "dica",
+          "title": "Use isso a seu favor",
+          "text": "Comparar COG com a proa e SOG com o odômetro dá, em tempo real, a corrente que está atuando. É a mesma conta do triângulo de correntes, feita ao contrário."
+        },
+        {
+          "type": "p",
+          "text": "Com o barco parado ou muito lento, o COG fica instável e sem significado: o receptor não sabe para onde a proa aponta. Alguns aparelhos mostram \"proa\" vinda de uma bússola eletrônica; confira na configuração qual sensor está sendo exibido."
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "COG, proa e CTS não são a mesma coisa",
+          "text": "**COG** é para onde o barco está indo sobre o fundo; a **proa** (HDG) é para onde ele aponta; o **CTS** é para onde o receptor sugere ir para seguir ou voltar à derrota. Na maioria dos receptores o CTS é um rumo no fundo: compare-o com o COG, não com a agulha. Com corrente de través, para o COG igualar o CTS a proa precisa ficar um pouco para o lado de onde vem a corrente. Na prova, CTS = rumo a governar (ou \"rumo a navegar\")."
+        },
+        {
+          "type": "h",
+          "text": "Tempo e hora de chegada"
+        },
+        {
+          "type": "formula",
+          "text": "TTG = DTG ÷ SOG      ETA = hora atual + TTG"
+        },
+        {
+          "type": "example",
+          "title": "Calculando a ETA",
+          "given": [
+            "DTG = 18,0 milhas",
+            "SOG = 6,0 nós",
+            "Hora atual: 14h20"
+          ],
+          "steps": [
+            "TTG = 18,0 ÷ 6,0 = 3,0 h",
+            "ETA = 14h20 + 3h00 = 17h20"
+          ],
+          "answer": "ETA 17h20. Se a corrente virar e a SOG cair, a ETA muda: ela é sempre baseada na SOG do momento."
+        },
+        {
+          "type": "h",
+          "text": "Funções de segurança"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**MOB** (*Man Overboard*): uma tecla grava a posição no instante da queda e passa a mostrar BRG e DTG até ela. Aperte imediatamente; a correnteza continua levando a pessoa, mas a posição inicial é o ponto de partida da busca.",
+            "**Alarme de fundeio** (*anchor watch/drag alarm*): você define um raio; se o barco sair dele, o alarme soa. Escolha o raio considerando o filame e o giro do barco.",
+            "**Alarme de XTE**: avisa quando o barco sai da faixa lateral permitida.",
+            "**Alarme de chegada**: soa ao entrar num raio do waypoint."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "O que não confiar ao GNSS"
+        },
+        {
+          "type": "p",
+          "text": "O GNSS é um **auxílio à navegação**. A NORMAM-211 exige, para embarcações de médio porte na navegação costeira, um aparelho GNSS, mas continua exigindo agulha magnética e cartas a bordo. O receptor pode estar em datum errado, com HDOP ruim, com antena desconectada (mostrando a última posição congelada) ou sob interferência."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Cruze sempre com marcações visuais, radar e profundidade do ecobatímetro.",
+            "Anote posição, hora, rumo e velocidade no diário em intervalos regulares, para poder continuar por estima se a tela apagar.",
+            "Desconfie de mudanças bruscas de posição ou de SOG.",
+            "Tenha um segundo receptor independente (o portátil ou o celular com bateria própria); a NORMAM recomenda fonte independente para navegação oceânica."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "NORMAM-211 (ed. 2023)",
+          "text": "Embarcações de médio porte e de grande porte: 1 aparelho GNSS na navegação costeira e 2 na oceânica, recomendado que um tenha fonte de energia independente. Confirme na versão vigente da norma."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "RYA: \"garbage in, garbage out\"",
+          "text": "A RYA ensina a checar cada waypoint digitado contra a carta, porque um dígito trocado (S por N, 043 por 034) leva o barco para outro lugar com total confiança. Ela recomenda ainda o *ladder of safety*: plotar a posição GNSS na carta de papel a cada hora.",
+          "country": "UK"
+        }
+      ],
+      "keyPoints": [
+        "Waypoint nunca em cima de perigo; confira a perna inteira na carta.",
+        "COG/SOG são em relação ao fundo; proa e velocidade na água vêm da agulha e do odômetro.",
+        "XTE = afastamento lateral da derrota; BRG/DTG = direção e distância ao waypoint.",
+        "TTG = DTG ÷ SOG; ETA = hora atual + TTG.",
+        "MOB grava a posição da queda; alarme de fundeio avisa quando o barco garra.",
+        "GNSS é auxílio: cruze com visual, radar e profundidade.",
+        "CTS = rumo a governar para seguir ou voltar à derrota; compare-o com o COG, não com a proa da agulha."
+      ],
+      "sources": [
+        {
+          "title": "NORMAM-211/DPC — Atividades de Esporte e Recreio (ed. 2023), cap. 4",
+          "author": "Diretoria de Portos e Costas",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dpc/normas"
+        },
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. III (navegação eletrônica e radar)",
+          "author": "Altineu Pires Miguens (DHN)",
+          "country": "BR"
+        },
+        {
+          "title": "RYA Radar Handbook e RYA VHF Handbook",
+          "author": "Royal Yachting Association",
+          "country": "UK",
+          "url": "https://www.rya.org.uk"
+        },
+        {
+          "title": "GPS 75 Owner's Manual: steering guidance (CTS, course to steer)",
+          "author": "Garmin",
+          "country": "US",
+          "url": "https://www.manualslib.com/manual/56221/Garmin-Gps-75.html?page=59"
+        },
+        {
+          "title": "GNX Wind: Steer-Pilot Mode with the BTW or CTS setting",
+          "author": "Garmin",
+          "country": "US",
+          "url": "https://www8.garmin.com/manuals/webhelp/gnxwind/EN-US/GUID-28C45A43-01CF-49FD-A79E-D9FB02EF35B7.html"
+        }
+      ]
+    },
+    {
+      "id": "eletronica-04-radar-principio",
+      "title": "Radar: princípio, componentes e alcance",
+      "minutes": 10,
+      "objectives": [
+        "Calcular distância a partir do tempo de eco",
+        "Distinguir bandas X e S",
+        "Calcular o horizonte radar e entender discriminação em distância e em marcação"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Radar** vem de *Radio Detection And Ranging*. A antena gira e emite pulsos curtos de micro-ondas. Quando um pulso encontra um alvo, parte da energia volta como **eco**. O aparelho mede o tempo entre a emissão e o retorno e a direção da antena naquele instante. Tempo dá distância; direção da antena dá marcação."
+        },
+        {
+          "type": "formula",
+          "text": "d = c × t ÷ 2",
+          "caption": "Divide-se por 2 porque o pulso vai e volta."
+        },
+        {
+          "type": "example",
+          "title": "Distância pelo tempo de eco",
+          "given": [
+            "Tempo de ida e volta: 74,1 µs",
+            "c = 299 792 458 m/s; 1 milha = 1 852 m"
+          ],
+          "steps": [
+            "d = 299 792 458 × 0,0000741 ÷ 2",
+            "d ≈ 11 107 m",
+            "11 107 ÷ 1 852 ≈ 6,0 milhas"
+          ],
+          "answer": "O alvo está a cerca de 6,0 milhas. Uma milha corresponde a cerca de 12,36 µs de ida e volta."
+        },
+        {
+          "type": "h",
+          "text": "Componentes"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Transmissor** (magnetron ou estado sólido): gera os pulsos.",
+            "**Antena** (radome ou barra aberta): concentra o feixe e gira, normalmente a 24 rpm.",
+            "**Duplexador**: alterna a antena entre transmitir e receber.",
+            "**Receptor**: amplifica os ecos fracos.",
+            "**Unidade de apresentação** (tela PPI, *Plan Position Indicator*): mostra os ecos em escala, com o próprio barco no centro (ou deslocado)."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Bandas X e S"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Banda",
+            "Frequência",
+            "Comprimento de onda",
+            "Característica"
+          ],
+          "rows": [
+            [
+              "X",
+              "~9 GHz",
+              "3 cm",
+              "Melhor definição; antena menor; a dos barcos de recreio"
+            ],
+            [
+              "S",
+              "~3 GHz",
+              "10 cm",
+              "Sofre menos com chuva e mar; antena maior; navios"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A NORMAM-211 exige radar na faixa de **9 GHz** (banda X) para embarcações de grande porte construídas após 11/02/2000, classificadas para navegação costeira ou oceânica, e recomenda para as menores. Também é na banda X que operam o **RACON** e o **SART** de radar."
+        },
+        {
+          "type": "h",
+          "text": "Horizonte radar"
+        },
+        {
+          "type": "p",
+          "text": "As micro-ondas se propagam quase em linha reta, mas curvam um pouco mais que a luz por causa da refração na atmosfera. O horizonte radar fica cerca de 6% além do horizonte visível. O texto brasileiro e os manuais de fabricantes usam:"
+        },
+        {
+          "type": "formula",
+          "text": "d = 2,2 × (√h + √H)",
+          "caption": "d em milhas; h = altura da antena e H = altura do alvo, ambas em metros."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><path d=\"M10 170 Q160 120 310 170\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><path d=\"M10 170 Q160 120 310 170 L310 190 L10 190 Z\" fill=\"var(--fig-water)\" stroke=\"none\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"162\" x2=\"40\" y2=\"110\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" fill=\"none\"/><rect x=\"30\" y=\"104\" width=\"20\" height=\"6\" rx=\"0\" fill=\"var(--fig-ink)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><text x=\"46\" y=\"140\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">h</text><line x1=\"285\" y1=\"165\" x2=\"285\" y2=\"95\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" fill=\"none\"/><text x=\"278\" y=\"130\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">H</text><path d=\"M40 108 Q160 120 285 96\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.5\" stroke-dasharray=\"5 3\"/><circle cx=\"162\" cy=\"146\" r=\"3\" fill=\"var(--fig-accent)\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"100\" y=\"190\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">d1 = 2,2√h</text><text x=\"225\" y=\"190\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">d2 = 2,2√H</text><text x=\"160\" y=\"30\" font-family=\"inherit\" font-size=\"13\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"600\">alcance ≈ 2,2 (√h + √H) milhas</text><text x=\"160\" y=\"48\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">h e H em metros</text></svg>",
+          "caption": "Horizonte radar: a soma das distâncias ao horizonte da antena e do alvo dá o alcance máximo teórico.",
+          "alt": "Terra curva com uma antena à esquerda de altura h e um alvo à direita de altura H; uma linha tracejada passa rente à superfície entre os dois."
+        },
+        {
+          "type": "example",
+          "title": "Até onde o radar enxerga?",
+          "given": [
+            "Antena a 4 m",
+            "Costão de 36 m de altura"
+          ],
+          "steps": [
+            "Antena: 2,2 × √4 = 4,4 milhas",
+            "Alvo: 2,2 × √36 = 13,2 milhas",
+            "Total: 4,4 + 13,2 = 17,6 milhas"
+          ],
+          "answer": "Cerca de 17,6 milhas, em condições normais de propagação. Um barco de 4 m de altura só seria detectado a 2,2 × (2 + 2) = 8,8 milhas, se refletir bem."
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "Alcance teórico × alcance real",
+          "text": "A fórmula dá o limite geométrico. O alcance real depende da potência, do tamanho e do material do alvo (fibra e madeira refletem mal), do estado do mar e da chuva. Um barco pequeno de fibra pode sumir na tela muito antes do horizonte."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Fórmula em pés",
+          "text": "Bowditch e os manuais dos EUA escrevem d = 1,22 √h com h em pés e d em milhas. É a mesma regra em outras unidades: 1,22 √(h pés) ≈ 2,2 √(h metros).",
+          "country": "US"
+        },
+        {
+          "type": "h",
+          "text": "Discriminação"
+        },
+        {
+          "type": "p",
+          "text": "**Discriminação em distância** é a menor separação, na mesma marcação, para que dois alvos apareçam como ecos distintos. Ela vale cerca de **metade do comprimento do pulso** no espaço (c × τ ÷ 2). Pulso curto: melhor discriminação, menor alcance. Pulso longo: mais energia e alcance, ecos \"esticados\"."
+        },
+        {
+          "type": "example",
+          "title": "Pulso curto e pulso longo",
+          "given": [
+            "Pulso de 0,08 µs (escala curta)",
+            "Pulso de 1,0 µs (escala longa)"
+          ],
+          "steps": [
+            "0,08 µs: 299 792 458 × 0,00000008 ÷ 2 ≈ 12 m",
+            "1,0 µs: 299 792 458 × 0,000001 ÷ 2 ≈ 150 m"
+          ],
+          "answer": "Com pulso de 1 µs, duas boias a menos de ~150 m uma da outra na mesma marcação aparecem como um eco só."
+        },
+        {
+          "type": "p",
+          "text": "**Discriminação em marcação** depende da **largura horizontal do feixe**. Antenas maiores têm feixe mais estreito. Dois alvos na mesma distância separados por menos que a largura do feixe viram um eco único, e um eco pontual aparece alargado de meio feixe para cada lado. Por isso a marcação radar é menos precisa que a distância radar."
+        },
+        {
+          "type": "p",
+          "text": "Existe ainda uma **distância mínima**: enquanto o pulso está saindo, o receptor não escuta. Alvos muito perto do barco podem não aparecer."
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "title": "Como cai",
+          "text": "Bandas (X = 3 cm/9 GHz; S = 10 cm/3 GHz), d = c·t/2, a ideia de que pulso curto melhora a discriminação em distância e feixe estreito melhora a discriminação em marcação, e o cálculo do horizonte radar."
+        }
+      ],
+      "keyPoints": [
+        "Radar mede tempo de eco (distância) e direção da antena (marcação).",
+        "d = c × t ÷ 2; 1 milha ≈ 12,36 µs de ida e volta.",
+        "Banda X: 9 GHz, 3 cm, melhor definição; banda S: 3 GHz, 10 cm, menos afetada por chuva.",
+        "Horizonte radar: d = 2,2 (√h + √H), alturas em metros, d em milhas.",
+        "Pulso curto: melhor discriminação em distância; feixe estreito: melhor discriminação em marcação."
+      ],
+      "sources": [
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. III (navegação eletrônica e radar)",
+          "author": "Altineu Pires Miguens (DHN)",
+          "country": "BR"
+        },
+        {
+          "title": "NORMAM-211/DPC — Atividades de Esporte e Recreio (ed. 2023), cap. 4",
+          "author": "Diretoria de Portos e Costas",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dpc/normas"
+        },
+        {
+          "title": "The American Practical Navigator (Bowditch), Pub. 9",
+          "author": "NGA",
+          "country": "US",
+          "url": "https://msi.nga.mil/Publications/APN"
+        },
+        {
+          "title": "RYA Radar Handbook e RYA VHF Handbook",
+          "author": "Royal Yachting Association",
+          "country": "UK",
+          "url": "https://www.rya.org.uk"
+        }
+      ]
+    },
+    {
+      "id": "eletronica-05-radar-tela",
+      "title": "Radar: controles, apresentações e ecos falsos",
+      "minutes": 11,
+      "objectives": [
+        "Ajustar ganho, mar (STC), chuva (FTC), sintonia, escala e pulso",
+        "Usar EBL e VRM e escolher entre proa acima, norte acima e rumo acima",
+        "Reconhecer ecos falsos, setores de sombra, RACON e SART"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Um radar mal ajustado pode esconder justamente o barco que você precisa ver. A ordem clássica é: ligar em *standby* e esperar aquecer, escolher a escala, ajustar o brilho, transmitir, ajustar ganho e sintonia, e só depois os filtros de mar e de chuva."
+        },
+        {
+          "type": "h",
+          "text": "Controles"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Controle",
+            "Faz",
+            "Cuidado"
+          ],
+          "rows": [
+            [
+              "Ganho (GAIN)",
+              "Amplifica todos os ecos",
+              "Ajuste até aparecer um leve granulado de fundo"
+            ],
+            [
+              "Mar (SEA, STC)",
+              "Reduz o ganho perto do centro",
+              "Excesso apaga barcos pequenos próximos"
+            ],
+            [
+              "Chuva (RAIN, FTC)",
+              "Mostra só a borda dos ecos extensos",
+              "Excesso apaga ecos fracos"
+            ],
+            [
+              "Sintonia (TUNE)",
+              "Ajusta o receptor à frequência",
+              "Hoje quase sempre automática"
+            ],
+            [
+              "Escala (RANGE)",
+              "Muda a distância máxima da tela",
+              "Alterne entre curta e longa"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "O **pulso** costuma acompanhar a escala: curto nas escalas pequenas (definição) e longo nas grandes (alcance). Alguns aparelhos deixam escolher."
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "O filtro de mar é o maior vilão",
+          "text": "Com o mar grosso, a tentação é girar o STC até a tela ficar limpa. Uma tela limpa demais esconde barcos pequenos e boias. Deixe alguns pontos de mar visíveis perto do centro."
+        },
+        {
+          "type": "h",
+          "text": "EBL e VRM"
+        },
+        {
+          "type": "p",
+          "text": "**EBL** (*Electronic Bearing Line*) é uma linha que sai do centro e você gira até cortar o eco: lê a marcação. **VRM** (*Variable Range Marker*) é um círculo cujo raio você ajusta até tocar o eco: lê a distância. Os **anéis fixos** (*range rings*) dão uma estimativa rápida."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-4 -6 328 210\"><circle cx=\"130\" cy=\"100\" r=\"88\" fill=\"var(--fig-water)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><circle cx=\"130\" cy=\"100\" r=\"29\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1\"/><circle cx=\"130\" cy=\"100\" r=\"58\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1\"/><line x1=\"130\" y1=\"100\" x2=\"130\" y2=\"12\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"130\" y=\"8\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">000</text><path d=\"M170 22 Q190 60 212 70 L200 40 Z\" fill=\"var(--fig-land)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><line x1=\"130\" y1=\"100\" x2=\"192.22539674441617\" y2=\"37.77460325558381\" stroke=\"var(--fig-accent)\" stroke-width=\"1.5\" fill=\"none\" stroke-dasharray=\"6 3\"/><circle cx=\"130\" cy=\"100\" r=\"50\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.5\" stroke-dasharray=\"2 2\"/><circle cx=\"165.35533905932738\" cy=\"64.64466094067262\" r=\"4\" fill=\"var(--fig-yellow)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><circle cx=\"90\" cy=\"130\" r=\"3\" fill=\"var(--fig-yellow)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><circle cx=\"130\" cy=\"100\" r=\"3\" fill=\"var(--fig-ink)\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"232\" y=\"40\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-accent)\" font-weight=\"600\">EBL 045°</text><text x=\"232\" y=\"58\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-accent)\" font-weight=\"600\">VRM 2,6 M</text><text x=\"232\" y=\"88\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">anéis: 1,5 M</text><text x=\"232\" y=\"106\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">escala: 3 M</text><text x=\"232\" y=\"134\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">linha de proa</text><text x=\"232\" y=\"152\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">(heading line)</text></svg>",
+          "caption": "Tela PPI com anéis de distância, linha de proa, EBL em 045° e VRM tocando um eco a 2,6 milhas.",
+          "alt": "Círculo de radar com dois anéis internos, linha de proa vertical, uma linha tracejada a 45 graus e um círculo tracejado passando por um eco amarelo; terra no canto superior direito."
+        },
+        {
+          "type": "p",
+          "text": "Para medir distância, encoste o VRM na **borda interna** (mais próxima) do eco. Para medir marcação de um ponto, ponha a EBL no **centro** do eco; de uma ponta de terra, na borda (lembrando do alargamento pelo feixe)."
+        },
+        {
+          "type": "h",
+          "text": "Apresentações"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Proa acima** (*Head-up*): a linha de proa aponta para o topo. A tela gira quando o barco guina, e as marcações lidas são relativas, salvo se houver entrada de agulha.",
+            "**Norte acima** (*North-up*): o norte no topo, como a carta. Precisa de agulha giroscópica ou bússola eletrônica. A imagem fica estável e as marcações saem verdadeiras.",
+            "**Rumo acima** (*Course-up*): o rumo escolhido no topo, estabilizado pela agulha. Combina a visão \"para a frente\" com imagem estável."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Movimento relativo** (*relative motion*): o próprio barco fica fixo na tela e tudo se move em relação a ele, inclusive a terra. **Movimento verdadeiro** (*true motion*): o próprio barco se desloca pela tela e a terra fica parada. Em movimento relativo, um eco que vem direto ao centro está em rumo de colisão."
+        },
+        {
+          "type": "h",
+          "text": "Ecos falsos"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Ecos múltiplos**: alvo grande e muito perto, de través, aparece repetido em distâncias múltiplas (2×, 3×).",
+            "**Ecos indiretos**: o pulso bate na própria superestrutura ou mastro e o eco aparece na marcação errada.",
+            "**Lóbulos laterais**: alvos fortes e próximos geram arcos dos dois lados do eco verdadeiro.",
+            "**Segundo traço** (*second trace*): eco muito distante, por propagação anômala (dutos), aparece numa distância errada e menor.",
+            "**Interferência** de outros radares: linhas pontilhadas em espiral, que mudam a cada giro."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Sombras e setor cego"
+        },
+        {
+          "type": "p",
+          "text": "Mastros, chaminés e o próprio radome de outro equipamento criam **setores de sombra**, onde nada aparece. Conheça os do seu barco e cubra-os guinando de vez em quando. Atrás de uma ilha ou ponta alta fica uma zona invisível ao radar: um barco ali não aparece até sair da sombra."
+        },
+        {
+          "type": "h",
+          "text": "Mar, chuva e refletor"
+        },
+        {
+          "type": "p",
+          "text": "Ondas próximas geram o **retorno do mar** em volta do centro; chuva forte gera manchas extensas. Barcos de fibra e madeira são maus refletores, por isso a NORMAM-211 exige **refletor radar** a bordo para navegação costeira e oceânica. Iça-se o refletor o mais alto possível."
+        },
+        {
+          "type": "h",
+          "text": "RACON e SART"
+        },
+        {
+          "type": "p",
+          "text": "**RACON** (*radar beacon*) é um transponder instalado em faróis, boias ou pontes. Ao receber o pulso do radar, responde com um sinal que aparece na tela como um **traço codificado em Morse**, começando logo atrás do eco do auxílio e se afastando do centro. Na carta aparece com a abreviatura *Racon* e a letra."
+        },
+        {
+          "type": "p",
+          "text": "**SART de radar** (*Search And Rescue Transponder*, 9 GHz) é usado em sobrevivência. Ao ser interrogado, mostra uma linha de **12 pontos** se afastando do centro a partir da posição do SART. Quando o navio de socorro chega a cerca de 1 milha, os pontos viram arcos e, bem perto, círculos concêntricos."
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "title": "Como cai",
+          "text": "RACON = traço em código Morse atrás do eco. SART = 12 pontos em linha; o ponto mais próximo do centro está na posição do SART. Ganho alto demais aumenta ruído; STC demais apaga alvos próximos."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "RYA: setup em quatro passos",
+          "text": "A RYA ensina \"brilho, ganho, mar, chuva\" nessa ordem, e repetir o ajuste toda vez que mudar de escala. Muitos radares atuais têm modo automático: ele é bom para começar, mas confira em mar grosso.",
+          "country": "UK"
+        }
+      ],
+      "keyPoints": [
+        "Ganho: até um leve granulado; STC (mar) e FTC (chuva) com moderação.",
+        "EBL lê marcação; VRM lê distância (borda interna do eco).",
+        "Proa acima gira com o barco; norte acima e rumo acima são estabilizados pela agulha.",
+        "Movimento relativo: eco vindo ao centro = rumo de colisão.",
+        "Ecos falsos: múltiplos, indiretos, lóbulos laterais, segundo traço, interferência.",
+        "RACON: traço em Morse; SART: 12 pontos; refletor radar obrigatório na costeira."
+      ],
+      "sources": [
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. III (navegação eletrônica e radar)",
+          "author": "Altineu Pires Miguens (DHN)",
+          "country": "BR"
+        },
+        {
+          "title": "NORMAM-211/DPC — Atividades de Esporte e Recreio (ed. 2023), cap. 4",
+          "author": "Diretoria de Portos e Costas",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dpc/normas"
+        },
+        {
+          "title": "RYA Radar Handbook e RYA VHF Handbook",
+          "author": "Royal Yachting Association",
+          "country": "UK",
+          "url": "https://www.rya.org.uk"
+        },
+        {
+          "title": "The American Practical Navigator (Bowditch), Pub. 9",
+          "author": "NGA",
+          "country": "US",
+          "url": "https://msi.nga.mil/Publications/APN"
+        }
+      ]
+    },
+    {
+      "id": "eletronica-06-radar-uso",
+      "title": "Radar para posição e para evitar colisão",
+      "minutes": 9,
+      "objectives": [
+        "Obter posição por distâncias radar",
+        "Avaliar risco de colisão por marcação constante e CPA/TCPA",
+        "Conhecer as limitações do radar segundo o RIPEAM"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "O radar serve a duas tarefas: **fixar a posição** perto da costa e **avaliar o risco de colisão**, principalmente à noite e com visibilidade restrita. Nas duas, a regra é a mesma: confie mais na distância que na marcação."
+        },
+        {
+          "type": "h",
+          "text": "Posição pelo radar"
+        },
+        {
+          "type": "p",
+          "text": "Como a distância radar é muito mais precisa que a marcação radar (o feixe tem alguns graus de largura), a melhor posição é a de **duas ou três distâncias** a pontos bem definidos, traçadas na carta como arcos de círculo. A interseção dos arcos é a posição."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Escolha pontos nítidos e identificáveis na carta: pontas altas e íngremes, ilhotas, faróis em costão.",
+            "Evite praias baixas e mangues: a linha d'água que você vê na carta pode estar além do eco que o radar mostra.",
+            "Uma distância e uma marcação ao **mesmo** ponto dão posição rápida (ponto por marcação e distância), mas menos precisa.",
+            "Para a marcação, use uma marcação **visual** quando possível, e a distância radar."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "Decore",
+          "text": "Distância radar é precisa; marcação radar é a parte fraca. Melhor posição: cruzamento de distâncias radar, ou marcação visual + distância radar."
+        },
+        {
+          "type": "example",
+          "title": "Ponto por duas distâncias",
+          "given": [
+            "Ponta A: VRM = 2,4 milhas",
+            "Ilhota B: VRM = 3,1 milhas"
+          ],
+          "steps": [
+            "Com o compasso, trace na carta um arco de 2,4 M centrado na ponta A",
+            "Trace outro arco de 3,1 M centrado na ilhota B",
+            "Os arcos se cruzam em dois pontos; escolha o coerente com a estima e a sondagem"
+          ],
+          "answer": "A posição é a interseção mais próxima da estima. Uma terceira distância elimina a ambiguidade."
+        },
+        {
+          "type": "h",
+          "text": "Paralela indexada"
+        },
+        {
+          "type": "p",
+          "text": "Uma técnica simples para seguir um canal ou passar a distância segura de uma ponta é a **paralela indexada** (*parallel indexing*). Na carta, meça a que distância de través uma ponta bem definida deve ficar quando você estiver na derrota certa, por exemplo 0,8 milha. No radar, com apresentação estabilizada (norte acima ou rumo acima), trace uma linha paralela ao rumo, afastada 0,8 milha do centro."
+        },
+        {
+          "type": "p",
+          "text": "Enquanto o eco da ponta deslizar sobre a linha, o barco está na derrota. Se o eco cruzar para dentro da linha, o barco está se aproximando da ponta; para fora, afastando-se. É uma forma contínua de controlar o caimento sem plotar nada."
+        },
+        {
+          "type": "h",
+          "text": "Risco de colisão"
+        },
+        {
+          "type": "p",
+          "text": "A Regra 7 do RIPEAM diz que o risco de colisão existe se a **marcação da agulha** de um navio que se aproxima **não muda de forma apreciável**. No radar, isso aparece como um eco que vem pela EBL na direção do centro, com a distância diminuindo."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><circle cx=\"110\" cy=\"140\" r=\"80\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1\"/><circle cx=\"110\" cy=\"140\" r=\"40\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1\"/><polygon points=\"110,133 105,146 115,146\" fill=\"var(--fig-ink)\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"180\" cy=\"50\" r=\"3.5\" fill=\"var(--fig-red)\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"162\" cy=\"73\" r=\"3.5\" fill=\"var(--fig-red)\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"144\" cy=\"96\" r=\"3.5\" fill=\"var(--fig-red)\" stroke=\"none\" stroke-width=\"1.5\"/><line x1=\"180\" y1=\"50\" x2=\"110\" y2=\"140\" stroke=\"var(--fig-red)\" stroke-width=\"1.2\" fill=\"none\" stroke-dasharray=\"4 3\"/><text x=\"186\" y=\"54\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-red)\">A: marcação constante</text><text x=\"186\" y=\"68\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-red)\">= risco de colisão</text><circle cx=\"20\" cy=\"80\" r=\"3.5\" fill=\"var(--fig-green)\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"50\" cy=\"80\" r=\"3.5\" fill=\"var(--fig-green)\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"80\" cy=\"80\" r=\"3.5\" fill=\"var(--fig-green)\" stroke=\"none\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"80\" x2=\"170\" y2=\"80\" stroke=\"var(--fig-green)\" stroke-width=\"1.2\" fill=\"none\" stroke-dasharray=\"4 3\"/><line x1=\"110\" y1=\"140\" x2=\"110\" y2=\"80\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"2 2\"/><text x=\"114\" y=\"110\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">CPA</text><text x=\"20\" y=\"72\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-green)\">B: marcação muda</text><text x=\"110\" y=\"158\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">próprio navio</text></svg>",
+          "caption": "Movimento relativo: o alvo A mantém a marcação e vem ao centro (risco). O alvo B muda de marcação e passa a uma distância CPA.",
+          "alt": "Próprio barco no centro de dois círculos; três pontos encarnados em linha reta apontando ao centro marcados A, marcação constante; três pontos verdes em linha horizontal acima do centro marcados B, com a distância mínima marcada CPA."
+        },
+        {
+          "type": "h",
+          "text": "CPA e TCPA"
+        },
+        {
+          "type": "p",
+          "text": "Plotando três ou mais posições de um eco em intervalos iguais (a cada 3 minutos, por exemplo), você obtém a **linha de movimento relativo**. Prolongando-a:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**CPA** (*Closest Point of Approach*): a menor distância a que o alvo passará do seu barco, medida perpendicularmente da linha ao centro.",
+            "**TCPA** (*Time to CPA*): quanto tempo falta até esse ponto."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Se a linha passa pelo centro, CPA = 0: colisão. Radares com função **ARPA** ou **MARPA** fazem esse acompanhamento automaticamente e mostram CPA/TCPA; o AIS também mostra, para alvos que transmitem."
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "Marcação constante com navio grande e perto",
+          "text": "Com um navio grande muito próximo, a marcação pode mudar um pouco e ainda assim haver risco, porque proa e popa estão em marcações diferentes. O RIPEAM lembra isso na Regra 7(d)(ii)."
+        },
+        {
+          "type": "h",
+          "text": "Limitações"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Alvos pequenos, de fibra, ou dentro do retorno do mar podem não aparecer.",
+            "O radar não mostra luzes, sinais sonoros nem a intenção do outro barco.",
+            "O RIPEAM (Regra 7) proíbe tirar conclusões de **informações radar escassas**, especialmente de uma única observação.",
+            "Use plotagem sistemática ou ARPA, e mantenha vigia visual e auditiva (Regra 5)."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Visibilidade restrita"
+        },
+        {
+          "type": "p",
+          "text": "Na cerração, no aguaceiro ou à noite sem lua, o radar passa a ser o principal sensor. A Regra 19 do RIPEAM pede a quem detecta outra embarcação apenas pelo radar que determine se há situação de muita proximidade ou risco de colisão e, se houver, manobre com antecedência. Evite guinar para bombordo para um navio por ante a vante do través (exceto quando for você quem o está ultrapassando) e evite guinar na direção de um navio por ante a ré do través."
+        },
+        {
+          "type": "p",
+          "text": "Na prática, reduza a escala para enxergar os alvos próximos, alterne com uma escala maior a cada poucos minutos para ver quem vem de longe, e reduza a velocidade para uma **velocidade segura**."
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "title": "Como cai",
+          "text": "\"Melhor posição radar\" = distâncias. \"Risco de colisão\" = marcação constante e distância diminuindo. CPA = menor distância de passagem. O radar não dispensa a vigia."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Regra prática dos americanos",
+          "text": "A USCG e a US Sailing resumem: *If the bearing doesn't change and the range decreases, you are on a collision course* (\"CBDR\": *constant bearing, decreasing range*).",
+          "country": "US"
+        }
+      ],
+      "keyPoints": [
+        "Posição radar: cruzamento de distâncias (VRM) a pontos nítidos.",
+        "Marcação radar é menos precisa que a distância radar.",
+        "Marcação constante e distância diminuindo = risco de colisão (RIPEAM, Regra 7).",
+        "CPA = menor distância de passagem; TCPA = tempo até ela; ARPA/MARPA calculam.",
+        "Não conclua nada com informação radar escassa; mantenha vigia."
+      ],
+      "sources": [
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. III (navegação eletrônica e radar)",
+          "author": "Altineu Pires Miguens (DHN)",
+          "country": "BR"
+        },
+        {
+          "title": "RYA Radar Handbook e RYA VHF Handbook",
+          "author": "Royal Yachting Association",
+          "country": "UK",
+          "url": "https://www.rya.org.uk"
+        },
+        {
+          "title": "The American Practical Navigator (Bowditch), Pub. 9",
+          "author": "NGA",
+          "country": "US",
+          "url": "https://msi.nga.mil/Publications/APN"
+        }
+      ]
+    },
+    {
+      "id": "eletronica-07-ecobatimetro",
+      "title": "Ecobatímetro: princípio, erros e navegação por sondagem",
+      "minutes": 10,
+      "objectives": [
+        "Calcular profundidade a partir do tempo do eco",
+        "Aplicar offsets de transdutor e quilha",
+        "Reconhecer ecos falsos e usar a sondagem para navegar e reduzir ao nível de redução"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "O **ecobatímetro** (*echo sounder*) é o \"prumo eletrônico\". Ele emite um pulso de som pelo **transdutor**, no fundo do casco, e mede o tempo até o eco do fundo voltar. É o primeiro alarme de que o barco está saindo de águas seguras, e um bom conferidor da posição GNSS."
+        },
+        {
+          "type": "h",
+          "text": "Princípio"
+        },
+        {
+          "type": "formula",
+          "text": "profundidade = v × t ÷ 2   (v ≈ 1 500 m/s na água do mar)",
+          "caption": "O som vai e volta: por isso se divide por 2."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><path d=\"M0 70 L320 70 L320 175 L0 175 Z\" fill=\"var(--fig-water)\" stroke=\"none\" stroke-width=\"1.5\"/><path d=\"M0 175 Q80 165 160 178 Q240 190 320 172 L320 200 L0 200 Z\" fill=\"var(--fig-shallow)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><line x1=\"0\" y1=\"70\" x2=\"320\" y2=\"70\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M70 50 L230 50 L210 85 L90 85 Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><rect x=\"146\" y=\"85\" width=\"8\" height=\"6\" rx=\"0\" fill=\"var(--fig-ink)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M150 91 L130 176 M150 91 L170 176\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1\" stroke-dasharray=\"3 2\"/><line x1=\"150\" y1=\"92\" x2=\"150\" y2=\"174\" stroke=\"var(--fig-accent)\" stroke-width=\"1.5\" fill=\"none\"/><polygon points=\"150.0,174.0 147.3,167.6 152.7,167.6\" fill=\"var(--fig-accent)\" stroke=\"none\" stroke-width=\"1\"/><text x=\"156\" y=\"140\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-accent)\" font-weight=\"600\">v·t/2</text><line x1=\"250\" y1=\"70\" x2=\"250\" y2=\"91\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"244\" y1=\"91\" x2=\"256\" y2=\"91\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><text x=\"260\" y=\"85\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">offset do</text><text x=\"260\" y=\"98\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">transdutor</text><line x1=\"20\" y1=\"70\" x2=\"20\" y2=\"178\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><text x=\"26\" y=\"125\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">profundidade</text><text x=\"26\" y=\"138\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">local</text><text x=\"160\" y=\"44\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">casco</text><text x=\"115\" y=\"90\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">transdutor</text><text x=\"250\" y=\"194\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">fundo</text></svg>",
+          "caption": "O ecobatímetro mede a distância do transdutor ao fundo. O offset leva a leitura à superfície ou à quilha.",
+          "alt": "Casco na superfície com transdutor no fundo; um feixe em cone desce até o fundo, com seta marcada v vezes t sobre 2; cotas indicam o offset do transdutor e a profundidade local."
+        },
+        {
+          "type": "example",
+          "title": "Profundidade pelo tempo do eco",
+          "given": [
+            "Tempo de ida e volta: 0,040 s",
+            "v = 1 500 m/s",
+            "Transdutor 0,8 m abaixo da linha d'água"
+          ],
+          "steps": [
+            "Abaixo do transdutor: 1 500 × 0,040 ÷ 2 = 30,0 m",
+            "Profundidade local (da superfície): 30,0 + 0,8 = 30,8 m"
+          ],
+          "answer": "30,0 m abaixo do transdutor; 30,8 m de profundidade local."
+        },
+        {
+          "type": "p",
+          "text": "A velocidade do som na água varia com temperatura, salinidade e pressão, entre cerca de 1 450 e 1 550 m/s. Os aparelhos usam 1 500 m/s; o erro é pequeno para a navegação, mas existe."
+        },
+        {
+          "type": "h",
+          "text": "Transdutor, frequência e offsets"
+        },
+        {
+          "type": "p",
+          "text": "Frequências altas (como 200 kHz) dão feixe estreito e boa definição em águas rasas. Frequências baixas (como 50 kHz) chegam mais fundo, com feixe largo. Muitos aparelhos usam as duas."
+        },
+        {
+          "type": "p",
+          "text": "O transdutor fica alguns decímetros abaixo da linha d'água, e a quilha (ou o hélice) mais abaixo ainda. O aparelho permite um **offset**:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Offset positivo** (calado do transdutor): mostra a profundidade a partir da **superfície**, que é o que se compara com a carta somada à maré.",
+            "**Offset negativo** (do transdutor até a quilha): mostra a **água sob a quilha**, que é o que interessa para não encalhar.",
+            "Sem offset: mostra a distância do transdutor ao fundo."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "Saiba o que o seu aparelho está mostrando",
+          "text": "O erro comum é achar que a tela mostra água sob a quilha quando mostra água sob o transdutor. Num veleiro de quilha de 1,8 m com transdutor a 0,5 m, a diferença é 1,3 m: o suficiente para encalhar com \"2 m\" na tela."
+        },
+        {
+          "type": "h",
+          "text": "Alarmes"
+        },
+        {
+          "type": "p",
+          "text": "**Alarme de águas rasas**: soa quando a profundidade fica menor que o valor ajustado; use o calado mais uma margem. **Alarme de águas profundas**: útil para saber que você passou de uma isobática, por exemplo ao procurar fundeadouro ou ao cruzar a quebra da plataforma."
+        },
+        {
+          "type": "h",
+          "text": "Erros e ecos falsos"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Fundo falso**: cardumes, camadas de plâncton ou termoclinas devolvem eco acima do fundo real.",
+            "**Eco duplo**: o eco bate na superfície e volta ao fundo, aparecendo no dobro da profundidade, comum em águas rasas com fundo duro.",
+            "**Aeração**: bolhas sob o casco (esteira, hélice, mar grosso, alta velocidade) bloqueiam o som e a leitura some ou pula.",
+            "**Ecos laterais**: em fundo inclinado ou junto a costão, o feixe largo pega primeiro a parte mais rasa ao lado.",
+            "**Fundo mole** (lama) reflete mal; pedra reflete bem."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Navegar pela sondagem"
+        },
+        {
+          "type": "p",
+          "text": "Profundidade é uma linha de posição de baixa qualidade, mas muito útil. Duas técnicas:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Isobática de segurança**: escolha na carta uma isobática que você não deve cruzar (por exemplo, a de 10 m). Ajuste o alarme de rasas nesse valor reduzido à maré. Se o alarme soar, você está saindo da faixa segura.",
+            "**Linha de sondagem**: anote sondagens a intervalos regulares de distância ao longo do rumo, desenhe-as num papel vegetal na mesma escala e deslize-o sobre a carta até o perfil coincidir com as sondagens cartografadas."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Redução ao nível de redução"
+        },
+        {
+          "type": "p",
+          "text": "As profundidades da carta são referidas ao **nível de redução** (NR), uma baixa-mar de referência. Para comparar o ecobatímetro com a carta, subtraia a altura da maré do momento."
+        },
+        {
+          "type": "formula",
+          "text": "sonda reduzida = leitura + offset do transdutor − altura da maré"
+        },
+        {
+          "type": "example",
+          "title": "Conferindo com a carta",
+          "given": [
+            "Leitura abaixo do transdutor: 7,4 m",
+            "Transdutor a 0,6 m da superfície",
+            "Altura da maré no momento (tábua): 1,3 m"
+          ],
+          "steps": [
+            "Profundidade local: 7,4 + 0,6 = 8,0 m",
+            "Reduzida ao NR: 8,0 − 1,3 = 6,7 m"
+          ],
+          "answer": "A carta deve mostrar cerca de 6,7 m nessa posição. Se mostra 15 m, ou a posição está errada ou há erro no ecobatímetro."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Fórmula inglesa",
+          "text": "A RYA escreve *Depth = charted depth + height of tide* (para o futuro) e *Charted depth = depth − height of tide* (para reduzir a leitura). O chart datum inglês é o LAT; no Brasil, a DHN define o NR de cada porto nas tábuas de marés.",
+          "country": "UK"
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "title": "Como cai",
+          "text": "Cálculo de profundidade por tempo (v·t/2 com v = 1 500 m/s), significado do offset, causas de leituras falsas e redução ao nível de redução usando a maré. A NORMAM-211 exige ecobatímetro em embarcações de grande porte construídas após 11/02/2000 e recomenda nas menores."
+        }
+      ],
+      "keyPoints": [
+        "Profundidade = 1 500 × t ÷ 2 (metros, t em segundos).",
+        "Offset positivo: profundidade da superfície; negativo: água sob a quilha.",
+        "Ecos falsos: cardume/termoclina, eco duplo, aeração, ecos laterais.",
+        "Isobática de segurança + alarme de rasas é a defesa mais simples contra encalhe.",
+        "Sonda reduzida ao NR = leitura + offset − altura da maré."
+      ],
+      "sources": [
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. III (navegação eletrônica e radar)",
+          "author": "Altineu Pires Miguens (DHN)",
+          "country": "BR"
+        },
+        {
+          "title": "NORMAM-211/DPC — Atividades de Esporte e Recreio (ed. 2023), cap. 4",
+          "author": "Diretoria de Portos e Costas",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dpc/normas"
+        },
+        {
+          "title": "RYA Radar Handbook e RYA VHF Handbook",
+          "author": "Royal Yachting Association",
+          "country": "UK",
+          "url": "https://www.rya.org.uk"
+        }
+      ]
+    },
+    {
+      "id": "eletronica-08-ais",
+      "title": "AIS: identificação automática de embarcações",
+      "minutes": 9,
+      "objectives": [
+        "Explicar o funcionamento do AIS e seus canais",
+        "Diferenciar Classe A e Classe B e os tipos de dados",
+        "Conhecer MMSI, AIS AtoN, AIS-SART e as limitações do sistema"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "O **AIS** (*Automatic Identification System*) é um sistema em que cada embarcação equipada transmite automaticamente, por VHF, quem é, onde está e para onde vai, e recebe as mesmas informações das outras. Ele complementa o radar: mostra nome, MMSI, rumo e velocidade de alvos que o radar às vezes nem vê atrás de uma ilha."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"6\" y=\"20\" width=\"78\" height=\"28\" rx=\"6\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><text x=\"45.0\" y=\"38\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">GNSS</text><rect x=\"6\" y=\"70\" width=\"78\" height=\"28\" rx=\"6\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><text x=\"45.0\" y=\"88\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">agulha/giro</text><rect x=\"6\" y=\"120\" width=\"78\" height=\"28\" rx=\"6\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><text x=\"45.0\" y=\"138\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">dados viagem</text><rect x=\"108\" y=\"70\" width=\"92\" height=\"28\" rx=\"6\" fill=\"var(--fig-water)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><text x=\"154.0\" y=\"88\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">transponder</text><line x1=\"84\" y1=\"34\" x2=\"108\" y2=\"84\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><polygon points=\"108.0,84.0 102.8,79.4 107.7,77.0\" fill=\"var(--fig-ink)\" stroke=\"none\" stroke-width=\"1\"/><line x1=\"84\" y1=\"84\" x2=\"108\" y2=\"84\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><polygon points=\"108.0,84.0 101.6,86.7 101.6,81.3\" fill=\"var(--fig-ink)\" stroke=\"none\" stroke-width=\"1\"/><line x1=\"84\" y1=\"134\" x2=\"108\" y2=\"84\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><polygon points=\"108.0,84.0 107.7,91.0 102.8,88.6\" fill=\"var(--fig-ink)\" stroke=\"none\" stroke-width=\"1\"/><rect x=\"222\" y=\"20\" width=\"94\" height=\"28\" rx=\"6\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><text x=\"269.0\" y=\"38\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">outros navios</text><rect x=\"222\" y=\"70\" width=\"94\" height=\"28\" rx=\"6\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><text x=\"269.0\" y=\"88\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">estação terra</text><rect x=\"222\" y=\"120\" width=\"94\" height=\"28\" rx=\"6\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><text x=\"269.0\" y=\"138\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">satélite</text><line x1=\"200\" y1=\"84\" x2=\"222\" y2=\"34\" stroke=\"var(--fig-accent)\" stroke-width=\"1.2\" fill=\"none\" stroke-dasharray=\"4 2\"/><polygon points=\"222.0,34.0 221.9,41.0 216.9,38.8\" fill=\"var(--fig-accent)\" stroke=\"none\" stroke-width=\"1\"/><line x1=\"200\" y1=\"84\" x2=\"222\" y2=\"84\" stroke=\"var(--fig-accent)\" stroke-width=\"1.2\" fill=\"none\" stroke-dasharray=\"4 2\"/><polygon points=\"222.0,84.0 215.6,86.7 215.6,81.3\" fill=\"var(--fig-accent)\" stroke=\"none\" stroke-width=\"1\"/><line x1=\"200\" y1=\"84\" x2=\"222\" y2=\"134\" stroke=\"var(--fig-accent)\" stroke-width=\"1.2\" fill=\"none\" stroke-dasharray=\"4 2\"/><polygon points=\"222.0,134.0 216.9,129.2 221.9,127.0\" fill=\"var(--fig-accent)\" stroke=\"none\" stroke-width=\"1\"/><text x=\"160\" y=\"178\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">VHF 161,975 MHz (87B) e 162,025 MHz (88B)</text><text x=\"160\" y=\"194\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">chart plotter / radar mostram os alvos recebidos</text></svg>",
+          "caption": "O transponder AIS junta dados do GNSS, da agulha e da viagem e os difunde em VHF; outros navios, estações em terra e satélites recebem.",
+          "alt": "Diagrama de caixas: GNSS, agulha e dados de viagem entram no transponder; dele saem setas tracejadas para outros navios, estação em terra e satélite. Legenda com as frequências 161,975 e 162,025 MHz."
+        },
+        {
+          "type": "h",
+          "text": "Canais e funcionamento"
+        },
+        {
+          "type": "p",
+          "text": "O AIS usa dois canais de VHF marítimo, alternadamente:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Canal",
+            "Frequência"
+          ],
+          "rows": [
+            [
+              "AIS 1 (87B)",
+              "161,975 MHz"
+            ],
+            [
+              "AIS 2 (88B)",
+              "162,025 MHz"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Os transmissores dividem o tempo em pequenas janelas (*slots*) e se organizam sozinhos para não transmitir ao mesmo tempo (TDMA). O alcance é o do VHF: tipicamente 20 a 30 milhas entre navios, dependendo da altura das antenas. Satélites também recebem AIS (S-AIS), o que permite rastrear navios em alto-mar."
+        },
+        {
+          "type": "h",
+          "text": "Classe A e Classe B"
+        },
+        {
+          "type": "table",
+          "head": [
+            "",
+            "Classe A",
+            "Classe B"
+          ],
+          "rows": [
+            [
+              "Quem usa",
+              "Navios obrigados pela SOLAS e regras nacionais",
+              "Embarcações de recreio e pesca, voluntário"
+            ],
+            [
+              "Potência",
+              "12,5 W",
+              "2 W (CS) ou 5 W (SO)"
+            ],
+            [
+              "Frequência de envio",
+              "2 a 10 s navegando; 3 min fundeado",
+              "Cerca de 30 s navegando (CS)"
+            ],
+            [
+              "Prioridade",
+              "Alta",
+              "Cede espaço à Classe A"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Por transmitir com menos potência e menos frequência, um Classe B pode aparecer atrasado ou nem aparecer na tela de um navio com o sistema configurado para filtrar alvos. Em áreas congestionadas, os Classe B podem ser descartados quando falta espaço."
+        },
+        {
+          "type": "h",
+          "text": "Que dados vão no ar"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Estáticos**: MMSI, nome, indicativo de chamada, tipo, dimensões, posição da antena.",
+            "**Dinâmicos**: posição, COG, SOG, proa, taxa de guinada, status de navegação (navegando, fundeado, sem governo...).",
+            "**De viagem**: calado, destino, ETA, carga perigosa (Classe A)."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "O dado é tão bom quanto quem o digita",
+          "text": "Status de navegação errado (\"fundeado\" com o navio navegando), destino desatualizado e antena GNSS mal configurada são comuns. A posição é do GNSS do outro navio; se o GNSS dele estiver errado, o alvo aparece no lugar errado."
+        },
+        {
+          "type": "h",
+          "text": "MMSI"
+        },
+        {
+          "type": "p",
+          "text": "O **MMSI** (*Maritime Mobile Service Identity*) é o número de 9 dígitos que identifica a estação no AIS e no DSC. Os três primeiros dígitos de navio são o **MID**, o código do país: o do Brasil é **710**. É emitido pela ANATEL junto com a licença da estação."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Formato",
+            "Uso"
+          ],
+          "rows": [
+            [
+              "710xxxxxx",
+              "Estação de navio brasileira"
+            ],
+            [
+              "00710xxxx",
+              "Estação costeira"
+            ],
+            [
+              "99710xxxx",
+              "Auxílio à navegação AIS (AIS AtoN)"
+            ],
+            [
+              "970xxyyyy",
+              "AIS-SART"
+            ],
+            [
+              "972xxyyyy",
+              "Dispositivo MOB AIS"
+            ],
+            [
+              "974xxyyyy",
+              "EPIRB com AIS"
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "text": "AIS AtoN e AIS-SART"
+        },
+        {
+          "type": "p",
+          "text": "**AIS AtoN** é um auxílio à navegação que transmite AIS: pode ser uma boia real com transmissor ou um **AtoN virtual**, que só existe na tela (usado, por exemplo, para marcar um naufrágio recente). Na tela aparece um losango."
+        },
+        {
+          "type": "p",
+          "text": "**AIS-SART** é o transponder de sobrevivência que transmite posição GNSS pelo AIS. Aparece na tela como um círculo com uma cruz. Dispositivos **MOB AIS**, presos ao colete, disparam quando inflam e mostram a posição de quem caiu na água em todos os AIS próximos."
+        },
+        {
+          "type": "h",
+          "text": "Usando o AIS a bordo"
+        },
+        {
+          "type": "p",
+          "text": "No *chart plotter* ou no radar, cada alvo AIS aparece como um triângulo apontando para o rumo, com um vetor de velocidade. Tocando no alvo, você lê nome, MMSI, COG, SOG, CPA e TCPA. O MMSI lido na tela permite chamar o navio diretamente por **DSC** (chamada individual) no VHF, sem precisar adivinhar o nome."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Ajuste um **alarme de CPA/TCPA** coerente com a área: em águas costeiras, 0,5 a 1 milha e 10 a 15 minutos são valores comuns.",
+            "Configure corretamente os dados estáticos do seu transponder (nome, MMSI, dimensões, posição da antena): o MMSI de um Classe B normalmente só pode ser gravado uma vez.",
+            "Um **receptor** AIS só recebe; um **transponder** recebe e transmite. Para ser visto pelos navios, é preciso o transponder.",
+            "Cuidado com a filtragem: muitos aparelhos permitem esconder alvos lentos ou distantes, e um barco fundeado pode sumir da tela."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Limitações"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Nem todos transmitem: barcos pequenos, pesqueiros e quem desligou o aparelho não aparecem.",
+            "O AIS não detecta nada: ele só recebe o que os outros transmitem. Boias comuns, troncos e barcos sem AIS não aparecem.",
+            "A posição pode estar errada (GNSS do outro) ou atrasada (Classe B).",
+            "O RIPEAM continua valendo: vigia visual e radar. AIS não substitui nenhum dos dois."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "title": "Como cai",
+          "text": "AIS usa VHF (87B e 88B: 161,975 e 162,025 MHz); identifica pelo MMSI; Classe A é obrigatória para navios SOLAS, Classe B é a dos barcos de recreio; não substitui radar nem vigia."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "USCG",
+          "text": "O Navigation Center da Guarda Costeira dos EUA lembra que o AIS deve ser usado em conjunto com o radar: o AIS mostra quem você é, o radar mostra o que está lá.",
+          "country": "US"
+        }
+      ],
+      "keyPoints": [
+        "AIS transmite e recebe identificação, posição, rumo e velocidade por VHF.",
+        "Canais 87B (161,975 MHz) e 88B (162,025 MHz).",
+        "Classe A: 12,5 W, navios SOLAS; Classe B: 2 ou 5 W, recreio.",
+        "MMSI tem 9 dígitos; MID do Brasil = 710.",
+        "AIS-SART aparece como círculo com cruz; AIS AtoN como losango.",
+        "Não substitui radar nem vigia: nem todos transmitem."
+      ],
+      "sources": [
+        {
+          "title": "AIS — Automatic Identification System overview",
+          "author": "USCG Navigation Center",
+          "country": "US",
+          "url": "https://www.navcen.uscg.gov/automatic-identification-system-overview"
+        },
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. III (navegação eletrônica e radar)",
+          "author": "Altineu Pires Miguens (DHN)",
+          "country": "BR"
+        },
+        {
+          "title": "Radio Regulations, Appendix 18 e Rec. ITU-R M.585 (MMSI)",
+          "author": "União Internacional de Telecomunicações",
+          "country": "INT",
+          "url": "https://www.itu.int"
+        }
+      ]
+    },
+    {
+      "id": "eletronica-09-epirb",
+      "title": "EPIRB, PLB e SART: alertas por satélite",
+      "minutes": 10,
+      "objectives": [
+        "Explicar a cadeia EPIRB → satélite → MCC → RCC",
+        "Distinguir 406 MHz e 121,5 MHz, ativação manual e automática",
+        "Registrar a EPIRB no Brasil, testá-la e cancelar um alarme falso; diferenciar EPIRB, PLB e SART"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A **EPIRB** (*Emergency Position-Indicating Radio Beacon*), ou radiobaliza indicadora de posição em emergência, é o equipamento que avisa o mundo de que você está em perigo, mesmo sem ninguém a bordo para falar no rádio. Ela transmite um sinal digital para os satélites do sistema **COSPAS-SARSAT**, que chega aos centros de salvamento em minutos."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><path d=\"M0 165 L120 165 L120 200 L0 200 Z\" fill=\"var(--fig-water)\" stroke=\"none\" stroke-width=\"1.5\"/><rect x=\"40\" y=\"140\" width=\"12\" height=\"24\" rx=\"3\" fill=\"var(--fig-yellow)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><text x=\"46\" y=\"135\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">EPIRB</text><rect x=\"61\" y=\"25\" width=\"18\" height=\"10\" rx=\"0\" fill=\"var(--fig-muted)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><text x=\"70\" y=\"50\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">LEO</text><line x1=\"48\" y1=\"140\" x2=\"70\" y2=\"36\" stroke=\"var(--fig-accent)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"3 2\"/><rect x=\"121\" y=\"13\" width=\"18\" height=\"10\" rx=\"0\" fill=\"var(--fig-muted)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><text x=\"130\" y=\"38\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">MEO</text><line x1=\"48\" y1=\"140\" x2=\"130\" y2=\"24\" stroke=\"var(--fig-accent)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"3 2\"/><rect x=\"181\" y=\"25\" width=\"18\" height=\"10\" rx=\"0\" fill=\"var(--fig-muted)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><text x=\"190\" y=\"50\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">GEO</text><line x1=\"48\" y1=\"140\" x2=\"190\" y2=\"36\" stroke=\"var(--fig-accent)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"3 2\"/><text x=\"18\" y=\"100\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-accent)\" font-weight=\"600\">406 MHz</text><rect x=\"140\" y=\"80\" width=\"60\" height=\"26\" rx=\"6\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><text x=\"170.0\" y=\"97\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">LUT</text><rect x=\"218\" y=\"80\" width=\"96\" height=\"26\" rx=\"6\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><text x=\"266.0\" y=\"97\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">MCC: BRMCC</text><rect x=\"218\" y=\"130\" width=\"96\" height=\"26\" rx=\"6\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><text x=\"266.0\" y=\"147\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">RCC: SALVAMAR</text><rect x=\"130\" y=\"130\" width=\"70\" height=\"26\" rx=\"6\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><text x=\"165.0\" y=\"147\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">meios SAR</text><line x1=\"186\" y1=\"36\" x2=\"174\" y2=\"80\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><polygon points=\"174.0,80.0 173.1,73.1 178.3,74.5\" fill=\"var(--fig-ink)\" stroke=\"none\" stroke-width=\"1\"/><line x1=\"200\" y1=\"93\" x2=\"218\" y2=\"93\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><polygon points=\"218.0,93.0 211.6,95.7 211.6,90.3\" fill=\"var(--fig-ink)\" stroke=\"none\" stroke-width=\"1\"/><line x1=\"266\" y1=\"106\" x2=\"266\" y2=\"130\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><polygon points=\"266.0,130.0 263.3,123.6 268.7,123.6\" fill=\"var(--fig-ink)\" stroke=\"none\" stroke-width=\"1\"/><line x1=\"218\" y1=\"143\" x2=\"200\" y2=\"143\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><polygon points=\"200.0,143.0 206.4,140.3 206.4,145.7\" fill=\"var(--fig-ink)\" stroke=\"none\" stroke-width=\"1\"/><line x1=\"160\" y1=\"156\" x2=\"60\" y2=\"165\" stroke=\"var(--fig-green)\" stroke-width=\"1.2\" fill=\"none\" stroke-dasharray=\"4 2\"/><polygon points=\"60.0,165.0 66.2,161.7 66.7,167.1\" fill=\"var(--fig-green)\" stroke=\"none\" stroke-width=\"1\"/><text x=\"110\" y=\"190\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-green)\">121,5 MHz: busca final (homing)</text></svg>",
+          "caption": "Cadeia do alerta: a EPIRB transmite em 406 MHz; os satélites retransmitem a uma estação terrena (LUT); o centro de controle (no Brasil, BRMCC) repassa ao RCC (SALVAMAR), que aciona os meios. O sinal em 121,5 MHz guia a busca final.",
+          "alt": "EPIRB amarela no mar com linhas para três satélites LEO, MEO e GEO; caixas LUT, MCC BRMCC, RCC SALVAMAR e meios SAR ligadas por setas; uma seta verde dos meios SAR de volta à EPIRB indicando 121,5 MHz."
+        },
+        {
+          "type": "h",
+          "text": "Como o sistema funciona"
+        },
+        {
+          "type": "list",
+          "items": [
+            "A EPIRB transmite em **406 MHz** um sinal curto (rajada a cada ~50 s) com seu código único, que inclui o país (MID 710 no Brasil) e a identificação da embarcação.",
+            "Satélites em órbita baixa (**LEOSAR**), média (**MEOSAR**, a bordo de satélites GPS, Galileo, GLONASS e BeiDou) e geoestacionária (**GEOSAR**) captam o sinal.",
+            "Estações terrenas (**LUT**) processam e calculam a posição, por efeito Doppler ou por diferença de tempo de chegada, ou usam a posição GNSS que a própria EPIRB envia.",
+            "O **MCC** (*Mission Control Centre*) do país (no Brasil, o **BRMCC**, operado pela Força Aérea) consulta o registro e repassa o alerta ao **RCC** (*Rescue Coordination Centre*) responsável; no mar, o **SALVAMAR**.",
+            "O RCC tenta contato com os telefones do cadastro e aciona navios, aeronaves e lanchas."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A EPIRB também transmite em **121,5 MHz**, com baixa potência, para **guiar** (homing) aviões e helicópteros na fase final da busca. Os satélites deixaram de processar 121,5 MHz em fevereiro de 2009: o alerta é sempre o de 406 MHz."
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "Decore",
+          "text": "406 MHz: alerta por satélite com identificação. 121,5 MHz: só para a busca final (homing). EPIRB com GNSS dá posição de poucas centenas de metros em minutos; sem GNSS, a posição por Doppler é da ordem de quilômetros e pode demorar mais."
+        },
+        {
+          "type": "h",
+          "text": "Ativação"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Categoria I** (automática): fica num suporte com **liberação hidrostática** (HRU). Se o barco afundar, a pressão da água a poucos metros de profundidade (tipicamente 1,5 a 4 m) aciona o mecanismo, a EPIRB sobe à superfície e liga sozinha ao contato com a água.",
+            "**Categoria II** (manual): retirada do suporte e ligada pela tripulação, ou ativada automaticamente ao flutuar se tirada do suporte.",
+            "A NORMAM-211 pede liberação, flutuação e ativação automáticas em caso de naufrágio e também ativação manual no local e remotamente do posto de manobra."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "No abandono, leve a EPIRB para a balsa ou prenda-a nela pelo cabo. Ela deve flutuar **fora** da balsa, com a antena livre. A bateria dura no mínimo **48 horas** transmitindo."
+        },
+        {
+          "type": "h",
+          "text": "Registro no Brasil"
+        },
+        {
+          "type": "p",
+          "text": "Segundo a NORMAM-211 (ed. 2023, item 4.23.6), a EPIRB deve ser **registrada no BRMCC** (Centro Brasileiro de Controle de Missão COSPAS-SARSAT), pela página **infosar.decea.gov.br** ou pelo e-mail indicado na norma, e qualquer mudança (proprietário, telefones, embarcação) deve ser comunicada. A codificação usa o **MMSI** da embarcação, com o 710 do Brasil. O registro é o que permite ao SALVAMAR ligar para seus contatos e saber que barco procurar."
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "Registro desatualizado custa tempo",
+          "text": "Um alerta de EPIRB sem registro ou com telefones antigos atrasa o salvamento e gasta meios checando se é real. Atualize ao vender ou comprar o barco. Confirme o procedimento atual na NORMAM e no BRMCC."
+        },
+        {
+          "type": "h",
+          "text": "Manutenção e teste"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Faça o **autoteste** conforme o manual (normalmente mensal): ele verifica circuito e bateria sem enviar alerta real.",
+            "Respeite a validade da **bateria** e da **liberação hidrostática** (a HRU descartável costuma ser trocada a cada 2 anos).",
+            "Mantenha a EPIRB livre: nada amarrado ao suporte, que impeça a flutuação."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Alarme falso"
+        },
+        {
+          "type": "p",
+          "text": "Se a EPIRB disparar por engano, **não a jogue fora nem a esconda**: desligue-a e avise imediatamente o SALVAMAR (telefone **185**, emergências marítimas e fluviais) ou a Capitania, informando código, hora e posição. Não há punição por acionamento acidental comunicado; o problema é gastar meios de busca à toa."
+        },
+        {
+          "type": "h",
+          "text": "EPIRB, PLB e SART"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Aparelho",
+            "Para quê",
+            "Detalhe"
+          ],
+          "rows": [
+            [
+              "EPIRB",
+              "Embarcação",
+              "406 MHz + 121,5 MHz; 48 h; flutua"
+            ],
+            [
+              "PLB",
+              "Pessoa",
+              "406 MHz + 121,5 MHz; ativação só manual; ~24 h"
+            ],
+            [
+              "SART",
+              "Localização final",
+              "9 GHz (radar, 12 pontos) ou AIS-SART; não alerta o RCC"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A **PLB** (*Personal Locator Beacon*) é a \"EPIRB pessoal\", pequena, registrada em nome da pessoa. O **SART** não avisa nenhum centro: ele só aparece no radar ou no AIS de quem já está por perto. A NORMAM-211 exige transponder radar de 9 GHz e EPIRB para embarcações de grande porte na costeira."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "AMSA e NOAA",
+          "text": "A AMSA (Austrália) e a NOAA (EUA) também exigem registro. Desde 2020, o sistema Galileo tem o *Return Link Service*: algumas balizas acendem uma luz confirmando que o alerta foi recebido.",
+          "country": "AU"
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "title": "Como cai",
+          "text": "Frequência de alerta (406 MHz), de homing (121,5 MHz), sistema COSPAS-SARSAT, liberação hidrostática, registro no BRMCC e a diferença entre EPIRB (alerta) e SART (localização no radar/AIS)."
+        }
+      ],
+      "keyPoints": [
+        "EPIRB 406 MHz → satélites COSPAS-SARSAT → LUT → MCC (BRMCC) → RCC (SALVAMAR).",
+        "121,5 MHz serve para homing; satélites não processam mais 121,5 MHz desde 2009.",
+        "Liberação hidrostática solta a EPIRB a poucos metros de profundidade; ela liga ao flutuar.",
+        "Registro obrigatório no BRMCC; codificação com MMSI (710).",
+        "Alarme falso: desligue e avise o SALVAMAR (185).",
+        "PLB é pessoal; SART só aparece no radar/AIS próximos."
+      ],
+      "sources": [
+        {
+          "title": "NORMAM-211/DPC — Atividades de Esporte e Recreio (ed. 2023), cap. 4",
+          "author": "Diretoria de Portos e Costas",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dpc/normas"
+        },
+        {
+          "title": "Cospas-Sarsat System overview",
+          "author": "International Cospas-Sarsat Programme",
+          "country": "INT",
+          "url": "https://www.cospas-sarsat.int"
+        },
+        {
+          "title": "Emergency beacons",
+          "author": "Australian Maritime Safety Authority",
+          "country": "AU",
+          "url": "https://www.amsa.gov.au/safety-navigation/emergency-beacons"
+        },
+        {
+          "title": "Telefone 185 – emergências marítimas e fluviais",
+          "author": "Marinha do Brasil",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/salvamarbrasil"
+        }
+      ]
+    }
+  ]
+}

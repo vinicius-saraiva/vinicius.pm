@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "exam": {
+    "name": "Mestre-Amador",
+    "norm": "NORMAM-211/DPC, Anexo 5-A, item 2.1",
+    "questions": 40,
+    "chartQuestions": 4,
+    "durationMinutes": 180,
+    "options": 5,
+    "chartFirst": true,
+    "points": { "chart": 1.15, "bank": 0.15 },
+    "pointsSource": "Valores relatados por duas fontes independentes (prova publicada pela escola eNauti e material do instrutor Tenente Flávio); não constam da norma. Ver docs/calibracao-prova.md.",
+    "chartMix": { "leitura-carta": 0.4, "rumo-distancia": 0.25, "marcacao-distancia": 0.12, "marcacoes-simultaneas": 0.1, "estima": 0.06, "conversao-rumos": 0.05, "corrente": 0.01, "marcacoes-sucessivas": 0.01 },
+    "bankRecallShare": 0.9,
+    "passFraction": 0.5
+  },
+  "modules": [
+    { "id": "carta",         "order": 1,  "title": "Carta náutica e publicações",      "short": "Carta",        "glyph": "chart",    "simWeight": 7 },
+    { "id": "agulhas",       "order": 2,  "title": "Agulhas, rumos e marcações",       "short": "Agulhas",      "glyph": "compass",  "simWeight": 4 },
+    { "id": "costeira",      "order": 3,  "title": "Navegação costeira e estimada",    "short": "Costeira",     "glyph": "route",    "simWeight": 3 },
+    { "id": "mares",         "order": 4,  "title": "Marés",                            "short": "Marés",        "glyph": "tide",     "simWeight": 2 },
+    { "id": "eletronica",    "order": 5,  "title": "GNSS, radar, ecobatímetro, AIS e EPIRB", "short": "Eletrônica", "glyph": "radar", "simWeight": 5 },
+    { "id": "balizamento",   "order": 6,  "title": "Balizamento IALA B e luzes",       "short": "Balizamento",  "glyph": "buoy",     "simWeight": 3 },
+    { "id": "ripeam",        "order": 7,  "title": "RIPEAM",                           "short": "RIPEAM",       "glyph": "lights",   "simWeight": 4 },
+    { "id": "meteorologia",  "order": 8,  "title": "Meteorologia",                     "short": "Meteo",        "glyph": "weather",  "simWeight": 3 },
+    { "id": "estabilidade",  "order": 9,  "title": "Estabilidade e flutuabilidade",    "short": "Estabilidade", "glyph": "hull",     "simWeight": 3 },
+    { "id": "comunicacoes",  "order": 10, "title": "Comunicações VHF e socorro",       "short": "VHF",          "glyph": "radio",    "simWeight": 1 },
+    { "id": "sobrevivencia", "order": 11, "title": "Sobrevivência no mar",             "short": "Sobrevivência","glyph": "lifebuoy", "simWeight": 1 }
+  ],
+  "files": {
+    "module": "content/modules/{id}.json",
+    "questions": "content/questions/{id}.json",
+    "flashcards": "content/flashcards/{id}.json",
+    "videos": "content/videos.json",
+    "bibliography": "content/bibliography.json",
+    "glossary": "content/glossary.json",
+    "exam": "content/exam.json",
+    "chartExercises": "content/chart/exercises.json"
+  }
+}

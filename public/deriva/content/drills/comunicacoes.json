@@ -1,0 +1,468 @@
+[
+ {
+  "id": "comunicacoes-d001",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-01-vhf-sistema",
+  "type": "tf",
+  "statement": "No VHF marítimo, a altura das antenas pesa mais no alcance do que a potência do transmissor.",
+  "answer": true,
+  "explanation": "Em 156–174 MHz a propagação é praticamente em linha de visada: d ≈ 2,2 × (√h1 + √h2)."
+ },
+ {
+  "id": "comunicacoes-d002",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-01-vhf-sistema",
+  "type": "tf",
+  "statement": "Um VHF portátil usado na balsa salva-vidas é o meio adequado para pedir socorro a uma embarcação a 20 milhas.",
+  "answer": false,
+  "explanation": "A 1,5 m da água, falando com antena de 4 m, o alcance fica em cerca de 7 milhas. O portátil é para a cena do salvamento."
+ },
+ {
+  "id": "comunicacoes-d003",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-01-vhf-sistema",
+  "type": "numeric",
+  "prompt": "Antenas de duas lanchas a 4 m e 9 m. Alcance VHF aproximado, em milhas?",
+  "answer": 11,
+  "tolerance": 0,
+  "unit": "M",
+  "explanation": "d ≈ 2,2 × (√4 + √9) = 2,2 × (2 + 3) = **11 M**."
+ },
+ {
+  "id": "comunicacoes-d004",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-01-vhf-sistema",
+  "type": "numeric",
+  "prompt": "Potência mínima, em watts, do VHF fixo exigido pela NORMAM-211 para operar no limite da navegação costeira?",
+  "answer": 25,
+  "tolerance": 0,
+  "unit": "W",
+  "explanation": "Transceptor fixo de **25 W** (alta) e 1 W (baixa)."
+ },
+ {
+  "id": "comunicacoes-d005",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-01-vhf-sistema",
+  "type": "numeric",
+  "prompt": "Por quantas horas, no mínimo, a bateria do VHF portátil deve durar (ciclo de 1 min de transmissão para 9 de escuta)?",
+  "answer": 4,
+  "tolerance": 0,
+  "unit": "h",
+  "explanation": "A NORMAM-211 pede bateria para no mínimo **4 horas** nesse ciclo."
+ },
+ {
+  "id": "comunicacoes-d006",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-02-canais",
+  "type": "tf",
+  "statement": "Em emergência, o canal 70 pode ser usado para falar por voz.",
+  "answer": false,
+  "explanation": "O 70 é **exclusivo DSC**: mensagens digitais, nunca voz. Depois do alerta digital, o MAYDAY por voz vai no 16."
+ },
+ {
+  "id": "comunicacoes-d007",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-02-canais",
+  "type": "tf",
+  "statement": "No canal 16 faz-se a chamada e passa-se logo para um canal de trabalho.",
+  "answer": true,
+  "explanation": "Mensagens de rotina no 16 são proibidas: um bate-papo pode encobrir um MAYDAY."
+ },
+ {
+  "id": "comunicacoes-d008",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-02-canais",
+  "type": "numeric",
+  "prompt": "Qual o canal VHF de segurança da navegação navio-navio (passadiço a passadiço)?",
+  "answer": 13,
+  "tolerance": 0,
+  "explanation": "Canal **13** (156,650 MHz): por ele um navio avisa sua manobra a outro num canal ou barra."
+ },
+ {
+  "id": "comunicacoes-d009",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-02-canais",
+  "type": "numeric",
+  "prompt": "Segundo o Roteiro da DHN, qual canal VHF é usado para iatismo em iates clubes e marinas?",
+  "answer": 68,
+  "tolerance": 0,
+  "explanation": "Canal **68** para iatismo; 69 e 71 para embarcações de pequeno porte."
+ },
+ {
+  "id": "comunicacoes-d010",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-02-canais",
+  "type": "match",
+  "prompt": "Associe o canal ao uso",
+  "pairs": [
+   [
+    "16",
+    "Socorro e chamada"
+   ],
+   [
+    "70",
+    "Só DSC (digital)"
+   ],
+   [
+    "13",
+    "Segurança navio-navio"
+   ],
+   [
+    "68",
+    "Iatismo"
+   ],
+   [
+    "12 e 14",
+    "Operações portuárias"
+   ]
+  ],
+  "explanation": "06 serve a navio-navio e à coordenação SAR com aeronaves na cena."
+ },
+ {
+  "id": "comunicacoes-d011",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-02-canais",
+  "type": "match",
+  "prompt": "Associe o canal à frequência",
+  "pairs": [
+   [
+    "16",
+    "156,800 MHz"
+   ],
+   [
+    "70",
+    "156,525 MHz"
+   ],
+   [
+    "13",
+    "156,650 MHz"
+   ],
+   [
+    "06",
+    "156,300 MHz"
+   ]
+  ],
+  "explanation": "Canal 16 = 156,8 MHz é o que mais cai."
+ },
+ {
+  "id": "comunicacoes-d012",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-02-canais",
+  "type": "numeric",
+  "prompt": "Frequência de socorro em HF no Atlântico Sul, em kHz (NORMAM-211)?",
+  "answer": 4125,
+  "tolerance": 0,
+  "unit": "kHz",
+  "explanation": "**4.125 kHz** em HF; em MF, 2.182 kHz."
+ },
+ {
+  "id": "comunicacoes-d013",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-03-procedimentos",
+  "type": "tf",
+  "statement": "Ao fim de uma conversa, o correto é dizer \"câmbio, desligo\" (*over and out*).",
+  "answer": false,
+  "explanation": "*Over* (câmbio) pede resposta; *out* (terminado) encerra. Os dois juntos se contradizem: use só \"terminado\"."
+ },
+ {
+  "id": "comunicacoes-d014",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-03-procedimentos",
+  "type": "tf",
+  "statement": "\"Recebido\" (*roger*) significa que a estação vai cumprir o que foi pedido.",
+  "answer": false,
+  "explanation": "Roger quer dizer só \"recebi sua mensagem\". Para \"vou cumprir\" existe *wilco* (*will comply*)."
+ },
+ {
+  "id": "comunicacoes-d015",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-03-procedimentos",
+  "type": "tf",
+  "statement": "No rádio, números são falados algarismo por algarismo: o rumo 045° é \"zero quatro cinco\".",
+  "answer": true,
+  "explanation": "156,8 é \"um cinco seis vírgula oito\". No Brasil é comum \"meia\" para o 6."
+ },
+ {
+  "id": "comunicacoes-d016",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-03-procedimentos",
+  "type": "match",
+  "prompt": "Associe a letra à palavra do alfabeto fonético",
+  "pairs": [
+   [
+    "J",
+    "Juliett"
+   ],
+   [
+    "Q",
+    "Quebec"
+   ],
+   [
+    "U",
+    "Uniform"
+   ],
+   [
+    "W",
+    "Whiskey"
+   ],
+   [
+    "X",
+    "X-ray"
+   ]
+  ],
+  "explanation": "São as letras menos óbvias, as que mais caem."
+ },
+ {
+  "id": "comunicacoes-d017",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-03-procedimentos",
+  "type": "match",
+  "prompt": "Associe a palavra de procedimento ao inglês",
+  "pairs": [
+   [
+    "Câmbio",
+    "Over"
+   ],
+   [
+    "Terminado",
+    "Out"
+   ],
+   [
+    "Recebido",
+    "Roger"
+   ],
+   [
+    "Repita",
+    "Say again"
+   ],
+   [
+    "Soletro",
+    "I spell"
+   ]
+  ],
+  "explanation": "\"Aqui\" é *this is*; \"aguarde\" é *wait* ou *stand by*."
+ },
+ {
+  "id": "comunicacoes-d018",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-03-procedimentos",
+  "type": "order",
+  "prompt": "Ordene a chamada de rotina",
+  "items": [
+   "Nome da estação chamada",
+   "\"Aqui\" + nome do seu barco e indicativo",
+   "Proposta de canal de trabalho",
+   "\"Câmbio\""
+  ],
+  "explanation": "Sem resposta, aguarde cerca de 2 minutos antes de repetir."
+ },
+ {
+  "id": "comunicacoes-d019",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-04-socorro",
+  "type": "tf",
+  "statement": "Uma mensagem PAN PAN tem prioridade sobre uma mensagem MAYDAY.",
+  "answer": false,
+  "explanation": "Ordem de prioridade: **MAYDAY** (socorro) > PAN PAN (urgência) > SÉCURITÉ (segurança)."
+ },
+ {
+  "id": "comunicacoes-d020",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-04-socorro",
+  "type": "tf",
+  "statement": "MAYDAY RELAY é transmitido pela própria embarcação em perigo.",
+  "answer": false,
+  "explanation": "É usado por **outra** estação, quando a embarcação em perigo não pode transmitir ou seu MAYDAY não foi respondido, deixando claro que não é ela quem está em perigo."
+ },
+ {
+  "id": "comunicacoes-d021",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-04-socorro",
+  "type": "tf",
+  "statement": "SEELONCE FEENEE indica o fim do tráfego de socorro.",
+  "answer": true,
+  "explanation": "SEELONCE MAYDAY impõe silêncio; PRUDONCE libera tráfego restrito; SEELONCE FEENEE encerra."
+ },
+ {
+  "id": "comunicacoes-d022",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-04-socorro",
+  "type": "tf",
+  "statement": "Com rádio DSC, primeiro envia-se o alerta digital e depois o MAYDAY por voz no canal 16.",
+  "answer": true,
+  "explanation": "A tecla de socorro manda MMSI e posição; em seguida, a mensagem por voz no 16."
+ },
+ {
+  "id": "comunicacoes-d023",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-04-socorro",
+  "type": "match",
+  "prompt": "Associe o sinal à situação",
+  "pairs": [
+   [
+    "MAYDAY",
+    "Perigo grave e iminente"
+   ],
+   [
+    "PAN PAN",
+    "Urgência sem perigo iminente"
+   ],
+   [
+    "SÉCURITÉ",
+    "Aviso de segurança"
+   ]
+  ],
+  "explanation": "Os três ditos três vezes, em princípio no canal 16."
+ },
+ {
+  "id": "comunicacoes-d024",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-04-socorro",
+  "type": "order",
+  "prompt": "Ordene a mensagem de socorro (MIPDANIO)",
+  "items": [
+   "MAYDAY (três vezes)",
+   "Identificação",
+   "Posição",
+   "Natureza do perigo",
+   "Assistência pedida",
+   "Número de pessoas"
+  ],
+  "explanation": "Depois: outras informações (abandono, EPIRB, coletes) e \"câmbio\"."
+ },
+ {
+  "id": "comunicacoes-d025",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-04-socorro",
+  "type": "order",
+  "prompt": "Ordene da maior para a menor prioridade",
+  "items": [
+   "MAYDAY",
+   "PAN PAN",
+   "SÉCURITÉ"
+  ],
+  "explanation": "Socorro > urgência > segurança."
+ },
+ {
+  "id": "comunicacoes-d026",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-04-socorro",
+  "type": "match",
+  "prompt": "Associe a palavra de silêncio ao uso",
+  "pairs": [
+   [
+    "SEELONCE MAYDAY",
+    "Silêncio pelo coordenador"
+   ],
+   [
+    "SEELONCE DISTRESS",
+    "Silêncio por outra estação"
+   ],
+   [
+    "PRUDONCE",
+    "Tráfego restrito retoma"
+   ],
+   [
+    "SEELONCE FEENEE",
+    "Fim do tráfego de socorro"
+   ]
+  ],
+  "explanation": "SEELONCE MAYDAY é usado pela embarcação em perigo ou por quem coordena o socorro."
+ },
+ {
+  "id": "comunicacoes-d027",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-05-dsc-gmdss",
+  "type": "tf",
+  "statement": "Um barco de recreio que recebe um alerta DSC de socorro deve confirmá-lo por DSC.",
+  "answer": false,
+  "explanation": "Quem confirma por DSC é a estação costeira ou o RCC. O recreio escuta o 16, anota e, se ninguém responder, acusa por voz e avisa o SALVAMAR."
+ },
+ {
+  "id": "comunicacoes-d028",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-05-dsc-gmdss",
+  "type": "tf",
+  "statement": "Há serviço NAVTEX na NAVAREA V.",
+  "answer": false,
+  "explanation": "Segundo o relatório brasileiro à OHI de 2024, **não há NAVTEX** na NAVAREA V; os avisos vão pelo SafetyNET e pelo CHM."
+ },
+ {
+  "id": "comunicacoes-d029",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-05-dsc-gmdss",
+  "type": "numeric",
+  "prompt": "Por quantos segundos, aproximadamente, se mantém pressionada a tecla DISTRESS?",
+  "answer": 5,
+  "tolerance": 0,
+  "unit": "s",
+  "explanation": "Cerca de **5 segundos**, até o rádio confirmar. Ele repete o alerta a cada 3,5 a 4,5 min até a confirmação."
+ },
+ {
+  "id": "comunicacoes-d030",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-05-dsc-gmdss",
+  "type": "match",
+  "prompt": "Associe a área do GMDSS à cobertura",
+  "pairs": [
+   [
+    "A1",
+    "VHF costeira com DSC"
+   ],
+   [
+    "A2",
+    "MF costeira com DSC"
+   ],
+   [
+    "A3",
+    "Inmarsat geoestacionários"
+   ],
+   [
+    "A4",
+    "Regiões polares"
+   ]
+  ],
+  "explanation": "A1 e A2 só existem onde o país declarou estações costeiras com DSC."
+ },
+ {
+  "id": "comunicacoes-d031",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-05-dsc-gmdss",
+  "type": "order",
+  "prompt": "Ordene o envio de um alerta DSC de socorro",
+  "items": [
+   "Levantar a tampa da tecla DISTRESS",
+   "Escolher a natureza, se houver tempo",
+   "Manter a tecla pressionada cerca de 5 s",
+   "Transmitir o MAYDAY por voz no 16"
+  ],
+  "explanation": "Sem GNSS ligado ao rádio, o alerta pode sair sem posição."
+ },
+ {
+  "id": "comunicacoes-d032",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-06-renec-sar",
+  "type": "tf",
+  "statement": "O telefone 185 da Marinha atende emergências marítimas e fluviais.",
+  "answer": true,
+  "explanation": "É gratuito, para mar, rios, lagoas e represas. Confira na Capitania se há número alternativo local."
+ },
+ {
+  "id": "comunicacoes-d033",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-06-renec-sar",
+  "type": "tf",
+  "statement": "A busca e salvamento marítimo no Brasil é coordenada pela Força Aérea.",
+  "answer": false,
+  "explanation": "O SAR marítimo é da **Marinha**, pelo SALVAMAR Brasil e pelos SALVAMAR regionais. A Força Aérea opera o BRMCC, que recebe os alertas de EPIRB."
+ },
+ {
+  "id": "comunicacoes-d034",
+  "module": "comunicacoes",
+  "lesson": "comunicacoes-06-renec-sar",
+  "type": "tf",
+  "statement": "Segundo o Roteiro da DHN, a RENEC é operada pela Embratel e recebe chamadas de socorro gratuitamente no canal 16.",
+  "answer": true,
+  "explanation": "Também em 4.125 kHz; transmite o Meteoromarinha e os avisos-rádio do CHM."
+ }
+]

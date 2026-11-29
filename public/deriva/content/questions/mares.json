@@ -1,0 +1,931 @@
+[
+ {
+  "id": "mares-q001",
+  "module": "mares",
+  "lesson": "mares-01-fenomeno",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Na Lua cheia e na Lua nova ocorrem marés de:",
+  "options": [
+   "Sizígia, com amplitude mínima",
+   "Quadratura, com preamares muito altas",
+   "Sizígia, com preamares muito altas e baixa-mares muito baixas",
+   "Quadratura, com amplitude mínima",
+   "Quadratura, com baixa-mares muito baixas"
+  ],
+  "answer": 2,
+  "explanation": "Sol e Lua alinhados somam as forças: sizígia (águas vivas), amplitude máxima. Quadratura ocorre nos quartos. Baixa-mares muito baixas acompanham a sizígia; na quadratura as BM ficam mais altas.",
+  "tags": [
+   "sizigia"
+  ]
+ },
+ {
+  "id": "mares-q002",
+  "module": "mares",
+  "lesson": "mares-01-fenomeno",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "No quarto minguante, a maré é de:",
+  "options": [
+   "Sizígia (águas vivas)",
+   "Maré mista",
+   "Maré meteorológica",
+   "Maré diurna",
+   "Quadratura (águas mortas)"
+  ],
+  "answer": 4,
+  "explanation": "Nos quartos crescente e minguante as forças de Sol e Lua se opõem: quadratura, com PM mais baixas e BM mais altas. Maré mista é tipo de maré do lugar, não depende da fase da Lua.",
+  "tags": [
+   "quadratura"
+  ]
+ },
+ {
+  "id": "mares-q003",
+  "module": "mares",
+  "lesson": "mares-01-fenomeno",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "A Lua influencia mais a maré que o Sol porque:",
+  "options": [
+   "Atrai a água por magnetismo, além da gravidade",
+   "Reflete a luz do Sol",
+   "Está muito mais próxima da Terra",
+   "Tem massa maior que o Sol",
+   "Gira no sentido contrário ao da Terra"
+  ],
+  "answer": 2,
+  "explanation": "A força geradora da maré cai muito rapidamente com a distância; a proximidade faz o efeito lunar cerca de 2,25 vezes o solar, apesar da massa enorme do Sol. Não há efeito magnético na maré: é gravidade, e a distância decide.",
+  "tags": [
+   "causa"
+  ]
+ },
+ {
+  "id": "mares-q004",
+  "module": "mares",
+  "lesson": "mares-01-fenomeno",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Numa maré semidiurna, a PM de hoje foi às 0740. Aproximadamente a que horas será a PM correspondente de amanhã?",
+  "options": [
+   "2005",
+   "0740",
+   "0830",
+   "1353",
+   "0650"
+  ],
+  "answer": 2,
+  "explanation": "O dia lunar tem cerca de 24 h 50 min: a maré atrasa uns 50 min por dia (0740 + 0050 = 0830). 2005 é a 2ª PM de hoje (+12 h 25 min). 1353 é a hora aproximada da BM de hoje (0740 + 6 h 13 min).",
+  "tags": [
+   "dia-lunar",
+   "calculo"
+  ]
+ },
+ {
+  "id": "mares-q005",
+  "module": "mares",
+  "lesson": "mares-01-fenomeno",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Com a idade da Lua igual a 7, espera-se:",
+  "options": [
+   "Lua cheia",
+   "Maré de quadratura",
+   "Maré de sizígia",
+   "Lua nova",
+   "Maré diurna"
+  ],
+  "answer": 1,
+  "explanation": "Idade 7 = quarto crescente (quadratura). Sizígia com idade 0, cerca de 14 e 28-29. Lua nova corresponde à idade 0.",
+  "tags": [
+   "idade-lua"
+  ]
+ },
+ {
+  "id": "mares-q006",
+  "module": "mares",
+  "lesson": "mares-01-fenomeno",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "O estabelecimento do porto (HWF&C) é:",
+  "options": [
+   "A amplitude média de sizígia",
+   "A hora da primeira preamar do ano",
+   "O intervalo médio entre a passagem meridiana da Lua e a preamar, em sizígia",
+   "O intervalo médio entre a passagem meridiana do Sol e a preamar, em sizígia",
+   "A cota do nível médio sobre o nível de redução"
+  ],
+  "answer": 2,
+  "explanation": "HWF&C = high water full and change: atraso médio da PM em relação à passagem da Lua pelo meridiano, nos dias de sizígia. A referência é a passagem meridiana da Lua, não a do Sol.",
+  "tags": [
+   "estabelecimento"
+  ]
+ },
+ {
+  "id": "mares-q007",
+  "module": "mares",
+  "lesson": "mares-02-elementos",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Nas cartas náuticas brasileiras, o nível de redução normalmente corresponde a:",
+  "options": [
+   "Média de todas as baixa-mares (MLW)",
+   "Média das baixa-mares de sizígia (MLWS)",
+   "Média das preamares de sizígia (MHWS)",
+   "Média das baixa-mares de quadratura (MLWN)",
+   "Nível médio do mar"
+  ],
+  "answer": 1,
+  "explanation": "Miguens: NR adotado pela DHN = MLWS. O nível médio é a referência das altitudes; MHWS é referência típica de alturas livres. MLWN fica acima do MLWS e não é o NR adotado pela DHN.",
+  "tags": [
+   "nivel-reducao"
+  ]
+ },
+ {
+  "id": "mares-q008",
+  "module": "mares",
+  "lesson": "mares-02-elementos",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Sondagem na carta 3,2 m; altura da maré no instante 1,4 m. Profundidade real:",
+  "options": [
+   "4,6 m",
+   "3,9 m",
+   "3,2 m",
+   "1,8 m",
+   "1,4 m"
+  ],
+  "answer": 0,
+  "explanation": "Profundidade = sondagem + altura da maré = 3,2 + 1,4 = 4,6 m. Subtrair (1,8) é o erro comum. 3,9 m soma só metade da altura da maré.",
+  "tags": [
+   "profundidade",
+   "calculo"
+  ]
+ },
+ {
+  "id": "mares-q009",
+  "module": "mares",
+  "lesson": "mares-02-elementos",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Sondagem 2,4 m; BM prevista −0,2 m. Profundidade na BM:",
+  "options": [
+   "2,6 m",
+   "2,0 m",
+   "0,2 m",
+   "2,2 m",
+   "2,4 m"
+  ],
+  "answer": 3,
+  "explanation": "Altura negativa: mar abaixo do NR. 2,4 + (−0,2) = 2,2 m, menos do que a carta mostra. 2,0 m desconta a altura negativa duas vezes.",
+  "tags": [
+   "profundidade",
+   "negativa",
+   "calculo"
+  ]
+ },
+ {
+  "id": "mares-q010",
+  "module": "mares",
+  "lesson": "mares-02-elementos",
+  "difficulty": 1,
+  "weight": 2,
+  "stem": "PM 2,6 m e BM consecutiva −0,2 m. A amplitude é:",
+  "options": [
+   "2,6 m",
+   "2,8 m",
+   "1,4 m",
+   "1,2 m",
+   "2,4 m"
+  ],
+  "answer": 1,
+  "explanation": "Amplitude = PM − BM = 2,6 − (−0,2) = 2,8 m. 2,4 ignora o sinal; 1,2 é o nível médio da oscilação; 1,4 é meia amplitude. 2,6 m é a altura da PM sobre o NR, não a amplitude.",
+  "tags": [
+   "amplitude",
+   "calculo"
+  ]
+ },
+ {
+  "id": "mares-q011",
+  "module": "mares",
+  "lesson": "mares-02-elementos",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "PM 5,6 m e BM 0,2 m. O nível médio dessa oscilação, acima do NR, é:",
+  "options": [
+   "2,8 m",
+   "5,4 m",
+   "2,7 m",
+   "5,8 m",
+   "2,9 m"
+  ],
+  "answer": 4,
+  "explanation": "NM = (PM + BM) ÷ 2 = (5,6 + 0,2) ÷ 2 = 2,9 m. 2,7 é meia amplitude; 5,4 é a amplitude. 2,8 m divide só a PM por 2, esquecendo a BM.",
+  "tags": [
+   "nivel-medio",
+   "calculo"
+  ]
+ },
+ {
+  "id": "mares-q012",
+  "module": "mares",
+  "lesson": "mares-02-elementos",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "As altitudes de faróis e morros nas cartas são medidas a partir do:",
+  "options": [
+   "Média das preamares de quadratura (MHWN)",
+   "Nível de redução",
+   "MHWS",
+   "Fundo do mar",
+   "Nível médio do mar"
+  ],
+  "answer": 4,
+  "explanation": "Altitude = distância vertical ao nível médio (Miguens). O NR é a referência das sondagens e das alturas de maré. MHWN é um nível de maré do quadro da carta, não a referência das altitudes.",
+  "tags": [
+   "referencias"
+  ]
+ },
+ {
+  "id": "mares-q013",
+  "module": "mares",
+  "lesson": "mares-02-elementos",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Quadro de maré da carta: MHWS 226 cm, MHWN 170 cm, MLWN 79 cm, MLWS 23 cm. A amplitude típica de quadratura é:",
+  "options": [
+   "0,56 m",
+   "0,91 m",
+   "2,03 m",
+   "2,49 m",
+   "1,47 m"
+  ],
+  "answer": 1,
+  "explanation": "Quadratura: MHWN − MLWN = 1,70 − 0,79 = 0,91 m. 2,03 m é a de sizígia (MHWS − MLWS). 2,49 m soma MHWN e MLWN em vez de subtrair.",
+  "tags": [
+   "quadro-mare",
+   "calculo"
+  ]
+ },
+ {
+  "id": "mares-q014",
+  "module": "mares",
+  "lesson": "mares-02-elementos",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Período em que o nível do mar fica praticamente parado, junto da PM ou da BM:",
+  "options": [
+   "Preamar",
+   "Amplitude",
+   "Estofo",
+   "Vazante",
+   "Enchente"
+  ],
+  "answer": 2,
+  "explanation": "Estofo de enchente (junto à PM) e de vazante (junto à BM). Preamar é a maior altura da oscilação, não o período de nível parado.",
+  "tags": [
+   "elementos"
+  ]
+ },
+ {
+  "id": "mares-q015",
+  "module": "mares",
+  "lesson": "mares-03-tipos",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Na costa brasileira, a maré semidiurna ocorre:",
+  "options": [
+   "Só no litoral do Maranhão e do Pará",
+   "Em toda a costa igualmente",
+   "De Cabo Frio para o sul",
+   "De Vitória (ES) para o norte",
+   "Só no Rio Grande do Sul"
+  ],
+  "answer": 3,
+  "explanation": "Miguens: semidiurnas de Vitória para o norte; costa sul com desigualdades diurnas. Ali estão as maiores amplitudes, mas a maré semidiurna vai de Vitória até o extremo norte.",
+  "tags": [
+   "tipos"
+  ]
+ },
+ {
+  "id": "mares-q016",
+  "module": "mares",
+  "lesson": "mares-03-tipos",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "O tipo de maré característico da costa sul do Brasil é:",
+  "options": [
+   "Semidiurna com amplitudes de vários metros",
+   "Diurna",
+   "Semidiurna com desigualdades diurnas",
+   "Não há maré na costa sul",
+   "Semidiurna regular"
+  ],
+  "answer": 2,
+  "explanation": "Duas PM e duas BM diárias, com alturas sucessivas bem desiguais. Amplitudes de metros ocorrem no Norte; no Sul a amplitude é de decímetros.",
+  "tags": [
+   "tipos"
+  ]
+ },
+ {
+  "id": "mares-q017",
+  "module": "mares",
+  "lesson": "mares-03-tipos",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "As maiores amplitudes de maré do Brasil ocorrem:",
+  "options": [
+   "Na Baía de Guanabara",
+   "No litoral do Rio Grande do Sul",
+   "No litoral do Maranhão e do Pará",
+   "No litoral de Pernambuco (Recife e Suape)",
+   "No litoral de Santa Catarina"
+  ],
+  "answer": 2,
+  "explanation": "Macromarés no Golfão Maranhense, com sizígias que podem passar de 7 m; no Sul a amplitude é de decímetros. No Nordeste a amplitude de sizígia fica em cerca de 2 a 2,8 m.",
+  "tags": [
+   "tipos",
+   "brasil"
+  ]
+ },
+ {
+  "id": "mares-q018",
+  "module": "mares",
+  "lesson": "mares-03-tipos",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Maré com uma só preamar e uma só baixa-mar por dia lunar é:",
+  "options": [
+   "Diurna",
+   "Semidiurna com desigualdades diurnas",
+   "De quadratura",
+   "Mista",
+   "Semidiurna"
+  ],
+  "answer": 0,
+  "explanation": "Diurna: 1 PM e 1 BM por dia lunar (Golfo do México, mar de Java). Mista tem normalmente 2 PM e 2 BM bem desiguais. A semidiurna com desigualdades diurnas tem sempre duas PM e duas BM por dia.",
+  "tags": [
+   "tipos"
+  ]
+ },
+ {
+  "id": "mares-q019",
+  "module": "mares",
+  "lesson": "mares-03-tipos",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Para portos de curva de maré não senoidal, o Miguens recomenda, ao usar as Tabelas I e II, uma margem de segurança de:",
+  "options": [
+   "10% da sondagem",
+   "10% da amplitude",
+   "10% do calado",
+   "50 cm fixos",
+   "1% da amplitude"
+  ],
+  "answer": 1,
+  "explanation": "Nos portos onde a curva não é sinusoidal o resultado é aproximado; margem de 10% da amplitude. A margem se refere à amplitude da maré, não ao calado da embarcação.",
+  "tags": [
+   "tipos",
+   "margem"
+  ]
+ },
+ {
+  "id": "mares-q020",
+  "module": "mares",
+  "lesson": "mares-03-tipos",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Previsão: PM 1,1 m; BM 0,6 m; PM 0,8 m; BM 0,1 m. O tipo de maré é:",
+  "options": [
+   "Semidiurna com desigualdades diurnas",
+   "De sizígia, por ter amplitudes desiguais",
+   "Semidiurna regular",
+   "Diurna",
+   "De quadratura regular"
+  ],
+  "answer": 0,
+  "explanation": "Duas PM e duas BM, mas alturas sucessivas muito diferentes (PM 1,1 × 0,8; BM 0,6 × 0,1). Sizígia é fase da Lua; o tipo de maré vem do número de PM e BM e das alturas sucessivas.",
+  "tags": [
+   "tipos",
+   "tabua"
+  ]
+ },
+ {
+  "id": "mares-q021",
+  "module": "mares",
+  "lesson": "mares-04-tabuas",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "As alturas das Tábuas das Marés são referidas ao:",
+  "options": [
+   "Nível médio do mar",
+   "MHWS",
+   "Fundo do mar",
+   "Nível de redução",
+   "Média das baixa-mares de quadratura (MLWN)"
+  ],
+  "answer": 3,
+  "explanation": "As alturas são cotas acima do NR, o mesmo zero das sondagens; por isso se somam. MLWN é nível de quadratura, não o zero das Tábuas.",
+  "tags": [
+   "tabuas"
+  ]
+ },
+ {
+  "id": "mares-q022",
+  "module": "mares",
+  "lesson": "mares-04-tabuas",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "A Tábua dá PM às 1415. Está em vigor o horário de verão. A PM ocorrerá às:",
+  "options": [
+   "1615",
+   "1415",
+   "1715",
+   "1315",
+   "1515"
+  ],
+  "answer": 4,
+  "explanation": "As Tábuas usam a hora legal padrão do fuso; com horário de verão, soma-se 1 hora. 1615 soma 2 horas; o horário de verão adianta só 1 hora.",
+  "tags": [
+   "tabuas",
+   "horario",
+   "calculo"
+  ]
+ },
+ {
+  "id": "mares-q023",
+  "module": "mares",
+  "lesson": "mares-04-tabuas",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Altura negativa na Tábua (ex.: −0,1 m) significa:",
+  "options": [
+   "Nível do mar abaixo do nível de redução",
+   "Maré abaixo do nível médio",
+   "Erro de impressão",
+   "Corrente de vazante",
+   "Profundidade real negativa no local"
+  ],
+  "answer": 0,
+  "explanation": "Negativo = abaixo do NR: profundidade menor que a sondagem da carta. A profundidade é sondagem + altura: fica menor que a sondagem, não negativa.",
+  "tags": [
+   "tabuas",
+   "negativa"
+  ]
+ },
+ {
+  "id": "mares-q024",
+  "module": "mares",
+  "lesson": "mares-04-tabuas",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Porto de referência: PM 0315 2,4 m. Correções do secundário: +02 h 12 min e +0,8 m. A PM no secundário é:",
+  "options": [
+   "0527, 1,6 m",
+   "0527, 3,2 m",
+   "0103, 1,6 m",
+   "0315, 3,2 m",
+   "0527, 2,4 m"
+  ],
+  "answer": 1,
+  "explanation": "Somam-se as correções: 0315 + 0212 = 0527; 2,4 + 0,8 = 3,2 m. 0527, 2,4 m esquece a correção de altura.",
+  "tags": [
+   "secundario",
+   "calculo"
+  ]
+ },
+ {
+  "id": "mares-q025",
+  "module": "mares",
+  "lesson": "mares-04-tabuas",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "BM do porto de referência às 2153; correção de hora do secundário +02 h 17 min. A BM no secundário ocorre:",
+  "options": [
+   "Às 0010 do mesmo dia",
+   "Às 0010 do dia anterior",
+   "Às 1936 do mesmo dia",
+   "Às 0010 do dia seguinte",
+   "Às 2410 do mesmo dia"
+  ],
+  "answer": 3,
+  "explanation": "2153 + 0217 = 2410 → 0010 do dia seguinte. 1936 subtraiu a correção. Somar a correção leva a hora para depois, nunca para o dia anterior.",
+  "tags": [
+   "secundario",
+   "calculo"
+  ]
+ },
+ {
+  "id": "mares-q026",
+  "module": "mares",
+  "lesson": "mares-04-tabuas",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "As previsões das Tábuas das Marés da DHN:",
+  "options": [
+   "São válidas só em sizígia",
+   "Valem apenas para portos de maré semidiurna",
+   "Incluem o efeito do vento previsto",
+   "Incluem a pressão atmosférica média do mês",
+   "Consideram só a maré astronômica, sem efeitos meteorológicos"
+  ],
+  "answer": 4,
+  "explanation": "Geradas por análise harmônica: efeitos de vento e pressão não são previsíveis dessa forma. As Tábuas trazem portos de todos os tipos; o que vale bem só na semidiurna são os métodos senoidais de interpolação.",
+  "tags": [
+   "tabuas"
+  ]
+ },
+ {
+  "id": "mares-q027",
+  "module": "mares",
+  "lesson": "mares-05-altura",
+  "difficulty": 3,
+  "weight": 3,
+  "stem": "PM 0753 5,0 m; BM 1408 0,4 m. Pela fórmula do cosseno, a altura às 1000 é aproximadamente:",
+  "options": [
+   "1,2 m",
+   "1,6 m",
+   "3,4 m",
+   "3,8 m",
+   "2,7 m"
+  ],
+  "answer": 3,
+  "explanation": "D = 375 min; t = 127 min; fração = [1 − cos(180°×127/375)]/2 = 0,257; 5,0 − 0,257 × 4,6 = 3,82 m. Interpolar linearmente dá 3,4 m; somar à BM dá 1,6 m. 1,2 m é só a correção (0,257 × 4,6), sem descontá-la da PM.",
+  "tags": [
+   "altura-instante",
+   "calculo"
+  ]
+ },
+ {
+  "id": "mares-q028",
+  "module": "mares",
+  "lesson": "mares-05-altura",
+  "difficulty": 2,
+  "weight": 3,
+  "stem": "Pela regra dos doze avos, quanto a maré sobe nas três primeiras horas da enchente?",
+  "options": [
+   "Metade da amplitude (6/12)",
+   "Um quarto da amplitude (3/12)",
+   "Três quartos da amplitude (9/12)",
+   "Um terço da amplitude (4/12)",
+   "Dois terços da amplitude (8/12)"
+  ],
+  "answer": 0,
+  "explanation": "1 + 2 + 3 = 6 doze avos = metade. 8/12 soma a 3ª, a 4ª e a 5ª horas (3 + 3 + 2), não as três primeiras.",
+  "tags": [
+   "doze-avos"
+  ]
+ },
+ {
+  "id": "mares-q029",
+  "module": "mares",
+  "lesson": "mares-05-altura",
+  "difficulty": 2,
+  "weight": 3,
+  "stem": "BM 0,6 m às 0900; PM 3,0 m às 1500. Pela regra dos doze avos, a altura às 1100 é:",
+  "options": [
+   "1,6 m",
+   "1,4 m",
+   "1,8 m",
+   "0,8 m",
+   "1,2 m"
+  ],
+  "answer": 4,
+  "explanation": "Amplitude 2,4 m; 1/12 = 0,2 m. Em 2 h sobe 1 + 2 = 3/12 = 0,6 m: 0,6 + 0,6 = 1,2 m. 1,4 m usa 4/12; 1,8 m é o nível médio (3 h). 1,6 m soma 2 + 3 doze avos, as frações da 2ª e da 3ª horas.",
+  "tags": [
+   "doze-avos",
+   "calculo"
+  ]
+ },
+ {
+  "id": "mares-q030",
+  "module": "mares",
+  "lesson": "mares-05-altura",
+  "difficulty": 2,
+  "weight": 3,
+  "stem": "Mesma maré (BM 0,6 m às 0900; PM 3,0 m às 1500). Pela regra dos doze avos, a altura às 1300 é:",
+  "options": [
+   "2,4 m",
+   "1,8 m",
+   "2,8 m",
+   "1,2 m",
+   "2,2 m"
+  ],
+  "answer": 0,
+  "explanation": "Em 4 h: 1 + 2 + 3 + 3 = 9/12 × 2,4 = 1,8 m; 0,6 + 1,8 = 2,4 m. 1,8 m é só a subida, sem somar a BM. 1,2 m subtrai a BM da subida (1,8 − 0,6) em vez de somar.",
+  "tags": [
+   "doze-avos",
+   "calculo"
+  ]
+ },
+ {
+  "id": "mares-q031",
+  "module": "mares",
+  "lesson": "mares-05-altura",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Nas Tabelas I e II das Tábuas, a Tabela I fornece:",
+  "options": [
+   "A duração da enchente ou da vazante",
+   "A correção em metros",
+   "A hora da PM",
+   "O centésimo (fração da amplitude), a partir da duração e do intervalo",
+   "A amplitude da maré"
+  ],
+  "answer": 3,
+  "explanation": "Tabela I: duração e intervalo → centésimo. Tabela II: centésimo e amplitude → correção em metros. A duração é entrada da Tabela I, não saída.",
+  "tags": [
+   "tabelas"
+  ]
+ },
+ {
+  "id": "mares-q032",
+  "module": "mares",
+  "lesson": "mares-05-altura",
+  "difficulty": 3,
+  "weight": 3,
+  "stem": "BM 0949 −0,1 m; PM 1602 2,6 m (enchente 6 h 13 min). Pela fórmula do cosseno, a que horas, antes da PM, a altura será 1,6 m?",
+  "options": [
+   "1224",
+   "1837",
+   "1332",
+   "1327",
+   "1344"
+  ],
+  "answer": 3,
+  "explanation": "Fração a partir da PM = (2,6 − 1,6)/2,7 = 0,37. t = 373 × arccos(1 − 0,74)/180° ≈ 155 min. 1602 − 2 h 35 min = 1327. As Tabelas I e II, com entradas arredondadas, dão 1332; a interpolação linear dá 1344. 1837 soma o intervalo à PM, mas a pergunta pede a hora antes dela.",
+  "tags": [
+   "hora-altura",
+   "calculo"
+  ]
+ },
+ {
+  "id": "mares-q033",
+  "module": "mares",
+  "lesson": "mares-05-altura",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Em que fase a maré varia mais depressa?",
+  "options": [
+   "Na 1ª e na 6ª horas da enchente",
+   "No estofo",
+   "Logo após a baixa-mar",
+   "Logo antes da preamar",
+   "No meio da enchente ou da vazante (3ª e 4ª horas)"
+  ],
+  "answer": 4,
+  "explanation": "Doze avos: 3/12 em cada uma das horas centrais; quase nada perto de PM e BM. Na 1ª e na 6ª horas a maré varia só 1/12 por hora, o mínimo.",
+  "tags": [
+   "doze-avos"
+  ]
+ },
+ {
+  "id": "mares-q034",
+  "module": "mares",
+  "lesson": "mares-06-folgas",
+  "difficulty": 2,
+  "weight": 3,
+  "stem": "Calado 1,8 m, folga desejada 0,5 m, sondagem 1,2 m. Altura mínima de maré para passar:",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"0\" y=\"135.2\" width=\"320\" height=\"64.8\" fill=\"var(--fig-land)\" stroke=\"none\"/><rect x=\"0\" y=\"75.4\" width=\"320\" height=\"59.8\" fill=\"var(--fig-shallow)\" stroke=\"none\"/><line x1=\"0\" y1=\"75.4\" x2=\"320\" y2=\"75.4\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\" fill=\"none\"/><line x1=\"0\" y1=\"104\" x2=\"320\" y2=\"104\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"4 3\"/><text x=\"316\" y=\"100\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">NR</text><text x=\"316\" y=\"71.4\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-accent)\">nível do mar</text><path d=\"M120,61.400000000000006 L240,61.400000000000006 L225,122.2 L135,122.2 Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><line x1=\"252\" y1=\"75.4\" x2=\"252\" y2=\"121.2\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><polygon points=\"252,121.2 250.1,116.6 253.9,116.6\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"256\" y=\"91.4\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">calado</text><text x=\"256\" y=\"105.4\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">1,8</text><line x1=\"180\" y1=\"122.2\" x2=\"180\" y2=\"134.2\" stroke=\"var(--fig-green)\" stroke-width=\"1.2\" fill=\"none\"/><polygon points=\"180,134.2 178.1,129.6 181.9,129.6\" fill=\"var(--fig-green)\" stroke=\"none\"/><line x1=\"180\" y1=\"135.2\" x2=\"180\" y2=\"123.2\" stroke=\"var(--fig-green)\" stroke-width=\"1.2\" fill=\"none\"/><polygon points=\"180,123.2 181.9,127.8 178.1,127.8\" fill=\"var(--fig-green)\" stroke=\"none\"/><text x=\"186\" y=\"132.7\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-green)\">folga 0,5</text><line x1=\"60\" y1=\"104\" x2=\"60\" y2=\"134.2\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><polygon points=\"60,134.2 58.1,129.6 61.9,129.6\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"64\" y=\"115.8\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">sondagem</text><text x=\"64\" y=\"129.8\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">1,2</text><line x1=\"20\" y1=\"104\" x2=\"20\" y2=\"76.4\" stroke=\"var(--fig-accent)\" stroke-width=\"1.2\" fill=\"none\"/><polygon points=\"20,76.4 21.9,81 18.1,81\" fill=\"var(--fig-accent)\" stroke=\"none\"/><text x=\"24\" y=\"93.7\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-accent)\">maré 1,1</text></svg>",
+   "alt": "Casco sobre fundo raso com calado, folga, sondagem e maré indicados."
+  },
+  "options": [
+   "1,1 m",
+   "0,1 m",
+   "2,3 m",
+   "0,6 m",
+   "3,5 m"
+  ],
+  "answer": 0,
+  "explanation": "Altura necessária = calado + folga − sondagem = 1,8 + 0,5 − 1,2 = 1,1 m. 2,3 m é a profundidade mínima, não a maré. 0,1 m subtrai a folga em vez de somar.",
+  "tags": [
+   "ukc",
+   "calculo"
+  ]
+ },
+ {
+  "id": "mares-q035",
+  "module": "mares",
+  "lesson": "mares-06-folgas",
+  "difficulty": 2,
+  "weight": 3,
+  "stem": "Calado 6,0 m, folga 2,0 m, menor sondagem 6,4 m. Altura de maré necessária:",
+  "options": [
+   "8,0 m",
+   "0,4 m",
+   "2,0 m",
+   "1,6 m",
+   "2,4 m"
+  ],
+  "answer": 3,
+  "explanation": "8,0 − 6,4 = 1,6 m (exercício do Miguens para Recife). 2,4 m troca calado e sondagem na conta (6,4 + 2,0 − 6,0).",
+  "tags": [
+   "ukc",
+   "calculo"
+  ]
+ },
+ {
+  "id": "mares-q036",
+  "module": "mares",
+  "lesson": "mares-06-folgas",
+  "difficulty": 3,
+  "weight": 3,
+  "stem": "Ponte com altura livre de 14,0 m acima da MHWS; MHWS = 2,2 m sobre o NR. Mastro 13,5 m; folga desejada 1,0 m. Altura máxima de maré para passar:",
+  "options": [
+   "3,9 m",
+   "1,7 m",
+   "2,7 m",
+   "0,5 m",
+   "3,7 m"
+  ],
+  "answer": 1,
+  "explanation": "Face inferior a 14,0 + 2,2 = 16,2 m sobre o NR. 16,2 − 13,5 − 1,0 = 1,7 m. 0,5 m esquece a MHWS. 3,7 m soma a folga em vez de descontá-la.",
+  "tags": [
+   "ponte",
+   "calculo"
+  ]
+ },
+ {
+  "id": "mares-q037",
+  "module": "mares",
+  "lesson": "mares-06-folgas",
+  "difficulty": 2,
+  "weight": 3,
+  "stem": "Sondagem 4,0 m, PM prevista 2,5 m, proa a 1,0 m da água. Com corrente e fator 4, quanta amarra filar?",
+  "options": [
+   "20 m",
+   "26 m",
+   "40 m",
+   "16 m",
+   "30 m"
+  ],
+  "answer": 4,
+  "explanation": "Profundidade na PM + proa = 4,0 + 2,5 + 1,0 = 7,5 m; × 4 = 30 m. 16 m usa só a sondagem; 26 m esquece a proa. 20 m esquece a maré e usa só sondagem e proa.",
+  "tags": [
+   "fundeio",
+   "calculo"
+  ]
+ },
+ {
+  "id": "mares-q038",
+  "module": "mares",
+  "lesson": "mares-06-folgas",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Ao planejar a entrada numa barra rasa, o mais prudente é chegar:",
+  "options": [
+   "Na vazante, duas horas depois da preamar",
+   "Na enchente, antes da preamar",
+   "Exatamente na baixa-mar",
+   "No estofo de vazante",
+   "Na vazante, logo após a preamar"
+  ],
+  "answer": 1,
+  "explanation": "Na enchente, se houver atraso ou encalhe, a maré continua subindo e ajuda a safar. Na vazante, um atraso faz perder água em vez de ganhar.",
+  "tags": [
+   "barra"
+  ]
+ },
+ {
+  "id": "mares-q039",
+  "module": "mares",
+  "lesson": "mares-06-folgas",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Qual fator NÃO precisa entrar na folga sob a quilha?",
+  "options": [
+   "Maré meteorológica com alta pressão",
+   "Balanço e arfagem nas ondas",
+   "A declinação magnética da carta",
+   "Erro da sondagem indicado no diagrama de confiabilidade da carta",
+   "Afundamento da popa com a velocidade (squat)"
+  ],
+  "answer": 2,
+  "explanation": "A declinação afeta rumos, não a lâmina d'água. O erro da sondagem também entra na folga.",
+  "tags": [
+   "ukc"
+  ]
+ },
+ {
+  "id": "mares-q040",
+  "module": "mares",
+  "lesson": "mares-07-correntes",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Nas Cartas de Correntes de Maré da DHN, as cartas são organizadas em relação:",
+  "options": [
+   "À hora da baixa-mar",
+   "À fase da Lua",
+   "À hora do nascer do Sol",
+   "À hora da passagem meridiana da Lua",
+   "À hora da preamar do porto de referência"
+  ],
+  "answer": 4,
+  "explanation": "Cada carta corresponde a horas antes ou depois da PM. A passagem meridiana entra no método do estabelecimento do porto; as cartas de correntes se referem à PM.",
+  "tags": [
+   "cartas-corrente"
+  ]
+ },
+ {
+  "id": "mares-q041",
+  "module": "mares",
+  "lesson": "mares-07-correntes",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "PM prevista às 1458; deseja-se a corrente às 1200. Que carta usar?",
+  "options": [
+   "2 horas antes da PM",
+   "Carta da PM",
+   "Carta da BM",
+   "3 horas antes da PM",
+   "3 horas depois da PM"
+  ],
+  "answer": 3,
+  "explanation": "1458 − 1200 = 2 h 58 min ≈ 3 h antes da PM (exemplo do Miguens, Guanabara). A carta da PM vale para perto de 1458, quase 3 horas depois.",
+  "tags": [
+   "cartas-corrente",
+   "calculo"
+  ]
+ },
+ {
+  "id": "mares-q042",
+  "module": "mares",
+  "lesson": "mares-07-correntes",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "As velocidades das Cartas de Correntes de Maré valem para sizígia. Em quadratura:",
+  "options": [
+   "Multiplicam-se as velocidades por um fator do ábaco; as direções não mudam",
+   "Não há corrente",
+   "Corrigem-se direções e velocidades",
+   "Usa-se a mesma velocidade e invertem-se as direções",
+   "Somam-se 2 horas à hora de entrada nas cartas"
+  ],
+  "answer": 0,
+  "explanation": "Miguens: fator de correção pelo ábaco para velocidades; nenhuma correção para direções. A quadratura não muda a hora de entrada nas cartas, só a velocidade.",
+  "tags": [
+   "cartas-corrente"
+  ]
+ },
+ {
+  "id": "mares-q043",
+  "module": "mares",
+  "lesson": "mares-07-correntes",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Pressão cai de 1013 hPa para 993 hPa. Efeito aproximado no nível do mar:",
+  "options": [
+   "Elevação de cerca de 20 cm",
+   "Elevação de cerca de 2 cm",
+   "Elevação de cerca de 2 m",
+   "Abaixamento de cerca de 20 cm",
+   "Nenhum efeito"
+  ],
+  "answer": 0,
+  "explanation": "Cerca de 1 cm por hPa: 20 hPa a menos ≈ 20 cm a mais de água. 2 cm corresponderia a 1 mm por hPa; a regra é cerca de 1 cm por hPa.",
+  "tags": [
+   "meteorologica",
+   "calculo"
+  ]
+ },
+ {
+  "id": "mares-q044",
+  "module": "mares",
+  "lesson": "mares-07-correntes",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Corrente de vazante é aquela que:",
+  "options": [
+   "Corre paralela à costa sem relação com a maré",
+   "Sai do porto ou canal, com a maré descendo",
+   "Entra no porto com a maré subindo",
+   "Ocorre só em quadratura",
+   "Sai do porto ou canal, com a maré subindo"
+  ],
+  "answer": 1,
+  "explanation": "Vazante = maré baixando, água saindo; enchente = entrando. Com a maré subindo, a corrente é de enchente.",
+  "tags": [
+   "corrente-mare"
+  ]
+ },
+ {
+  "id": "mares-q045",
+  "module": "mares",
+  "lesson": "mares-07-correntes",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Sobre o estofo da corrente de maré, é correto afirmar:",
+  "options": [
+   "Só ocorre em quadratura",
+   "Sempre ocorre exatamente na PM",
+   "Nem sempre coincide com a hora da PM ou da BM",
+   "Só existe em marés diurnas",
+   "Sempre ocorre exatamente na BM"
+  ],
+  "answer": 2,
+  "explanation": "As Tábuas alertam: horas de PM e BM nem sempre coincidem com a inversão da corrente. Há estofo em todo ciclo, em sizígia e em quadratura.",
+  "tags": [
+   "estofo"
+  ]
+ }
+]

@@ -1,0 +1,512 @@
+[
+ {
+  "id": "eletronica-d001",
+  "module": "eletronica",
+  "lesson": "eletronica-01-gnss-principio",
+  "type": "tf",
+  "statement": "O receptor GNSS determina a posição por triangulação, medindo ângulos até os satélites.",
+  "answer": false,
+  "explanation": "É **trilateração**: o receptor mede o tempo de trânsito do sinal e calcula distâncias (pseudodistâncias). O GNSS não mede ângulos."
+ },
+ {
+  "id": "eletronica-d002",
+  "module": "eletronica",
+  "lesson": "eletronica-01-gnss-principio",
+  "type": "tf",
+  "statement": "Com apenas 3 satélites, o receptor só dá posição 2D, fixando a altitude.",
+  "answer": true,
+  "explanation": "Para posição 3D com correção do relógio do receptor são precisas 4 incógnitas e, logo, no mínimo 4 satélites."
+ },
+ {
+  "id": "eletronica-d003",
+  "module": "eletronica",
+  "lesson": "eletronica-01-gnss-principio",
+  "type": "numeric",
+  "prompt": "Quantos satélites, no mínimo, o receptor precisa para uma posição 3D?",
+  "answer": 4,
+  "tolerance": 0,
+  "explanation": "Quatro incógnitas: latitude, longitude, altitude e erro do relógio do receptor. Logo, **4** pseudodistâncias."
+ },
+ {
+  "id": "eletronica-d004",
+  "module": "eletronica",
+  "lesson": "eletronica-01-gnss-principio",
+  "type": "match",
+  "prompt": "Associe a constelação ao operador",
+  "pairs": [
+   [
+    "GPS",
+    "EUA"
+   ],
+   [
+    "GLONASS",
+    "Rússia"
+   ],
+   [
+    "Galileo",
+    "União Europeia"
+   ],
+   [
+    "BeiDou",
+    "China"
+   ]
+  ],
+  "explanation": "Receptores modernos usam várias constelações ao mesmo tempo: mais satélites à vista e HDOP melhor."
+ },
+ {
+  "id": "eletronica-d005",
+  "module": "eletronica",
+  "lesson": "eletronica-02-gnss-precisao",
+  "type": "tf",
+  "statement": "Um HDOP alto indica boa geometria dos satélites e posição mais precisa.",
+  "answer": false,
+  "explanation": "HDOP alto = satélites agrupados e erro **ampliado**. HDOP de 1 a 2 é excelente; acima de 4 a 5, desconfie."
+ },
+ {
+  "id": "eletronica-d006",
+  "module": "eletronica",
+  "lesson": "eletronica-02-gnss-precisao",
+  "type": "tf",
+  "statement": "O SIRGAS 2000, datum das cartas brasileiras atuais, coincide na prática com o WGS-84 do GPS.",
+  "answer": true,
+  "explanation": "Já Córrego Alegre e SAD-69, de cartas antigas, podem diferir mais de 50 m."
+ },
+ {
+  "id": "eletronica-d007",
+  "module": "eletronica",
+  "lesson": "eletronica-02-gnss-precisao",
+  "type": "tf",
+  "statement": "O Brasil tem um sistema SBAS operacional para o navegante, como o WAAS e o EGNOS.",
+  "answer": false,
+  "explanation": "Não há SBAS operacional no Brasil. Um \"D\" na tela pode ser correção de um SBAS de outra região, de valor duvidoso aqui."
+ },
+ {
+  "id": "eletronica-d008",
+  "module": "eletronica",
+  "lesson": "eletronica-02-gnss-precisao",
+  "type": "numeric",
+  "prompt": "Erro de cada pseudodistância (UERE) 5 m; HDOP 2,0. Erro horizontal aproximado?",
+  "answer": 10,
+  "tolerance": 0,
+  "unit": "m",
+  "explanation": "Erro ≈ HDOP × UERE = 2,0 × 5 m = **10 m**."
+ },
+ {
+  "id": "eletronica-d009",
+  "module": "eletronica",
+  "lesson": "eletronica-03-gnss-operacao",
+  "type": "tf",
+  "statement": "No receptor GNSS, o COG indica a direção para onde aponta a proa.",
+  "answer": false,
+  "explanation": "COG é o rumo **no fundo**, a direção real do movimento. A proa vem da agulha; a diferença é o efeito de corrente e vento."
+ },
+ {
+  "id": "eletronica-d010",
+  "module": "eletronica",
+  "lesson": "eletronica-03-gnss-operacao",
+  "type": "tf",
+  "statement": "É boa prática colocar o waypoint exatamente sobre a boia que marca a entrada do canal.",
+  "answer": false,
+  "explanation": "Com piloto automático acoplado, o barco vai até o ponto. Coloque o waypoint em águas livres, a distância segura do auxílio."
+ },
+ {
+  "id": "eletronica-d011",
+  "module": "eletronica",
+  "lesson": "eletronica-03-gnss-operacao",
+  "type": "numeric",
+  "prompt": "Hora 1010. DTG = 15 M; SOG = 5 nós. ETA?",
+  "answer": 1310,
+  "tolerance": 0,
+  "pad": 4,
+  "explanation": "TTG = DTG ÷ SOG = 15 ÷ 5 = 3 h. ETA = 1010 + 3 h = **1310**."
+ },
+ {
+  "id": "eletronica-d012",
+  "module": "eletronica",
+  "lesson": "eletronica-03-gnss-operacao",
+  "type": "numeric",
+  "prompt": "DTG = 4 M; SOG = 8 nós. TTG em minutos?",
+  "answer": 30,
+  "tolerance": 0,
+  "unit": "min",
+  "explanation": "TTG = 4 ÷ 8 = 0,5 h = **30 min**."
+ },
+ {
+  "id": "eletronica-d013",
+  "module": "eletronica",
+  "lesson": "eletronica-03-gnss-operacao",
+  "type": "match",
+  "prompt": "Associe a sigla da tela ao significado",
+  "pairs": [
+   [
+    "COG",
+    "Rumo no fundo"
+   ],
+   [
+    "SOG",
+    "Velocidade no fundo"
+   ],
+   [
+    "XTE",
+    "Afastamento lateral"
+   ],
+   [
+    "DTG",
+    "Distância ao waypoint"
+   ],
+   [
+    "TTG",
+    "Tempo para chegar"
+   ]
+  ],
+  "explanation": "BRG é a marcação verdadeira do waypoint; TTG = DTG ÷ SOG."
+ },
+ {
+  "id": "eletronica-d014",
+  "module": "eletronica",
+  "lesson": "eletronica-04-radar-principio",
+  "type": "tf",
+  "statement": "O radar de banda S (3 GHz, 10 cm) sofre menos com chuva e mar que o de banda X.",
+  "answer": true,
+  "explanation": "A banda X (9 GHz, 3 cm) tem melhor definição e antena menor; é a dos barcos de recreio e a do SART e do RACON."
+ },
+ {
+  "id": "eletronica-d015",
+  "module": "eletronica",
+  "lesson": "eletronica-04-radar-principio",
+  "type": "tf",
+  "statement": "O pulso curto melhora a discriminação em distância do radar, à custa de alcance.",
+  "answer": true,
+  "explanation": "Discriminação em distância ≈ metade do comprimento do pulso (c × τ ÷ 2). Pulso longo dá mais energia e alcance, com ecos \"esticados\"."
+ },
+ {
+  "id": "eletronica-d016",
+  "module": "eletronica",
+  "lesson": "eletronica-04-radar-principio",
+  "type": "numeric",
+  "prompt": "Antena do radar a 4 m; costão de 25 m. Horizonte radar por d = 2,2 × (√h + √H), em milhas?",
+  "answer": 15.4,
+  "tolerance": 0.1,
+  "unit": "M",
+  "explanation": "√4 = 2; √25 = 5. d = 2,2 × 7 = **15,4 M**."
+ },
+ {
+  "id": "eletronica-d017",
+  "module": "eletronica",
+  "lesson": "eletronica-04-radar-principio",
+  "type": "numeric",
+  "prompt": "Uma milha corresponde a cerca de 12,36 µs de ida e volta do pulso. Eco recebido 24,72 µs após a emissão: distância do alvo?",
+  "answer": 2,
+  "tolerance": 0.1,
+  "unit": "M",
+  "explanation": "24,72 ÷ 12,36 = **2 milhas** (d = c × t ÷ 2)."
+ },
+ {
+  "id": "eletronica-d018",
+  "module": "eletronica",
+  "lesson": "eletronica-04-radar-principio",
+  "type": "numeric",
+  "prompt": "Com c ≈ 300 m por microssegundo, qual a discriminação em distância de um pulso de 0,5 µs?",
+  "answer": 75,
+  "tolerance": 0,
+  "unit": "m",
+  "explanation": "Discriminação ≈ c × τ ÷ 2 = 300 × 0,5 ÷ 2 = **75 m**."
+ },
+ {
+  "id": "eletronica-d019",
+  "module": "eletronica",
+  "lesson": "eletronica-05-radar-tela",
+  "type": "tf",
+  "statement": "Em movimento relativo, um eco que vem direto para o centro da tela está em rumo de colisão.",
+  "answer": true,
+  "explanation": "No movimento relativo o próprio barco fica fixo no centro: aproximação pela mesma marcação é colisão."
+ },
+ {
+  "id": "eletronica-d020",
+  "module": "eletronica",
+  "lesson": "eletronica-05-radar-tela",
+  "type": "tf",
+  "statement": "O RACON aparece na tela do radar como uma linha de 12 pontos.",
+  "answer": false,
+  "explanation": "RACON é um **traço codificado em Morse** atrás do eco do auxílio. Os 12 pontos em linha são do **SART** de radar."
+ },
+ {
+  "id": "eletronica-d021",
+  "module": "eletronica",
+  "lesson": "eletronica-05-radar-tela",
+  "type": "match",
+  "prompt": "Associe o controle à função",
+  "pairs": [
+   [
+    "Ganho (GAIN)",
+    "Amplifica todos os ecos"
+   ],
+   [
+    "Mar (STC)",
+    "Reduz ganho perto do centro"
+   ],
+   [
+    "Chuva (FTC)",
+    "Só a borda de ecos extensos"
+   ],
+   [
+    "EBL",
+    "Lê a marcação"
+   ],
+   [
+    "VRM",
+    "Lê a distância"
+   ]
+  ],
+  "explanation": "Use STC e FTC com moderação: em excesso, apagam barcos pequenos e ecos fracos."
+ },
+ {
+  "id": "eletronica-d022",
+  "module": "eletronica",
+  "lesson": "eletronica-05-radar-tela",
+  "type": "match",
+  "prompt": "Associe o sinal ao que aparece na tela",
+  "pairs": [
+   [
+    "RACON",
+    "Traço em Morse"
+   ],
+   [
+    "SART de radar",
+    "Linha de 12 pontos"
+   ],
+   [
+    "AIS-SART",
+    "Círculo com cruz"
+   ],
+   [
+    "AIS AtoN",
+    "Losango"
+   ]
+  ],
+  "explanation": "O ponto do SART mais próximo do centro está na posição do SART."
+ },
+ {
+  "id": "eletronica-d023",
+  "module": "eletronica",
+  "lesson": "eletronica-05-radar-tela",
+  "type": "order",
+  "prompt": "Ordene a ligação e o ajuste do radar",
+  "items": [
+   "Standby e aquecer",
+   "Escolher a escala e ajustar o brilho (ainda em standby)",
+   "Transmitir",
+   "Ajustar ganho e sintonia",
+   "Ajustar filtros de mar e chuva"
+  ],
+  "explanation": "Escala e brilho se acertam ainda em standby; ganho e sintonia só depois de transmitir. Filtros por último e com moderação, para não esconder alvos pequenos."
+ },
+ {
+  "id": "eletronica-d024",
+  "module": "eletronica",
+  "lesson": "eletronica-05-radar-tela",
+  "type": "order",
+  "prompt": "Ordene o que o SART mostra conforme o navio de socorro se aproxima",
+  "items": [
+   "Linha de 12 pontos",
+   "Arcos (a cerca de 1 milha)",
+   "Círculos concêntricos"
+  ],
+  "explanation": "Bem perto do SART, os pontos viram arcos e depois círculos."
+ },
+ {
+  "id": "eletronica-d025",
+  "module": "eletronica",
+  "lesson": "eletronica-06-radar-uso",
+  "type": "tf",
+  "statement": "No radar, a marcação é mais precisa que a distância.",
+  "answer": false,
+  "explanation": "É o contrário: o feixe tem alguns graus de largura. A melhor posição radar é por **distâncias**, ou marcação visual + distância radar."
+ },
+ {
+  "id": "eletronica-d026",
+  "module": "eletronica",
+  "lesson": "eletronica-06-radar-uso",
+  "type": "tf",
+  "statement": "Marcação constante e distância diminuindo indicam risco de colisão.",
+  "answer": true,
+  "explanation": "Regra 7 do RIPEAM; em inglês, CBDR (*constant bearing, decreasing range*)."
+ },
+ {
+  "id": "eletronica-d027",
+  "module": "eletronica",
+  "lesson": "eletronica-07-ecobatimetro",
+  "type": "tf",
+  "statement": "O eco duplo do ecobatímetro aparece na metade da profundidade real.",
+  "answer": false,
+  "explanation": "Aparece no **dobro** da profundidade: o eco bate na superfície e volta ao fundo. Comum em águas rasas com fundo duro."
+ },
+ {
+  "id": "eletronica-d028",
+  "module": "eletronica",
+  "lesson": "eletronica-07-ecobatimetro",
+  "type": "tf",
+  "statement": "Com offset negativo (do transdutor até a quilha), o ecobatímetro mostra a água sob a quilha.",
+  "answer": true,
+  "explanation": "Offset positivo mostra a profundidade a partir da superfície; sem offset, a distância do transdutor ao fundo."
+ },
+ {
+  "id": "eletronica-d029",
+  "module": "eletronica",
+  "lesson": "eletronica-07-ecobatimetro",
+  "type": "numeric",
+  "prompt": "O eco do fundo volta 0,020 s após o pulso. Com v = 1.500 m/s, profundidade abaixo do transdutor?",
+  "answer": 15,
+  "tolerance": 0,
+  "unit": "m",
+  "explanation": "Profundidade = v × t ÷ 2 = 1.500 × 0,020 ÷ 2 = **15 m**."
+ },
+ {
+  "id": "eletronica-d030",
+  "module": "eletronica",
+  "lesson": "eletronica-07-ecobatimetro",
+  "type": "numeric",
+  "prompt": "Leitura abaixo do transdutor 5,2 m; transdutor a 0,5 m da superfície; maré 1,2 m. Sonda reduzida ao NR?",
+  "answer": 4.5,
+  "tolerance": 0,
+  "unit": "m",
+  "explanation": "Sonda reduzida = leitura + offset − maré = 5,2 + 0,5 − 1,2 = **4,5 m**."
+ },
+ {
+  "id": "eletronica-d031",
+  "module": "eletronica",
+  "lesson": "eletronica-07-ecobatimetro",
+  "type": "numeric",
+  "prompt": "Veleiro: transdutor a 0,5 m e quilha a 1,8 m abaixo da linha d'água. A tela, sem offset, mostra 2,0 m. Água sob a quilha?",
+  "answer": 0.7,
+  "tolerance": 0,
+  "unit": "m",
+  "explanation": "Do transdutor à quilha: 1,8 − 0,5 = 1,3 m. Sob a quilha: 2,0 − 1,3 = **0,7 m**."
+ },
+ {
+  "id": "eletronica-d032",
+  "module": "eletronica",
+  "lesson": "eletronica-08-ais",
+  "type": "tf",
+  "statement": "Um receptor AIS basta para que os navios vejam o seu barco nas telas deles.",
+  "answer": false,
+  "explanation": "O **receptor** só recebe. Para ser visto, é preciso um **transponder**, que recebe e transmite."
+ },
+ {
+  "id": "eletronica-d033",
+  "module": "eletronica",
+  "lesson": "eletronica-08-ais",
+  "type": "tf",
+  "statement": "O AIS Classe B, dos barcos de recreio, transmite com 2 W ou 5 W.",
+  "answer": true,
+  "explanation": "Classe A transmite com 12,5 W, com mais frequência e prioridade. Classe B pode aparecer atrasado ou ser descartado."
+ },
+ {
+  "id": "eletronica-d034",
+  "module": "eletronica",
+  "lesson": "eletronica-08-ais",
+  "type": "match",
+  "prompt": "Associe o formato do MMSI ao uso",
+  "pairs": [
+   [
+    "710xxxxxx",
+    "Navio brasileiro"
+   ],
+   [
+    "00710xxxx",
+    "Estação costeira"
+   ],
+   [
+    "99710xxxx",
+    "AIS AtoN"
+   ],
+   [
+    "970xxyyyy",
+    "AIS-SART"
+   ],
+   [
+    "974xxyyyy",
+    "EPIRB com AIS"
+   ]
+  ],
+  "explanation": "O MMSI tem 9 dígitos; o MID do Brasil é 710."
+ },
+ {
+  "id": "eletronica-d035",
+  "module": "eletronica",
+  "lesson": "eletronica-09-epirb",
+  "type": "tf",
+  "statement": "Os satélites COSPAS-SARSAT continuam processando alertas em 121,5 MHz.",
+  "answer": false,
+  "explanation": "Deixaram de processar 121,5 MHz em fevereiro de 2009. O alerta é o de **406 MHz**; 121,5 MHz serve para a busca final (*homing*)."
+ },
+ {
+  "id": "eletronica-d036",
+  "module": "eletronica",
+  "lesson": "eletronica-09-epirb",
+  "type": "tf",
+  "statement": "No abandono, a EPIRB deve flutuar fora da balsa, presa a ela pelo cabo.",
+  "answer": true,
+  "explanation": "Com a antena livre. A bateria dura no mínimo 48 horas transmitindo."
+ },
+ {
+  "id": "eletronica-d037",
+  "module": "eletronica",
+  "lesson": "eletronica-09-epirb",
+  "type": "tf",
+  "statement": "O SART de radar envia o alerta de socorro ao RCC.",
+  "answer": false,
+  "explanation": "O SART não avisa nenhum centro: só aparece no radar ou no AIS de quem já está por perto. Quem alerta o RCC é a EPIRB (ou a PLB)."
+ },
+ {
+  "id": "eletronica-d038",
+  "module": "eletronica",
+  "lesson": "eletronica-09-epirb",
+  "type": "match",
+  "prompt": "Associe a frequência ao uso",
+  "pairs": [
+   [
+    "406 MHz",
+    "Alerta por satélite"
+   ],
+   [
+    "121,5 MHz",
+    "Homing na busca final"
+   ],
+   [
+    "9 GHz",
+    "SART de radar"
+   ],
+   [
+    "161,975 MHz",
+    "Canal AIS 1 (87B)"
+   ]
+  ],
+  "explanation": "A EPIRB transmite nas duas primeiras."
+ },
+ {
+  "id": "eletronica-d039",
+  "module": "eletronica",
+  "lesson": "eletronica-09-epirb",
+  "type": "order",
+  "prompt": "Ordene a cadeia do alerta de uma EPIRB",
+  "items": [
+   "EPIRB em 406 MHz",
+   "Satélites COSPAS-SARSAT",
+   "Estação terrena (LUT)",
+   "MCC (BRMCC)",
+   "RCC (SALVAMAR)"
+  ],
+  "explanation": "O RCC tenta contato com os telefones do registro e aciona os meios."
+ },
+ {
+  "id": "eletronica-d040",
+  "module": "eletronica",
+  "lesson": "eletronica-09-epirb",
+  "type": "numeric",
+  "prompt": "Alarme falso de EPIRB: qual o telefone do SALVAMAR para avisar?",
+  "answer": 185,
+  "tolerance": 0,
+  "explanation": "Desligue a EPIRB e avise o SALVAMAR pelo **185** (emergências marítimas e fluviais) ou a Capitania."
+ }
+]

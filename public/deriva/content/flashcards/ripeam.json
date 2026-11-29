@@ -1,0 +1,630 @@
+[
+  {
+    "id": "ripeam-f001",
+    "module": "ripeam",
+    "lesson": "ripeam-01-estrutura-definicoes",
+    "front": "Partes do RIPEAM",
+    "back": "A generalidades; B governo e navegação; C luzes e marcas; D sinais; E isenções; F verificação. Anexos I a IV.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\"><rect x=\"8\" y=\"8\" width=\"304\" height=\"26\" rx=\"5\" fill=\"none\" stroke=\"var(--fig-line)\"/><rect x=\"8\" y=\"8\" width=\"30\" height=\"26\" rx=\"5\" fill=\"var(--fig-accent)\"/><text x=\"23\" y=\"26\" font-family=\"inherit\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-bg)\">A</text><text x=\"48\" y=\"26\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Generalidades</text><text x=\"304\" y=\"26\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">Regras 1 a 3</text><rect x=\"8\" y=\"38\" width=\"304\" height=\"26\" rx=\"5\" fill=\"none\" stroke=\"var(--fig-line)\"/><rect x=\"8\" y=\"38\" width=\"30\" height=\"26\" rx=\"5\" fill=\"var(--fig-accent)\"/><text x=\"23\" y=\"56\" font-family=\"inherit\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-bg)\">B</text><text x=\"48\" y=\"56\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Governo e navegação</text><text x=\"304\" y=\"56\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">Regras 4 a 19</text><rect x=\"8\" y=\"68\" width=\"304\" height=\"26\" rx=\"5\" fill=\"none\" stroke=\"var(--fig-line)\"/><rect x=\"8\" y=\"68\" width=\"30\" height=\"26\" rx=\"5\" fill=\"var(--fig-accent)\"/><text x=\"23\" y=\"86\" font-family=\"inherit\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-bg)\">C</text><text x=\"48\" y=\"86\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Luzes e marcas</text><text x=\"304\" y=\"86\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">Regras 20 a 31</text><rect x=\"8\" y=\"98\" width=\"304\" height=\"26\" rx=\"5\" fill=\"none\" stroke=\"var(--fig-line)\"/><rect x=\"8\" y=\"98\" width=\"30\" height=\"26\" rx=\"5\" fill=\"var(--fig-accent)\"/><text x=\"23\" y=\"116\" font-family=\"inherit\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-bg)\">D</text><text x=\"48\" y=\"116\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Sinais sonoros e luminosos</text><text x=\"304\" y=\"116\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">Regras 32 a 37</text><rect x=\"8\" y=\"128\" width=\"304\" height=\"26\" rx=\"5\" fill=\"none\" stroke=\"var(--fig-line)\"/><rect x=\"8\" y=\"128\" width=\"30\" height=\"26\" rx=\"5\" fill=\"var(--fig-accent)\"/><text x=\"23\" y=\"146\" font-family=\"inherit\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-bg)\">E</text><text x=\"48\" y=\"146\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Isenções</text><text x=\"304\" y=\"146\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">Regras 38</text><rect x=\"8\" y=\"158\" width=\"304\" height=\"26\" rx=\"5\" fill=\"none\" stroke=\"var(--fig-line)\"/><rect x=\"8\" y=\"158\" width=\"30\" height=\"26\" rx=\"5\" fill=\"var(--fig-accent)\"/><text x=\"23\" y=\"176\" font-family=\"inherit\" font-size=\"13\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-bg)\">F</text><text x=\"48\" y=\"176\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Verificação do cumprimento</text><text x=\"304\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">Regras 39 a 41</text><text x=\"160\" y=\"200\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">Anexos I a IV: luzes, pesca, aparelhos sonoros, perigo</text></svg>",
+      "alt": "Partes do RIPEAM."
+    }
+  },
+  {
+    "id": "ripeam-f002",
+    "module": "ripeam",
+    "lesson": "ripeam-01-estrutura-definicoes",
+    "front": "Veleiro com motor em uso é...",
+    "back": "Embarcação de propulsão mecânica (Regra 3 c)."
+  },
+  {
+    "id": "ripeam-f003",
+    "module": "ripeam",
+    "lesson": "ripeam-01-estrutura-definicoes",
+    "front": "Em movimento",
+    "back": "Não fundeada, não amarrada a terra e não encalhada (Regra 3 i).",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"4\" y=\"8\" width=\"100\" height=\"110\" rx=\"6\" fill=\"var(--fig-shallow)\"/><g transform=\"translate(54,78) rotate(0) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><path d=\"M54,54L54,24\" stroke=\"var(--fig-accent)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"54,24 57.1,31.4 50.9,31.4\" fill=\"var(--fig-accent)\"/><text x=\"54\" y=\"136\" font-family=\"inherit\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Em movimento</text><text x=\"54\" y=\"150\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">com seguimento</text><rect x=\"110\" y=\"8\" width=\"100\" height=\"110\" rx=\"6\" fill=\"var(--fig-shallow)\"/><g transform=\"translate(160,64) rotate(30) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><text x=\"160\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">à deriva</text><text x=\"160\" y=\"136\" font-family=\"inherit\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Em movimento</text><text x=\"160\" y=\"150\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">sem seguimento</text><rect x=\"216\" y=\"8\" width=\"100\" height=\"110\" rx=\"6\" fill=\"var(--fig-shallow)\"/><g transform=\"translate(266,58) rotate(0) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><path d=\"M266,74V100M258,96Q266,104 274,96\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"266\" y=\"114\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">fundeada</text><text x=\"266\" y=\"136\" font-family=\"inherit\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Não está em</text><text x=\"266\" y=\"150\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">movimento</text></svg>",
+      "alt": "Em movimento com e sem seguimento, e fundeada."
+    }
+  },
+  {
+    "id": "ripeam-f004",
+    "module": "ripeam",
+    "lesson": "ripeam-01-estrutura-definicoes",
+    "front": "Sem governo × manobra restrita",
+    "back": "Sem governo: circunstância excepcional. Manobra restrita: natureza do serviço."
+  },
+  {
+    "id": "ripeam-f005",
+    "module": "ripeam",
+    "lesson": "ripeam-01-estrutura-definicoes",
+    "front": "Regra 2",
+    "back": "Responsabilidade: as regras não isentam da boa marinharia e podem ser afastadas para evitar perigo imediato."
+  },
+  {
+    "id": "ripeam-f006",
+    "module": "ripeam",
+    "lesson": "ripeam-02-vigilancia-risco",
+    "front": "Risco de abalroamento (Regra 7)",
+    "back": "Marcação sem variação apreciável e distância diminuindo. Na dúvida, o risco existe.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><path d=\"M90,180L250,60\" stroke=\"var(--fig-accent)\" stroke-width=\"1\" stroke-dasharray=\"4 3\" fill=\"none\"/><circle cx=\"90\" cy=\"180\" r=\"3.5\" fill=\"var(--fig-ink)\"/><circle cx=\"250\" cy=\"60\" r=\"3.5\" fill=\"var(--fig-red)\"/><path d=\"M90,150L210,60\" stroke=\"var(--fig-accent)\" stroke-width=\"1\" stroke-dasharray=\"4 3\" fill=\"none\"/><circle cx=\"90\" cy=\"150\" r=\"3.5\" fill=\"var(--fig-ink)\"/><circle cx=\"210\" cy=\"60\" r=\"3.5\" fill=\"var(--fig-red)\"/><path d=\"M90,120L170,60\" stroke=\"var(--fig-accent)\" stroke-width=\"1\" stroke-dasharray=\"4 3\" fill=\"none\"/><circle cx=\"90\" cy=\"120\" r=\"3.5\" fill=\"var(--fig-ink)\"/><circle cx=\"170\" cy=\"60\" r=\"3.5\" fill=\"var(--fig-red)\"/><path d=\"M90,90L130,60\" stroke=\"var(--fig-accent)\" stroke-width=\"1\" stroke-dasharray=\"4 3\" fill=\"none\"/><circle cx=\"90\" cy=\"90\" r=\"3.5\" fill=\"var(--fig-ink)\"/><circle cx=\"130\" cy=\"60\" r=\"3.5\" fill=\"var(--fig-red)\"/><circle cx=\"90\" cy=\"60\" r=\"7\" fill=\"none\" stroke=\"var(--fig-red)\" stroke-width=\"1.6\"/></svg>",
+      "alt": "Marcação constante."
+    }
+  },
+  {
+    "id": "ripeam-f007",
+    "module": "ripeam",
+    "lesson": "ripeam-02-vigilancia-risco",
+    "front": "Manobra (Regra 8)",
+    "back": "Antecipada, franca, ampla; evitar pequenas alterações sucessivas; reduzir ou parar se preciso.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\"><g transform=\"translate(80,170) rotate(0) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><g transform=\"translate(240,170) rotate(0) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><path d=\"M80,150L84,120L88,92L92,64L96,36\" stroke=\"var(--fig-muted)\" stroke-width=\"2\" stroke-dasharray=\"4 3\" fill=\"none\"/><path d=\"M240,150Q244,90 296,60\" stroke=\"var(--fig-accent)\" stroke-width=\"2.4\" fill=\"none\"/><path d=\"M288,64L300,57\" stroke=\"var(--fig-accent)\" stroke-width=\"2.4\" fill=\"none\"/><polygon points=\"300,57 295.2,63.4 292.1,58\" fill=\"var(--fig-accent)\"/></svg>",
+      "alt": "Pequenas guinadas e guinada franca."
+    }
+  },
+  {
+    "id": "ripeam-f008",
+    "module": "ripeam",
+    "lesson": "ripeam-03-canais-ets",
+    "front": "Canal estreito: de que lado?",
+    "back": "Junto ao limite de boreste (Regra 9 a).",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"var(--fig-shallow)\"/><path d=\"M0,0H70V200H0Z\" fill=\"var(--fig-land)\"/><path d=\"M250,0H320V200H250Z\" fill=\"var(--fig-land)\"/><path d=\"M160,0V200\" stroke=\"var(--fig-muted)\" stroke-dasharray=\"6 6\" fill=\"none\"/><g transform=\"translate(215,140) rotate(0) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><text x=\"193\" y=\"146\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">A</text><path d=\"M215,116L215,80\" stroke=\"var(--fig-accent)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"215,80 218.1,87.4 211.9,87.4\" fill=\"var(--fig-accent)\"/><g transform=\"translate(105,60) rotate(180) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><text x=\"127\" y=\"66\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">B</text><path d=\"M105,84L105,120\" stroke=\"var(--fig-accent)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"105,120 101.9,112.6 108.1,112.6\" fill=\"var(--fig-accent)\"/><text x=\"160\" y=\"194\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Cada uma pelo lado de boreste do canal</text></svg>",
+      "alt": "Canal estreito."
+    }
+  },
+  {
+    "id": "ripeam-f009",
+    "module": "ripeam",
+    "lesson": "ripeam-03-canais-ets",
+    "front": "Que sinal é este? (canal estreito)",
+    "back": "Pretendo ultrapassá-lo por seu boreste.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><text x=\"152\" y=\"28\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Você ouve:</text><rect x=\"160\" y=\"20\" width=\"40\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"206\" y=\"20\" width=\"40\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"252\" y=\"20\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/></svg>",
+      "alt": "Dois longos e um curto."
+    }
+  },
+  {
+    "id": "ripeam-f010",
+    "module": "ripeam",
+    "lesson": "ripeam-03-canais-ets",
+    "front": "Que sinal é este? (canal estreito)",
+    "back": "Pretendo ultrapassá-lo por seu bombordo.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><text x=\"152\" y=\"28\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Você ouve:</text><rect x=\"160\" y=\"20\" width=\"40\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"206\" y=\"20\" width=\"40\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"252\" y=\"20\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"267\" y=\"20\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/></svg>",
+      "alt": "Dois longos e dois curtos."
+    }
+  },
+  {
+    "id": "ripeam-f011",
+    "module": "ripeam",
+    "lesson": "ripeam-03-canais-ets",
+    "front": "Que sinal é este? (canal estreito)",
+    "back": "De acordo com a ultrapassagem (letra C).",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><text x=\"152\" y=\"28\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Você ouve:</text><rect x=\"160\" y=\"20\" width=\"40\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"206\" y=\"20\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"221\" y=\"20\" width=\"40\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"267\" y=\"20\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/></svg>",
+      "alt": "Longo, curto, longo, curto."
+    }
+  },
+  {
+    "id": "ripeam-f012",
+    "module": "ripeam",
+    "lesson": "ripeam-03-canais-ets",
+    "front": "Cruzar um ETS",
+    "back": "Com a proa o mais perto possível de 90° com o tráfego (Regra 10 c).",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"0\" y=\"30\" width=\"320\" height=\"140\" fill=\"var(--fig-shallow)\"/><rect x=\"0\" y=\"88\" width=\"320\" height=\"24\" fill=\"var(--fig-accent)\" fill-opacity=\"0.25\"/><path d=\"M40,60L120,60\" stroke=\"var(--fig-muted)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"120,60 112.6,63.1 112.6,56.9\" fill=\"var(--fig-muted)\"/><path d=\"M280,140L200,140\" stroke=\"var(--fig-muted)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"200,140 207.4,136.9 207.4,143.1\" fill=\"var(--fig-muted)\"/><g transform=\"translate(220,60) rotate(90) scale(0.8)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><g transform=\"translate(90,140) rotate(270) scale(0.8)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><g transform=\"translate(160,184) rotate(0) scale(0.8)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><path d=\"M160,168L160,20\" stroke=\"var(--fig-accent)\" stroke-width=\"2.2\" fill=\"none\"/><polygon points=\"160,20 163.1,27.4 156.9,27.4\" fill=\"var(--fig-accent)\"/></svg>",
+      "alt": "Esquema de separação de tráfego."
+    }
+  },
+  {
+    "id": "ripeam-f013",
+    "module": "ripeam",
+    "lesson": "ripeam-04-encontros",
+    "front": "Vela × vela, bordos diferentes",
+    "back": "Bombordo amurado manobra.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 194\"><rect x=\"4\" y=\"4\" width=\"152\" height=\"186\" rx=\"6\" fill=\"none\" stroke=\"var(--fig-line)\"/><rect x=\"164\" y=\"4\" width=\"152\" height=\"186\" rx=\"6\" fill=\"none\" stroke=\"var(--fig-line)\"/><path d=\"M80,14L80,44\" stroke=\"var(--fig-muted)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"80,44 76.9,36.6 83.1,36.6\" fill=\"var(--fig-muted)\"/><g transform=\"translate(46,110) rotate(45) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/><path d=\"M0,-6L12,10\" stroke=\"var(--fig-ink)\" stroke-width=\"2.2\" fill=\"none\"/></g><g transform=\"translate(116,110) rotate(315) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/><path d=\"M0,-6L-12,10\" stroke=\"var(--fig-ink)\" stroke-width=\"2.2\" fill=\"none\"/></g><path d=\"M240,14L240,44\" stroke=\"var(--fig-muted)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"240,44 236.9,36.6 243.1,36.6\" fill=\"var(--fig-muted)\"/><g transform=\"translate(240,76) rotate(90) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/><path d=\"M0,-6L12,10\" stroke=\"var(--fig-ink)\" stroke-width=\"2.2\" fill=\"none\"/></g><g transform=\"translate(240,140) rotate(90) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/><path d=\"M0,-6L12,10\" stroke=\"var(--fig-ink)\" stroke-width=\"2.2\" fill=\"none\"/></g></svg>",
+      "alt": "Casos da Regra 12."
+    }
+  },
+  {
+    "id": "ripeam-f014",
+    "module": "ripeam",
+    "lesson": "ripeam-04-encontros",
+    "front": "Quando se está alcançando?",
+    "back": "Vindo de mais de 22,5° por ante-a-ré do través; quem alcança manobra, seja qual for o tipo.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 206\"><path d=\"M160,80L252.4,118.3A100,100 0 0 1 67.6,118.3Z\" fill=\"var(--fig-accent)\" fill-opacity=\"0.16\"/><path d=\"M202.5,97.6A46,46 0 0 1 117.5,97.6\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"6.6\"/><path d=\"M202.5,97.6A46,46 0 0 1 117.5,97.6\" fill=\"none\" stroke=\"var(--fig-white)\" stroke-width=\"5\"/><g transform=\"translate(160,80) rotate(0) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><path d=\"M60,80H260\" stroke=\"var(--fig-muted)\" stroke-dasharray=\"3 3\" fill=\"none\"/><g transform=\"translate(160,176) rotate(0) scale(0.8)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-accent)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g></svg>",
+      "alt": "Setor de ultrapassagem."
+    }
+  },
+  {
+    "id": "ripeam-f015",
+    "module": "ripeam",
+    "lesson": "ripeam-04-encontros",
+    "front": "Roda a roda",
+    "back": "Ambas guinam para boreste (Regra 14).",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><g transform=\"translate(160,170) rotate(0) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><text x=\"180\" y=\"174\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">A</text><g transform=\"translate(160,40) rotate(180) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><text x=\"140\" y=\"44\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">B</text><path d=\"M160,150Q164,110 196,92\" stroke=\"var(--fig-accent)\" stroke-width=\"2.2\" fill=\"none\"/><path d=\"M190,95L200,90\" stroke=\"var(--fig-accent)\" stroke-width=\"2.2\" fill=\"none\"/><polygon points=\"200,90 194.8,96.1 192,90.5\" fill=\"var(--fig-accent)\"/><path d=\"M160,60Q156,100 124,118\" stroke=\"var(--fig-accent)\" stroke-width=\"2.2\" fill=\"none\"/><path d=\"M130,115L120,120\" stroke=\"var(--fig-accent)\" stroke-width=\"2.2\" fill=\"none\"/><polygon points=\"120,120 125.2,113.9 128,119.5\" fill=\"var(--fig-accent)\"/><text x=\"260\" y=\"110\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Ambas guinam</text><text x=\"260\" y=\"126\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">para boreste</text></svg>",
+      "alt": "Roda a roda."
+    }
+  },
+  {
+    "id": "ripeam-f016",
+    "module": "ripeam",
+    "lesson": "ripeam-04-encontros",
+    "front": "Rumos cruzados",
+    "back": "Quem vê a outra por boreste manobra e evita cruzar a proa (Regra 15).",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><g transform=\"translate(100,160) rotate(0) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><text x=\"80\" y=\"164\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">A</text><path d=\"M100,140L100,70\" stroke=\"var(--fig-muted)\" stroke-width=\"1.4\" fill=\"none\" stroke-dasharray=\"4 3\"/><polygon points=\"100,70 103.1,77.4 96.9,77.4\" fill=\"var(--fig-muted)\"/><g transform=\"translate(230,70) rotate(270) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><text x=\"230\" y=\"100\" font-family=\"inherit\" font-size=\"12\" font-weight=\"600\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">B</text><path d=\"M210,70L130,70\" stroke=\"var(--fig-muted)\" stroke-width=\"1.4\" fill=\"none\" stroke-dasharray=\"4 3\"/><polygon points=\"130,70 137.4,66.9 137.4,73.1\" fill=\"var(--fig-muted)\"/><path d=\"M100,140Q108,110 150,104Q210,100 250,96\" stroke=\"var(--fig-accent)\" stroke-width=\"2.2\" fill=\"none\"/><path d=\"M244,97L256,96\" stroke=\"var(--fig-accent)\" stroke-width=\"2.2\" fill=\"none\"/><polygon points=\"256,96 248.9,99.7 248.4,93.5\" fill=\"var(--fig-accent)\"/><text x=\"150\" y=\"150\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">A vê B por boreste:</text><text x=\"150\" y=\"166\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">A manobra e passa</text><text x=\"150\" y=\"182\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">pela popa de B</text></svg>",
+      "alt": "Cruzamento."
+    }
+  },
+  {
+    "id": "ripeam-f017",
+    "module": "ripeam",
+    "lesson": "ripeam-05-hierarquia-visibilidade",
+    "front": "Ordem da Regra 18",
+    "back": "Sem governo e manobra restrita > calado (não impedir) > pesca > vela > propulsão mecânica > hidroavião/WIG.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-6 -4 332 204\"><text x=\"160\" y=\"14\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">quem está acima tem preferência sobre quem está abaixo</text><rect x=\"10\" y=\"24\" width=\"300\" height=\"24\" rx=\"4\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.4\"/><text x=\"160\" y=\"41\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Sem governo  •  Manobra restrita</text><rect x=\"25\" y=\"52\" width=\"270\" height=\"24\" rx=\"4\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.4\"/><text x=\"160\" y=\"69\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Restrita pelo calado (não impedir)</text><rect x=\"40\" y=\"80\" width=\"240\" height=\"24\" rx=\"4\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\"/><text x=\"160\" y=\"97\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Engajada na pesca</text><rect x=\"55\" y=\"108\" width=\"210\" height=\"24\" rx=\"4\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\"/><text x=\"160\" y=\"125\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">A vela</text><rect x=\"70\" y=\"136\" width=\"180\" height=\"24\" rx=\"4\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\"/><text x=\"160\" y=\"153\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Propulsão mecânica</text><rect x=\"85\" y=\"164\" width=\"150\" height=\"24\" rx=\"4\" fill=\"none\" stroke=\"var(--fig-muted)\" stroke-width=\"1.4\"/><text x=\"160\" y=\"181\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Hidroavião  •  WIG</text></svg>",
+      "alt": "Escada de preferência."
+    }
+  },
+  {
+    "id": "ripeam-f018",
+    "module": "ripeam",
+    "lesson": "ripeam-05-hierarquia-visibilidade",
+    "front": "Regra 19: alvo avante do través",
+    "back": "Evite guinar para bombordo (salvo a alcançada).",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 206\"><path d=\"M60,110H260\" stroke=\"var(--fig-muted)\" stroke-dasharray=\"3 3\" fill=\"none\"/><g transform=\"translate(160,110) rotate(0) scale(1)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><g transform=\"translate(220,30) rotate(200) scale(0.7)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-muted)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><text x=\"244\" y=\"26\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">avante</text><text x=\"244\" y=\"40\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">do través</text><path d=\"M160,90Q150,60 120,48\" stroke=\"var(--fig-red)\" stroke-width=\"2\" fill=\"none\"/><text x=\"92\" y=\"34\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-red)\">evite: guinar</text><text x=\"92\" y=\"48\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-red)\">para bombordo</text><g transform=\"translate(250,150) rotate(300) scale(0.7)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-muted)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><text x=\"240\" y=\"186\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">no través ou por ante-a-ré:</text><text x=\"240\" y=\"200\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">não guine na direção dela</text><text x=\"50\" y=\"124\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">través</text></svg>",
+      "alt": "Regra 19."
+    }
+  },
+  {
+    "id": "ripeam-f019",
+    "module": "ripeam",
+    "lesson": "ripeam-06-luzes-propulsao-vela",
+    "front": "Arcos das luzes",
+    "back": "Mastro 225°, bordos 112,5° cada, alcançado 135°.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\"><path d=\"M160,110L160,36A74,74 0 0 1 228.4,138.3Z\" fill=\"var(--fig-green)\" fill-opacity=\"0.55\"/><path d=\"M160,110L91.6,138.3A74,74 0 0 1 160,36Z\" fill=\"var(--fig-red)\" fill-opacity=\"0.55\"/><path d=\"M160,110L213.6,132.2A58,58 0 0 1 106.4,132.2Z\" fill=\"var(--fig-white)\" fill-opacity=\"1\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M76.9,144.4A90,90 0 1 1 243.1,144.4\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"6.6\"/><path d=\"M76.9,144.4A90,90 0 1 1 243.1,144.4\" fill=\"none\" stroke=\"var(--fig-white)\" stroke-width=\"5\"/><g transform=\"translate(160,110) rotate(0) scale(0.9)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g></svg>",
+      "alt": "Arcos das luzes."
+    }
+  },
+  {
+    "id": "ripeam-f020",
+    "module": "ripeam",
+    "lesson": "ripeam-06-luzes-propulsao-vela",
+    "front": "Que aspecto é este?",
+    "back": "Propulsão mecânica de proa (roda a roda).",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"160\" cy=\"100\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"100\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"160\" cy=\"72\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"72\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"118\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"118\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-green)\"/><circle cx=\"202\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"202\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-red)\"/></svg>",
+      "alt": "Duas brancas enfiadas, verde e encarnada."
+    }
+  },
+  {
+    "id": "ripeam-f021",
+    "module": "ripeam",
+    "lesson": "ripeam-06-luzes-propulsao-vela",
+    "front": "Que aspecto é este?",
+    "back": "Propulsão mecânica vista pelo bombordo dela, proa para a esquerda. Ela tem você por bombordo: você manobra se estiver no seu boreste.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"100\" cy=\"96\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"100\" cy=\"96\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"205\" cy=\"64\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"205\" cy=\"64\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"162\" cy=\"124\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"162\" cy=\"124\" r=\"4.2\" fill=\"var(--fig-red)\"/></svg>",
+      "alt": "Branca baixa à esquerda, branca alta à direita, encarnada."
+    }
+  },
+  {
+    "id": "ripeam-f022",
+    "module": "ripeam",
+    "lesson": "ripeam-06-luzes-propulsao-vela",
+    "front": "Que aspecto é este?",
+    "back": "Propulsão mecânica vista pelo boreste dela, proa para a direita.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"220\" cy=\"96\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"220\" cy=\"96\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"115\" cy=\"64\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"115\" cy=\"64\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"158\" cy=\"124\" r=\"9.7\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"158\" cy=\"124\" r=\"4.2\" fill=\"var(--fig-green)\"/></svg>",
+      "alt": "Branca alta à esquerda, branca baixa à direita, verde."
+    }
+  },
+  {
+    "id": "ripeam-f023",
+    "module": "ripeam",
+    "lesson": "ripeam-06-luzes-propulsao-vela",
+    "front": "Que embarcação é esta? (de proa)",
+    "back": "Propulsão mecânica de menos de 12 m: circular branca e bordos.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"118\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"118\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-green)\"/><circle cx=\"202\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"202\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"160\" cy=\"70\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"70\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/></svg>",
+      "alt": "Branca acima de verde e encarnada."
+    }
+  },
+  {
+    "id": "ripeam-f024",
+    "module": "ripeam",
+    "lesson": "ripeam-06-luzes-propulsao-vela",
+    "front": "Que embarcação é esta? (de proa)",
+    "back": "Veleiro: só luzes de bordos (e alcançado pela popa).",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"118\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"118\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-green)\"/><circle cx=\"202\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"202\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-red)\"/></svg>",
+      "alt": "Verde e encarnada, sem luz branca."
+    }
+  },
+  {
+    "id": "ripeam-f025",
+    "module": "ripeam",
+    "lesson": "ripeam-06-luzes-propulsao-vela",
+    "front": "Que embarcação é esta?",
+    "back": "Veleiro com as circulares opcionais encarnada sobre verde, visto pelo boreste.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"158\" cy=\"124\" r=\"9.7\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"158\" cy=\"124\" r=\"4.2\" fill=\"var(--fig-green)\"/><circle cx=\"160\" cy=\"40\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"40\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"160\" cy=\"55\" r=\"9.7\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"55\" r=\"4.2\" fill=\"var(--fig-green)\"/></svg>",
+      "alt": "Encarnada sobre verde no alto e verde embaixo."
+    }
+  },
+  {
+    "id": "ripeam-f026",
+    "module": "ripeam",
+    "lesson": "ripeam-06-luzes-propulsao-vela",
+    "front": "Alcances (≥ 50 m)",
+    "back": "Mastro 6 M; bordos, alcançado, reboque e circulares 3 M."
+  },
+  {
+    "id": "ripeam-f027",
+    "module": "ripeam",
+    "lesson": "ripeam-06-luzes-propulsao-vela",
+    "front": "Alcances (< 12 m)",
+    "back": "Mastro 2 M; bordos 1 M; alcançado, reboque e circulares 2 M."
+  },
+  {
+    "id": "ripeam-f028",
+    "module": "ripeam",
+    "lesson": "ripeam-06-luzes-propulsao-vela",
+    "front": "Que marca é esta?",
+    "back": "Veleiro navegando também a motor: cone com vértice para baixo.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 168\"><path d=\"M50,140L66,124H246L262,140Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><path d=\"M14,141H306\" stroke=\"var(--fig-shallow)\" stroke-width=\"5\" fill=\"none\"/><path d=\"M150,124V22\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" fill=\"none\"/><path d=\"M150,26L150,118L210,118Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M150,24L128,24\" stroke=\"var(--fig-muted)\" fill=\"none\"/><polygon points=\"120,35 136,35 128,49\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.6\"/><path d=\"M128,50V60\" stroke=\"var(--fig-muted)\" fill=\"none\"/></svg>",
+      "alt": "Cone com vértice para baixo."
+    }
+  },
+  {
+    "id": "ripeam-f029",
+    "module": "ripeam",
+    "lesson": "ripeam-06-luzes-propulsao-vela",
+    "front": "Que embarcação é esta? (de proa)",
+    "back": "Aerobarco (colchão de ar) sem deslocamento: luzes de propulsão mecânica + circular amarela intermitente.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"160\" cy=\"100\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"100\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"118\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"118\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-green)\"/><circle cx=\"202\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"202\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"140\" cy=\"50\" r=\"9.7\" fill=\"var(--fig-yellow)\" opacity=\"0.28\"/><circle cx=\"140\" cy=\"50\" r=\"4.2\" fill=\"var(--fig-yellow)\"/></svg>",
+      "alt": "Branca, verde, encarnada e uma amarela."
+    }
+  },
+  {
+    "id": "ripeam-f030",
+    "module": "ripeam",
+    "lesson": "ripeam-07-reboque-pesca",
+    "front": "Que embarcação é esta?",
+    "back": "Rebocador com reboque > 200 m (3 luzes de mastro), visto pelo boreste.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"220\" cy=\"96\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"220\" cy=\"96\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"220\" cy=\"81\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"220\" cy=\"81\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"220\" cy=\"66\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"220\" cy=\"66\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"115\" cy=\"48\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"115\" cy=\"48\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"158\" cy=\"124\" r=\"9.7\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"158\" cy=\"124\" r=\"4.2\" fill=\"var(--fig-green)\"/></svg>",
+      "alt": "Três brancas empilhadas, uma branca alta e verde."
+    }
+  },
+  {
+    "id": "ripeam-f031",
+    "module": "ripeam",
+    "lesson": "ripeam-07-reboque-pesca",
+    "front": "Que embarcação é esta? (de proa)",
+    "back": "Rebocador com reboque ≤ 200 m, ou empurrando (2 luzes de mastro em linha).",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"160\" cy=\"100\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"100\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"160\" cy=\"85\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"85\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"118\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"118\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-green)\"/><circle cx=\"202\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"202\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-red)\"/></svg>",
+      "alt": "Duas brancas empilhadas, verde e encarnada."
+    }
+  },
+  {
+    "id": "ripeam-f032",
+    "module": "ripeam",
+    "lesson": "ripeam-07-reboque-pesca",
+    "front": "Que luzes são estas? (pela popa)",
+    "back": "Rebocador: luz de reboque amarela acima da de alcançado.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"160\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"160\" cy=\"111\" r=\"9.7\" fill=\"var(--fig-yellow)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"111\" r=\"4.2\" fill=\"var(--fig-yellow)\"/></svg>",
+      "alt": "Amarela acima de branca."
+    }
+  },
+  {
+    "id": "ripeam-f033",
+    "module": "ripeam",
+    "lesson": "ripeam-07-reboque-pesca",
+    "front": "Que marca é esta?",
+    "back": "Reboque com mais de 200 m (no rebocador e no rebocado).",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 168\"><path d=\"M50,140L66,124H246L262,140Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><path d=\"M14,141H306\" stroke=\"var(--fig-shallow)\" stroke-width=\"5\" fill=\"none\"/><path d=\"M150,124V22\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" fill=\"none\"/><path d=\"M150,24L128,24\" stroke=\"var(--fig-muted)\" fill=\"none\"/><polygon points=\"128,35 136,46 128,57 120,46\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.6\"/><path d=\"M128,58V68\" stroke=\"var(--fig-muted)\" fill=\"none\"/></svg>",
+      "alt": "Losango."
+    }
+  },
+  {
+    "id": "ripeam-f034",
+    "module": "ripeam",
+    "lesson": "ripeam-07-reboque-pesca",
+    "front": "Que embarcação é esta? (de proa)",
+    "back": "Pesca de arrasto com seguimento.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"118\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"118\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-green)\"/><circle cx=\"202\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"202\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"160\" cy=\"70\" r=\"9.7\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"70\" r=\"4.2\" fill=\"var(--fig-green)\"/><circle cx=\"160\" cy=\"85\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"85\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"160\" cy=\"44\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"44\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/></svg>",
+      "alt": "Verde sobre branca, branca alta, bordos."
+    }
+  },
+  {
+    "id": "ripeam-f035",
+    "module": "ripeam",
+    "lesson": "ripeam-07-reboque-pesca",
+    "front": "Que embarcação é esta?",
+    "back": "Pesca (não arrasto), sem seguimento.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"160\" cy=\"60\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"60\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"160\" cy=\"75\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"75\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/></svg>",
+      "alt": "Encarnada sobre branca."
+    }
+  },
+  {
+    "id": "ripeam-f036",
+    "module": "ripeam",
+    "lesson": "ripeam-07-reboque-pesca",
+    "front": "Que marca é esta?",
+    "back": "Embarcação engajada na pesca.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 168\"><path d=\"M50,140L66,124H246L262,140Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><path d=\"M14,141H306\" stroke=\"var(--fig-shallow)\" stroke-width=\"5\" fill=\"none\"/><path d=\"M150,124V22\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" fill=\"none\"/><path d=\"M150,24L128,24\" stroke=\"var(--fig-muted)\" fill=\"none\"/><polygon points=\"120,35 136,35 120,59 136,59\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.6\"/><path d=\"M128,60V70\" stroke=\"var(--fig-muted)\" fill=\"none\"/></svg>",
+      "alt": "Dois cones unidos pelos vértices."
+    }
+  },
+  {
+    "id": "ripeam-f037",
+    "module": "ripeam",
+    "lesson": "ripeam-08-restritas-fundeio",
+    "front": "Que embarcação é esta? (de proa)",
+    "back": "Sem governo, com seguimento.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"118\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"118\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-green)\"/><circle cx=\"202\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"202\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"160\" cy=\"50\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"50\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"160\" cy=\"65\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"65\" r=\"4.2\" fill=\"var(--fig-red)\"/></svg>",
+      "alt": "Duas encarnadas e bordos."
+    }
+  },
+  {
+    "id": "ripeam-f038",
+    "module": "ripeam",
+    "lesson": "ripeam-08-restritas-fundeio",
+    "front": "Que embarcação é esta?",
+    "back": "Sem governo, sem seguimento.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"160\" cy=\"60\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"60\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"160\" cy=\"75\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"75\" r=\"4.2\" fill=\"var(--fig-red)\"/></svg>",
+      "alt": "Duas encarnadas em linha."
+    }
+  },
+  {
+    "id": "ripeam-f039",
+    "module": "ripeam",
+    "lesson": "ripeam-08-restritas-fundeio",
+    "front": "Que embarcação é esta?",
+    "back": "Manobra restrita, com seguimento, vista pelo boreste.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"220\" cy=\"96\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"220\" cy=\"96\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"115\" cy=\"64\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"115\" cy=\"64\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"158\" cy=\"124\" r=\"9.7\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"158\" cy=\"124\" r=\"4.2\" fill=\"var(--fig-green)\"/><circle cx=\"175\" cy=\"70\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"175\" cy=\"70\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"175\" cy=\"85\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"175\" cy=\"85\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"175\" cy=\"100\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"175\" cy=\"100\" r=\"4.2\" fill=\"var(--fig-red)\"/></svg>",
+      "alt": "Encarnada-branca-encarnada, mastros e verde."
+    }
+  },
+  {
+    "id": "ripeam-f040",
+    "module": "ripeam",
+    "lesson": "ripeam-08-restritas-fundeio",
+    "front": "Que embarcação é esta? (de proa)",
+    "back": "Restrita devido ao seu calado.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"160\" cy=\"100\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"100\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"160\" cy=\"72\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"72\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"118\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"118\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-green)\"/><circle cx=\"202\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"202\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"186\" cy=\"40\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"186\" cy=\"40\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"186\" cy=\"55\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"186\" cy=\"55\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"186\" cy=\"70\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"186\" cy=\"70\" r=\"4.2\" fill=\"var(--fig-red)\"/></svg>",
+      "alt": "Três encarnadas, mastros e bordos."
+    }
+  },
+  {
+    "id": "ripeam-f041",
+    "module": "ripeam",
+    "lesson": "ripeam-08-restritas-fundeio",
+    "front": "Que embarcação é esta?",
+    "back": "Praticagem em serviço, em movimento.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"162\" cy=\"124\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"162\" cy=\"124\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"160\" cy=\"46\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"46\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"160\" cy=\"61\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"61\" r=\"4.2\" fill=\"var(--fig-red)\"/></svg>",
+      "alt": "Branca sobre encarnada e encarnada de bordo."
+    }
+  },
+  {
+    "id": "ripeam-f042",
+    "module": "ripeam",
+    "lesson": "ripeam-08-restritas-fundeio",
+    "front": "Que embarcação é esta?",
+    "back": "Fundeada (≥ 50 m ou que usa as duas luzes), vista pelo boreste: proa à direita.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"250\" cy=\"100\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"250\" cy=\"100\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"74\" cy=\"120\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"74\" cy=\"120\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/></svg>",
+      "alt": "Branca alta e branca baixa."
+    }
+  },
+  {
+    "id": "ripeam-f043",
+    "module": "ripeam",
+    "lesson": "ripeam-08-restritas-fundeio",
+    "front": "Que embarcação é esta?",
+    "back": "Encalhada.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"160\" cy=\"46\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"46\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"160\" cy=\"61\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"61\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"70\" cy=\"100\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"70\" cy=\"100\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"246\" cy=\"120\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"246\" cy=\"120\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/></svg>",
+      "alt": "Duas brancas de fundeio e duas encarnadas."
+    }
+  },
+  {
+    "id": "ripeam-f044",
+    "module": "ripeam",
+    "lesson": "ripeam-08-restritas-fundeio",
+    "front": "Que embarcação é esta? (pela popa)",
+    "back": "Dragagem com manobra restrita: obstrução do lado das duas encarnadas; passe pelo lado das duas verdes.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"160\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"160\" cy=\"40\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"40\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"160\" cy=\"55\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"55\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"160\" cy=\"70\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"70\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"118\" cy=\"70\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"118\" cy=\"70\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"118\" cy=\"86\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"118\" cy=\"86\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"202\" cy=\"70\" r=\"9.7\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"202\" cy=\"70\" r=\"4.2\" fill=\"var(--fig-green)\"/><circle cx=\"202\" cy=\"86\" r=\"9.7\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"202\" cy=\"86\" r=\"4.2\" fill=\"var(--fig-green)\"/></svg>",
+      "alt": "RWR ao centro, duas encarnadas de um lado e duas verdes do outro."
+    }
+  },
+  {
+    "id": "ripeam-f045",
+    "module": "ripeam",
+    "lesson": "ripeam-08-restritas-fundeio",
+    "front": "Que embarcação é esta? (de proa)",
+    "back": "Remoção de minas: não se aproxime a menos de 1.000 m.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 172\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"172\" rx=\"10\" fill=\"var(--fig-black)\"/><path d=\"M14,146H306\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" opacity=\"0.5\" fill=\"none\"/><circle cx=\"160\" cy=\"100\" r=\"9.7\" fill=\"var(--fig-white)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"100\" r=\"4.2\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><circle cx=\"118\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"118\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-green)\"/><circle cx=\"202\" cy=\"126\" r=\"9.7\" fill=\"var(--fig-red)\" opacity=\"0.28\"/><circle cx=\"202\" cy=\"126\" r=\"4.2\" fill=\"var(--fig-red)\"/><circle cx=\"160\" cy=\"40\" r=\"9.7\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"160\" cy=\"40\" r=\"4.2\" fill=\"var(--fig-green)\"/><circle cx=\"126\" cy=\"58\" r=\"9.7\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"126\" cy=\"58\" r=\"4.2\" fill=\"var(--fig-green)\"/><circle cx=\"194\" cy=\"58\" r=\"9.7\" fill=\"var(--fig-green)\" opacity=\"0.28\"/><circle cx=\"194\" cy=\"58\" r=\"4.2\" fill=\"var(--fig-green)\"/></svg>",
+      "alt": "Três verdes em triângulo, mastro e bordos."
+    }
+  },
+  {
+    "id": "ripeam-f046",
+    "module": "ripeam",
+    "lesson": "ripeam-08-restritas-fundeio",
+    "front": "Que marca é esta?",
+    "back": "Sem governo.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 168\"><path d=\"M50,140L66,124H246L262,140Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><path d=\"M14,141H306\" stroke=\"var(--fig-shallow)\" stroke-width=\"5\" fill=\"none\"/><path d=\"M150,124V22\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" fill=\"none\"/><path d=\"M150,24L128,24\" stroke=\"var(--fig-muted)\" fill=\"none\"/><circle cx=\"128\" cy=\"43\" r=\"8\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.6\"/><circle cx=\"128\" cy=\"67\" r=\"8\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.6\"/><path d=\"M128,76V86\" stroke=\"var(--fig-muted)\" fill=\"none\"/></svg>",
+      "alt": "Duas esferas."
+    }
+  },
+  {
+    "id": "ripeam-f047",
+    "module": "ripeam",
+    "lesson": "ripeam-08-restritas-fundeio",
+    "front": "Que marca é esta?",
+    "back": "Encalhada.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 168\"><path d=\"M50,140L66,124H246L262,140Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><path d=\"M14,141H306\" stroke=\"var(--fig-shallow)\" stroke-width=\"5\" fill=\"none\"/><path d=\"M150,124V22\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" fill=\"none\"/><path d=\"M150,24L128,24\" stroke=\"var(--fig-muted)\" fill=\"none\"/><circle cx=\"128\" cy=\"43\" r=\"8\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.6\"/><circle cx=\"128\" cy=\"67\" r=\"8\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.6\"/><circle cx=\"128\" cy=\"91\" r=\"8\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.6\"/><path d=\"M128,100V110\" stroke=\"var(--fig-muted)\" fill=\"none\"/></svg>",
+      "alt": "Três esferas."
+    }
+  },
+  {
+    "id": "ripeam-f048",
+    "module": "ripeam",
+    "lesson": "ripeam-08-restritas-fundeio",
+    "front": "Que marca é esta?",
+    "back": "Manobra restrita.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 168\"><path d=\"M50,140L66,124H246L262,140Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><path d=\"M14,141H306\" stroke=\"var(--fig-shallow)\" stroke-width=\"5\" fill=\"none\"/><path d=\"M150,124V22\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" fill=\"none\"/><path d=\"M150,24L128,24\" stroke=\"var(--fig-muted)\" fill=\"none\"/><circle cx=\"128\" cy=\"43\" r=\"8\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.6\"/><polygon points=\"128,59 136,70 128,81 120,70\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.6\"/><circle cx=\"128\" cy=\"97\" r=\"8\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.6\"/><path d=\"M128,106V116\" stroke=\"var(--fig-muted)\" fill=\"none\"/></svg>",
+      "alt": "Esfera, losango, esfera."
+    }
+  },
+  {
+    "id": "ripeam-f049",
+    "module": "ripeam",
+    "lesson": "ripeam-08-restritas-fundeio",
+    "front": "Que marca é esta?",
+    "back": "Restrita devido ao seu calado.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 168\"><path d=\"M50,140L66,124H246L262,140Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><path d=\"M14,141H306\" stroke=\"var(--fig-shallow)\" stroke-width=\"5\" fill=\"none\"/><path d=\"M150,124V22\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" fill=\"none\"/><path d=\"M150,24L128,24\" stroke=\"var(--fig-muted)\" fill=\"none\"/><rect x=\"121\" y=\"35\" width=\"14\" height=\"20\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.6\"/><path d=\"M128,56V66\" stroke=\"var(--fig-muted)\" fill=\"none\"/></svg>",
+      "alt": "Cilindro."
+    }
+  },
+  {
+    "id": "ripeam-f050",
+    "module": "ripeam",
+    "lesson": "ripeam-08-restritas-fundeio",
+    "front": "Que marca é esta?",
+    "back": "Fundeada.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 168\"><path d=\"M50,140L66,124H246L262,140Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><path d=\"M14,141H306\" stroke=\"var(--fig-shallow)\" stroke-width=\"5\" fill=\"none\"/><path d=\"M150,124V22\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" fill=\"none\"/><path d=\"M150,24L128,24\" stroke=\"var(--fig-muted)\" fill=\"none\"/><circle cx=\"128\" cy=\"43\" r=\"8\" fill=\"var(--fig-black)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.6\"/><path d=\"M128,52V62\" stroke=\"var(--fig-muted)\" fill=\"none\"/></svg>",
+      "alt": "Uma esfera."
+    }
+  },
+  {
+    "id": "ripeam-f051",
+    "module": "ripeam",
+    "lesson": "ripeam-08-restritas-fundeio",
+    "front": "Que bandeira é esta?",
+    "back": "Bandeira \"A\" rígida: mergulho em andamento.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 168\"><path d=\"M50,140L66,124H246L262,140Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><path d=\"M14,141H306\" stroke=\"var(--fig-shallow)\" stroke-width=\"5\" fill=\"none\"/><path d=\"M150,124V22\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" fill=\"none\"/><path d=\"M150,24L128,24\" stroke=\"var(--fig-muted)\" fill=\"none\"/><path d=\"M127,35h14l-6,12l6,12h-14z\" fill=\"var(--fig-blue)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"119\" y=\"35\" width=\"8\" height=\"24\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M128,60V70\" stroke=\"var(--fig-muted)\" fill=\"none\"/></svg>",
+      "alt": "Bandeira A."
+    }
+  },
+  {
+    "id": "ripeam-f052",
+    "module": "ripeam",
+    "lesson": "ripeam-09-sinais-sonoros",
+    "front": "Apito curto e apito longo",
+    "back": "Curto: cerca de 1 s. Longo: 4 a 6 s."
+  },
+  {
+    "id": "ripeam-f053",
+    "module": "ripeam",
+    "lesson": "ripeam-09-sinais-sonoros",
+    "front": "Que sinal é este? (no visual)",
+    "back": "Estou guinando para boreste.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><text x=\"152\" y=\"28\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Você ouve:</text><rect x=\"160\" y=\"20\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/></svg>",
+      "alt": "Um curto."
+    }
+  },
+  {
+    "id": "ripeam-f054",
+    "module": "ripeam",
+    "lesson": "ripeam-09-sinais-sonoros",
+    "front": "Que sinal é este? (no visual)",
+    "back": "Estou dando atrás.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><text x=\"152\" y=\"28\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Você ouve:</text><rect x=\"160\" y=\"20\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"175\" y=\"20\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"190\" y=\"20\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/></svg>",
+      "alt": "Três curtos."
+    }
+  },
+  {
+    "id": "ripeam-f055",
+    "module": "ripeam",
+    "lesson": "ripeam-09-sinais-sonoros",
+    "front": "Que sinal é este?",
+    "back": "Dúvida sobre a intenção ou a manobra da outra.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><text x=\"152\" y=\"28\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Você ouve:</text><rect x=\"160\" y=\"20\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"175\" y=\"20\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"190\" y=\"20\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"205\" y=\"20\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"220\" y=\"20\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/></svg>",
+      "alt": "Cinco curtos."
+    }
+  },
+  {
+    "id": "ripeam-f056",
+    "module": "ripeam",
+    "lesson": "ripeam-09-sinais-sonoros",
+    "front": "Que sinal é este? (cerração)",
+    "back": "Propulsão mecânica com seguimento (a cada 2 min no máximo).",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><text x=\"152\" y=\"28\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Você ouve:</text><rect x=\"160\" y=\"20\" width=\"40\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/></svg>",
+      "alt": "Um longo."
+    }
+  },
+  {
+    "id": "ripeam-f057",
+    "module": "ripeam",
+    "lesson": "ripeam-09-sinais-sonoros",
+    "front": "Que sinal é este? (cerração)",
+    "back": "Sem governo, manobra restrita, calado, vela, pesca ou quem reboca/empurra.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><text x=\"152\" y=\"28\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Você ouve:</text><rect x=\"160\" y=\"20\" width=\"40\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"206\" y=\"20\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/><rect x=\"221\" y=\"20\" width=\"9\" height=\"10\" rx=\"2\" fill=\"var(--fig-ink)\"/></svg>",
+      "alt": "Longo e dois curtos."
+    }
+  },
+  {
+    "id": "ripeam-f058",
+    "module": "ripeam",
+    "lesson": "ripeam-09-sinais-sonoros",
+    "front": "Que sinal é este? (cerração)",
+    "back": "Encalhada: 3 batidas, sino rápido, 3 batidas.",
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><text x=\"152\" y=\"28\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Você ouve:</text><circle cx=\"164\" cy=\"25\" r=\"4\" fill=\"var(--fig-accent)\"/><circle cx=\"176\" cy=\"25\" r=\"4\" fill=\"var(--fig-accent)\"/><circle cx=\"188\" cy=\"25\" r=\"4\" fill=\"var(--fig-accent)\"/><path d=\"M196,25q3,-7 6,0t6,0t6,0t6,0t6,0t6,0\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"2.2\"/><circle cx=\"242\" cy=\"25\" r=\"4\" fill=\"var(--fig-accent)\"/><circle cx=\"254\" cy=\"25\" r=\"4\" fill=\"var(--fig-accent)\"/><circle cx=\"266\" cy=\"25\" r=\"4\" fill=\"var(--fig-accent)\"/></svg>",
+      "alt": "Batidas e sino."
+    }
+  },
+  {
+    "id": "ripeam-f059",
+    "module": "ripeam",
+    "lesson": "ripeam-09-sinais-sonoros",
+    "front": "Equipamento sonoro (Regra 33)",
+    "back": "Apito ≥ 12 m; sino ≥ 20 m; gongo ≥ 100 m."
+  },
+  {
+    "id": "ripeam-f060",
+    "module": "ripeam",
+    "lesson": "ripeam-09-sinais-sonoros",
+    "front": "Sinais de perigo visuais (Anexo IV)",
+    "back": "Estrelas encarnadas, foguete com paraquedas ou facho encarnado, fumaça laranja, chamas, bandeira com esfera, NC, braços."
+  }
+]

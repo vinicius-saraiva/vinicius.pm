@@ -1,0 +1,1393 @@
+{
+ "id": "agulhas",
+ "title": "Agulhas, rumos e marcações",
+ "summary": "Os três nortes, declinação e desvio, conversão de rumos e marcações nos dois sentidos, determinação do desvio por alinhamento e os instrumentos de bordo: agulhas, alidades, odômetros e prumo de mão. É o assunto com mais contas na prova.",
+ "syllabus": [
+  "Navegação estimada e costeira: (...) conversão de rumos e marcações; (...) determinação do desvio da agulha por alinhamento, curva de desvio da agulha, declinação magnética (...).",
+  "Instrumentos náuticos: agulhas (magnética e giroscópica); odômetro (de fundo e de superfície); prumo de mão; alidades."
+ ],
+ "lessons": [
+  {
+   "id": "agulhas-01-direcoes",
+   "title": "Rumos, proas, marcações e os três nortes",
+   "minutes": 8,
+   "objectives": [
+    "Definir rumo, proa e marcação",
+    "Distinguir norte verdadeiro, norte magnético e norte da agulha",
+    "Escrever direções no formato de três dígitos e calcular recíprocas"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Toda direção no mar é um **ângulo horizontal** medido a partir de uma direção de referência, de **000° a 360°**, no **sentido horário**. O que muda de um termo para outro é **o que** se mede e **a partir de qual norte**."
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Rumo (R)**: ângulo entre a direção de referência e a direção para a qual o navio se desloca (ou deve se deslocar). É o que se traça na carta.",
+      "**Proa**: direção para onde aponta a proa da embarcação num instante. Sem vento nem corrente, proa e rumo coincidem; com abatimento ou caimento, não.",
+      "**Marcação (M)**: ângulo entre a direção de referência e a linha de visada de um objeto (farol, ponta, boia). Gera uma linha de posição."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Os três nortes"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Norte verdadeiro (NV)**: direção do polo geográfico, ao longo do meridiano. É o norte da carta.",
+      "**Norte magnético (NM)**: direção para a qual aponta uma agulha livre de influências de bordo, ao longo do meridiano magnético local.",
+      "**Norte da agulha (Nag)**: direção que a agulha **de bordo** realmente indica, desviada pelos ferros e equipamentos da embarcação."
+     ]
+    },
+    {
+     "type": "figure",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\"><line x1=\"150\" y1=\"210\" x2=\"150\" y2=\"41.4\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\" fill=\"none\"/><polygon points=\"150,35 153.6,43 146.4,43\" fill=\"var(--fig-ink)\"/><text x=\"150\" y=\"25\" font-family=\"inherit\" font-size=\"13\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">NV</text><line x1=\"150\" y1=\"210\" x2=\"106.4\" y2=\"47.1\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\" fill=\"none\"/><polygon points=\"104.7,41 110.3,47.8 103.3,49.6\" fill=\"var(--fig-accent)\"/><text x=\"106\" y=\"31.4\" font-family=\"inherit\" font-size=\"13\" text-anchor=\"end\" fill=\"var(--fig-accent)\" font-weight=\"700\">NM</text><line x1=\"150\" y1=\"210\" x2=\"123.6\" y2=\"43.5\" stroke=\"var(--fig-green)\" stroke-width=\"1.6\" fill=\"none\"/><polygon points=\"122.6,37.2 127.4,44.5 120.3,45.6\" fill=\"var(--fig-green)\"/><text x=\"111\" y=\"27.3\" font-family=\"inherit\" font-size=\"13\" text-anchor=\"start\" fill=\"var(--fig-green)\" font-weight=\"700\">Nag</text><line x1=\"150\" y1=\"210\" x2=\"273\" y2=\"139\" stroke=\"var(--fig-ink)\" stroke-width=\"2.2\" fill=\"none\"/><polygon points=\"279.9,135 273.5,143.9 269,136.1\" fill=\"var(--fig-ink)\"/><text x=\"283.9\" y=\"131\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"600\">proa</text><path d=\"M118.9,94.1 A120,120 0 0 1 150,90\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.3\"/><text x=\"129.3\" y=\"81.1\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-accent)\">Dmg 15° W</text><path d=\"M125.4,118.2 A95,95 0 0 1 135.1,116.2\" fill=\"none\" stroke=\"var(--fig-green)\" stroke-width=\"1.3\"/><text x=\"124\" y=\"132.1\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-green)\">Dag 6° E</text><text x=\"214\" y=\"200\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Rv  = 060°</text><text x=\"214\" y=\"216\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-accent)\">Rmg = 075°</text><text x=\"214\" y=\"232\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-green)\">Rag = 069°</text></svg>",
+     "caption": "Norte verdadeiro, magnético e da agulha. Aqui a declinação é 15° W e o desvio 6° E; a mesma proa vale 060° verdadeiro, 075° magnético e 069° da agulha.",
+     "alt": "Três setas partindo do mesmo ponto: NV vertical, NM inclinado 15 graus para oeste e Nag 6 graus a leste do NM, com uma seta de proa e os valores de rumo verdadeiro, magnético e da agulha."
+    },
+    {
+     "type": "p",
+     "text": "Os ângulos entre os nortes têm nome. Entre o NV e o NM está a **declinação magnética (Dmg)**, que o Miguens escreve **Dec mg**. Entre o NM e o Nag está o **desvio da agulha (Dag)**. A soma algébrica dos dois, entre o NV e o Nag, é a **variação total (Vt)**."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Referência",
+      "Rumo",
+      "Marcação"
+     ],
+     "rows": [
+      [
+       "Norte verdadeiro",
+       "Rv",
+       "Mv"
+      ],
+      [
+       "Norte magnético",
+       "Rmg",
+       "Mmg"
+      ],
+      [
+       "Norte da agulha",
+       "Rag",
+       "Mag"
+      ],
+      [
+       "Proa da embarcação",
+       "não se aplica",
+       "Mr (relativa)"
+      ]
+     ],
+     "caption": "Notação usada neste módulo"
+    },
+    {
+     "type": "p",
+     "text": "Por que três nortes, e não um só? Porque cada instrumento \"enxerga\" um deles. A carta é desenhada sobre o norte verdadeiro. A agulha magnética, livre de influências, seguiria o norte magnético. A agulha instalada no seu barco segue o norte da agulha, que já carrega o efeito dos ferros, do motor e dos eletrônicos de bordo. A agulha giroscópica, quando existe, busca o norte verdadeiro. Saber de qual norte vem cada número é metade da conversão."
+    },
+    {
+     "type": "h",
+     "text": "Como escrever"
+    },
+    {
+     "type": "p",
+     "text": "Rumos e marcações se escrevem **sempre com três algarismos**: `005°`, `045°`, `270°`. Isso evita confusão na fala e na escrita (\"zero quatro cinco\"). O norte é `000°` (ou `360°`), leste `090°`, sul `180°`, oeste `270°`."
+    },
+    {
+     "type": "p",
+     "text": "A rosa antiga, em **quartas**, divide o círculo em 32 partes de **11° 15'** cada (N, NNE, NE, ENE, E...). Ainda aparece em veleiros e em textos antigos; a rosa circular de 000° a 360° é o padrão."
+    },
+    {
+     "type": "h",
+     "text": "Recíproca"
+    },
+    {
+     "type": "formula",
+     "text": "Recíproca = direção ± 180°",
+     "caption": "Some 180° se a direção for menor que 180°; subtraia se for maior"
+    },
+    {
+     "type": "example",
+     "title": "Recíprocas",
+     "given": [
+      "070°",
+      "315°"
+     ],
+     "steps": [
+      "Marcação do farol a partir do barco: 070°. Do farol, o barco está a 070° + 180° = 250°.",
+      "Rumo de ida 315°. Rumo de volta = 315° − 180° = 135°."
+     ],
+     "answer": "Recíproca de 070° é 250°; de 315° é 135°."
+    },
+    {
+     "type": "callout",
+     "variant": "atencao",
+     "title": "Cuidado com a recíproca",
+     "text": "Ao transportar uma direção da rosa para a carta com a régua de paralelas, é fácil traçar a recíproca. Confira a coerência: rumo para NE deve apontar para cima e à direita."
+    },
+    {
+     "type": "callout",
+     "variant": "regra",
+     "title": "Por que converter",
+     "text": "Na carta só se traçam **rumos e marcações verdadeiros**. A agulha de bordo dá valores **da agulha**. A ponte entre os dois é a conversão, que exige declinação e desvio."
+    },
+    {
+     "type": "callout",
+     "variant": "mundo",
+     "title": "Vocabulário",
+     "text": "Em inglês: *course* (rumo), *heading* (proa), *bearing* (marcação), *true* (T), *magnetic* (M), *compass* (C). *Variation* = declinação; *deviation* = desvio; *compass error* = variação total. Rumos também em três algarismos: \"zero four five degrees true\".",
+     "country": "UK"
+    },
+    {
+     "type": "callout",
+     "variant": "prova",
+     "title": "Como cai",
+     "text": "Perguntas de conceito: \"O ângulo entre o NV e o NM chama-se...\" (declinação); \"entre o NM e o Nag...\" (desvio); \"entre o NV e o Nag...\" (variação total). E: \"qual rumo se traça na carta?\" (verdadeiro)."
+    }
+   ],
+   "keyPoints": [
+    "Rumo é a direção do deslocamento; proa, para onde aponta o barco; marcação, a direção de um objeto.",
+    "NV (geográfico), NM (meridiano magnético) e Nag (o que a agulha de bordo indica).",
+    "Dmg entre NV e NM; Dag entre NM e Nag; Vt = Dmg + Dag, entre NV e Nag.",
+    "Direções em três algarismos, de 000° a 360°, sentido horário. Recíproca = ± 180°.",
+    "Na carta só se traçam valores verdadeiros."
+   ],
+   "sources": [
+    {
+     "title": "Navegação: a Ciência e a Arte, vol. I (Navegação costeira, estimada e em águas restritas), cap. 3",
+     "author": "Altineu Pires Miguens (DHN)",
+     "country": "BR"
+    },
+    {
+     "title": "The American Practical Navigator (Bowditch), Pub. No. 9",
+     "author": "National Geospatial-Intelligence Agency",
+     "country": "US"
+    },
+    {
+     "title": "RYA Day Skipper / Yachtmaster Theory (navigation)",
+     "author": "Royal Yachting Association",
+     "country": "UK"
+    }
+   ]
+  },
+  {
+   "id": "agulhas-02-declinacao",
+   "title": "Declinação magnética",
+   "minutes": 9,
+   "objectives": [
+    "Ler a declinação e a variação anual na rosa da carta",
+    "Atualizar a declinação para o ano corrente, inclusive quando muda de lado",
+    "Saber o que são isogônicas, agônica e anomalia local"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "text": "A Terra se comporta como um grande ímã cujos polos magnéticos **não coincidem** com os polos geográficos. A agulha se alinha com o **meridiano magnético** local, que faz um ângulo com o meridiano verdadeiro. Esse ângulo é a **declinação magnética** (Dmg, ou Dec mg no Miguens)."
+    },
+    {
+     "type": "callout",
+     "variant": "regra",
+     "title": "Sinal",
+     "text": "Declinação **E**: o norte magnético está a **leste** do verdadeiro. Declinação **W**: está a **oeste**. Nas contas, **E é positiva (+)** e **W é negativa (−)**."
+    },
+    {
+     "type": "p",
+     "text": "A declinação **varia de lugar para lugar** e **varia com o tempo**, porque os polos magnéticos se deslocam. Na costa brasileira ela é W, de valor considerável, e muda alguns minutos por ano. Por isso a carta informa **o valor, o ano de referência e a variação anual**."
+    },
+    {
+     "type": "figure",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\"><circle cx=\"160\" cy=\"112\" r=\"90\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.2\"/><circle cx=\"160\" cy=\"112\" r=\"78\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"0.8\"/><line x1=\"160\" y1=\"22\" x2=\"160\" y2=\"31\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><text x=\"160\" y=\"16\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-accent)\">000</text><line x1=\"167.8\" y1=\"22.3\" x2=\"167.4\" y2=\"27.3\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"175.6\" y1=\"23.4\" x2=\"174.1\" y2=\"32.2\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"183.3\" y1=\"25.1\" x2=\"182\" y2=\"29.9\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"190.8\" y1=\"27.4\" x2=\"187.7\" y2=\"35.9\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"198\" y1=\"30.4\" x2=\"195.9\" y2=\"35\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"205\" y1=\"34.1\" x2=\"200.5\" y2=\"41.9\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><text x=\"210\" y=\"29.4\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-accent)\">030</text><line x1=\"211.6\" y1=\"38.3\" x2=\"208.8\" y2=\"42.4\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"217.9\" y1=\"43.1\" x2=\"212.1\" y2=\"50\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"223.6\" y1=\"48.4\" x2=\"220.1\" y2=\"51.9\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"228.9\" y1=\"54.1\" x2=\"222\" y2=\"59.9\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"233.7\" y1=\"60.4\" x2=\"229.6\" y2=\"63.2\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"237.9\" y1=\"67\" x2=\"230.1\" y2=\"71.5\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><text x=\"246.6\" y=\"66\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-accent)\">060</text><line x1=\"241.6\" y1=\"74\" x2=\"237\" y2=\"76.1\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"244.6\" y1=\"81.2\" x2=\"236.1\" y2=\"84.3\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"246.9\" y1=\"88.7\" x2=\"242.1\" y2=\"90\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"248.6\" y1=\"96.4\" x2=\"239.8\" y2=\"97.9\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"249.7\" y1=\"104.2\" x2=\"244.7\" y2=\"104.6\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"250\" y1=\"112\" x2=\"241\" y2=\"112\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><text x=\"260\" y=\"116\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-accent)\">090</text><line x1=\"249.7\" y1=\"119.8\" x2=\"244.7\" y2=\"119.4\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"248.6\" y1=\"127.6\" x2=\"239.8\" y2=\"126.1\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"246.9\" y1=\"135.3\" x2=\"242.1\" y2=\"134\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"244.6\" y1=\"142.8\" x2=\"236.1\" y2=\"139.7\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"241.6\" y1=\"150\" x2=\"237\" y2=\"147.9\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"237.9\" y1=\"157\" x2=\"230.1\" y2=\"152.5\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><text x=\"246.6\" y=\"166\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-accent)\">120</text><line x1=\"233.7\" y1=\"163.6\" x2=\"229.6\" y2=\"160.8\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"228.9\" y1=\"169.9\" x2=\"222\" y2=\"164.1\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"223.6\" y1=\"175.6\" x2=\"220.1\" y2=\"172.1\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"217.9\" y1=\"180.9\" x2=\"212.1\" y2=\"174\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"211.6\" y1=\"185.7\" x2=\"208.8\" y2=\"181.6\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"205\" y1=\"189.9\" x2=\"200.5\" y2=\"182.1\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><text x=\"210\" y=\"202.6\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-accent)\">150</text><line x1=\"198\" y1=\"193.6\" x2=\"195.9\" y2=\"189\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"190.8\" y1=\"196.6\" x2=\"187.7\" y2=\"188.1\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"183.3\" y1=\"198.9\" x2=\"182\" y2=\"194.1\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"175.6\" y1=\"200.6\" x2=\"174.1\" y2=\"191.8\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"167.8\" y1=\"201.7\" x2=\"167.4\" y2=\"196.7\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"160\" y1=\"202\" x2=\"160\" y2=\"193\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><text x=\"160\" y=\"216\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-accent)\">180</text><line x1=\"152.2\" y1=\"201.7\" x2=\"152.6\" y2=\"196.7\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"144.4\" y1=\"200.6\" x2=\"145.9\" y2=\"191.8\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"136.7\" y1=\"198.9\" x2=\"138\" y2=\"194.1\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"129.2\" y1=\"196.6\" x2=\"132.3\" y2=\"188.1\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"122\" y1=\"193.6\" x2=\"124.1\" y2=\"189\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"115\" y1=\"189.9\" x2=\"119.5\" y2=\"182.1\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><text x=\"110\" y=\"202.6\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-accent)\">210</text><line x1=\"108.4\" y1=\"185.7\" x2=\"111.2\" y2=\"181.6\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"102.1\" y1=\"180.9\" x2=\"107.9\" y2=\"174\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"96.4\" y1=\"175.6\" x2=\"99.9\" y2=\"172.1\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"91.1\" y1=\"169.9\" x2=\"98\" y2=\"164.1\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"86.3\" y1=\"163.6\" x2=\"90.4\" y2=\"160.8\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"82.1\" y1=\"157\" x2=\"89.9\" y2=\"152.5\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><text x=\"73.4\" y=\"166\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-accent)\">240</text><line x1=\"78.4\" y1=\"150\" x2=\"83\" y2=\"147.9\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"75.4\" y1=\"142.8\" x2=\"83.9\" y2=\"139.7\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"73.1\" y1=\"135.3\" x2=\"77.9\" y2=\"134\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"71.4\" y1=\"127.6\" x2=\"80.2\" y2=\"126.1\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"70.3\" y1=\"119.8\" x2=\"75.3\" y2=\"119.4\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"70\" y1=\"112\" x2=\"79\" y2=\"112\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><text x=\"60\" y=\"116\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-accent)\">270</text><line x1=\"70.3\" y1=\"104.2\" x2=\"75.3\" y2=\"104.6\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"71.4\" y1=\"96.4\" x2=\"80.2\" y2=\"97.9\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"73.1\" y1=\"88.7\" x2=\"77.9\" y2=\"90\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"75.4\" y1=\"81.2\" x2=\"83.9\" y2=\"84.3\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"78.4\" y1=\"74\" x2=\"83\" y2=\"76.1\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"82.1\" y1=\"67\" x2=\"89.9\" y2=\"71.5\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><text x=\"73.4\" y=\"66\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-accent)\">300</text><line x1=\"86.3\" y1=\"60.4\" x2=\"90.4\" y2=\"63.2\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"91.1\" y1=\"54.1\" x2=\"98\" y2=\"59.9\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"96.4\" y1=\"48.4\" x2=\"99.9\" y2=\"51.9\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"102.1\" y1=\"43.1\" x2=\"107.9\" y2=\"50\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"108.4\" y1=\"38.3\" x2=\"111.2\" y2=\"42.4\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"115\" y1=\"34.1\" x2=\"119.5\" y2=\"41.9\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><text x=\"110\" y=\"29.4\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-accent)\">330</text><line x1=\"122\" y1=\"30.4\" x2=\"124.1\" y2=\"35\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"129.2\" y1=\"27.4\" x2=\"132.3\" y2=\"35.9\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"136.7\" y1=\"25.1\" x2=\"138\" y2=\"29.9\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"144.4\" y1=\"23.4\" x2=\"145.9\" y2=\"32.2\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"152.2\" y1=\"22.3\" x2=\"152.6\" y2=\"27.3\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><circle cx=\"160\" cy=\"112\" r=\"62\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1\"/><line x1=\"137.3\" y1=\"54.3\" x2=\"139.8\" y2=\"60.8\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"147.6\" y1=\"51.2\" x2=\"148.4\" y2=\"55.2\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"158.4\" y1=\"50\" x2=\"158.5\" y2=\"54\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"169.2\" y1=\"50.7\" x2=\"168.1\" y2=\"57.6\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"179.7\" y1=\"53.2\" x2=\"178.4\" y2=\"57\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"189.6\" y1=\"57.5\" x2=\"187.7\" y2=\"61\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"198.6\" y1=\"63.5\" x2=\"194.2\" y2=\"69\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"206.4\" y1=\"70.9\" x2=\"203.4\" y2=\"73.6\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"212.9\" y1=\"79.6\" x2=\"209.5\" y2=\"81.7\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"217.7\" y1=\"89.3\" x2=\"211.2\" y2=\"91.8\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"220.8\" y1=\"99.6\" x2=\"216.8\" y2=\"100.4\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"222\" y1=\"110.4\" x2=\"218\" y2=\"110.5\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"221.3\" y1=\"121.2\" x2=\"214.4\" y2=\"120.1\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"218.8\" y1=\"131.7\" x2=\"215\" y2=\"130.4\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"214.5\" y1=\"141.6\" x2=\"211\" y2=\"139.7\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"208.5\" y1=\"150.6\" x2=\"203\" y2=\"146.2\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"201.1\" y1=\"158.4\" x2=\"198.4\" y2=\"155.4\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"192.4\" y1=\"164.9\" x2=\"190.3\" y2=\"161.5\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"182.7\" y1=\"169.7\" x2=\"180.2\" y2=\"163.2\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"172.4\" y1=\"172.8\" x2=\"171.6\" y2=\"168.8\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"161.6\" y1=\"174\" x2=\"161.5\" y2=\"170\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"150.8\" y1=\"173.3\" x2=\"151.9\" y2=\"166.4\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"140.3\" y1=\"170.8\" x2=\"141.6\" y2=\"167\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"130.4\" y1=\"166.5\" x2=\"132.3\" y2=\"163\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"121.4\" y1=\"160.5\" x2=\"125.8\" y2=\"155\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"113.6\" y1=\"153.1\" x2=\"116.6\" y2=\"150.4\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"107.1\" y1=\"144.4\" x2=\"110.5\" y2=\"142.3\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"102.3\" y1=\"134.7\" x2=\"108.8\" y2=\"132.2\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"99.2\" y1=\"124.4\" x2=\"103.2\" y2=\"123.6\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"98\" y1=\"113.6\" x2=\"102\" y2=\"113.5\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"98.7\" y1=\"102.8\" x2=\"105.6\" y2=\"103.9\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"101.2\" y1=\"92.3\" x2=\"105\" y2=\"93.6\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"105.5\" y1=\"82.4\" x2=\"109\" y2=\"84.3\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"111.5\" y1=\"73.4\" x2=\"117\" y2=\"77.8\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"118.9\" y1=\"65.6\" x2=\"121.6\" y2=\"68.6\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"127.6\" y1=\"59.1\" x2=\"129.7\" y2=\"62.5\" stroke=\"var(--fig-accent)\" stroke-width=\"0.9\" fill=\"none\"/><polygon points=\"160,28 164,38 156,38\" fill=\"var(--fig-accent)\"/><line x1=\"160\" y1=\"112\" x2=\"142.6\" y2=\"67.7\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\" fill=\"none\"/><polygon points=\"140.2,61.8 146.5,67.9 139.8,70.5\" fill=\"var(--fig-accent)\"/><text x=\"160\" y=\"136\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Decl 21°30' W 2015</text><text x=\"160\" y=\"150\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">(7' W)</text><text x=\"160\" y=\"234\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">anel externo: verdadeiro; interno: magnético</text></svg>",
+     "caption": "Rosa de rumos: anel externo verdadeiro, anel interno magnético girado pela declinação. No centro, valor, ano e variação anual (valores ilustrativos).",
+     "alt": "Rosa dos ventos com anel externo verdadeiro graduado de 000 a 360 e anel interno magnético girado para oeste, com a inscrição Decl 21 graus 30 minutos W 2015, variação anual 7 minutos W."
+    },
+    {
+     "type": "h",
+     "text": "Lendo a rosa"
+    },
+    {
+     "type": "p",
+     "text": "A inscrição tem três partes. Exemplo da Carta 12000: `4° 15' W 2010 (8' E)` significa declinação de 4° 15' W em 2010, com variação anual de 8' **para E**. Para 2011, a declinação passa a 4° 07' W. Repare: variação anual E faz uma declinação W **diminuir**."
+    },
+    {
+     "type": "h",
+     "text": "Atualizando para o ano corrente"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Conte os anos: ano atual − ano da rosa.",
+      "Multiplique pela variação anual (em minutos).",
+      "Aplique com sinal: variação no **mesmo sentido** da declinação **aumenta**; no **sentido oposto**, **diminui**.",
+      "Se a diminuição for maior que a declinação, ela **troca de lado** (W vira E ou vice-versa)."
+     ],
+     "ordered": true
+    },
+    {
+     "type": "example",
+     "title": "Variação no mesmo sentido",
+     "given": [
+      "21° 30' W 2015 (7' W)"
+     ],
+     "steps": [
+      "Rosa: 21° 30' W 2015 (7' W). Ano da navegação: 2026.",
+      "Anos: 2026 − 2015 = 11.",
+      "Variação acumulada: 11 × 7' = 77' = 1° 17' W.",
+      "Mesmo sentido: 21° 30' + 1° 17' = 22° 47' W."
+     ],
+     "answer": "Dmg 2026 = 22° 47' W (≈ 23° W arredondando a meio grau, como manda o Miguens para as conversões)."
+    },
+    {
+     "type": "example",
+     "title": "Variação em sentido oposto",
+     "given": [
+      "4° 15' W 2010 (8' E)"
+     ],
+     "steps": [
+      "Rosa: 4° 15' W 2010 (8' E). Ano: 2026.",
+      "Anos: 16. Acumulado: 16 × 8' = 128' = 2° 08' E.",
+      "Sentido oposto: 4° 15' − 2° 08' = 2° 07' W."
+     ],
+     "answer": "Dmg 2026 = 2° 07' W."
+    },
+    {
+     "type": "example",
+     "title": "Declinação que troca de lado",
+     "given": [
+      "1° 20' E 2000 (6' W)"
+     ],
+     "steps": [
+      "Rosa: 1° 20' E 2000 (6' W). Ano: 2026.",
+      "Anos: 26. Acumulado: 26 × 6' = 156' = 2° 36' W.",
+      "Em sinais: +1° 20' − 2° 36' = −1° 16'."
+     ],
+     "answer": "Dmg 2026 = 1° 16' W: a declinação passou de E para W."
+    },
+    {
+     "type": "callout",
+     "variant": "dica",
+     "title": "Faça com sinais",
+     "text": "Trabalhe sempre com sinais: E = +, W = −. Converta tudo para minutos, some algebricamente e volte para graus e minutos. Assim a troca de lado aparece sozinha."
+    },
+    {
+     "type": "callout",
+     "variant": "atencao",
+     "title": "Erro clássico",
+     "text": "O erro mais frequente é somar a variação anual \"porque o tempo passou\". Ela só aumenta a declinação se tiver o **mesmo** sentido (W com W, E com E)."
+    },
+    {
+     "type": "h",
+     "text": "Isogônicas, agônica e anomalias"
+    },
+    {
+     "type": "p",
+     "text": "Cartas de pequena escala (menores que 1:750.000) mostram a declinação por **linhas isogônicas**, que unem pontos de mesma declinação, rotuladas com o valor e a variação anual. A **agônica** une pontos de declinação nula. Uma **anomalia magnética local** (causada pelo solo) vem marcada na carta com nota ou legenda: ali a declinação pode diferir bastante do valor normal."
+    },
+    {
+     "type": "callout",
+     "variant": "mundo",
+     "title": "Variation",
+     "text": "Em inglês a declinação é *variation*, escrita por exemplo `Var 21°30'W 2015 (7'W)`. Os manuais americanos e ingleses fazem a mesma atualização anual. Em terra (topografia), *declination* é o termo comum; no mar, *variation*. Não confunda com a variação anual (*annual change*).",
+     "country": "US"
+    },
+    {
+     "type": "callout",
+     "variant": "prova",
+     "title": "Como cai",
+     "text": "Cai quase sempre: \"Rosa com 20° 10' W 1990, variação anual 6' W. Qual a declinação em 1993?\" Resposta: 3 × 6' = 18' W, total 20° 28' W. Teste também o caso de variação oposta e a troca de lado."
+    }
+   ],
+   "keyPoints": [
+    "Declinação = ângulo entre NV e NM; E positiva, W negativa.",
+    "A rosa informa valor, ano e variação anual: ex. `4° 15' W 2010 (8' E)`.",
+    "Atualizar: anos × variação anual; mesmo sentido soma, sentido oposto subtrai; pode trocar de lado.",
+    "Isogônicas unem pontos de mesma declinação; agônica, declinação zero.",
+    "Anomalia magnética local vem indicada na carta."
+   ],
+   "sources": [
+    {
+     "title": "Navegação: a Ciência e a Arte, vol. I (Navegação costeira, estimada e em águas restritas), cap. 3",
+     "author": "Altineu Pires Miguens (DHN)",
+     "country": "BR"
+    },
+    {
+     "title": "Carta 12000 (INT 1): Símbolos, Abreviaturas e Termos usados nas Cartas Náuticas, 4ª ed. (2014)",
+     "author": "Diretoria de Hidrografia e Navegação (DHN)",
+     "country": "BR"
+    },
+    {
+     "title": "The American Practical Navigator (Bowditch), Pub. No. 9",
+     "author": "National Geospatial-Intelligence Agency",
+     "country": "US"
+    }
+   ]
+  },
+  {
+   "id": "agulhas-03-desvio",
+   "title": "Desvio da agulha: causas, tabela e curva",
+   "minutes": 9,
+   "objectives": [
+    "Explicar por que o desvio existe e por que depende da proa",
+    "Ler uma tabela e uma curva de desvios, interpolando",
+    "Saber o que é compensação e quando fazer"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Em terra, longe de ferros, uma agulha aponta para o norte magnético. A bordo, os **ferros e aços** do casco e do motor e os **equipamentos elétricos** criam campos magnéticos próprios. A agulha passa a apontar para o **norte da agulha**. O ângulo entre o NM e o Nag é o **desvio da agulha (Dag)**, **E (+)** quando o Nag fica a leste do NM e **W (−)** quando fica a oeste."
+    },
+    {
+     "type": "h",
+     "text": "Por que depende da proa"
+    },
+    {
+     "type": "p",
+     "text": "Os ferros de bordo giram com a embarcação; o campo da Terra, não. Em cada proa, o campo do barco se soma ao da Terra num ângulo diferente. O Miguens ilustra com um bloco de ferro na proa: aproado ao norte magnético, não há desvio; a 090° o desvio para E é máximo; a 180° volta a zero; a 270° é máximo para W. Conclusão: **o desvio é função da proa da embarcação**."
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Magnetismo permanente**: dos ferros duros (aço), adquirido na construção; muda pouco com o tempo.",
+      "**Magnetismo induzido**: dos ferros doces, varia com a proa e com o lugar onde se navega.",
+      "**Equipamentos elétricos**: alto-falantes, motores, cabos de corrente contínua; evita-se instalá-los perto da agulha."
+     ]
+    },
+    {
+     "type": "callout",
+     "variant": "atencao",
+     "title": "Pequenos ferros, grandes erros",
+     "text": "Uma lata de bebida de aço, uma chave de fenda, o celular ou o rádio portátil deixados junto à agulha mudam o desvio na hora. A tabela de desvios só vale com o barco nas condições normais."
+    },
+    {
+     "type": "h",
+     "text": "Compensação"
+    },
+    {
+     "type": "p",
+     "text": "**Compensar** a agulha é colocar **ímãs corretores** (e, em navios, barras e esferas de ferro doce na bitácula) que criam campos iguais e opostos aos do barco. Depois da compensação sobram os **desvios residuais**, que se medem e registram. Pela norma citada no Miguens, a agulha deve ser compensada quando os desvios **excederem 3°**. Os desvios residuais vão para a **tabela e curva de desvios** e para o **Certificado de Compensação da Agulha** (modelo DHN-0108), que fica a bordo."
+    },
+    {
+     "type": "p",
+     "text": "Fatores que alteram os desvios: mudança de ferros ou equipamentos perto da agulha, alteração dos corretores, objetos de ferro esquecidos, trovoadas e tempestades magnéticas, proximidade de terra com solo magnético ou de outros navios, aquecimento de ferros, choques violentos (encalhe, abalroamento)."
+    },
+    {
+     "type": "h",
+     "text": "Tabela e curva de desvios"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Proa",
+      "Desvio"
+     ],
+     "rows": [
+      [
+       "000°",
+       "1° E"
+      ],
+      [
+       "045°",
+       "3° E"
+      ],
+      [
+       "090°",
+       "4° E"
+      ],
+      [
+       "135°",
+       "2° E"
+      ],
+      [
+       "180°",
+       "1° W"
+      ],
+      [
+       "225°",
+       "3° W"
+      ],
+      [
+       "270°",
+       "4° W"
+      ],
+      [
+       "315°",
+       "2° W"
+      ]
+     ],
+     "caption": "Tabela de desvios usada nos exemplos e questões deste módulo (embarcação fictícia)"
+    },
+    {
+     "type": "figure",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\"><rect x=\"40\" y=\"18\" width=\"268\" height=\"152\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1\"/><line x1=\"40\" y1=\"154.8\" x2=\"308\" y2=\"154.8\" stroke=\"var(--fig-line)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"35\" y=\"158.8\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">4W</text><line x1=\"40\" y1=\"124.4\" x2=\"308\" y2=\"124.4\" stroke=\"var(--fig-line)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"35\" y=\"128.4\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">2W</text><line x1=\"40\" y1=\"94\" x2=\"308\" y2=\"94\" stroke=\"var(--fig-line)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"35\" y=\"98\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">0</text><line x1=\"40\" y1=\"63.6\" x2=\"308\" y2=\"63.6\" stroke=\"var(--fig-line)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"35\" y=\"67.6\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">2E</text><line x1=\"40\" y1=\"33.2\" x2=\"308\" y2=\"33.2\" stroke=\"var(--fig-line)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"35\" y=\"37.2\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">4E</text><line x1=\"40\" y1=\"94\" x2=\"308\" y2=\"94\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"40\" y1=\"170\" x2=\"40\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><text x=\"40\" y=\"187\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">000</text><line x1=\"73.5\" y1=\"170\" x2=\"73.5\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"107\" y1=\"170\" x2=\"107\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><text x=\"107\" y=\"187\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">090</text><line x1=\"140.5\" y1=\"170\" x2=\"140.5\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"174\" y1=\"170\" x2=\"174\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><text x=\"174\" y=\"187\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">180</text><line x1=\"207.5\" y1=\"170\" x2=\"207.5\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"241\" y1=\"170\" x2=\"241\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><text x=\"241\" y=\"187\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">270</text><line x1=\"274.5\" y1=\"170\" x2=\"274.5\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"308\" y1=\"170\" x2=\"308\" y2=\"174\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><text x=\"308\" y=\"187\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">360</text><text x=\"174\" y=\"204\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">proa (rumo) da embarcação</text><path d=\"M40,78.8 C51.2,66.1 62.3,56 73.5,48.4 C84.7,40.8 95.8,30.7 107,33.2 C118.2,35.7 129.3,50.9 140.5,63.6 C151.7,76.3 162.8,96.5 174,109.2 C185.2,121.9 196.3,132 207.5,139.6 C218.7,147.2 229.8,157.3 241,154.8 C252.2,152.3 263.3,137.1 274.5,124.4 C285.7,111.7 296.8,91.5 308,78.8\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"78.8\" r=\"2.6\" fill=\"var(--fig-accent)\"/><circle cx=\"73.5\" cy=\"48.4\" r=\"2.6\" fill=\"var(--fig-accent)\"/><circle cx=\"107\" cy=\"33.2\" r=\"2.6\" fill=\"var(--fig-accent)\"/><circle cx=\"140.5\" cy=\"63.6\" r=\"2.6\" fill=\"var(--fig-accent)\"/><circle cx=\"174\" cy=\"109.2\" r=\"2.6\" fill=\"var(--fig-accent)\"/><circle cx=\"207.5\" cy=\"139.6\" r=\"2.6\" fill=\"var(--fig-accent)\"/><circle cx=\"241\" cy=\"154.8\" r=\"2.6\" fill=\"var(--fig-accent)\"/><circle cx=\"274.5\" cy=\"124.4\" r=\"2.6\" fill=\"var(--fig-accent)\"/><circle cx=\"308\" cy=\"78.8\" r=\"2.6\" fill=\"var(--fig-accent)\"/><text x=\"44\" y=\"30\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">desvio (E acima, W abaixo)</text></svg>",
+     "caption": "Curva de desvios da tabela acima: desvio (E acima, W abaixo) em função da proa.",
+     "alt": "Gráfico com proa de 000 a 360 no eixo horizontal e desvio de 4 W a 4 E no vertical; a curva sobe a 4 E em 090, cruza zero perto de 170 e desce a 4 W em 270."
+    },
+    {
+     "type": "p",
+     "text": "A tabela dá o desvio em proas equidistantes (aqui de 45 em 45°). Para proas intermediárias, **interpole** ou leia na curva. Na prova e no Miguens, desvios e rumos se arredondam a **0,5°**."
+    },
+    {
+     "type": "example",
+     "title": "Interpolando",
+     "given": [
+      "Tabela de desvios do módulo"
+     ],
+     "steps": [
+      "Proa 067,5°, entre 045° (3° E) e 090° (4° E).",
+      "067,5° está no meio do intervalo; desvio = 3 + (4 − 3) × 0,5 = 3,5° E."
+     ],
+     "answer": "Dag = 3,5° E na proa 067,5°."
+    },
+    {
+     "type": "example",
+     "title": "Interpolando com troca de sinal",
+     "given": [
+      "Tabela de desvios do módulo"
+     ],
+     "steps": [
+      "Proa 157,5°, entre 135° (2° E = +2) e 180° (1° W = −1).",
+      "Meio do intervalo: +2 + (−1 − 2) × 0,5 = +0,5."
+     ],
+     "answer": "Dag = 0,5° E."
+    },
+    {
+     "type": "callout",
+     "variant": "regra",
+     "title": "Argumento de entrada",
+     "text": "Entra-se na tabela com a **proa da embarcação** (Rag ou Rmg; a diferença entre eles é o próprio desvio, pequeno). **Nunca** com a marcação de um objeto."
+    },
+    {
+     "type": "callout",
+     "variant": "dica",
+     "title": "A bordo",
+     "text": "Cole uma cópia da tabela junto à agulha e anote nela a data da última compensação. Em veleiros e lanchas, refaça a verificação ao instalar qualquer eletrônico novo no painel."
+    },
+    {
+     "type": "callout",
+     "variant": "mundo",
+     "title": "Deviation card",
+     "text": "Em inglês, *deviation card* é a tabela e *compass adjuster* o compensador. Os livros da RYA usam o mesmo princípio e lembram o *swinging the compass* (girar o barco em proas sucessivas para medir os desvios).",
+     "country": "UK"
+    },
+    {
+     "type": "callout",
+     "variant": "prova",
+     "title": "Como cai",
+     "text": "\"O desvio da agulha depende de quê?\" Da proa da embarcação. \"Quando compensar?\" Quando os desvios passam de 3°. \"Onde se registram os desvios residuais?\" Na tabela/curva de desvios e no certificado de compensação."
+    }
+   ],
+   "keyPoints": [
+    "Desvio = ângulo entre NM e Nag, causado pelos ferros e equipamentos de bordo; E +, W −.",
+    "O desvio varia com a proa da embarcação; a declinação, não.",
+    "Compensação com ímãs corretores; compensar quando o desvio passar de 3°.",
+    "Desvios residuais vão para a tabela/curva de desvios e o certificado de compensação.",
+    "Interpole entre proas tabeladas e arredonde a 0,5°."
+   ],
+   "sources": [
+    {
+     "title": "Navegação: a Ciência e a Arte, vol. I (Navegação costeira, estimada e em águas restritas), cap. 3",
+     "author": "Altineu Pires Miguens (DHN)",
+     "country": "BR"
+    },
+    {
+     "title": "The American Practical Navigator (Bowditch), Pub. No. 9",
+     "author": "National Geospatial-Intelligence Agency",
+     "country": "US"
+    },
+    {
+     "title": "RYA Day Skipper / Yachtmaster Theory (navigation)",
+     "author": "Royal Yachting Association",
+     "country": "UK"
+    }
+   ]
+  },
+  {
+   "id": "agulhas-04-conversao-rumos",
+   "title": "Conversão de rumos",
+   "minutes": 12,
+   "objectives": [
+    "Converter Rag → Rmg → Rv e o caminho inverso, com E e W",
+    "Usar a variação total (Vt = Dmg + Dag)",
+    "Aplicar mnemônicos nacionais e internacionais sem trocar sinais"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Converter rumos é o cálculo mais cobrado do módulo. A regra é uma só, escrita com sinais algébricos (E +, W −):"
+    },
+    {
+     "type": "formula",
+     "text": "Rmg = Rag + Dag     Rv = Rmg + Dmg",
+     "caption": "Corrigir: da agulha para o verdadeiro"
+    },
+    {
+     "type": "formula",
+     "text": "Vt = Dmg + Dag     Rv = Rag + Vt",
+     "caption": "Variação total (algébrica)"
+    },
+    {
+     "type": "formula",
+     "text": "Rmg = Rv − Dmg     Rag = Rmg − Dag",
+     "caption": "Descorrigir: do verdadeiro para a agulha"
+    },
+    {
+     "type": "figure",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 230\"><rect x=\"30\" y=\"12\" width=\"80\" height=\"30\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\" rx=\"8\"/><text x=\"70\" y=\"33\" font-family=\"inherit\" font-size=\"14\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">Rv</text><text x=\"120\" y=\"33\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">rumo verdadeiro</text><rect x=\"30\" y=\"97\" width=\"80\" height=\"30\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\" rx=\"8\"/><text x=\"70\" y=\"118\" font-family=\"inherit\" font-size=\"14\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">Rmg</text><text x=\"120\" y=\"118\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">rumo magnético</text><rect x=\"30\" y=\"182\" width=\"80\" height=\"30\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\" rx=\"8\"/><text x=\"70\" y=\"203\" font-family=\"inherit\" font-size=\"14\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">Rag</text><text x=\"120\" y=\"203\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">rumo da agulha</text><line x1=\"70\" y1=\"48\" x2=\"70\" y2=\"97\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\" fill=\"none\"/><text x=\"78\" y=\"76.5\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-accent)\" font-weight=\"700\">Dmg</text><line x1=\"70\" y1=\"133\" x2=\"70\" y2=\"182\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\" fill=\"none\"/><text x=\"78\" y=\"161.5\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-accent)\" font-weight=\"700\">Dag</text><line x1=\"214\" y1=\"196\" x2=\"214\" y2=\"41.2\" stroke=\"var(--fig-green)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"214,34 218.1,43 209.9,43\" fill=\"var(--fig-green)\"/><text x=\"226\" y=\"70\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-green)\" font-weight=\"700\">subir</text><text x=\"226\" y=\"86\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-muted)\">(corrigir)</text><text x=\"226\" y=\"102\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">E soma</text><text x=\"226\" y=\"118\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\">W subtrai</text><line x1=\"296\" y1=\"34\" x2=\"296\" y2=\"188.8\" stroke=\"var(--fig-red)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"296,196 291.9,187 300.1,187\" fill=\"var(--fig-red)\"/><text x=\"292\" y=\"150\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-red)\" font-weight=\"700\">descer</text><text x=\"292\" y=\"166\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">E subtrai</text><text x=\"292\" y=\"182\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">W soma</text></svg>",
+     "caption": "A escada da conversão. Subindo (da agulha para o verdadeiro) E soma e W subtrai; descendo, o contrário.",
+     "alt": "Três caixas empilhadas Rv, Rmg e Rag ligadas por Dmg e Dag; seta verde para cima com E soma W subtrai e seta vermelha para baixo com E subtrai W soma."
+    },
+    {
+     "type": "callout",
+     "variant": "regra",
+     "title": "Regra única",
+     "text": "**Subir** a escada (agulha → magnético → verdadeiro) é **corrigir**: **E soma, W subtrai**. **Descer** (verdadeiro → magnético → agulha) é **descorrigir**: **E subtrai, W soma**."
+    },
+    {
+     "type": "p",
+     "text": "O Miguens chama o desenho de apoio de **calunga**: três linhas de norte (verdadeiro, magnético, da agulha) com a proa, como na figura dos três nortes da primeira lição. Faça o desenho quando tiver dúvida; ele mostra se o resultado deve ser maior ou menor."
+    },
+    {
+     "type": "example",
+     "title": "Da agulha para o verdadeiro (exemplo)",
+     "given": [
+      "Rag 085°",
+      "Dag 5° E",
+      "Dmg 20° W"
+     ],
+     "steps": [
+      "Rag = 085°; Dag = 5° E (+5); Dmg = 20° W (−20).",
+      "Rmg = 085 + 5 = 090°.",
+      "Rv = 090 − 20 = 070°.",
+      "Conferência por Vt: Vt = −20 + 5 = −15 (15° W); Rv = 085 − 15 = 070°."
+     ],
+     "answer": "Rmg = 090°, Rv = 070°."
+    },
+    {
+     "type": "example",
+     "title": "Do verdadeiro para a agulha",
+     "given": [
+      "Rv 075°",
+      "Dmg 15° W",
+      "tabela do módulo"
+     ],
+     "steps": [
+      "Rv = 075° (tirado da carta); Dmg = 15° W.",
+      "Rmg = Rv − Dmg = 075 − (−15) = 090°.",
+      "Na tabela de desvios, proa 090° → Dag = 4° E (+4).",
+      "Rag = Rmg − Dag = 090 − 4 = 086°."
+     ],
+     "answer": "Governar 086° na agulha."
+    },
+    {
+     "type": "example",
+     "title": "Passando pelo norte",
+     "given": [
+      "Rag 355°",
+      "Dag 1° E",
+      "Dmg 7° E"
+     ],
+     "steps": [
+      "Rag = 355°; Dag = 1° E; Dmg = 7° E.",
+      "Rmg = 355 + 1 = 356°.",
+      "Rv = 356 + 7 = 363° → 363 − 360 = 003°."
+     ],
+     "answer": "Rv = 003°. Resultado acima de 360°, subtraia 360°; abaixo de 000°, some 360°."
+    },
+    {
+     "type": "example",
+     "title": "Tudo W, descendo",
+     "given": [
+      "Rv 010°",
+      "Dmg 22° W",
+      "Dag 2° W"
+     ],
+     "steps": [
+      "Rv = 010°; Dmg = 22° W; proa magnética ≈ 032°; Dag de outra embarcação, tirado da curva dela para essa proa = 2° W.",
+      "Rmg = 010 + 22 = 032°.",
+      "Rag = 032 + 2 = 034°.",
+      "Vt = 24° W; conferência: Rv = 034 − 24 = 010°."
+     ],
+     "answer": "Rag = 034°."
+    },
+    {
+     "type": "h",
+     "text": "Mnemônicos"
+    },
+    {
+     "type": "mnemonic",
+     "text": "Leste soma ao corrigir",
+     "explain": "Da agulha para a carta (corrigir), declinação e desvio Leste se somam e Oeste se subtraem. Para descorrigir, inverta tudo."
+    },
+    {
+     "type": "mnemonic",
+     "text": "CADET: Compass ADd East → True",
+     "explain": "Da agulha (*compass* = Rag) para o verdadeiro (*true* = Rv), some o que for E. Corresponde ao nosso \"corrigir: E soma\"."
+    },
+    {
+     "type": "mnemonic",
+     "text": "True Virgins Make Dull Company (TVMDC)",
+     "explain": "Ordem da escada de cima para baixo: True (Rv), Variation (Dmg), Magnetic (Rmg), Deviation (Dag), Compass (Rag). Descendo a escada, \"add West\": W soma."
+    },
+    {
+     "type": "mnemonic",
+     "text": "Error west, compass best; error east, compass least",
+     "explain": "Com variação total W, o rumo da agulha é **maior** que o verdadeiro; com variação total E, é **menor**. Serve para conferir o resultado."
+    },
+    {
+     "type": "callout",
+     "variant": "mundo",
+     "title": "De onde vêm",
+     "text": "Os mnemônicos ingleses usam *variation* (= declinação), *deviation* (= desvio) e *compass error* (= variação total). Os americanos também ensinam \"Can Dead Men Vote Twice\" (Compass, Deviation, Magnetic, Variation, True), a mesma escada lida de baixo para cima. As contas e os sinais são idênticos aos nossos.",
+     "country": "US"
+    },
+    {
+     "type": "callout",
+     "variant": "atencao",
+     "title": "Onde se erra",
+     "text": "Três armadilhas: (1) trocar o sinal ao descer a escada; (2) usar a declinação do ano da carta sem atualizar; (3) tirar o desvio da tabela com o rumo verdadeiro em vez da proa da agulha/magnética, quando a declinação é grande (no Rio, uns 20° de diferença)."
+    },
+    {
+     "type": "chart",
+     "exerciseKind": "conversao-rumos",
+     "label": "Praticar conversões de rumo"
+    },
+    {
+     "type": "callout",
+     "variant": "prova",
+     "title": "Como cai",
+     "text": "A prova dá três valores e pede o quarto, nos dois sentidos, com E e W misturados, às vezes com declinação a atualizar. Faça sempre a conferência pela variação total: Rv = Rag + Vt."
+    }
+   ],
+   "keyPoints": [
+    "Rmg = Rag + Dag; Rv = Rmg + Dmg; E +, W −.",
+    "Vt = Dmg + Dag; Rv = Rag + Vt.",
+    "Corrigir (agulha → verdadeiro): E soma, W subtrai. Descorrigir: E subtrai, W soma.",
+    "Resultado > 360°: subtraia 360°; < 000°: some 360°.",
+    "CADET, TVMDC e \"error west compass best\" dizem a mesma coisa que a escada brasileira."
+   ],
+   "sources": [
+    {
+     "title": "Navegação: a Ciência e a Arte, vol. I (Navegação costeira, estimada e em águas restritas), cap. 3",
+     "author": "Altineu Pires Miguens (DHN)",
+     "country": "BR"
+    },
+    {
+     "title": "RYA Day Skipper / Yachtmaster Theory (navigation)",
+     "author": "Royal Yachting Association",
+     "country": "UK"
+    },
+    {
+     "title": "The American Practical Navigator (Bowditch), Pub. No. 9",
+     "author": "National Geospatial-Intelligence Agency",
+     "country": "US"
+    }
+   ]
+  },
+  {
+   "id": "agulhas-05-marcacoes",
+   "title": "Marcações: da agulha, relativa e polar",
+   "minutes": 10,
+   "objectives": [
+    "Converter marcações da agulha em verdadeiras usando o desvio da proa",
+    "Converter marcação relativa e polar em verdadeira",
+    "Usar o taxímetro para marcações relativas e da agulha"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Marcações se convertem **exatamente como rumos**: Mmg = Mag + Dag; Mv = Mmg + Dmg; Mv = Mag + Vt. A diferença está em **qual desvio usar**."
+    },
+    {
+     "type": "callout",
+     "variant": "regra",
+     "title": "A pegadinha clássica",
+     "text": "O desvio a aplicar numa marcação é o da **proa da embarcação** no momento do \"marque\", e **não** o da direção marcada. O desvio depende da orientação dos ferros de bordo, isto é, do rumo do barco."
+    },
+    {
+     "type": "example",
+     "title": "Marcação da agulha → verdadeira (Miguens)",
+     "given": [
+      "Rag 110°",
+      "Dag 2° E",
+      "Mag 327°",
+      "Dmg 20,5° W"
+     ],
+     "steps": [
+      "Rag = 110°. Na curva do exemplo, Dag para essa proa = 2° E.",
+      "Marca-se o farol: Mag = 327°.",
+      "Mmg = 327 + 2 = 329°.",
+      "Dmg (1993) = 20,5° W. Mv = 329 − 20,5 = 308,5°."
+     ],
+     "answer": "Mv = 308,5°, que é o que se traça na carta. Errado seria procurar o desvio para 327°."
+    },
+    {
+     "type": "p",
+     "text": "Mudou de rumo, mudou o desvio: todas as marcações feitas no mesmo rumo usam o mesmo Dag; ao guinar, tire um novo desvio da tabela."
+    },
+    {
+     "type": "h",
+     "text": "Marcação relativa"
+    },
+    {
+     "type": "p",
+     "text": "**Marcação relativa (Mr)** é o ângulo entre a **proa** e a linha de visada do objeto, medido de **000° a 360° no sentido horário** a partir da proa. Um objeto pelo través de boreste está em Mr 090°; pela popa, 180°; pelo través de bombordo, 270°."
+    },
+    {
+     "type": "formula",
+     "text": "Mv = Rv + Mr     (Mag = Rag + Mr)",
+     "caption": "Se passar de 360°, subtraia 360°"
+    },
+    {
+     "type": "figure",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\"><line x1=\"130\" y1=\"140\" x2=\"130\" y2=\"36.4\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\" fill=\"none\"/><polygon points=\"130,30 133.6,38 126.4,38\" fill=\"var(--fig-ink)\"/><text x=\"130\" y=\"24\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">NV</text><line x1=\"130\" y1=\"140\" x2=\"194.3\" y2=\"63.4\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\" stroke-dasharray=\"5 3\"/><text x=\"198.3\" y=\"61.4\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">proa</text><line x1=\"130\" y1=\"140\" x2=\"271\" y2=\"191.3\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M273,187.8 Q284.3,185 282,172.3 Q269.7,176.6 273,187.8 Z\" fill=\"var(--fig-accent)\"/><circle cx=\"271\" cy=\"191.3\" r=\"2.6\" fill=\"var(--fig-ink)\"/><text x=\"279\" y=\"195.3\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">farol</text><path d=\"M165.4,97.9 A55,55 0 0 1 181.7,158.8\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.4\"/><text x=\"193.8\" y=\"127.4\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-accent)\" font-weight=\"700\">Mr 070°</text><path d=\"M130,106 A34,34 0 0 1 151.9,114\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><text x=\"124\" y=\"90\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Rv 040°</text><polygon points=\"144.1,123.1 141.3,139 125.8,157.4 113.6,147.1 129,128.7\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\"/><text x=\"316\" y=\"24\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Mv = Rv + Mr</text><text x=\"316\" y=\"40\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\" font-weight=\"700\">= 040° + 070° = 110°</text></svg>",
+     "caption": "A marcação relativa conta a partir da proa; somada ao rumo verdadeiro, dá a marcação verdadeira.",
+     "alt": "Barco com proa a 040 graus, farol a 70 graus da proa por boreste e a fórmula Mv igual a Rv mais Mr resultando 110 graus."
+    },
+    {
+     "type": "example",
+     "title": "Relativa → verdadeira",
+     "given": [
+      "Rv 040°",
+      "Mr 070°"
+     ],
+     "steps": [
+      "Rv = 040°; farol em Mr = 070°.",
+      "Mv = 040 + 070 = 110°."
+     ],
+     "answer": "Mv = 110°."
+    },
+    {
+     "type": "example",
+     "title": "Passando de 360°",
+     "given": [
+      "Rv 300°",
+      "Mr 120°"
+     ],
+     "steps": [
+      "Rv = 300°; ponta em Mr = 120°.",
+      "Mv = 300 + 120 = 420° → 420 − 360 = 060°."
+     ],
+     "answer": "Mv = 060°."
+    },
+    {
+     "type": "h",
+     "text": "Marcação polar"
+    },
+    {
+     "type": "p",
+     "text": "Na prática de bordo e em apostilas, a marcação contada **a partir da proa de 0° a 180°, por boreste (BE) ou por bombordo (BB)** é chamada de **marcação polar**: \"30° por BB\", \"110° por BE\". Para levar a relativa: por **BE**, a relativa é o próprio valor; por **BB**, **Mr = 360° − valor**."
+    },
+    {
+     "type": "example",
+     "title": "Polar → verdadeira",
+     "given": [
+      "Rv 200°",
+      "30° por BB"
+     ],
+     "steps": [
+      "Rv = 200°; boia a 30° por BB.",
+      "Mr = 360 − 30 = 330°.",
+      "Mv = 200 + 330 = 530 → 530 − 360 = 170°."
+     ],
+     "answer": "Mv = 170°. Conferência: 30° à esquerda de 200° é 170°."
+    },
+    {
+     "type": "callout",
+     "variant": "dica",
+     "title": "Atalho",
+     "text": "Com marcação polar por BB, é mais rápido subtrair: Mv = Rv − valor. Por BE: Mv = Rv + valor."
+    },
+    {
+     "type": "p",
+     "text": "Marcação relativa é a mais fácil de tirar a bordo sem agulha nenhuma: basta saber o ângulo a partir da proa (pelo taxímetro, por uma rosa pintada no convés ou até pela posição do objeto em relação ao través). O preço é que ela depende de o barco estar exatamente no rumo no instante do marque: uma guinada de 5° do timoneiro vira 5° de erro na marcação verdadeira. Avise o timoneiro e marque quando a proa estiver firme."
+    },
+    {
+     "type": "h",
+     "text": "Taxímetro"
+    },
+    {
+     "type": "p",
+     "text": "O **taxímetro** é uma rosa graduada montada num pedestal (**peloro**), com alidade, instalado em pontos de boa visada (como as asas do passadiço). Com o 000° da rosa travado na linha de fé, ele dá **marcações relativas**; com a rosa girada para que a linha de fé indique o rumo da agulha, dá **marcações da agulha** (Mag = Mr + Rag), desde que o barco esteja exatamente nesse rumo no instante do marque."
+    },
+    {
+     "type": "callout",
+     "variant": "mundo",
+     "title": "Red 30, green 45",
+     "text": "Em inglês: *relative bearing* (Mr), medido de 000° a 359° a partir da proa; *red* (bombordo) e *green* (boreste) em graus, como \"red 30\", equivalem à nossa marcação polar por BB e BE. True bearing = heading (true) + relative bearing, igual à nossa fórmula.",
+     "country": "UK"
+    },
+    {
+     "type": "callout",
+     "variant": "prova",
+     "title": "Como cai",
+     "text": "Questão típica: dados Rag, Dag (da proa), Dmg e Mag, pede-se Mv. Os distratores usam o desvio da marcação ou trocam sinais. Outra: dado Rv e uma marcação relativa ou \"x° por BB\", pede-se Mv."
+    }
+   ],
+   "keyPoints": [
+    "Mmg = Mag + Dag; Mv = Mmg + Dmg; Mv = Mag + Vt.",
+    "O desvio usado é o da proa da embarcação, não o da direção marcada.",
+    "Mr: da proa, 000° a 360° no sentido horário. Mv = Rv + Mr.",
+    "Polar: 0° a 180° por BE ou BB; por BB, Mr = 360° − valor.",
+    "Taxímetro: com 000° na linha de fé dá Mr; com o Rag na linha de fé dá Mag."
+   ],
+   "sources": [
+    {
+     "title": "Navegação: a Ciência e a Arte, vol. I (Navegação costeira, estimada e em águas restritas), cap. 3",
+     "author": "Altineu Pires Miguens (DHN)",
+     "country": "BR"
+    },
+    {
+     "title": "The American Practical Navigator (Bowditch), Pub. No. 9",
+     "author": "National Geospatial-Intelligence Agency",
+     "country": "US"
+    },
+    {
+     "title": "RYA Day Skipper / Yachtmaster Theory (navigation)",
+     "author": "Royal Yachting Association",
+     "country": "UK"
+    }
+   ]
+  },
+  {
+   "id": "agulhas-06-alinhamento",
+   "title": "Determinando o desvio: alinhamentos e outros métodos",
+   "minutes": 9,
+   "objectives": [
+    "Determinar o desvio por alinhamento e montar a tabela",
+    "Conhecer os outros métodos (comparação com a giro, ponto distante, azimute)",
+    "Saber os cuidados durante a regulação da agulha"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "text": "A operação de determinar os desvios chama-se **regulação da agulha**. O Miguens lista quatro métodos: **comparação com a agulha giroscópica**, **alinhamentos**, **marcação de um ponto distante** e **azimutes de astros**. Para a embarcação de esporte e recreio, o alinhamento é o mais prático e é o que o programa pede."
+    },
+    {
+     "type": "h",
+     "text": "Método do alinhamento"
+    },
+    {
+     "type": "p",
+     "text": "Um **alinhamento** são dois objetos fixos, bem visíveis e cartografados (duas balizas, um farol e uma torre, duas luzes de alinhamento), que, vistos um \"enfiado\" no outro, definem uma linha cuja marcação verdadeira se tira da carta."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Tire da carta a **Mv do alinhamento** e converta para **Mmg** com a declinação atualizada: Mmg = Mv − Dmg.",
+      "Cruze o alinhamento em várias proas da agulha (equidistantes de 15°, 30° ou 45°).",
+      "No instante do enfiamento, leia a **Mag** do alinhamento e anote a proa.",
+      "Desvio para aquela proa: **Dag = Mmg − Mag** (positivo = E, negativo = W).",
+      "Monte a tabela e trace a curva."
+     ],
+     "ordered": true
+    },
+    {
+     "type": "figure",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"210\" fill=\"var(--fig-water)\"/><path d=\"M0,0 L320,0 L320,40 Q250,58 200,52 Q120,44 60,58 Q20,64 0,60 Z\" fill=\"var(--fig-land)\"/><rect x=\"158\" y=\"6\" width=\"8\" height=\"20\" fill=\"var(--fig-ink)\"/><rect x=\"146\" y=\"40\" width=\"8\" height=\"14\" fill=\"var(--fig-ink)\"/><text x=\"172\" y=\"18\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">marca posterior</text><text x=\"160\" y=\"52\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">marca anterior</text><line x1=\"162\" y1=\"18\" x2=\"97.2\" y2=\"180\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\" fill=\"none\" stroke-dasharray=\"7 4\"/><text x=\"91.2\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-accent)\">alinhamento</text><polygon points=\"150.4,90.9 139.2,97.3 120,97.3 120,84.5 139.2,84.5\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\"/><polygon points=\"134.3,106 130.9,118.4 117.3,132 108.2,123 121.8,109.4\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\"/><polygon points=\"94.9,138.8 107.8,138.9 124.4,148.5 118,159.5 101.4,149.9\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\"/><text x=\"190\" y=\"120\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">cruze o alinhamento</text><text x=\"190\" y=\"135\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">em várias proas e</text><text x=\"190\" y=\"150\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">leia a marcação da</text><text x=\"190\" y=\"165\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">agulha no instante</text><text x=\"190\" y=\"180\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">do enfiamento</text></svg>",
+     "caption": "Marca anterior (mais baixa e próxima) e posterior (mais alta e afastada) definem a linha; o barco a cruza em várias proas.",
+     "alt": "Duas marcas em terra formando uma linha tracejada magenta até o mar, com três barcos cruzando a linha em proas diferentes."
+    },
+    {
+     "type": "example",
+     "title": "Montando a tabela pelo alinhamento",
+     "given": [
+      "Mv do alinhamento 340°",
+      "Dmg 21° W"
+     ],
+     "steps": [
+      "Alinhamento na carta: Mv = 340°. Dmg do ano = 21° W.",
+      "Mmg = 340 − (−21) = 361 → 001°.",
+      "Proa 000°: Mag lida = 003°. Dag = 001 − 003 = −2 → 2° W.",
+      "Proa 090°: Mag = 358°. Dag = 001 − 358 = −357 → +3 (some 360) → 3° E.",
+      "Proa 180°: Mag = 000°. Dag = +1 → 1° E.",
+      "Proa 270°: Mag = 005°. Dag = −4 → 4° W."
+     ],
+     "answer": "Desvios: 000° → 2° W; 090° → 3° E; 180° → 1° E; 270° → 4° W."
+    },
+    {
+     "type": "callout",
+     "variant": "dica",
+     "title": "Desvio é pequeno",
+     "text": "Se a subtração der algo perto de ±360°, some ou subtraia 360° para trazer a um valor pequeno: desvios são de poucos graus."
+    },
+    {
+     "type": "callout",
+     "variant": "regra",
+     "title": "Leitura rápida",
+     "text": "Mag **menor** que Mmg → desvio **E**. Mag **maior** que Mmg → desvio **W**. (Com desvio E, a agulha \"lê menos\".)"
+    },
+    {
+     "type": "h",
+     "text": "Sem como marcar: governar no alinhamento"
+    },
+    {
+     "type": "p",
+     "text": "Em barcos com agulha de antepara ou esférica, que não permite marcar, **governa-se sobre o alinhamento** e compara-se o **rumo da agulha** lido com a **direção magnética** do alinhamento. Como cada alinhamento dá uma só proa (e sua recíproca), são necessários vários, idealmente próximos de N-S, E-W e dos quadrantais."
+    },
+    {
+     "type": "example",
+     "title": "Governando sobre o alinhamento",
+     "given": [
+      "Mv do alinhamento 095°",
+      "Dmg 22° W",
+      "Rag lido 114°"
+     ],
+     "steps": [
+      "Alinhamento de Mv 095°; Dmg 22° W → Mmg = 117°.",
+      "Governando exatamente sobre a linha, a agulha indica Rag = 114°.",
+      "Dag = Rmg − Rag = 117 − 114 = +3 → 3° E."
+     ],
+     "answer": "Desvio de 3° E na proa de cerca de 115°."
+    },
+    {
+     "type": "h",
+     "text": "Outros métodos"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Comparação com a giro**: o mais usado em navios; em cada proa, lê-se a agulha e compara-se com o rumo da giro (descontado o desvio da giro e a declinação).",
+      "**Marcação de ponto distante**: com o navio fundeado ou amarrado em posição conhecida, marca-se um objeto a pelo menos **6 milhas** enquanto o navio gira; a marcação verdadeira fica praticamente constante.",
+      "**Azimutes de astros**: método da navegação astronômica."
+     ]
+    },
+    {
+     "type": "callout",
+     "variant": "atencao",
+     "title": "Cuidados",
+     "text": "Durante a regulação: ferros de bordo nas posições normais, eletrônicos ligados como de costume, guinadas lentas e **3 a 4 minutos** em cada proa antes de medir. Determine os desvios com precisão de 0,5°."
+    },
+    {
+     "type": "chart",
+     "exerciseKind": "desvio-alinhamento",
+     "label": "Praticar: desvio por alinhamento"
+    },
+    {
+     "type": "callout",
+     "variant": "mundo",
+     "title": "Transit e range",
+     "text": "Em inglês, *transit* (Reino Unido) ou *range* (EUA) é o alinhamento. As escolas inglesas ensinam a verificar a agulha atravessando um *transit* em diferentes proas, exatamente como aqui.",
+     "country": "UK"
+    },
+    {
+     "type": "callout",
+     "variant": "prova",
+     "title": "Como cai",
+     "text": "A prova dá a Mv do alinhamento (ou a Mmg), a declinação e a marcação da agulha lida, e pede o desvio com o sinal. Faça: Mmg = Mv − Dmg; Dag = Mmg − Mag."
+    }
+   ],
+   "keyPoints": [
+    "Alinhamento: dois objetos cartografados enfiados; a Mv sai da carta.",
+    "Mmg = Mv − Dmg; Dag = Mmg − Mag (positivo E, negativo W).",
+    "Agulha lendo menos que o magnético → desvio E; lendo mais → desvio W.",
+    "Outros métodos: comparação com a giro, ponto distante (≥ 6 M), azimute de astros.",
+    "Proas equidistantes, guinadas lentas, 3 a 4 minutos por proa, precisão de 0,5°."
+   ],
+   "sources": [
+    {
+     "title": "Navegação: a Ciência e a Arte, vol. I (Navegação costeira, estimada e em águas restritas), cap. 3",
+     "author": "Altineu Pires Miguens (DHN)",
+     "country": "BR"
+    },
+    {
+     "title": "RYA Day Skipper / Yachtmaster Theory (navigation)",
+     "author": "Royal Yachting Association",
+     "country": "UK"
+    }
+   ]
+  },
+  {
+   "id": "agulhas-07-instrumentos",
+   "title": "Agulha magnética, giroscópica e alidades",
+   "minutes": 13,
+   "objectives": [
+    "Identificar as partes da agulha magnética e da bitácula",
+    "Comparar agulha magnética e giroscópica (vantagens, limitações, desvio da giro)",
+    "Conhecer alidade de pínulas, círculo azimutal, alidade telescópica e agulha de mão",
+    "Explicar a inércia giroscópica e a precessão e como a giro busca o norte verdadeiro"
+   ],
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Agulha magnética"
+    },
+    {
+     "type": "p",
+     "text": "A agulha magnética é uma **rosa** circular graduada de 000° a 360°, com **ímãs** fixados por baixo e alinhados com o eixo norte-sul da rosa. A rosa se apoia no centro num **estilete** e flutua numa **cuba** cheia de líquido (mistura de água e álcool, ou destilado fino de petróleo), que amortece as oscilações. A cuba é de material **amagnético** e tem gravada a **linha de fé**, rigorosamente alinhada com a linha proa-popa: é contra ela que se lê o rumo."
+    },
+    {
+     "type": "figure",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\"><path d=\"M36,236 L48,128 L100,128 L112,236 Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\"/><circle cx=\"22\" cy=\"112\" r=\"11\" fill=\"var(--fig-muted)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><circle cx=\"126\" cy=\"112\" r=\"11\" fill=\"var(--fig-muted)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><rect x=\"58\" y=\"160\" width=\"32\" height=\"6\" fill=\"var(--fig-red)\"/><rect x=\"58\" y=\"172\" width=\"32\" height=\"6\" fill=\"var(--fig-red)\"/><path d=\"M28,104 L120,104\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"2\"/><path d=\"M32,80 A42,42 0 0 0 116,80 Z\" fill=\"var(--fig-shallow)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\"/><line x1=\"30\" y1=\"80\" x2=\"118\" y2=\"80\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" fill=\"none\"/><line x1=\"40\" y1=\"92\" x2=\"108\" y2=\"92\" stroke=\"var(--fig-accent)\" stroke-width=\"3\" fill=\"none\"/><rect x=\"52\" y=\"96\" width=\"18\" height=\"4\" fill=\"var(--fig-red)\"/><rect x=\"78\" y=\"96\" width=\"18\" height=\"4\" fill=\"var(--fig-ink)\"/><line x1=\"74\" y1=\"120\" x2=\"74\" y2=\"94\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"114\" y1=\"70\" x2=\"114\" y2=\"92\" stroke=\"var(--fig-green)\" stroke-width=\"2.4\" fill=\"none\"/><line x1=\"114\" y1=\"72\" x2=\"170\" y2=\"42\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"174\" y=\"46\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">linha de fé</text><line x1=\"104\" y1=\"92\" x2=\"170\" y2=\"70\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"174\" y=\"74\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">rosa</text><line x1=\"86\" y1=\"112\" x2=\"170\" y2=\"96\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"174\" y=\"100\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">cuba com líquido</text><line x1=\"92\" y1=\"98\" x2=\"170\" y2=\"120\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"174\" y=\"124\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">ímãs da rosa</text><line x1=\"120\" y1=\"104\" x2=\"170\" y2=\"144\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"174\" y=\"148\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">suspensão cardan</text><line x1=\"136\" y1=\"112\" x2=\"170\" y2=\"168\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"174\" y=\"172\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">esferas corretoras</text><line x1=\"98\" y1=\"170\" x2=\"170\" y2=\"192\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/><text x=\"174\" y=\"196\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">bitácula com ímãs</text><text x=\"174\" y=\"210\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">corretores</text><text x=\"34\" y=\"24\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">estilete (pino)</text><line x1=\"54\" y1=\"28\" x2=\"72\" y2=\"110\" stroke=\"var(--fig-muted)\" stroke-width=\"0.8\" fill=\"none\"/></svg>",
+     "caption": "Agulha magnética em corte, na bitácula.",
+     "alt": "Corte esquemático de uma agulha com cuba, rosa, ímãs, estilete e linha de fé, sobre suspensão cardan numa bitácula com esferas e ímãs corretores."
+    },
+    {
+     "type": "p",
+     "text": "A cuba é montada em **suspensão cardan**, que a mantém nivelada com o balanço, num pedestal chamado **bitácula**, onde ficam os **corretores** da compensação (ímãs, barras e esferas de ferro doce). Navios têm em geral uma **agulha padrão** (no tijupá, longe dos ferros) e uma **agulha de governo** (no passadiço). Em lanchas e veleiros são comuns as **agulhas esféricas** (\"de bolha\"), de antepara, e a **agulha de mão** para tirar marcações."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Vantagens",
+      "Limitações"
+     ],
+     "rows": [
+      [
+       "simples, não precisa de energia",
+       "aponta para o NM, não para o NV"
+      ],
+      [
+       "pouca manutenção, robusta",
+       "sofre desvio por ferros e eletricidade"
+      ],
+      [
+       "barata",
+       "menos precisa que a giro; difícil de transmitir"
+      ],
+      [
+       "",
+       "fraca em altas latitudes (componente horizontal pequena)"
+      ]
+     ],
+     "caption": "Agulha magnética (Miguens, cap. 3)"
+    },
+    {
+     "type": "p",
+     "text": "As **agulhas de fluxo magnético** (*fluxgate*) medem o campo da Terra com sensor eletrônico fixo, sem rosa móvel, e mandam o rumo magnético digital para piloto automático, plotter e radar. Também sofrem desvio e precisam de calibração."
+    },
+    {
+     "type": "h",
+     "text": "Agulha giroscópica"
+    },
+    {
+     "type": "p",
+     "text": "A **giro** é um giroscópio \"busca-meridiano\": seu eixo de rotação se mantém no **meridiano verdadeiro**, então ela indica o **norte verdadeiro**, independentemente do magnetismo. Usa corretores de **latitude** e **velocidade**. O que sobrar de erro é o **desvio da giro (Dgi)**: E quando o zero da rosa fica a E do meridiano verdadeiro, W quando fica a W."
+    },
+    {
+     "type": "callout",
+     "variant": "regra",
+     "title": "Dgi × Dag",
+     "text": "O **desvio da giro é o mesmo em todos os rumos**. O desvio da agulha magnética **varia com o rumo**. As causas não têm nada em comum."
+    },
+    {
+     "type": "example",
+     "title": "Corrigindo a giro",
+     "given": [
+      "Rgi 145°",
+      "Dgi 1° W"
+     ],
+     "steps": [
+      "Rgi = 145°; Dgi = 1° W (−1).",
+      "Rv = Rgi + Dgi = 145 − 1 = 144°.",
+      "Com o mesmo Dgi, uma marcação da giro de 032° dá Mv = 031°."
+     ],
+     "answer": "Rv = 144°; Mv = 031°."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Vantagens da giro",
+      "Limitações da giro"
+     ],
+     "rows": [
+      [
+       "indica o NV",
+       "precisa de energia elétrica contínua"
+      ],
+      [
+       "não é afetada por ferros nem eletricidade",
+       "equipamento complexo, manutenção especializada"
+      ],
+      [
+       "mais precisa; alimenta repetidoras, radar, piloto automático",
+       "erros grandes em latitudes muito altas"
+      ]
+     ],
+     "caption": "Agulha giroscópica (Miguens, cap. 3)"
+    },
+    {
+     "type": "p",
+     "text": "As **repetidoras** reproduzem a leitura da giro mestra em vários pontos (passadiço, asas, tijupá). Montadas num **peloro**, recebem acessórios para marcar."
+    },
+    {
+     "type": "h",
+     "text": "Propriedades do giroscópio"
+    },
+    {
+     "type": "p",
+     "text": "O giroscópio é um rotor bem balanceado, montado em anéis que o deixam livre para girar em torno de três eixos: o **de rotação**, o **horizontal** e o **vertical**. Girando em alta velocidade, ele ganha duas propriedades que não tem parado: a **inércia giroscópica** (ou **rigidez no espaço**) e a **precessão**."
+    },
+    {
+     "type": "p",
+     "text": "**Inércia giroscópica** é a tendência de o eixo de rotação manter a direção no espaço, quaisquer que sejam os movimentos da base: inclina-se ou gira-se o suporte, e o eixo continua apontando para o mesmo ponto. Ela é tanto maior quanto **mais pesado o rotor e maior a sua velocidade de rotação**; por isso o rotor tem forma de roda, com o peso perto da borda."
+    },
+    {
+     "type": "p",
+     "text": "**Precessão** é a resposta do rotor a uma força que tenta mudar a direção do seu eixo: em vez de se mover no sentido da força, o eixo se move num plano **perpendicular** a ela. O sentido sai girando a direção da força de 90° no sentido de rotação do rotor."
+    },
+    {
+     "type": "p",
+     "text": "Um giroscópio livre não serve de agulha: por inércia, o eixo fica fixo no espaço enquanto a Terra gira e, visto de bordo, se afasta do meridiano e do horizonte. A giro torna o conjunto **pendular** (balístico de mercúrio, ou giroesfera com o centro de gravidade abaixo do centro): quando a rotação da Terra começa a levantar o eixo sobre o horizonte, o peso cria uma força, e a **precessão** que ela provoca gira o eixo em direção ao meridiano. Sem amortecimento, a ponta norte ficaria oscilando em torno do meridiano, numa elipse de cerca de 84 minutos; com **amortecimento**, ela descreve uma espiral que converge e assenta no **meridiano verdadeiro**. Cada volta da espiral leva cerca de 86 minutos e são precisas umas três, por isso o Miguens manda ligar a giro cerca de 5 horas antes de suspender."
+    },
+    {
+     "type": "callout",
+     "variant": "regra",
+     "title": "Para decorar",
+     "text": "**Inércia giroscópica (rigidez no espaço)**: o eixo mantém a direção no espaço; cresce com o peso e a velocidade do rotor. **Precessão**: o eixo responde a uma força movendo-se a 90° dela. A giro usa as duas, com a gravidade e a rotação da Terra, para buscar o meridiano."
+    },
+    {
+     "type": "h",
+     "text": "Acessórios para marcar"
+    },
+    {
+     "type": "figure",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\"><circle cx=\"110\" cy=\"120\" r=\"80\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\"/><line x1=\"110\" y1=\"40\" x2=\"110\" y2=\"48\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"123.9\" y1=\"41.2\" x2=\"123.2\" y2=\"45.2\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"137.4\" y1=\"44.8\" x2=\"136\" y2=\"48.6\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"150\" y1=\"50.7\" x2=\"146\" y2=\"57.6\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"161.4\" y1=\"58.7\" x2=\"158.9\" y2=\"61.8\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"171.3\" y1=\"68.6\" x2=\"168.2\" y2=\"71.1\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"179.3\" y1=\"80\" x2=\"172.4\" y2=\"84\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"185.2\" y1=\"92.6\" x2=\"181.4\" y2=\"94\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"188.8\" y1=\"106.1\" x2=\"184.8\" y2=\"106.8\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"190\" y1=\"120\" x2=\"182\" y2=\"120\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"188.8\" y1=\"133.9\" x2=\"184.8\" y2=\"133.2\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"185.2\" y1=\"147.4\" x2=\"181.4\" y2=\"146\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"179.3\" y1=\"160\" x2=\"172.4\" y2=\"156\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"171.3\" y1=\"171.4\" x2=\"168.2\" y2=\"168.9\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"161.4\" y1=\"181.3\" x2=\"158.9\" y2=\"178.2\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"150\" y1=\"189.3\" x2=\"146\" y2=\"182.4\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"137.4\" y1=\"195.2\" x2=\"136\" y2=\"191.4\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"123.9\" y1=\"198.8\" x2=\"123.2\" y2=\"194.8\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"110\" y1=\"200\" x2=\"110\" y2=\"192\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"96.1\" y1=\"198.8\" x2=\"96.8\" y2=\"194.8\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"82.6\" y1=\"195.2\" x2=\"84\" y2=\"191.4\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"70\" y1=\"189.3\" x2=\"74\" y2=\"182.4\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"58.6\" y1=\"181.3\" x2=\"61.1\" y2=\"178.2\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"48.7\" y1=\"171.4\" x2=\"51.8\" y2=\"168.9\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"40.7\" y1=\"160\" x2=\"47.6\" y2=\"156\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"34.8\" y1=\"147.4\" x2=\"38.6\" y2=\"146\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"31.2\" y1=\"133.9\" x2=\"35.2\" y2=\"133.2\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"30\" y1=\"120\" x2=\"38\" y2=\"120\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"31.2\" y1=\"106.1\" x2=\"35.2\" y2=\"106.8\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"34.8\" y1=\"92.6\" x2=\"38.6\" y2=\"94\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"40.7\" y1=\"80\" x2=\"47.6\" y2=\"84\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"48.7\" y1=\"68.6\" x2=\"51.8\" y2=\"71.1\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"58.6\" y1=\"58.7\" x2=\"61.1\" y2=\"61.8\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"70\" y1=\"50.7\" x2=\"74\" y2=\"57.6\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"82.6\" y1=\"44.8\" x2=\"84\" y2=\"48.6\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><line x1=\"96.1\" y1=\"41.2\" x2=\"96.8\" y2=\"45.2\" stroke=\"var(--fig-ink)\" stroke-width=\"0.9\" fill=\"none\"/><text x=\"110\" y=\"62\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">000</text><text x=\"172\" y=\"124\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">090</text><text x=\"110\" y=\"186\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">180</text><text x=\"48\" y=\"124\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">270</text><line x1=\"44.1\" y1=\"175.3\" x2=\"175.9\" y2=\"64.7\" stroke=\"var(--fig-accent)\" stroke-width=\"5\" fill=\"none\"/><circle cx=\"44.1\" cy=\"175.3\" r=\"5\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\"/><circle cx=\"44.1\" cy=\"175.3\" r=\"1.6\" fill=\"var(--fig-ink)\"/><rect x=\"169.9\" y=\"58.7\" width=\"12\" height=\"12\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\"/><line x1=\"175.9\" y1=\"58.7\" x2=\"175.9\" y2=\"70.7\" stroke=\"var(--fig-ink)\" stroke-width=\"1\" fill=\"none\"/><line x1=\"175.9\" y1=\"64.7\" x2=\"244.1\" y2=\"7.5\" stroke=\"var(--fig-accent)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"4 3\"/><path d=\"M240.7,10 Q249.4,4.1 243.5,-6 Q234.5,1.5 240.7,10 Z\" fill=\"var(--fig-accent)\"/><circle cx=\"240.1\" cy=\"13.5\" r=\"2.3\" fill=\"var(--fig-ink)\"/><line x1=\"110\" y1=\"28\" x2=\"110\" y2=\"40\" stroke=\"var(--fig-green)\" stroke-width=\"2.2\" fill=\"none\"/><text x=\"116\" y=\"34\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-green)\">linha de fé (proa)</text><text x=\"4\" y=\"214\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">orifício de visada</text><text x=\"185.9\" y=\"80.7\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">mira com retículo</text><text x=\"250\" y=\"186\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">lê-se a marcação</text><text x=\"250\" y=\"200\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">na graduação</text><text x=\"250\" y=\"214\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">junto ao índice</text></svg>",
+     "caption": "Alidade de pínulas sobre a rosa: visa-se o objeto pelo orifício e pela mira e lê-se a marcação na rosa.",
+     "alt": "Rosa vista de cima com uma barra diametral magenta, o orifício de visada num extremo e a mira com retículo no outro, apontada para um farol."
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Alidade de pínulas**: barra que gira sobre a rosa, com orifício de visada numa ponta e mira com retículo na outra; tem nível para manter a rosa horizontal e refletor para azimutes do Sol.",
+      "**Círculo azimutal**: anel com fenda de visada e mira, montado sobre a repetidora; lê-se a marcação por um prisma; também tem espelho para azimute do Sol.",
+      "**Alidade telescópica**: como o círculo azimutal, mas com luneta, para objetos distantes.",
+      "**Taxímetro**: rosa com alidade num peloro, para marcações relativas ou da agulha onde a agulha não tem visada.",
+      "**Agulha de mão**: agulha magnética portátil com prisma; dá Mag diretamente (cuidado com ferros próximos)."
+     ]
+    },
+    {
+     "type": "callout",
+     "variant": "atencao",
+     "title": "Marcando bem",
+     "text": "Marcação tirada com a agulha de mão também tem desvio, que depende de onde você está a bordo; afaste-se de motores, mastros de aço e eletrônicos. Ao usar alidade, mantenha a rosa nivelada: inclinada, a leitura erra."
+    },
+    {
+     "type": "callout",
+     "variant": "mundo",
+     "title": "Vocabulário",
+     "text": "Em inglês: *lubber line* (linha de fé), *binnacle* (bitácula), *gimbals* (cardan), *bowl* (cuba), *card* (rosa), *gyro error* (desvio da giro, igual em todos os rumos), *azimuth circle*, *pelorus* (taxímetro), *hand-bearing compass*.",
+     "country": "US"
+    },
+    {
+     "type": "callout",
+     "variant": "prova",
+     "title": "Como cai",
+     "text": "Perguntas comuns: \"A agulha giroscópica indica o norte...\" (verdadeiro); \"o desvio da giro varia com o rumo?\" (não); \"a linha de fé representa...\" (a proa, alinhada com a linha proa-popa); \"o pedestal da agulha chama-se...\" (bitácula); \"para tirar marcação na repetidora usa-se...\" (círculo azimutal ou alidade)."
+    }
+   ],
+   "keyPoints": [
+    "Agulha magnética: rosa com ímãs, estilete, cuba com líquido, linha de fé, cardan, bitácula com corretores.",
+    "Giro indica o NV; Dgi é igual em todos os rumos; Dag varia com o rumo.",
+    "Rv = Rgi + Dgi (E +, W −).",
+    "Alidade de pínulas, círculo azimutal e alidade telescópica tiram marcações sobre a rosa ou repetidora.",
+    "Taxímetro (no peloro) dá marcações relativas ou da agulha.",
+    "Giroscópio: a inércia (rigidez no espaço) mantém o eixo; a precessão move o eixo a 90° da força; o pêndulo e o amortecimento assentam o eixo no meridiano."
+   ],
+   "sources": [
+    {
+     "title": "Navegação: a Ciência e a Arte, vol. I (Navegação costeira, estimada e em águas restritas), cap. 3",
+     "author": "Altineu Pires Miguens (DHN)",
+     "country": "BR"
+    },
+    {
+     "title": "Navegação: a Ciência e a Arte, vol. I (Navegação costeira, estimada e em águas restritas), cap. 11",
+     "author": "Altineu Pires Miguens (DHN)",
+     "country": "BR"
+    },
+    {
+     "title": "The American Practical Navigator (Bowditch), Pub. No. 9",
+     "author": "National Geospatial-Intelligence Agency",
+     "country": "US"
+    }
+   ]
+  },
+  {
+   "id": "agulhas-08-odometro-prumo",
+   "title": "Odômetros e prumo de mão",
+   "minutes": 10,
+   "objectives": [
+    "Distinguir odômetro de superfície, de fundo e Doppler",
+    "Diferenciar velocidade na água e velocidade no fundo",
+    "Conhecer a construção, a marcação e o uso do prumo de mão"
+   ],
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**Odômetros** medem a distância navegada (e, em geral, a velocidade). O Miguens os divide em **odômetro de superfície**, **odômetro de fundo** e **odômetro Doppler**. Os dois primeiros medem o movimento **em relação à água**; o Doppler pode medir **em relação ao fundo**."
+    },
+    {
+     "type": "h",
+     "text": "Tipos"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**De superfície** (de reboque): um hélice rebocado por uma linha gira e transmite a rotação a um registrador na popa. Simples e preciso, mas enrosca em algas, sofre com mar grosso, precisa ser recolhido antes de dar máquinas atrás e em portos movimentados. Hoje é equipamento de emergência.",
+      "**De fundo, tipo pressão (tubo de Pitot)**: haste que sai pelo casco com um tubo aberto para vante (pressão total) e outro para ré (pressão estática); a diferença (pressão dinâmica) dá a velocidade. Pouco correto em baixa velocidade; rigor de cerca de meio nó. A haste é recolhida em águas rasas e na entrada de portos.",
+      "**De fundo, eletromagnético**: um campo magnético no domo sob o casco induz na água uma força eletromotriz proporcional à velocidade. Mais rigoroso (cerca de 0,1 nó).",
+      "**Doppler**: emite ultrassom e mede a mudança de frequência do eco no fundo (ou em partículas na água). Com o fundo como referência (até cerca de 90 m), dá velocidade **no fundo**.",
+      "**Velocímetros** de haste ou de pequeno hélice (\"roda de pás\"), muito usados em lanchas e veleiros: também medem velocidade **na água**."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Na água × no fundo"
+    },
+    {
+     "type": "figure",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><text x=\"12\" y=\"44\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"600\">a favor</text><line x1=\"80\" y1=\"40\" x2=\"234.8\" y2=\"40\" stroke=\"var(--fig-ink)\" stroke-width=\"2.2\" fill=\"none\"/><polygon points=\"242,40 233,44 233,36\" fill=\"var(--fig-ink)\"/><text x=\"84\" y=\"32\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">10 nós na água (odômetro)</text><line x1=\"242\" y1=\"58\" x2=\"268\" y2=\"58\" stroke=\"var(--fig-accent)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"274.4,58 266.4,61.6 266.4,54.4\" fill=\"var(--fig-accent)\"/><line x1=\"80\" y1=\"70\" x2=\"267.2\" y2=\"70\" stroke=\"var(--fig-green)\" stroke-width=\"2.2\" fill=\"none\"/><polygon points=\"274.4,70 265.4,74 265.4,66\" fill=\"var(--fig-green)\"/><text x=\"84\" y=\"86\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-green)\">12 nós no fundo (GNSS, doppler)</text><text x=\"318\" y=\"50\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-accent)\">corrente 2 nós</text><text x=\"12\" y=\"120\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"600\">contra</text><line x1=\"80\" y1=\"116\" x2=\"234.8\" y2=\"116\" stroke=\"var(--fig-ink)\" stroke-width=\"2.2\" fill=\"none\"/><polygon points=\"242,116 233,120 233,112\" fill=\"var(--fig-ink)\"/><text x=\"84\" y=\"108\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">10 nós na água (odômetro)</text><line x1=\"242\" y1=\"134\" x2=\"216\" y2=\"134\" stroke=\"var(--fig-accent)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"209.6,134 217.6,130.4 217.6,137.6\" fill=\"var(--fig-accent)\"/><line x1=\"80\" y1=\"146\" x2=\"202.4\" y2=\"146\" stroke=\"var(--fig-green)\" stroke-width=\"2.2\" fill=\"none\"/><polygon points=\"209.6,146 200.6,150.1 200.6,141.9\" fill=\"var(--fig-green)\"/><text x=\"84\" y=\"162\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-green)\">8 nós no fundo (GNSS, doppler)</text><text x=\"318\" y=\"126\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-accent)\">corrente 2 nós</text></svg>",
+     "caption": "O odômetro comum mede a velocidade na água; a corrente soma ou subtrai para dar a velocidade no fundo.",
+     "alt": "Dois casos com setas: 10 nós na água mais corrente de 2 nós a favor resultam 12 nós no fundo; contra a corrente, 8 nós no fundo."
+    },
+    {
+     "type": "example",
+     "title": "Odômetro e corrente (Miguens)",
+     "given": [
+      "100 M",
+      "10 nós na água",
+      "corrente 2 nós"
+     ],
+     "steps": [
+      "Distância real entre dois pontos: 100 M. Velocidade na água: 10 nós. Corrente contrária: 2 nós.",
+      "Velocidade no fundo = 10 − 2 = 8 nós. Tempo = 100 / 8 = 12,5 h.",
+      "O odômetro registra 10 × 12,5 = 125 M.",
+      "Com a corrente a favor: 12 nós no fundo, 8,33 h, e o odômetro registra 83,3 M."
+     ],
+     "answer": "Contra a corrente o odômetro marca mais que a distância real (125 M); a favor, menos (83,3 M)."
+    },
+    {
+     "type": "callout",
+     "variant": "regra",
+     "title": "Quem mede o quê",
+     "text": "Odômetro de superfície, de fundo (Pitot ou eletromagnético) e velocímetro: **velocidade na água**. GNSS e Doppler com referência no fundo: **velocidade no fundo**. A diferença entre as duas é a corrente."
+    },
+    {
+     "type": "h",
+     "text": "Corrida da milha"
+    },
+    {
+     "type": "p",
+     "text": "Para aferir o odômetro, faz-se a **corrida da milha**: o barco percorre uma distância conhecida, marcada por alinhamentos em terra, em **dois sentidos opostos** e no mesmo regime de máquinas; a **média** das duas velocidades anula o efeito da corrente. Faça com bom tempo, sem vento e em profundidade de pelo menos 5 vezes o calado."
+    },
+    {
+     "type": "example",
+     "title": "Velocidade média na corrida da milha",
+     "given": [
+      "1 M",
+      "ida 5 min",
+      "volta 6 min 40 s"
+     ],
+     "steps": [
+      "Distância entre os alinhamentos: 1 M.",
+      "Ida: 5 min 00 s → 1 / (5/60) = 12,0 nós (corrente a favor).",
+      "Volta: 6 min 40 s = 6,667 min → 1 / (6,667/60) = 9,0 nós.",
+      "Média: (12,0 + 9,0) / 2 = 10,5 nós. Corrente = (12,0 − 9,0) / 2 = 1,5 nó."
+     ],
+     "answer": "Velocidade na água: 10,5 nós; corrente: 1,5 nó. Compare com a leitura do odômetro para achar o erro."
+    },
+    {
+     "type": "h",
+     "text": "Prumo de mão"
+    },
+    {
+     "type": "p",
+     "text": "O **prumo de mão** é o instrumento mais antigo de sondagem: uma **chumbada** de chumbo troncônica, com alça em cima e uma cavidade embaixo (o **cavado**) onde se põe **sebo ou sabão** para trazer amostra do fundo e indicar a tença. Na alça dá volta a **linha de barca**, graduada em **metros**. A linha tem de 25 a 45 m e a chumbada de 2,5 a 7 kg."
+    },
+    {
+     "type": "figure",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"44\" y1=\"70\" x2=\"304\" y2=\"70\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M14,61 L40,64 L40,76 L14,79 Z\" fill=\"var(--fig-muted)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><rect x=\"10\" y=\"61\" width=\"4\" height=\"18\" fill=\"var(--fig-yellow)\"/><text x=\"12\" y=\"98\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">sebo</text><rect x=\"65.8\" y=\"58\" width=\"6\" height=\"12\" fill=\"var(--fig-land)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><text x=\"68.8\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">1</text><circle cx=\"93.5\" cy=\"70\" r=\"2.6\" fill=\"var(--fig-ink)\"/><text x=\"93.5\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">2</text><rect x=\"115.3\" y=\"58\" width=\"6\" height=\"12\" fill=\"var(--fig-land)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><text x=\"118.3\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">3</text><circle cx=\"140\" cy=\"70\" r=\"2.6\" fill=\"var(--fig-ink)\"/><circle cx=\"146\" cy=\"70\" r=\"2.6\" fill=\"var(--fig-ink)\"/><text x=\"143\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">4</text><rect x=\"164.8\" y=\"58\" width=\"6\" height=\"12\" fill=\"var(--fig-land)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><text x=\"167.8\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">5</text><circle cx=\"186.6\" cy=\"70\" r=\"2.6\" fill=\"var(--fig-ink)\"/><circle cx=\"192.6\" cy=\"70\" r=\"2.6\" fill=\"var(--fig-ink)\"/><circle cx=\"198.6\" cy=\"70\" r=\"2.6\" fill=\"var(--fig-ink)\"/><text x=\"192.6\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">6</text><rect x=\"214.3\" y=\"58\" width=\"6\" height=\"12\" fill=\"var(--fig-land)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><text x=\"217.3\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">7</text><circle cx=\"233.1\" cy=\"70\" r=\"2.6\" fill=\"var(--fig-ink)\"/><circle cx=\"239.1\" cy=\"70\" r=\"2.6\" fill=\"var(--fig-ink)\"/><circle cx=\"245.1\" cy=\"70\" r=\"2.6\" fill=\"var(--fig-ink)\"/><circle cx=\"251.1\" cy=\"70\" r=\"2.6\" fill=\"var(--fig-ink)\"/><text x=\"242.1\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">8</text><rect x=\"263.9\" y=\"58\" width=\"6\" height=\"12\" fill=\"var(--fig-land)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><text x=\"266.9\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">9</text><circle cx=\"291.6\" cy=\"70\" r=\"5\" fill=\"var(--fig-ink)\"/><rect x=\"288.6\" y=\"75\" width=\"6\" height=\"14\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><text x=\"291.6\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">10</text><text x=\"44\" y=\"42\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">marcas em metros a partir do zero</text><text x=\"20\" y=\"128\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">ímpares (1, 3, 5...)</text><text x=\"140\" y=\"128\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">tira de couro</text><text x=\"20\" y=\"143\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">2 / 4 / 6 / 8</text><text x=\"140\" y=\"143\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">1 / 2 / 3 / 4 nós de merlim</text><text x=\"20\" y=\"158\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">10 m</text><text x=\"140\" y=\"158\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">1 pinha + filele branco</text><text x=\"20\" y=\"173\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">20 m</text><text x=\"140\" y=\"173\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">2 pinhas + filele azul</text><text x=\"20\" y=\"188\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">30 m</text><text x=\"140\" y=\"188\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">3 pinhas + filele encarnado</text></svg>",
+     "caption": "Marcação da linha do prumo de mão segundo o Miguens.",
+     "alt": "Linha horizontal com chumbada e sebo à esquerda; tiras de couro nos metros ímpares, nós de merlim nos pares (1 a 4 nós) e uma pinha com filele branco aos 10 metros; legenda para 20 e 30 metros."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Profundidade",
+      "Marca na linha"
+     ],
+     "rows": [
+      [
+       "1, 3, 5, 7, 9 m",
+       "tira de couro"
+      ],
+      [
+       "2 / 4 / 6 / 8 m",
+       "1 / 2 / 3 / 4 nós de merlim"
+      ],
+      [
+       "10 m",
+       "1 pinha e filele branco"
+      ],
+      [
+       "20 m",
+       "2 pinhas e filele azul"
+      ],
+      [
+       "30 m",
+       "3 pinhas e filele encarnado"
+      ]
+     ],
+     "caption": "As dezenas seguintes repetem a marca da unidade (16 m: três nós; 23 m: couro)"
+    },
+    {
+     "type": "p",
+     "text": "O zero da graduação fica afastado da chumbada de um comprimento igual à **altura da mão do operador acima da água** (o \"desconto\"), para que a leitura seja feita na mão e não ao lume d'água. Antes de usar, verifique para que altura foi feito o desconto. A graduação se faz com a linha molhada e já esticada."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Reduza a velocidade a no máximo **3 nós**.",
+      "Lance a chumbada com forte impulso **para vante**.",
+      "Leia quando a linha estiver **a pique** (vertical), sobre o fundo.",
+      "Examine o sebo: areia, lama, conchas ou nada (pedra)."
+     ],
+     "ordered": true
+    },
+    {
+     "type": "callout",
+     "variant": "atencao",
+     "title": "Erro do prumo",
+     "text": "A catenária da linha e a leitura fora do a pique fazem o prumo indicar **mais** fundo do que há. O valor real costuma ser **menor** que o lido."
+    },
+    {
+     "type": "callout",
+     "variant": "dica",
+     "title": "Prumo como alarme de garra",
+     "text": "Fundeado, largue a chumbada no fundo com um pouco de seio e amarre a linha na borda: se ela se inclinar e esticar, o barco está garrando."
+    },
+    {
+     "type": "callout",
+     "variant": "mundo",
+     "title": "Lead line e log",
+     "text": "O *hand lead* inglês tradicional é marcado em braças (*fathoms*), com couro, pano e cordões em profundidades diferentes das nossas. Na prova vale a marcação em metros do Miguens. *Log* = odômetro; *speed through the water* × *speed over ground* (SOG).",
+     "country": "UK"
+    },
+    {
+     "type": "callout",
+     "variant": "prova",
+     "title": "Como cai",
+     "text": "Perguntas comuns: \"qual odômetro mede a velocidade no fundo?\" (Doppler); \"para que serve o sebo no prumo?\" (trazer amostra do fundo); \"velocidade máxima para sondar com prumo?\" (3 nós); \"o prumo tende a indicar profundidade maior ou menor que a real?\" (maior)."
+    }
+   ],
+   "keyPoints": [
+    "Odômetros: de superfície (hélice rebocado), de fundo (Pitot, eletromagnético) e Doppler.",
+    "Superfície, Pitot, eletromagnético e velocímetro medem velocidade na água; Doppler e GNSS, no fundo.",
+    "Corrida da milha: dois sentidos opostos, média anula a corrente.",
+    "Prumo de mão: chumbada com sebo, linha graduada em metros; couro nos ímpares, nós de merlim nos pares, pinhas e filele nas dezenas.",
+    "Sondar a no máximo 3 nós, ler com a linha a pique; o prumo tende a indicar fundo maior que o real."
+   ],
+   "sources": [
+    {
+     "title": "Navegação: a Ciência e a Arte, vol. I (Navegação costeira, estimada e em águas restritas), cap. 11",
+     "author": "Altineu Pires Miguens (DHN)",
+     "country": "BR"
+    },
+    {
+     "title": "The American Practical Navigator (Bowditch), Pub. No. 9",
+     "author": "National Geospatial-Intelligence Agency",
+     "country": "US"
+    }
+   ]
+  }
+ ]
+}

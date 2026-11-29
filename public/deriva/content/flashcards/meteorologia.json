@@ -1,0 +1,410 @@
+[
+ {
+  "id": "meteorologia-f001",
+  "module": "meteorologia",
+  "lesson": "meteorologia-01-atmosfera-instrumentos",
+  "front": "Pressão da atmosfera padrão ao nível do mar",
+  "back": "1013,25 hPa (= 760 mmHg). 1 hPa = 1 mb."
+ },
+ {
+  "id": "meteorologia-f002",
+  "module": "meteorologia",
+  "lesson": "meteorologia-01-atmosfera-instrumentos",
+  "front": "O que é ponto de orvalho?",
+  "back": "A temperatura até a qual o ar precisa esfriar para saturar e condensar."
+ },
+ {
+  "id": "meteorologia-f003",
+  "module": "meteorologia",
+  "lesson": "meteorologia-01-atmosfera-instrumentos",
+  "front": "T − Td de 1 a 2 °C indica…",
+  "back": "Ar quase saturado: risco de névoa úmida ou nevoeiro."
+ },
+ {
+  "id": "meteorologia-f004",
+  "module": "meteorologia",
+  "lesson": "meteorologia-01-atmosfera-instrumentos",
+  "front": "Barômetro usado a bordo",
+  "back": "Aneroide (cápsula metálica com vácuo)."
+ },
+ {
+  "id": "meteorologia-f005",
+  "module": "meteorologia",
+  "lesson": "meteorologia-01-atmosfera-instrumentos",
+  "front": "Barógrafo",
+  "back": "Barômetro que registra a pressão ao longo do tempo: mostra a tendência."
+ },
+ {
+  "id": "meteorologia-f006",
+  "module": "meteorologia",
+  "lesson": "meteorologia-01-atmosfera-instrumentos",
+  "front": "Psicrômetro",
+  "back": "Bulbo seco e bulbo úmido: dá umidade relativa e ponto de orvalho."
+ },
+ {
+  "id": "meteorologia-f007",
+  "module": "meteorologia",
+  "lesson": "meteorologia-01-atmosfera-instrumentos",
+  "front": "Anemômetro × anemoscópio",
+  "back": "Anemômetro mede a velocidade do vento; anemoscópio (biruta, cata-vento) indica a direção."
+ },
+ {
+  "id": "meteorologia-f008",
+  "module": "meteorologia",
+  "lesson": "meteorologia-01-atmosfera-instrumentos",
+  "front": "Queda de pressão 'muito rápida' (Met Office)",
+  "back": "Mais de 6 hPa em 3 horas: sistema intenso chegando."
+ },
+ {
+  "id": "meteorologia-f009",
+  "module": "meteorologia",
+  "lesson": "meteorologia-01-atmosfera-instrumentos",
+  "front": "Variação diurna da pressão nos trópicos",
+  "back": "2 a 3 hPa por dia: máximos ~10 h e 22 h, mínimos ~4 h e 16 h."
+ },
+ {
+  "id": "meteorologia-f010",
+  "module": "meteorologia",
+  "lesson": "meteorologia-02-vento-circulacao",
+  "front": "Desvio de Coriolis no Hemisfério Sul",
+  "back": "Para a esquerda do movimento."
+ },
+ {
+  "id": "meteorologia-f011",
+  "module": "meteorologia",
+  "lesson": "meteorologia-02-vento-circulacao",
+  "front": "Giro em torno da baixa no Hemisfério Sul",
+  "back": "Horário, convergindo para o centro."
+ },
+ {
+  "id": "meteorologia-f012",
+  "module": "meteorologia",
+  "lesson": "meteorologia-02-vento-circulacao",
+  "front": "Giro em torno da alta no Hemisfério Sul",
+  "back": "Anti-horário, divergindo do centro."
+ },
+ {
+  "id": "meteorologia-f013",
+  "module": "meteorologia",
+  "lesson": "meteorologia-02-vento-circulacao",
+  "front": "Buys-Ballot no Hemisfério Sul",
+  "back": "De costas para o vento, a baixa pressão fica à direita."
+ },
+ {
+  "id": "meteorologia-f014",
+  "module": "meteorologia",
+  "lesson": "meteorologia-02-vento-circulacao",
+  "front": "Ângulo do vento com as isóbaras sobre o mar",
+  "back": "Cruza as isóbaras 10° a 20° em direção à baixa (atrito)."
+ },
+ {
+  "id": "meteorologia-f015",
+  "module": "meteorologia",
+  "lesson": "meteorologia-02-vento-circulacao",
+  "front": "Brisa marítima",
+  "back": "Do mar para a terra, de dia; máxima no meio da tarde."
+ },
+ {
+  "id": "meteorologia-f016",
+  "module": "meteorologia",
+  "lesson": "meteorologia-02-vento-circulacao",
+  "front": "Brisa terrestre (terral)",
+  "back": "Da terra para o mar, à noite e de madrugada; mais fraca."
+ },
+ {
+  "id": "meteorologia-f017",
+  "module": "meteorologia",
+  "lesson": "meteorologia-03-beaufort-mar",
+  "front": "Força 7 Beaufort",
+  "back": "Vento forte: 28 a 33 nós."
+ },
+ {
+  "id": "meteorologia-f018",
+  "module": "meteorologia",
+  "lesson": "meteorologia-03-beaufort-mar",
+  "front": "Força 8 Beaufort",
+  "back": "Muito forte: 34 a 40 nós."
+ },
+ {
+  "id": "meteorologia-f019",
+  "module": "meteorologia",
+  "lesson": "meteorologia-03-beaufort-mar",
+  "front": "Força 6 Beaufort",
+  "back": "Muito fresco: 22 a 27 nós."
+ },
+ {
+  "id": "meteorologia-f020",
+  "module": "meteorologia",
+  "lesson": "meteorologia-03-beaufort-mar",
+  "front": "Força 4 Beaufort",
+  "back": "Moderado: 11 a 16 nós, carneiros frequentes."
+ },
+ {
+  "id": "meteorologia-f021",
+  "module": "meteorologia",
+  "lesson": "meteorologia-03-beaufort-mar",
+  "front": "Força 12 Beaufort",
+  "back": "Furacão: 64 nós ou mais."
+ },
+ {
+  "id": "meteorologia-f022",
+  "module": "meteorologia",
+  "lesson": "meteorologia-03-beaufort-mar",
+  "front": "Vaga × marulho",
+  "back": "Vaga: onda do vento local, curta e irregular. Marulho: onda vinda de longe, longa e regular."
+ },
+ {
+  "id": "meteorologia-f023",
+  "module": "meteorologia",
+  "lesson": "meteorologia-03-beaufort-mar",
+  "front": "O que faz a vaga crescer?",
+  "back": "Força do vento, duração e pista (fetch)."
+ },
+ {
+  "id": "meteorologia-f024",
+  "module": "meteorologia",
+  "lesson": "meteorologia-03-beaufort-mar",
+  "front": "Mar grosso",
+  "back": "Ondas de 2,5 a 4 m (aviso de mar grosso a partir de 3 m)."
+ },
+ {
+  "id": "meteorologia-f025",
+  "module": "meteorologia",
+  "lesson": "meteorologia-04-nuvens",
+  "front": "Os dez gêneros de nuvens",
+  "back": "Ci, Cc, Cs; Ac, As; St, Sc, Ns; Cu, Cb."
+ },
+ {
+  "id": "meteorologia-f026",
+  "module": "meteorologia",
+  "lesson": "meteorologia-04-nuvens",
+  "front": "Nuvem que forma halo no sol ou na lua",
+  "back": "Cirrostratus (Cs)."
+ },
+ {
+  "id": "meteorologia-f027",
+  "module": "meteorologia",
+  "lesson": "meteorologia-04-nuvens",
+  "front": "Nuvem de chuva contínua",
+  "back": "Nimbostratus (Ns)."
+ },
+ {
+  "id": "meteorologia-f028",
+  "module": "meteorologia",
+  "lesson": "meteorologia-04-nuvens",
+  "front": "Perigos do cumulonimbo",
+  "back": "Rajadas e virada brusca do vento, trovoada, raios, granizo, chuva torrencial."
+ },
+ {
+  "id": "meteorologia-f029",
+  "module": "meteorologia",
+  "lesson": "meteorologia-04-nuvens",
+  "front": "Distância da trovoada pelo trovão",
+  "back": "Cerca de 3 segundos por quilômetro."
+ },
+ {
+  "id": "meteorologia-f030",
+  "module": "meteorologia",
+  "lesson": "meteorologia-05-nevoeiros",
+  "front": "Definição de nevoeiro",
+  "back": "Visibilidade horizontal menor que 1 km."
+ },
+ {
+  "id": "meteorologia-f031",
+  "module": "meteorologia",
+  "lesson": "meteorologia-05-nevoeiros",
+  "front": "Nevoeiro de advecção",
+  "back": "Ar quente e úmido passando sobre água fria; o típico do mar."
+ },
+ {
+  "id": "meteorologia-f032",
+  "module": "meteorologia",
+  "lesson": "meteorologia-05-nevoeiros",
+  "front": "Nevoeiro de radiação",
+  "back": "Noite clara e calma, sobre terra; some com o sol da manhã."
+ },
+ {
+  "id": "meteorologia-f033",
+  "module": "meteorologia",
+  "lesson": "meteorologia-05-nevoeiros",
+  "front": "Sinal sonoro em nevoeiro: embarcação a motor com seguimento",
+  "back": "Um apito longo a cada 2 minutos, no máximo (RIPEAM 35)."
+ },
+ {
+  "id": "meteorologia-f034",
+  "module": "meteorologia",
+  "lesson": "meteorologia-06-massas-frentes",
+  "front": "Que frente é esta?",
+  "back": "Frente fria (triângulos).",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><path d=\"M30 70 L110 60 L190 72 L290 58\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"2.2\"/><polygon points=\"37.9,69 51.8,67.3 43.7,58.4\" fill=\"var(--fig-ink)\"/><polygon points=\"67.7,65.3 81.6,63.6 73.4,54.7\" fill=\"var(--fig-ink)\"/><polygon points=\"97.5,61.6 111.4,59.8 103.2,51\" fill=\"var(--fig-ink)\"/><polygon points=\"127.2,62.6 141,64.7 135.6,53.9\" fill=\"var(--fig-ink)\"/><polygon points=\"156.9,67 170.7,69.1 165.2,58.4\" fill=\"var(--fig-ink)\"/><polygon points=\"186.5,72.5 200.4,70.5 192.1,61.8\" fill=\"var(--fig-ink)\"/><polygon points=\"216.2,68.3 230.1,66.4 221.8,57.7\" fill=\"var(--fig-ink)\"/><polygon points=\"245.9,64.2 259.8,62.2 251.5,53.5\" fill=\"var(--fig-ink)\"/><polygon points=\"275.6,60 289.5,58.1 281.2,49.3\" fill=\"var(--fig-ink)\"/><text x=\"160\" y=\"140\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">símbolo de carta sinótica</text></svg>",
+   "alt": "Linha de frente com triângulos de um só lado."
+  }
+ },
+ {
+  "id": "meteorologia-f035",
+  "module": "meteorologia",
+  "lesson": "meteorologia-06-massas-frentes",
+  "front": "Que frente é esta?",
+  "back": "Frente quente (semicírculos).",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><path d=\"M30 70 L110 60 L190 72 L290 58\" fill=\"none\" stroke=\"var(--fig-red)\" stroke-width=\"2.2\"/><path d=\"M38.9 68.9 A6 6 0 0 1 50.8 67.4 Z\" fill=\"var(--fig-red)\"/><path d=\"M68.7 65.2 A6 6 0 0 1 80.6 63.7 Z\" fill=\"var(--fig-red)\"/><path d=\"M98.5 61.4 A6 6 0 0 1 110.4 60 Z\" fill=\"var(--fig-red)\"/><path d=\"M128.2 62.7 A6 6 0 0 1 140 64.5 Z\" fill=\"var(--fig-red)\"/><path d=\"M157.8 67.2 A6 6 0 0 1 169.7 69 Z\" fill=\"var(--fig-red)\"/><path d=\"M187.5 72.3 A6 6 0 0 1 199.4 70.7 Z\" fill=\"var(--fig-red)\"/><path d=\"M217.2 68.2 A6 6 0 0 1 229.1 66.5 Z\" fill=\"var(--fig-red)\"/><path d=\"M246.9 64 A6 6 0 0 1 258.8 62.4 Z\" fill=\"var(--fig-red)\"/><path d=\"M276.6 59.9 A6 6 0 0 1 288.5 58.2 Z\" fill=\"var(--fig-red)\"/><text x=\"160\" y=\"140\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">símbolo de carta sinótica</text></svg>",
+   "alt": "Linha de frente com semicírculos de um só lado."
+  }
+ },
+ {
+  "id": "meteorologia-f036",
+  "module": "meteorologia",
+  "lesson": "meteorologia-06-massas-frentes",
+  "front": "Que frente é esta?",
+  "back": "Frente estacionária (triângulos e semicírculos em lados opostos).",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><path d=\"M30 70 L110 60 L190 72 L290 58\" fill=\"none\" stroke=\"var(--fig-muted)\" stroke-width=\"2.2\"/><line x1=\"30\" y1=\"70\" x2=\"59.8\" y2=\"66.3\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"2.4\"/><polygon points=\"38.4,68.9 51.3,67.3 43.8,59.1\" fill=\"var(--fig-ink)\"/><line x1=\"59.8\" y1=\"66.3\" x2=\"89.5\" y2=\"62.6\" fill=\"none\" stroke=\"var(--fig-red)\" stroke-width=\"2.4\"/><path d=\"M68.2 65.2 A6.5 6.5 0 0 0 81.1 63.6 Z\" fill=\"var(--fig-red)\"/><line x1=\"89.5\" y1=\"62.6\" x2=\"119.3\" y2=\"58.8\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"2.4\"/><polygon points=\"98,61.5 110.9,59.9 103.3,51.7\" fill=\"var(--fig-ink)\"/><line x1=\"119.3\" y1=\"61.4\" x2=\"148.9\" y2=\"65.8\" fill=\"none\" stroke=\"var(--fig-red)\" stroke-width=\"2.4\"/><path d=\"M127.7 62.7 A6.5 6.5 0 0 0 140.5 64.6 Z\" fill=\"var(--fig-red)\"/><line x1=\"148.9\" y1=\"65.8\" x2=\"178.6\" y2=\"70.3\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"2.4\"/><polygon points=\"157.3,67.1 170.2,69 165.1,59.1\" fill=\"var(--fig-ink)\"/><line x1=\"178.6\" y1=\"73.6\" x2=\"208.3\" y2=\"69.4\" fill=\"none\" stroke=\"var(--fig-red)\" stroke-width=\"2.4\"/><path d=\"M187 72.4 A6.5 6.5 0 0 0 199.9 70.6 Z\" fill=\"var(--fig-red)\"/><line x1=\"208.3\" y1=\"69.4\" x2=\"238\" y2=\"65.3\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"2.4\"/><polygon points=\"216.7,68.3 229.6,66.5 221.9,58.3\" fill=\"var(--fig-ink)\"/><line x1=\"238\" y1=\"65.3\" x2=\"267.7\" y2=\"61.1\" fill=\"none\" stroke=\"var(--fig-red)\" stroke-width=\"2.4\"/><path d=\"M246.4 64.1 A6.5 6.5 0 0 0 259.3 62.3 Z\" fill=\"var(--fig-red)\"/><line x1=\"267.7\" y1=\"61.1\" x2=\"297.4\" y2=\"57\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"2.4\"/><polygon points=\"276.1,59.9 289,58.1 281.3,50\" fill=\"var(--fig-ink)\"/><text x=\"160\" y=\"140\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">símbolo de carta sinótica</text></svg>",
+   "alt": "Linha de frente com triângulos de um lado e semicírculos do outro."
+  }
+ },
+ {
+  "id": "meteorologia-f037",
+  "module": "meteorologia",
+  "lesson": "meteorologia-06-massas-frentes",
+  "front": "Vento antes de uma frente fria no Sul do Brasil",
+  "back": "NE rondando para N/NW, aumentando; pressão caindo; calor e umidade."
+ },
+ {
+  "id": "meteorologia-f038",
+  "module": "meteorologia",
+  "lesson": "meteorologia-06-massas-frentes",
+  "front": "Vento depois da frente fria no Sul do Brasil",
+  "back": "Virada brusca para SW/S com rajadas; depois S/SE; pressão subindo."
+ },
+ {
+  "id": "meteorologia-f039",
+  "module": "meteorologia",
+  "lesson": "meteorologia-06-massas-frentes",
+  "front": "Pampeiro",
+  "back": "Vento SW frio, seco e violento dos pampas (RS, Uruguai, Argentina), após frente fria."
+ },
+ {
+  "id": "meteorologia-f040",
+  "module": "meteorologia",
+  "lesson": "meteorologia-07-ciclones-ventos-brasil",
+  "front": "Para onde seguem os extratropicais do Atlântico Sul?",
+  "back": "Em geral para E/SE, afastando-se do continente."
+ },
+ {
+  "id": "meteorologia-f041",
+  "module": "meteorologia",
+  "lesson": "meteorologia-07-ciclones-ventos-brasil",
+  "front": "Furacão Catarina",
+  "back": "Março de 2004, SC/RS: primeiro furacão documentado no Atlântico Sul."
+ },
+ {
+  "id": "meteorologia-f042",
+  "module": "meteorologia",
+  "lesson": "meteorologia-07-ciclones-ventos-brasil",
+  "front": "ASAS",
+  "back": "Alta Subtropical do Atlântico Sul: dá o vento NE/E da costa do Sudeste."
+ },
+ {
+  "id": "meteorologia-f043",
+  "module": "meteorologia",
+  "lesson": "meteorologia-07-ciclones-ventos-brasil",
+  "front": "ZCIT",
+  "back": "Convergência dos alísios perto do equador: Cb, pancadas, ventos fracos e variáveis."
+ },
+ {
+  "id": "meteorologia-f044",
+  "module": "meteorologia",
+  "lesson": "meteorologia-07-ciclones-ventos-brasil",
+  "front": "ZCAS",
+  "back": "Faixa de nuvens NW–SE, persistente no verão, chuva prolongada no Sudeste."
+ },
+ {
+  "id": "meteorologia-f045",
+  "module": "meteorologia",
+  "lesson": "meteorologia-08-cartas-sinoticas-satelite",
+  "front": "Barba de vento: valores",
+  "back": "Meia barba 5 nós, barba 10 nós, flâmula 50 nós. A haste aponta de onde o vento vem."
+ },
+ {
+  "id": "meteorologia-f046",
+  "module": "meteorologia",
+  "lesson": "meteorologia-08-cartas-sinoticas-satelite",
+  "front": "Leia a barba de vento.",
+  "back": "Vento de SE, 35 nós (força 8).",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><circle cx=\"160\" cy=\"80\" r=\"4.5\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><line x1=\"163.2\" y1=\"83.2\" x2=\"192.5\" y2=\"112.5\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><line x1=\"192.5\" y1=\"112.5\" x2=\"204.5\" y2=\"106.2\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><line x1=\"188.3\" y1=\"108.3\" x2=\"200.3\" y2=\"101.9\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><line x1=\"184\" y1=\"104\" x2=\"196.1\" y2=\"97.7\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><line x1=\"179.8\" y1=\"99.8\" x2=\"185.8\" y2=\"96.6\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><text x=\"160\" y=\"18\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">N</text><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"27.6\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\"/><polygon points=\"160,24 163,29.2 157,29.2\" fill=\"var(--fig-ink)\"/><text x=\"160\" y=\"152\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">estação no centro; norte para cima</text></svg>",
+   "alt": "Barba de vento com haste para sudeste, três barbas e meia."
+  }
+ },
+ {
+  "id": "meteorologia-f047",
+  "module": "meteorologia",
+  "lesson": "meteorologia-08-cartas-sinoticas-satelite",
+  "front": "Satélite infravermelho",
+  "back": "Mostra a temperatura do topo: nuvem alta e fria em branco; funciona à noite."
+ },
+ {
+  "id": "meteorologia-f048",
+  "module": "meteorologia",
+  "lesson": "meteorologia-08-cartas-sinoticas-satelite",
+  "front": "Ciclone extratropical no satélite",
+  "back": "Nuvens em forma de vírgula."
+ },
+ {
+  "id": "meteorologia-f049",
+  "module": "meteorologia",
+  "lesson": "meteorologia-09-boletins-avisos",
+  "front": "Partes do METEOROMARINHA",
+  "back": "Um: avisos de mau tempo. Dois: análise do tempo. Três: previsão por área."
+ },
+ {
+  "id": "meteorologia-f050",
+  "module": "meteorologia",
+  "lesson": "meteorologia-09-boletins-avisos",
+  "front": "Área ALFA",
+  "back": "Do Chuí até Laguna."
+ },
+ {
+  "id": "meteorologia-f051",
+  "module": "meteorologia",
+  "lesson": "meteorologia-09-boletins-avisos",
+  "front": "Áreas BRAVO e CHARLIE",
+  "back": "Laguna a Arraial do Cabo: BRAVO oceânica, CHARLIE costeira."
+ },
+ {
+  "id": "meteorologia-f052",
+  "module": "meteorologia",
+  "lesson": "meteorologia-09-boletins-avisos",
+  "front": "Área HOTEL",
+  "back": "De São Luís até o Oiapoque."
+ },
+ {
+  "id": "meteorologia-f053",
+  "module": "meteorologia",
+  "lesson": "meteorologia-09-boletins-avisos",
+  "front": "Critérios dos avisos de mau tempo",
+  "back": "Vento ≥ força 7; ondas ≥ 3 m; visibilidade ≤ 1 km; ressaca ≥ 2,5 m na costa."
+ },
+ {
+  "id": "meteorologia-f054",
+  "module": "meteorologia",
+  "lesson": "meteorologia-09-boletins-avisos",
+  "front": "Fuso dos boletins da Marinha",
+  "back": "UTC (Zulu). Brasília = UTC − 3."
+ },
+ {
+  "id": "meteorologia-f055",
+  "module": "meteorologia",
+  "lesson": "meteorologia-09-boletins-avisos",
+  "front": "Vento forte logo de manhã cedo: o que indica?",
+  "back": "Tempo tende a piorar. Com tempo bom o vento da madrugada é fraco (terral); vento forte cedo vem de um sistema de pressão."
+ },
+ {
+  "id": "meteorologia-f056",
+  "module": "meteorologia",
+  "lesson": "meteorologia-09-boletins-avisos",
+  "front": "O que causa a ressaca?",
+  "back": "Marulho longo gerado por ciclones e frentes distantes chegando à costa, mesmo com vento fraco. Aviso do CHM: ondas de 2,5 m ou mais na costa."
+ }
+]

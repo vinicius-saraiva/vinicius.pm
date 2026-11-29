@@ -1,0 +1,1120 @@
+{
+  "id": "mares",
+  "title": "Marés",
+  "summary": "Causa e tipos de maré, nível de redução, Tábuas das Marés, altura da maré num instante, folga sob a quilha e correntes de maré. Contas curtas e muito cobradas na prova.",
+  "syllabus": [
+    "6. Conhecimento e utilização das marés na navegação: comportamento das marés, conhecimento das curvas de marés e uso de Tábuas de Marés."
+  ],
+  "lessons": [
+    {
+      "id": "mares-01-fenomeno",
+      "title": "O fenômeno da maré",
+      "minutes": 9,
+      "objectives": [
+        "Explicar por que a Lua domina a maré e o papel do Sol",
+        "Diferenciar maré de sizígia e de quadratura e ligá-las às fases da Lua",
+        "Entender o dia lunar, a idade da Lua e o estabelecimento do porto"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Maré é a oscilação vertical da superfície do mar causada principalmente pela diferença de atração gravitacional da **Lua** e, em menor grau, do **Sol** sobre os diversos pontos da Terra. O mesmo fenômeno movimenta a água na horizontal: são as **correntes de maré**. Para o Mestre-Amador, importa saber quanto de água haverá sobre o fundo e para onde ela estará correndo."
+        },
+        {
+          "type": "h",
+          "text": "Por que a Lua manda"
+        },
+        {
+          "type": "p",
+          "text": "A força geradora da maré depende da massa do astro, mas cai com o **cubo** da distância (é uma diferença de atração entre um lado e o outro da Terra). Por isso a Lua, muito mais próxima, produz um efeito cerca de **2,25 vezes** maior que o do Sol, apesar de o Sol ter massa milhões de vezes maior. A água se acumula em dois bojos: um voltado para a Lua e outro no lado oposto da Terra."
+        },
+        {
+          "type": "p",
+          "text": "A Terra gira dentro desses bojos. Como a Lua avança na mesma direção da rotação, a Terra leva cerca de **24 h 50 min** (o **dia lunar**) para voltar a ficar sob a Lua. Resultado no padrão normal: **duas preamares e duas baixa-mares por dia lunar**, e a maré atrasa cerca de 50 minutos por dia."
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "Números para guardar",
+          "text": "Dia lunar ≈ 24 h 50 min. Numa maré semidiurna: PM a PM ≈ 12 h 25 min; PM a BM ≈ 6 h 13 min. A maré de amanhã chega cerca de 50 min mais tarde que a de hoje."
+        },
+        {
+          "type": "h",
+          "text": "Sizígia e quadratura"
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 196\"><circle cx=\"16\" cy=\"92\" r=\"12\" fill=\"var(--fig-yellow)\" stroke=\"var(--fig-yellow)\" stroke-width=\"1\"/><text x=\"16\" y=\"120\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Sol</text><ellipse cx=\"90\" cy=\"92\" rx=\"30\" ry=\"20\" fill=\"var(--fig-shallow)\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" transform=\"rotate(0 90 92)\"/><circle cx=\"90\" cy=\"92\" r=\"16\" fill=\"var(--fig-land)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><text x=\"90\" y=\"96\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Terra</text><circle cx=\"142\" cy=\"92\" r=\"6\" fill=\"var(--fig-muted)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><text x=\"142\" y=\"110\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">cheia</text><circle cx=\"38\" cy=\"92\" r=\"6\" fill=\"var(--fig-muted)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><text x=\"38\" y=\"110\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">nova</text><text x=\"80\" y=\"184\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"600\">Sizígia</text><circle cx=\"176\" cy=\"92\" r=\"12\" fill=\"var(--fig-yellow)\" stroke=\"var(--fig-yellow)\" stroke-width=\"1\"/><text x=\"176\" y=\"120\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Sol</text><ellipse cx=\"250\" cy=\"92\" rx=\"24\" ry=\"22\" fill=\"var(--fig-shallow)\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" transform=\"rotate(90 250 92)\"/><circle cx=\"250\" cy=\"92\" r=\"16\" fill=\"var(--fig-land)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><text x=\"250\" y=\"96\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Terra</text><circle cx=\"250\" cy=\"144\" r=\"6\" fill=\"var(--fig-muted)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><text x=\"250\" y=\"162\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">minguante</text><circle cx=\"250\" cy=\"40\" r=\"6\" fill=\"var(--fig-muted)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><text x=\"250\" y=\"30\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">crescente</text><text x=\"240\" y=\"184\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"600\">Quadratura</text><line x1=\"160\" y1=\"10\" x2=\"160\" y2=\"190\" stroke=\"var(--fig-line)\" stroke-width=\"1\" fill=\"none\"/></svg>",
+          "caption": "Sol, Terra e Lua alinhados (sizígia) somam os efeitos; em ângulo reto (quadratura), eles se opõem.",
+          "alt": "Dois quadros: à esquerda, Sol, Lua nova, Terra e Lua cheia alinhados, com o bojo de água alongado; à direita, Lua em quarto crescente e minguante a 90°, bojo arredondado."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Maré de sizígia** (águas vivas): na **Lua nova e na Lua cheia**, Sol e Lua alinhados somam as forças. Preamares muito altas e baixa-mares muito baixas: **amplitude máxima**.",
+            "**Maré de quadratura** (águas mortas): no **quarto crescente e no quarto minguante**, as forças se opõem. Preamares mais baixas e baixa-mares mais altas: **amplitude mínima**."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Uma lunação dura cerca de 29,5 dias, então há duas sizígias e duas quadraturas por mês, intercaladas a cada 7 dias aproximadamente. Na prática, a maior maré costuma vir um ou dois dias depois da Lua cheia ou nova, por inércia da massa d'água."
+        },
+        {
+          "type": "example",
+          "title": "Ler a fase na Tábua",
+          "given": [
+            "Dados do exemplo do Miguens, cap. 10"
+          ],
+          "steps": [
+            "Salinópolis, 13/mar/2021, Lua nova: PM 5,0 m e BM 0,3 m e 0,4 m. Amplitudes 4,7 m e 4,6 m.",
+            "Salinópolis, 21/mar/2021, quarto crescente: PM 3,7 m e 3,9 m; BM 1,7 m e 1,6 m. Amplitudes 2,0 m e 2,3 m.",
+            "Na sizígia a amplitude foi mais que o dobro da quadratura."
+          ],
+          "answer": "Lua nova → sizígia, amplitude grande; quarto crescente → quadratura, amplitude pequena."
+        },
+        {
+          "type": "h",
+          "text": "Idade da Lua"
+        },
+        {
+          "type": "p",
+          "text": "**Idade da Lua** é o número de dias desde a última Lua nova, de 0 a 29. Sizígias ocorrem com idade 0 (nova), cerca de 14 (cheia) e 28-29; quadraturas com idade 7 (crescente) e 21 (minguante). A altura de uma preamar qualquer fica entre a preamar média de quadratura e a de sizígia, mais perto desta quanto mais perto da idade 0 ou 14."
+        },
+        {
+          "type": "h",
+          "text": "Estabelecimento do porto"
+        },
+        {
+          "type": "p",
+          "text": "A preamar não acontece quando a Lua passa pelo meridiano do lugar: o atrito e a inércia da água a atrasam. O **estabelecimento do porto** (HWF&C, *high water full and change*) é o intervalo médio entre a passagem meridiana da Lua e a preamar nos dias de sizígia. Ele aparece no quadro de informações sobre a maré de algumas cartas e é a base do método expedito de previsão, que só dá bons resultados com maré semidiurna (de Vitória para o norte)."
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "title": "Como cai",
+          "text": "Pergunta clássica: que maré ocorre na Lua cheia? Sizígia (águas vivas), com PM muito alta e BM muito baixa. No quarto minguante? Quadratura (águas mortas). Também cai a duração do dia lunar e o motivo de a Lua pesar mais que o Sol (proximidade)."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Spring e neap",
+          "text": "Em inglês: *spring tide* (sizígia; nada a ver com a primavera, vem de *to spring*, brotar) e *neap tide* (quadratura). A Admiralty e a RYA ensinam que as marés vivas ocorrem um a dois dias após a Lua cheia ou nova. *Lunar day* = dia lunar; *HWF&C* = estabelecimento do porto.",
+          "country": "UK"
+        },
+        {
+          "type": "mnemonic",
+          "text": "Lua redonda ou escura, água vem com fúria",
+          "explain": "Lua cheia ou nova: sizígia, marés vivas. Meia-lua (quartos): quadratura, marés mortas."
+        }
+      ],
+      "keyPoints": [
+        "A Lua gera cerca de 2,25 vezes o efeito do Sol, por estar muito mais próxima.",
+        "Dia lunar ≈ 24 h 50 min; maré semidiurna: 2 PM e 2 BM por dia lunar.",
+        "Sizígia (Lua nova e cheia): amplitude máxima. Quadratura (quartos): amplitude mínima.",
+        "Idade da Lua 0 e 14: sizígia; 7 e 21: quadratura.",
+        "Estabelecimento do porto: atraso médio da PM após a passagem meridiana da Lua em sizígia."
+      ],
+      "sources": [
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. I, cap. 10 (Marés e correntes de maré), 2ª revisão 2023",
+          "author": "Altineu Pires Miguens / Diretoria de Hidrografia e Navegação",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dhn/npublicacoes"
+        },
+        {
+          "title": "The American Practical Navigator (Bowditch), Pub. 9: Piloting, Dead Reckoning, Tides and Tidal Currents",
+          "author": "National Geospatial-Intelligence Agency",
+          "country": "US",
+          "url": "https://msi.nga.mil/Publications/APN"
+        },
+        {
+          "title": "Admiralty Tide Tables, vol. 1: instructions and tidal curves",
+          "author": "UK Hydrographic Office",
+          "country": "UK",
+          "url": "https://www.admiralty.co.uk"
+        }
+      ]
+    },
+    {
+      "id": "mares-02-elementos",
+      "title": "Elementos da maré e nível de redução",
+      "minutes": 10,
+      "objectives": [
+        "Definir preamar, baixa-mar, amplitude, nível médio, enchente, vazante e estofo",
+        "Entender o nível de redução e a relação sondagem + altura da maré = profundidade",
+        "Conhecer os níveis MHWS, MHWN, MLWN, MLWS e NM do quadro da carta"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Observando o nível do mar num lugar, vê-se que ele sobe durante algum tempo, para, desce, para de novo e volta a subir. Cada fase tem nome, e a prova cobra todos."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"30\" y1=\"166\" x2=\"310\" y2=\"166\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"32\" y=\"180\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">nível de redução (zero)</text><line x1=\"30\" y1=\"100\" x2=\"310\" y2=\"100\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"4 3\"/><text x=\"150\" y=\"96\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">nível médio</text><polyline points=\"30,50 32.8,50.1 35.6,50.4 38.4,50.9 41.2,51.6 44,52.4 46.8,53.5 49.6,54.8 52.4,56.2 55.2,57.8 58,59.5 60.8,61.5 63.6,63.6 66.4,65.8 69.2,68.1 72,70.6 74.8,73.2 77.6,75.9 80.4,78.7 83.2,81.6 86,84.5 88.8,87.6 91.6,90.6 94.4,93.7 97.2,96.9 100,100 102.8,103.1 105.6,106.3 108.4,109.4 111.2,112.4 114,115.5 116.8,118.4 119.6,121.3 122.4,124.1 125.2,126.8 128,129.4 130.8,131.9 133.6,134.2 136.4,136.4 139.2,138.5 142,140.5 144.8,142.2 147.6,143.8 150.4,145.2 153.2,146.5 156,147.6 158.8,148.4 161.6,149.1 164.4,149.6 167.2,149.9 170,150 172.8,149.9 175.6,149.6 178.4,149.1 181.2,148.4 184,147.6 186.8,146.5 189.6,145.2 192.4,143.8 195.2,142.2 198,140.5 200.8,138.5 203.6,136.4 206.4,134.2 209.2,131.9 212,129.4 214.8,126.8 217.6,124.1 220.4,121.3 223.2,118.4 226,115.5 228.8,112.4 231.6,109.4 234.4,106.3 237.2,103.1 240,100 242.8,96.9 245.6,93.7 248.4,90.6 251.2,87.6 254,84.5 256.8,81.6 259.6,78.7 262.4,75.9 265.2,73.2 268,70.6 270.8,68.1 273.6,65.8 276.4,63.6 279.2,61.5 282,59.5 284.8,57.8 287.6,56.2 290.4,54.8 293.2,53.5 296,52.4 298.8,51.6 301.6,50.9 304.4,50.4 307.2,50.1 310,50\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"2\"/><text x=\"34\" y=\"44\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">PM</text><text x=\"170\" y=\"164\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">BM</text><text x=\"306\" y=\"44\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">PM</text><line x1=\"170\" y1=\"150\" x2=\"270\" y2=\"150\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"2 2\"/><line x1=\"280\" y1=\"50\" x2=\"270\" y2=\"50\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"2 2\"/><line x1=\"270\" y1=\"100\" x2=\"270\" y2=\"51\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><polygon points=\"270,51 271.9,55.6 268.1,55.6\" fill=\"var(--fig-ink)\" stroke=\"none\"/><line x1=\"270\" y1=\"100\" x2=\"270\" y2=\"149\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><polygon points=\"270,149 268.1,144.4 271.9,144.4\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"266\" y=\"130\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">amplitude</text><line x1=\"220.4\" y1=\"166\" x2=\"220.4\" y2=\"122.3\" stroke=\"var(--fig-green)\" stroke-width=\"1.5\" fill=\"none\"/><polygon points=\"220.4,122.3 222.3,126.9 218.5,126.9\" fill=\"var(--fig-green)\" stroke=\"none\"/><text x=\"224.4\" y=\"151.6\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-green)\">altura</text><text x=\"224.4\" y=\"165.6\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-green)\">da maré</text><text x=\"100\" y=\"30\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">vazante</text><text x=\"240\" y=\"30\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">enchente</text><text x=\"8\" y=\"14\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">altura</text><text x=\"310\" y=\"196\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">tempo</text></svg>",
+          "caption": "Curva de maré: PM, BM, amplitude, nível médio e altura da maré contada a partir do nível de redução.",
+          "alt": "Curva senoidal em magenta começando numa preamar, descendo até a baixa-mar e subindo à preamar seguinte; linhas do nível médio e do nível de redução; setas da amplitude e da altura da maré."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Enchente**: período em que o nível sobe.",
+            "**Preamar (PM)**: maior altura alcançada numa oscilação.",
+            "**Estofo**: período em que o nível fica praticamente parado (estofo de enchente, junto à PM; estofo de vazante, junto à BM).",
+            "**Vazante**: período em que o nível desce.",
+            "**Baixa-mar (BM)**: menor altura alcançada.",
+            "**Amplitude**: diferença de altura entre uma PM e uma BM consecutivas (hPM − hBM).",
+            "**Nível médio (NM)**: valor em torno do qual a maré oscila; numa oscilação, (hPM + hBM) ÷ 2.",
+            "**Altura da maré**: distância vertical entre o nível do mar num instante e o **nível de redução**."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "Amplitude não é meia altura",
+          "text": "Amplitude é PM menos BM (a variação total), não a distância do nível médio à PM. Em inglês, *range* = amplitude; o *amplitude* dos livros de física (meia variação) é outra coisa."
+        },
+        {
+          "type": "h",
+          "text": "Nível de redução"
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "Nível de redução (Miguens, cap. 10)",
+          "text": "Nível de redução (NR) é o nível a que se referem as sondagens das cartas náuticas e as alturas das Tábuas das Marés. Nas cartas brasileiras, normalmente é a **média das baixa-mares de sizígia (MLWS)**, nível abaixo do qual o mar só desce raramente."
+        },
+        {
+          "type": "p",
+          "text": "Como o NR é baixo, na maior parte do tempo há **mais água** do que a carta mostra. Mas nas baixa-mares de sizígia mais fortes a maré pode ficar **abaixo do NR**: as Tábuas trazem então altura **negativa** (ex.: −0,1 m em Recife), e a profundidade real é **menor** que a sondagem da carta."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-4 -4 333 208\"><rect x=\"0\" y=\"188.4\" width=\"320\" height=\"11.6\" fill=\"var(--fig-land)\" stroke=\"none\"/><line x1=\"0\" y1=\"188.4\" x2=\"320\" y2=\"188.4\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><rect x=\"0\" y=\"104.8\" width=\"170\" height=\"83.6\" fill=\"var(--fig-shallow)\" stroke=\"none\"/><line x1=\"0\" y1=\"104.8\" x2=\"170\" y2=\"104.8\" stroke=\"var(--fig-accent)\" stroke-width=\"1.8\" fill=\"none\"/><text x=\"4\" y=\"100.8\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-accent)\">nível do mar agora</text><line x1=\"0\" y1=\"90.3\" x2=\"320\" y2=\"90.3\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"4 3\"/><text x=\"316\" y=\"86.3\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">MHWS (PM média de sizígia)</text><line x1=\"0\" y1=\"112.7\" x2=\"320\" y2=\"112.7\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"4 3\"/><text x=\"316\" y=\"108.7\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">NM (nível médio)</text><line x1=\"0\" y1=\"140\" x2=\"320\" y2=\"140\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"4 3\"/><text x=\"316\" y=\"136\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">MLWS = NR (zero da carta)</text><line x1=\"60\" y1=\"140\" x2=\"60\" y2=\"189.4\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\" fill=\"none\"/><polygon points=\"60,189.4 58.1,184.8 61.9,184.8\" fill=\"var(--fig-ink)\" stroke=\"none\"/><line x1=\"60\" y1=\"188.4\" x2=\"60\" y2=\"141\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\" fill=\"none\"/><polygon points=\"60,141 61.9,145.6 58.1,145.6\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"66\" y=\"168.2\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">sondagem</text><line x1=\"130\" y1=\"140\" x2=\"130\" y2=\"105.8\" stroke=\"var(--fig-green)\" stroke-width=\"1.4\" fill=\"none\"/><polygon points=\"130,105.8 131.9,110.4 128.1,110.4\" fill=\"var(--fig-green)\" stroke=\"none\"/><text x=\"124\" y=\"126.4\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-green)\">altura</text><line x1=\"200\" y1=\"104.8\" x2=\"200\" y2=\"189.4\" stroke=\"var(--fig-accent)\" stroke-width=\"1.4\" fill=\"none\"/><polygon points=\"200,189.4 198.1,184.8 201.9,184.8\" fill=\"var(--fig-accent)\" stroke=\"none\"/><line x1=\"200\" y1=\"188.4\" x2=\"200\" y2=\"105.8\" stroke=\"var(--fig-accent)\" stroke-width=\"1.4\" fill=\"none\"/><polygon points=\"200,105.8 201.9,110.4 198.1,110.4\" fill=\"var(--fig-accent)\" stroke=\"none\"/><text x=\"206\" y=\"163.8\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-accent)\">profundidade</text><text x=\"206\" y=\"177.8\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-accent)\">= sondagem + altura</text></svg>",
+          "caption": "Sondagem é medida do NR para baixo; altura da maré, do NR para cima. Profundidade real = soma das duas.",
+          "alt": "Corte vertical com fundo, linha do nível de redução, linha do nível médio e da MHWS, nível do mar atual em magenta; setas indicam sondagem, altura da maré e profundidade total."
+        },
+        {
+          "type": "formula",
+          "text": "profundidade real = sondagem da carta + altura da maré",
+          "caption": "Altura negativa (maré abaixo do NR) reduz a profundidade"
+        },
+        {
+          "type": "example",
+          "title": "Maior e menor profundidade do dia",
+          "given": [
+            "Exemplo de Salinópolis, Miguens, cap. 10"
+          ],
+          "steps": [
+            "Fundeadouro com sondagem de 8,5 m. Previsão do dia: PM 5,6 m; BM 0,0 m.",
+            "Maior profundidade (na PM): 8,5 + 5,6 = 14,1 m.",
+            "Menor profundidade (na BM): 8,5 + 0,0 = 8,5 m; o mar coincide com o NR."
+          ],
+          "answer": "Entre 8,5 m e 14,1 m."
+        },
+        {
+          "type": "example",
+          "title": "Altura negativa",
+          "steps": [
+            "Sondagem 2,4 m. BM prevista −0,2 m.",
+            "Profundidade na BM = 2,4 + (−0,2) = 2,2 m."
+          ],
+          "answer": "2,2 m: menos que a carta indica."
+        },
+        {
+          "type": "h",
+          "text": "Outros planos de referência"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Sigla",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "MHWS",
+              "média das preamares de sizígia"
+            ],
+            [
+              "MHWN",
+              "média das preamares de quadratura"
+            ],
+            [
+              "NM / MSL",
+              "nível médio do mar"
+            ],
+            [
+              "MLWN",
+              "média das baixa-mares de quadratura"
+            ],
+            [
+              "MLWS",
+              "média das baixa-mares de sizígia (NR no Brasil)"
+            ]
+          ],
+          "caption": "Alturas dadas acima do NR no quadro de informações sobre a maré da carta"
+        },
+        {
+          "type": "p",
+          "text": "O **quadro de informações sobre a maré** de algumas cartas dá esses níveis para portos da área. Com ele se estimam as amplitudes típicas: amplitude de sizígia ≈ MHWS − MLWS; de quadratura ≈ MHWN − MLWN. Em Suape (PE), por exemplo, o quadro dá MHWS 226 cm, MHWN 170 cm, MLWN 79 cm, MLWS 23 cm e NM 124 cm."
+        },
+        {
+          "type": "example",
+          "title": "Amplitudes pelo quadro da carta",
+          "given": [
+            "Valores do quadro de Suape citado pelo Miguens"
+          ],
+          "steps": [
+            "Sizígia: 2,26 − 0,23 = 2,03 m.",
+            "Quadratura: 1,70 − 0,79 = 0,91 m."
+          ],
+          "answer": "≈ 2,0 m em sizígia e 0,9 m em quadratura."
+        },
+        {
+          "type": "h",
+          "text": "Alturas de terra e altitudes"
+        },
+        {
+          "type": "p",
+          "text": "**Altitude** é medida a partir do **nível médio**, não do NR: é a referência das altitudes de faróis e morros nas cartas. **Altura de um objeto** é a distância do topo à base. Já a **altura livre** sob pontes e cabos aéreos é referida a um nível de preamar indicado na carta; leia a nota da carta antes de calcular."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Chart datum",
+          "text": "No Reino Unido o *chart datum* é o LAT (*lowest astronomical tide*), mais baixo que o MLWS brasileiro: lá a maré quase nunca fica negativa. Nos EUA o datum é o MLLW (*mean lower low water*). Em qualquer país vale: *charted depth* (sondagem) + *height of tide* (altura) = profundidade. Ao usar carta ou app estrangeiro, confira o datum.",
+          "country": "UK"
+        },
+        {
+          "type": "mnemonic",
+          "text": "Sonda + Altura = Água",
+          "explain": "Sondagem da carta mais altura da maré dá a profundidade que você terá."
+        }
+      ],
+      "keyPoints": [
+        "Amplitude = PM − BM consecutivas; nível médio = (PM + BM) ÷ 2.",
+        "NR: zero das sondagens e das Tábuas; no Brasil, normalmente o MLWS.",
+        "Profundidade real = sondagem + altura da maré.",
+        "Altura negativa: mar abaixo do NR, menos água que a carta mostra.",
+        "Altitudes de terra são referidas ao nível médio."
+      ],
+      "sources": [
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. I, cap. 10 (Marés e correntes de maré), 2ª revisão 2023",
+          "author": "Altineu Pires Miguens / Diretoria de Hidrografia e Navegação",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dhn/npublicacoes"
+        },
+        {
+          "title": "Tides and Currents: Tidal Datums",
+          "author": "NOAA CO-OPS",
+          "country": "US",
+          "url": "https://tidesandcurrents.noaa.gov/datum_options.html"
+        },
+        {
+          "title": "Admiralty Tide Tables, vol. 1: instructions and tidal curves",
+          "author": "UK Hydrographic Office",
+          "country": "UK",
+          "url": "https://www.admiralty.co.uk"
+        }
+      ]
+    },
+    {
+      "id": "mares-03-tipos",
+      "title": "Tipos de maré e a costa brasileira",
+      "minutes": 8,
+      "objectives": [
+        "Reconhecer maré semidiurna, diurna, mista e semidiurna com desigualdades diurnas",
+        "Saber onde cada tipo ocorre no Brasil e onde a amplitude é grande ou pequena",
+        "Entender por que no Sul a maré meteorológica pesa tanto"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "O padrão de duas preamares e duas baixa-mares por dia lunar é modificado pela forma das bacias oceânicas, latitude, atrito e efeito de Coriolis. Daí os tipos de maré, que definem quais métodos de cálculo valem em cada porto."
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><text x=\"6\" y=\"38\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Semidiurna</text><line x1=\"90\" y1=\"34\" x2=\"310\" y2=\"34\" stroke=\"var(--fig-line)\" stroke-width=\"1\" fill=\"none\"/><polyline points=\"90,16 92.2,16.1 94.4,16.6 96.6,17.3 98.8,18.2 101,19.4 103.2,20.9 105.4,22.5 107.6,24.4 109.8,26.3 112,28.4 114.2,30.6 116.4,32.9 118.6,35.1 120.8,37.4 123,39.6 125.2,41.7 127.4,43.6 129.6,45.5 131.8,47.1 134,48.6 136.2,49.8 138.4,50.7 140.6,51.4 142.8,51.9 145,52 147.2,51.9 149.4,51.4 151.6,50.7 153.8,49.8 156,48.6 158.2,47.1 160.4,45.5 162.6,43.6 164.8,41.7 167,39.6 169.2,37.4 171.4,35.1 173.6,32.9 175.8,30.6 178,28.4 180.2,26.3 182.4,24.4 184.6,22.5 186.8,20.9 189,19.4 191.2,18.2 193.4,17.3 195.6,16.6 197.8,16.1 200,16 202.2,16.1 204.4,16.6 206.6,17.3 208.8,18.2 211,19.4 213.2,20.9 215.4,22.5 217.6,24.4 219.8,26.3 222,28.4 224.2,30.6 226.4,32.9 228.6,35.1 230.8,37.4 233,39.6 235.2,41.7 237.4,43.6 239.6,45.5 241.8,47.1 244,48.6 246.2,49.8 248.4,50.7 250.6,51.4 252.8,51.9 255,52 257.2,51.9 259.4,51.4 261.6,50.7 263.8,49.8 266,48.6 268.2,47.1 270.4,45.5 272.6,43.6 274.8,41.7 277,39.6 279.2,37.4 281.4,35.1 283.6,32.9 285.8,30.6 288,28.4 290.2,26.3 292.4,24.4 294.6,22.5 296.8,20.9 299,19.4 301.2,18.2 303.4,17.3 305.6,16.6 307.8,16.1 310,16\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.8\"/><text x=\"6\" y=\"100\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Diurna</text><line x1=\"90\" y1=\"96\" x2=\"310\" y2=\"96\" stroke=\"var(--fig-line)\" stroke-width=\"1\" fill=\"none\"/><polyline points=\"90,78 92.2,78 94.4,78.1 96.6,78.3 98.8,78.6 101,78.9 103.2,79.3 105.4,79.7 107.6,80.2 109.8,80.8 112,81.4 114.2,82.1 116.4,82.9 118.6,83.7 120.8,84.5 123,85.4 125.2,86.4 127.4,87.3 129.6,88.3 131.8,89.4 134,90.4 136.2,91.5 138.4,92.6 140.6,93.7 142.8,94.9 145,96 147.2,97.1 149.4,98.3 151.6,99.4 153.8,100.5 156,101.6 158.2,102.6 160.4,103.7 162.6,104.7 164.8,105.6 167,106.6 169.2,107.5 171.4,108.3 173.6,109.1 175.8,109.9 178,110.6 180.2,111.2 182.4,111.8 184.6,112.3 186.8,112.7 189,113.1 191.2,113.4 193.4,113.7 195.6,113.9 197.8,114 200,114 202.2,114 204.4,113.9 206.6,113.7 208.8,113.4 211,113.1 213.2,112.7 215.4,112.3 217.6,111.8 219.8,111.2 222,110.6 224.2,109.9 226.4,109.1 228.6,108.3 230.8,107.5 233,106.6 235.2,105.6 237.4,104.7 239.6,103.7 241.8,102.6 244,101.6 246.2,100.5 248.4,99.4 250.6,98.3 252.8,97.1 255,96 257.2,94.9 259.4,93.7 261.6,92.6 263.8,91.5 266,90.4 268.2,89.4 270.4,88.3 272.6,87.3 274.8,86.4 277,85.4 279.2,84.5 281.4,83.7 283.6,82.9 285.8,82.1 288,81.4 290.2,80.8 292.4,80.2 294.6,79.7 296.8,79.3 299,78.9 301.2,78.6 303.4,78.3 305.6,78.1 307.8,78 310,78\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.8\"/><text x=\"6\" y=\"162\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Mista</text><line x1=\"90\" y1=\"158\" x2=\"310\" y2=\"158\" stroke=\"var(--fig-line)\" stroke-width=\"1\" fill=\"none\"/><polyline points=\"90,139 92.2,139.5 94.4,140.1 96.6,141 98.8,142 101,143.2 103.2,144.6 105.4,146.1 107.6,147.7 109.8,149.5 112,151.3 114.2,153.2 116.4,155.2 118.6,157.2 120.8,159.1 123,161.1 125.2,162.9 127.4,164.7 129.6,166.5 131.8,168.1 134,169.5 136.2,170.8 138.4,172 140.6,173 142.8,173.8 145,174.4 147.2,174.8 149.4,175 151.6,175.1 153.8,174.9 156,174.6 158.2,174.1 160.4,173.4 162.6,172.6 164.8,171.7 167,170.7 169.2,169.5 171.4,168.3 173.6,167.1 175.8,165.8 178,164.6 180.2,163.3 182.4,162.1 184.6,160.9 186.8,159.8 189,158.8 191.2,157.8 193.4,157 195.6,156.3 197.8,155.8 200,155.4 202.2,155.1 204.4,154.9 206.6,154.9 208.8,155.1 211,155.3 213.2,155.7 215.4,156.1 217.6,156.7 219.8,157.3 222,158 224.2,158.7 226.4,159.5 228.6,160.2 230.8,160.9 233,161.6 235.2,162.3 237.4,162.8 239.6,163.3 241.8,163.7 244,163.9 246.2,164.1 248.4,164.1 250.6,163.9 252.8,163.6 255,163.2 257.2,162.6 259.4,161.9 261.6,161 263.8,160 266,158.9 268.2,157.7 270.4,156.3 272.6,155 274.8,153.5 277,152 279.2,150.5 281.4,149 283.6,147.5 285.8,146.1 288,144.8 290.2,143.5 292.4,142.4 294.6,141.3 296.8,140.5 299,139.8 301.2,139.2 303.4,138.9 305.6,138.7 307.8,138.8 310,139\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.8\"/><text x=\"310\" y=\"196\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">24 h 50 min (um dia lunar)</text></svg>",
+          "caption": "Três padrões ao longo de um dia lunar.",
+          "alt": "Três curvas: semidiurna com duas ondas iguais, diurna com uma onda só e mista com duas ondas de alturas bem diferentes."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Semidiurna**: duas PM e duas BM por dia lunar, com alturas sucessivas parecidas; PM e BM separadas por pouco mais de 6 horas. No Brasil, **de Vitória (ES) para o norte**.",
+            "**Diurna**: uma PM e uma BM por dia lunar. Ex.: costa norte do Golfo do México, mar de Java, golfo de Tonkin. Não ocorre na costa brasileira.",
+            "**Mista**: oscilações diurnas e semidiurnas importantes; grandes diferenças entre duas PM ou duas BM consecutivas, podendo virar diurna em alguns dias.",
+            "**Semidiurna com desigualdades diurnas**: sempre duas PM e duas BM por dia, mas com alturas sucessivas bem desiguais. É a maré da **costa sul do Brasil**."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Amplitudes ao longo da costa"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Região",
+            "Tipo",
+            "Amplitude de sizígia"
+          ],
+          "rows": [
+            [
+              "Golfão Maranhense (São Luís, Itaqui)",
+              "semidiurna",
+              "pode passar de 7 m"
+            ],
+            [
+              "Pará (Salinópolis)",
+              "semidiurna",
+              "cerca de 4,5 a 5,5 m"
+            ],
+            [
+              "Nordeste (Recife, Suape)",
+              "semidiurna",
+              "cerca de 2 a 2,8 m"
+            ],
+            [
+              "Rio de Janeiro",
+              "desigualdades diurnas",
+              "cerca de 1 m"
+            ],
+            [
+              "Rio Grande (RS)",
+              "mista/desigualdades",
+              "média de cerca de 0,3 m"
+            ]
+          ],
+          "caption": "Ordem de grandeza; para valores do dia use sempre a Tábua das Marés"
+        },
+        {
+          "type": "p",
+          "text": "No Norte, macromarés de vários metros criam correntes fortes, bancos que secam e janelas de horário para cruzar barras. No Sul, a maré astronômica é pequena e o nível do mar é dominado por vento e pressão: uma frente fria com vento sul pode elevar o nível muito mais do que a maré prevista."
+        },
+        {
+          "type": "p",
+          "text": "Para identificar o tipo de maré de um porto, basta olhar alguns dias da Tábua: conte as PM e BM por dia e compare as alturas sucessivas. Diferenças de poucos decímetros entre duas PM seguidas indicam semidiurna; diferenças comparáveis à própria amplitude indicam desigualdades diurnas ou maré mista. Esse diagnóstico decide qual método de cálculo é confiável e quanta margem de segurança usar."
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "Método vale onde a curva é senoidal",
+          "text": "As Tabelas I e II das Tábuas e o método do estabelecimento do porto supõem curva senoidal. O Miguens recomenda usá-los só **de Vitória para o norte**, onde a maré é semidiurna. Em portos de curva irregular, use margem de segurança de **10% da amplitude**."
+        },
+        {
+          "type": "example",
+          "title": "Reconhecer o tipo pela Tábua",
+          "given": [
+            "Dados do exercício do Miguens"
+          ],
+          "steps": [
+            "Recife, Lua cheia: 0343 PM 2,4 m; 0949 BM −0,1 m; 1602 PM 2,6 m; 2217 BM −0,2 m.",
+            "Duas PM e duas BM, cerca de 6 h entre si, alturas sucessivas parecidas (2,4 e 2,6; −0,1 e −0,2)."
+          ],
+          "answer": "Semidiurna."
+        },
+        {
+          "type": "example",
+          "title": "Desigualdade diurna",
+          "steps": [
+            "Porto hipotético do Sul: PM 1,1 m, BM 0,6 m, PM 0,8 m, BM 0,1 m.",
+            "Duas PM e duas BM por dia, mas a 1ª PM é 0,3 m mais alta que a 2ª e as BM diferem 0,5 m.",
+            "Amplitudes dos ciclos: 0,5 m, 0,2 m e 0,7 m: muito diferentes entre si."
+          ],
+          "answer": "Semidiurna com desigualdades diurnas: não use a regra senoidal sem margem."
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "title": "Como cai",
+          "text": "Questões típicas: onde a maré é semidiurna no Brasil (de Vitória para o norte); qual tipo ocorre na costa sul (semidiurna com desigualdades diurnas); onde estão as maiores amplitudes (litoral norte, Maranhão e Pará)."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Outros lugares",
+          "text": "O Reino Unido e o Canal da Mancha têm marés semidiurnas, por isso a RYA ensina regra dos doze avos e curvas padrão. Em Solent, porém, a curva é tão irregular (dupla preamar) que a Admiralty publica curvas especiais. Nos EUA, a costa do Pacífico tem marés mistas e a do Golfo, diurnas, razão do datum MLLW.",
+          "country": "US"
+        },
+        {
+          "type": "mnemonic",
+          "text": "Norte grande, Sul pequeno",
+          "explain": "Amplitudes crescem para o norte (macromaré no Maranhão) e diminuem para o sul, onde o vento e a pressão mandam."
+        }
+      ],
+      "keyPoints": [
+        "Semidiurna: 2 PM e 2 BM parecidas por dia lunar; no Brasil, de Vitória para o norte.",
+        "Costa sul: semidiurna com desigualdades diurnas.",
+        "Diurna: 1 PM e 1 BM por dia; não ocorre no Brasil.",
+        "Maiores amplitudes no Maranhão e Pará (mais de 7 m no Golfão Maranhense).",
+        "No Sul, a maré meteorológica pode superar a astronômica."
+      ],
+      "sources": [
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. I, cap. 10 (Marés e correntes de maré), 2ª revisão 2023",
+          "author": "Altineu Pires Miguens / Diretoria de Hidrografia e Navegação",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dhn/npublicacoes"
+        },
+        {
+          "title": "Tábuas das Marés (previsões para portos brasileiros)",
+          "author": "Centro de Hidrografia da Marinha / DHN",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/chm/tabuas-de-mare"
+        },
+        {
+          "title": "The American Practical Navigator (Bowditch), Pub. 9: Piloting, Dead Reckoning, Tides and Tidal Currents",
+          "author": "National Geospatial-Intelligence Agency",
+          "country": "US",
+          "url": "https://msi.nga.mil/Publications/APN"
+        }
+      ]
+    },
+    {
+      "id": "mares-04-tabuas",
+      "title": "Tábuas das Marés",
+      "minutes": 10,
+      "objectives": [
+        "Ler a previsão diária de PM e BM nas Tábuas da DHN",
+        "Tratar fuso e horário de verão",
+        "Calcular a maré de um porto secundário por correções",
+        "Conhecer o método expedito e as limitações da previsão"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "As **Tábuas das Marés** são publicadas anualmente pela DHN e disponíveis no site do Centro de Hidrografia da Marinha (CHM). A edição de 2026 traz previsões para cerca de cinquenta localidades: portos, terminais, barras, ilhas oceânicas e um fundeadouro na Antártida. As previsões vêm da análise harmônica de longas séries de observação."
+        },
+        {
+          "type": "h",
+          "text": "Como ler uma página"
+        },
+        {
+          "type": "list",
+          "items": [
+            "1ª linha: nome do porto, estado e ano.",
+            "2ª linha: coordenadas da estação maregráfica e **fuso horário** adotado.",
+            "3ª linha: instituição responsável, número de componentes harmônicas, **cota do nível médio sobre o NR** e número da carta náutica.",
+            "Quatro colunas por página, uma por mês, dia a dia: hora (4 algarismos) e altura (metros e decímetros) de cada PM e BM.",
+            "Alturas acima do NR; número negativo = mar abaixo do NR."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Previsão do dia",
+          "steps": [
+            "Salinópolis, 13/mar/2021: 0156 0,3 m; 0753 5,0 m; 1408 0,4 m; 2000 5,0 m.",
+            "Alturas baixas (0,3 e 0,4) são BM; altas (5,0) são PM.",
+            "Amplitude do 1º ciclo: 5,0 − 0,3 = 4,7 m."
+          ],
+          "answer": "BM 0156 0,3; PM 0753 5,0; BM 1408 0,4; PM 2000 5,0. Sizígia (Lua nova)."
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "Hora e limite das Tábuas",
+          "text": "As horas das Tábuas são a **hora legal padrão do fuso** do porto. Quando houver horário de verão em vigor, **some 1 hora**. As previsões são só da maré **astronômica**: não incluem efeitos meteorológicos."
+        },
+        {
+          "type": "callout",
+          "variant": "dica",
+          "title": "Horário de verão hoje",
+          "text": "O Brasil não adota horário de verão desde 2019. A regra das Tábuas continua valendo e pode cair na prova: quando houver horário de verão em vigor, some 1 hora às horas tabuladas."
+        },
+        {
+          "type": "h",
+          "text": "Portos secundários"
+        },
+        {
+          "type": "p",
+          "text": "Para lugares sem previsão própria, aplicam-se **correções de hora e de altura** às PM e BM de um **porto de referência**. As Tábuas já trouxeram tabela assim; o Miguens usa como exemplo Camocim (CE) referido a Recife, com correções de +02 h 12 min e +0,8 m nas PM e +02 h 17 min e +0,2 m nas BM."
+        },
+        {
+          "type": "example",
+          "title": "Porto secundário (valores ilustrativos do Miguens)",
+          "given": [
+            "Correções vêm da publicação; confira a edição em uso"
+          ],
+          "steps": [
+            "Recife: PM 0315 2,4 m; BM 0924 −0,1 m.",
+            "PM Camocim: 0315 + 0212 = 0527; 2,4 + 0,8 = 3,2 m.",
+            "BM Camocim: 0924 + 0217 = 1141; −0,1 + 0,2 = 0,1 m."
+          ],
+          "answer": "Camocim: PM 0527 3,2 m; BM 1141 0,1 m."
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "Passou da meia-noite",
+          "text": "Ao somar horas, cuidado com a virada do dia: BM de Recife às 2153 + 0217 = 0010 **do dia seguinte** em Camocim."
+        },
+        {
+          "type": "h",
+          "text": "Método expedito (estabelecimento do porto)"
+        },
+        {
+          "type": "p",
+          "text": "Onde não há Tábua, o método do estabelecimento do porto estima a hora da PM de sizígia somando o HWF&C à hora da passagem meridiana da Lua (do Almanaque Náutico) e as alturas pelo quadro de informações sobre a maré da carta, supondo PM e BM simétricas em torno do nível médio e 6 h 13 min entre PM e BM. Só serve para maré semidiurna. Para o Mestre-Amador basta saber que existe e quando usar."
+        },
+        {
+          "type": "h",
+          "text": "Onde mais achar a maré"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Site do CHM: Tábuas das Marés para download, com previsões do ano.",
+            "Quadros de informações sobre a maré nas cartas náuticas.",
+            "Cartas de Correntes de Maré e Roteiro.",
+            "Aplicativos e plotters: úteis, mas confira se usam a previsão oficial e o mesmo NR da carta."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "dica",
+          "title": "Informe discrepâncias",
+          "text": "Se a maré observada divergir muito da prevista, a DHN pede que o navegante informe a diferença de hora e altura e as condições de vento. Isso melhora as próximas Tábuas."
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "title": "Como cai",
+          "text": "Cai muito: a que nível se referem as alturas das Tábuas (NR); o que fazer no horário de verão (somar 1 h); o que significa altura negativa (abaixo do NR); quantas PM e BM por dia numa semidiurna."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Standard e secondary ports",
+          "text": "As *Admiralty Tide Tables* usam *standard ports* e *secondary ports* com o mesmo princípio de correções, e pedem para somar 1 h no horário de verão britânico (BST), exatamente como as Tábuas brasileiras. Os EUA publicam também *Tidal Current Tables*, com horas de estofo (*slack water*) e corrente máxima.",
+          "country": "UK"
+        }
+      ],
+      "keyPoints": [
+        "Tábuas da DHN/CHM: horas e alturas de PM e BM, alturas acima do NR.",
+        "Horas na hora legal padrão; horário de verão: somar 1 h.",
+        "Previsão é só astronômica: vento e pressão não entram.",
+        "Porto secundário: somar correções de hora e altura às do porto de referência.",
+        "Método do estabelecimento do porto: só para maré semidiurna."
+      ],
+      "sources": [
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. I, cap. 10 (Marés e correntes de maré), 2ª revisão 2023",
+          "author": "Altineu Pires Miguens / Diretoria de Hidrografia e Navegação",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dhn/npublicacoes"
+        },
+        {
+          "title": "Tábuas das Marés (previsões para portos brasileiros)",
+          "author": "Centro de Hidrografia da Marinha / DHN",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/chm/tabuas-de-mare"
+        },
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. I, cap. 12 (Publicações náuticas), 2ª revisão 2023",
+          "author": "Altineu Pires Miguens / Diretoria de Hidrografia e Navegação",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dhn/npublicacoes"
+        },
+        {
+          "title": "Admiralty Tide Tables, vol. 1: instructions and tidal curves",
+          "author": "UK Hydrographic Office",
+          "country": "UK",
+          "url": "https://www.admiralty.co.uk"
+        }
+      ]
+    },
+    {
+      "id": "mares-05-altura",
+      "title": "Altura da maré num instante",
+      "minutes": 12,
+      "objectives": [
+        "Calcular a altura da maré num instante qualquer pela fórmula do cosseno e pelas Tabelas I e II",
+        "Usar a regra dos doze avos para conta rápida",
+        "Achar a hora em que a maré atinge uma altura dada"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "As Tábuas dão só as horas e alturas de PM e BM. Para saber a altura às 1000, ou a que horas haverá 1,6 m, interpola-se pela forma da curva. Nas marés semidiurnas ela é quase uma senoide, e isso permite três métodos: as Tabelas I e II das Tábuas, a fórmula do cosseno (que é o que as tabelas tabulam) e a regra dos doze avos."
+        },
+        {
+          "type": "h",
+          "text": "Tabelas I e II das Tábuas"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Tabela I**: entra com a **duração** da enchente ou vazante e o **intervalo** entre o instante desejado e a PM ou BM **mais próxima**; sai o **centésimo** (fração da amplitude).",
+            "**Tabela II**: entra com o centésimo e a **amplitude**; sai a **correção** em metros.",
+            "Aplique a correção à altura da PM ou BM mais próxima: **subtraia** se partiu da PM; **some** se partiu da BM."
+          ],
+          "ordered": true
+        },
+        {
+          "type": "formula",
+          "text": "fração = [1 − cos(180° × t ÷ D)] ÷ 2",
+          "caption": "t = tempo desde a PM ou BM; D = duração da vazante ou enchente"
+        },
+        {
+          "type": "formula",
+          "text": "altura = h(PM) − fração × amplitude    ou    h(BM) + fração × amplitude"
+        },
+        {
+          "type": "example",
+          "title": "Altura às 1000 (fórmula do cosseno)",
+          "given": [
+            "Arredonde ao decímetro, como as Tábuas"
+          ],
+          "steps": [
+            "Salinópolis: PM 0753 5,0 m; BM 1408 0,4 m. Às 1000 a maré está vazando.",
+            "D = 1408 − 0753 = 6 h 15 min = 375 min. Amplitude = 4,6 m.",
+            "t = 1000 − 0753 = 2 h 07 min = 127 min (a PM é a mais próxima).",
+            "fração = [1 − cos(180° × 127/375)] ÷ 2 = [1 − cos 61,0°] ÷ 2 = 0,257.",
+            "correção = 0,257 × 4,6 = 1,18 m.",
+            "altura = 5,0 − 1,18 = 3,82 m."
+          ],
+          "answer": "≈ 3,8 m às 1000."
+        },
+        {
+          "type": "example",
+          "title": "Mesma conta pelas Tabelas I e II (Recife, do Miguens)",
+          "given": [
+            "As tabelas arredondam as entradas; a diferença de 0,1 m é normal"
+          ],
+          "steps": [
+            "Recife: PM 1602 2,6 m; BM 2217 −0,2 m. Quer-se 1800.",
+            "Duração da vazante 6 h 15 min; intervalo desde a PM 1 h 58 min.",
+            "Tabela I: centésimo 23 (pela fórmula: 0,225).",
+            "Amplitude 2,8 m → Tabela II: correção 0,7 m (0,23 × 2,8 = 0,64).",
+            "Altura = 2,6 − 0,7 = 1,9 m."
+          ],
+          "answer": "1,9 m pelas tabelas; 1,97 m pela fórmula sem arredondar."
+        },
+        {
+          "type": "h",
+          "text": "Regra dos doze avos"
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"40\" y=\"128\" width=\"34\" height=\"42\" fill=\"var(--fig-shallow)\" stroke=\"none\"/><text x=\"57\" y=\"122\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">1/12</text><text x=\"57\" y=\"184\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">1ª h</text><rect x=\"84\" y=\"86\" width=\"34\" height=\"84\" fill=\"var(--fig-shallow)\" stroke=\"none\"/><text x=\"101\" y=\"80\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">2/12</text><text x=\"101\" y=\"184\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">2ª h</text><rect x=\"128\" y=\"44\" width=\"34\" height=\"126\" fill=\"var(--fig-accent)\" stroke=\"none\"/><text x=\"145\" y=\"38\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">3/12</text><text x=\"145\" y=\"184\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">3ª h</text><rect x=\"172\" y=\"44\" width=\"34\" height=\"126\" fill=\"var(--fig-accent)\" stroke=\"none\"/><text x=\"189\" y=\"38\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">3/12</text><text x=\"189\" y=\"184\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">4ª h</text><rect x=\"216\" y=\"86\" width=\"34\" height=\"84\" fill=\"var(--fig-shallow)\" stroke=\"none\"/><text x=\"233\" y=\"80\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">2/12</text><text x=\"233\" y=\"184\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">5ª h</text><rect x=\"260\" y=\"128\" width=\"34\" height=\"42\" fill=\"var(--fig-shallow)\" stroke=\"none\"/><text x=\"277\" y=\"122\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">1/12</text><text x=\"277\" y=\"184\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">6ª h</text><line x1=\"30\" y1=\"170\" x2=\"310\" y2=\"170\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"160\" y=\"24\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Quanto a maré sobe (ou desce) em cada hora</text><text x=\"160\" y=\"196\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">acumulado: 1, 3, 6, 9, 11 e 12 doze avos</text></svg>",
+          "caption": "Em cada uma das seis horas da enchente ou vazante, a maré varia 1, 2, 3, 3, 2 e 1 doze avos da amplitude.",
+          "alt": "Gráfico de barras com seis colunas de alturas 1, 2, 3, 3, 2 e 1 doze avos; as duas do meio em destaque."
+        },
+        {
+          "type": "callout",
+          "variant": "regra",
+          "title": "Regra dos doze avos",
+          "text": "1ª hora: 1/12 da amplitude; 2ª: 2/12; 3ª: 3/12; 4ª: 3/12; 5ª: 2/12; 6ª: 1/12. Acumulado: 1, 3, 6, 9, 11, 12 doze avos."
+        },
+        {
+          "type": "example",
+          "title": "Doze avos, conta de cabeça",
+          "given": [
+            "A regra supõe 6 h de vazante; aqui eram 6 h 15 min"
+          ],
+          "steps": [
+            "Salinópolis: PM 5,0 m às 0753; amplitude 4,6 m; quer-se ~2 h depois.",
+            "1 doze avo = 4,6 ÷ 12 = 0,38 m.",
+            "Em 2 h a maré desce 1 + 2 = 3 doze avos = 1,15 m.",
+            "Altura ≈ 5,0 − 1,15 = 3,85 m."
+          ],
+          "answer": "≈ 3,8 m, praticamente o mesmo da fórmula."
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "O meio da maré é o mais rápido",
+          "text": "A maré varia mais rápido no **meio** da enchente ou vazante (3ª e 4ª horas: metade da amplitude em duas horas) e quase nada perto da PM e da BM. É aí que as correntes de maré são mais fortes, e é onde um erro de horário pesa mais."
+        },
+        {
+          "type": "h",
+          "text": "A que horas a maré terá certa altura?"
+        },
+        {
+          "type": "p",
+          "text": "É a conta ao contrário: calcule a fração = (diferença de altura desde a PM ou BM) ÷ amplitude e ache o tempo na Tabela I (ou pela fórmula)."
+        },
+        {
+          "type": "formula",
+          "text": "t = D × arccos(1 − 2 × fração) ÷ 180°"
+        },
+        {
+          "type": "example",
+          "title": "Hora em que haverá 1,6 m",
+          "given": [
+            "Tabela II com 1,0 m e 2,7 m dá centésimo 34; Tabela I dá 2 h 30 min"
+          ],
+          "steps": [
+            "Recife: BM 0949 −0,1 m; PM 1602 2,6 m. Quer-se a hora, antes da PM, em que a altura será 1,6 m.",
+            "Diferença desde a PM: 2,6 − 1,6 = 1,0 m. Amplitude 2,7 m. Fração = 1,0 ÷ 2,7 = 0,37.",
+            "Duração da enchente: 6 h 13 min = 373 min.",
+            "t = 373 × arccos(1 − 0,74) ÷ 180° = 155 min = 2 h 35 min antes da PM.",
+            "Hora ≈ 1602 − 2 h 35 min = 1327."
+          ],
+          "answer": "≈ 1327 (o Miguens, pelas tabelas arredondadas, obtém 1332)."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Twelfths e tidal curves",
+          "text": "A regra dos doze avos (*rule of twelfths*) é padrão na RYA e aparece no Bowditch. A Admiralty usa curvas de maré por porto (*tidal curves*), mais exatas que a senoide em portos de curva irregular. Nos EUA, a NOAA publica a *Table 3* das *Tide Tables* para a altura num instante qualquer, equivalente às nossas Tabelas I e II.",
+          "country": "UK"
+        },
+        {
+          "type": "mnemonic",
+          "text": "1-2-3-3-2-1",
+          "explain": "Sobe devagar, acelera, acelera, freia, freia, para. Some os doze avos até a hora que quer."
+        }
+      ],
+      "keyPoints": [
+        "Tabela I: duração e intervalo → centésimo; Tabela II: centésimo e amplitude → correção.",
+        "Partindo da PM, subtraia a correção; da BM, some.",
+        "Fórmula do cosseno: fração = [1 − cos(180° t/D)] ÷ 2.",
+        "Doze avos: 1, 2, 3, 3, 2, 1 por hora; acumulado 1, 3, 6, 9, 11, 12.",
+        "Métodos senoidais só valem bem de Vitória para o norte."
+      ],
+      "sources": [
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. I, cap. 10 (Marés e correntes de maré), 2ª revisão 2023",
+          "author": "Altineu Pires Miguens / Diretoria de Hidrografia e Navegação",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dhn/npublicacoes"
+        },
+        {
+          "title": "Tábuas das Marés (previsões para portos brasileiros)",
+          "author": "Centro de Hidrografia da Marinha / DHN",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/chm/tabuas-de-mare"
+        },
+        {
+          "title": "The American Practical Navigator (Bowditch), cap. Calculations and Conversions (horizonte, regra dos doze avos)",
+          "author": "National Geospatial-Intelligence Agency",
+          "country": "US",
+          "url": "https://msi.nga.mil/Publications/APN"
+        },
+        {
+          "title": "RYA Day Skipper / Yachtmaster Shorebased: Navigation and Tidal Calculations",
+          "author": "Royal Yachting Association",
+          "country": "UK",
+          "url": "https://www.rya.org.uk"
+        }
+      ]
+    },
+    {
+      "id": "mares-06-folgas",
+      "title": "Folga sob a quilha, pontes, barras e fundeio",
+      "minutes": 10,
+      "objectives": [
+        "Calcular a altura de maré necessária para passar sobre um baixo",
+        "Calcular a janela de horário para cruzar uma barra",
+        "Verificar a passagem sob ponte ou cabo aéreo",
+        "Dimensionar a amarra no fundeio considerando a maré"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A maré serve, na prática, para responder a três perguntas: **passo** ou não passo sobre o baixo? **passo** ou não passo sob a ponte? **quanto** de amarra preciso para fundear? Todas usam a mesma relação: profundidade = sondagem + altura da maré."
+        },
+        {
+          "type": "h",
+          "text": "Folga sob a quilha"
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"0\" y=\"135.2\" width=\"320\" height=\"64.8\" fill=\"var(--fig-land)\" stroke=\"none\"/><rect x=\"0\" y=\"75.4\" width=\"320\" height=\"59.8\" fill=\"var(--fig-shallow)\" stroke=\"none\"/><line x1=\"0\" y1=\"75.4\" x2=\"320\" y2=\"75.4\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\" fill=\"none\"/><line x1=\"0\" y1=\"104\" x2=\"320\" y2=\"104\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"4 3\"/><text x=\"316\" y=\"100\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">NR</text><text x=\"316\" y=\"71.4\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-accent)\">nível do mar</text><path d=\"M120,61.400000000000006 L240,61.400000000000006 L225,122.2 L135,122.2 Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><line x1=\"252\" y1=\"75.4\" x2=\"252\" y2=\"121.2\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><polygon points=\"252,121.2 250.1,116.6 253.9,116.6\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"256\" y=\"91.4\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">calado</text><text x=\"256\" y=\"105.4\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">1,8</text><line x1=\"180\" y1=\"122.2\" x2=\"180\" y2=\"134.2\" stroke=\"var(--fig-green)\" stroke-width=\"1.2\" fill=\"none\"/><polygon points=\"180,134.2 178.1,129.6 181.9,129.6\" fill=\"var(--fig-green)\" stroke=\"none\"/><line x1=\"180\" y1=\"135.2\" x2=\"180\" y2=\"123.2\" stroke=\"var(--fig-green)\" stroke-width=\"1.2\" fill=\"none\"/><polygon points=\"180,123.2 181.9,127.8 178.1,127.8\" fill=\"var(--fig-green)\" stroke=\"none\"/><text x=\"186\" y=\"132.7\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-green)\">folga 0,5</text><line x1=\"60\" y1=\"104\" x2=\"60\" y2=\"134.2\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><polygon points=\"60,134.2 58.1,129.6 61.9,129.6\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"64\" y=\"115.8\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">sondagem</text><text x=\"64\" y=\"129.8\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">1,2</text><line x1=\"20\" y1=\"104\" x2=\"20\" y2=\"76.4\" stroke=\"var(--fig-accent)\" stroke-width=\"1.2\" fill=\"none\"/><polygon points=\"20,76.4 21.9,81 18.1,81\" fill=\"var(--fig-accent)\" stroke=\"none\"/><text x=\"24\" y=\"93.7\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-accent)\">maré 1,1</text></svg>",
+          "caption": "Para passar, sondagem + maré deve cobrir o calado mais a folga.",
+          "alt": "Casco sobre fundo raso, com setas indicando maré de 1,1 m, sondagem de 1,2 m, calado de 1,8 m e folga de 0,5 m sob a quilha."
+        },
+        {
+          "type": "formula",
+          "text": "altura de maré necessária = calado + folga − sondagem"
+        },
+        {
+          "type": "example",
+          "title": "Passar sobre um baixo",
+          "steps": [
+            "Calado 1,8 m. Folga mínima desejada 0,5 m. Menor sondagem no trecho 1,2 m.",
+            "Profundidade mínima = 1,8 + 0,5 = 2,3 m.",
+            "Altura de maré necessária = 2,3 − 1,2 = 1,1 m."
+          ],
+          "answer": "Só passe com maré de pelo menos 1,1 m."
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "Folga não é luxo",
+          "text": "A folga deve cobrir o balanço e a arfagem nas ondas, o afundamento da popa com velocidade (efeito squat), erro da sondagem (veja o diagrama de confiabilidade da carta) e o efeito de vento e pressão sobre a maré. Com mar na barra, aumente muito a folga."
+        },
+        {
+          "type": "h",
+          "text": "Janela para cruzar a barra"
+        },
+        {
+          "type": "example",
+          "title": "Janela em torno da preamar (Recife, Miguens)",
+          "given": [
+            "Na prática, planeje passar perto da PM, não nas bordas da janela"
+          ],
+          "steps": [
+            "Calado 6,0 m; folga 2,0 m; menor sondagem 6,4 m → maré necessária 8,0 − 6,4 = 1,6 m.",
+            "Previsão: BM 0949 −0,1; PM 1602 2,6; BM 2217 −0,2.",
+            "Antes da PM: fração (2,6 − 1,6) ÷ 2,7 = 0,37; enchente 6 h 13 min → 2 h 35 min antes: 1327.",
+            "Depois da PM: fração 1,0 ÷ 2,8 = 0,36; vazante 6 h 15 min → 2 h 33 min depois: 1835."
+          ],
+          "answer": "Pela fórmula, entre 1327 e 1835; o Miguens, pelas tabelas, dá 1332 a 1832."
+        },
+        {
+          "type": "callout",
+          "variant": "dica",
+          "title": "Entre na enchente",
+          "text": "Planeje chegar à barra na enchente, uma ou duas horas antes da PM: se algo der errado, a maré ainda está subindo e você ganha água em vez de perder. Barras com mar de través ou vazante contra o vento formam arrebentação: consulte o Roteiro."
+        },
+        {
+          "type": "h",
+          "text": "Passagem sob ponte ou cabo"
+        },
+        {
+          "type": "figure",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"0\" y=\"34.2\" width=\"320\" height=\"10\" fill=\"var(--fig-muted)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><text x=\"160\" y=\"30.2\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">ponte</text><rect x=\"0\" y=\"169.2\" width=\"320\" height=\"30.8\" fill=\"var(--fig-shallow)\" stroke=\"none\"/><line x1=\"0\" y1=\"169.2\" x2=\"320\" y2=\"169.2\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\" fill=\"none\"/><line x1=\"0\" y1=\"160.2\" x2=\"320\" y2=\"160.2\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"4 3\"/><text x=\"316\" y=\"157.2\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">MHWS</text><line x1=\"0\" y1=\"180\" x2=\"320\" y2=\"180\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\" stroke-dasharray=\"4 3\"/><text x=\"316\" y=\"177\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">NR</text><line x1=\"150\" y1=\"169.2\" x2=\"150\" y2=\"47.7\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" fill=\"none\"/><path d=\"M120,169.2 L180,169.2 L174,177.2 L126,177.2 Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/><line x1=\"60\" y1=\"160.2\" x2=\"60\" y2=\"35.2\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><polygon points=\"60,35.2 61.9,39.8 58.1,39.8\" fill=\"var(--fig-ink)\" stroke=\"none\"/><line x1=\"60\" y1=\"34.2\" x2=\"60\" y2=\"159.2\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><polygon points=\"60,159.2 58.1,154.6 61.9,154.6\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"64\" y=\"103\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">altura livre 14,0</text><line x1=\"240\" y1=\"47.7\" x2=\"240\" y2=\"35.2\" stroke=\"var(--fig-green)\" stroke-width=\"1.2\" fill=\"none\"/><polygon points=\"240,35.2 241.9,39.8 238.1,39.8\" fill=\"var(--fig-green)\" stroke=\"none\"/><text x=\"244\" y=\"56.2\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-green)\">folga</text><text x=\"156\" y=\"108\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">mastro 13,5</text></svg>",
+          "caption": "A altura livre é dada na carta acima de um nível de preamar; com maré mais baixa sobra mais espaço.",
+          "alt": "Ponte no alto, nível MHWS e NR tracejados, embarcação com mastro de 13,5 m e seta da altura livre de 14,0 m acima da MHWS."
+        },
+        {
+          "type": "example",
+          "title": "Mastro sob a ponte",
+          "steps": [
+            "Altura livre na carta: 14,0 m acima da MHWS. MHWS = 2,2 m sobre o NR. Logo, a face inferior da ponte está a 16,2 m acima do NR.",
+            "Mastro (incluindo antenas) 13,5 m acima da linha d'água; folga desejada 1,0 m.",
+            "Altura máxima de maré = 16,2 − 13,5 − 1,0 = 1,7 m."
+          ],
+          "answer": "Passe só com maré de até 1,7 m."
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "Referência da altura livre",
+          "text": "Confira na nota da carta ou no Roteiro a que nível a altura livre é referida. Se a maré prevista for maior que esse nível, ou se houver maré meteorológica, a folga diminui."
+        },
+        {
+          "type": "h",
+          "text": "Fundeio"
+        },
+        {
+          "type": "p",
+          "text": "A quantidade de amarra é calculada sobre a profundidade **na preamar**, mais a altura da proa (escovém) sobre a água. Como regra prática de bordo, filam-se cerca de 3 a 5 vezes essa profundidade com corrente e 5 a 7 vezes com cabo, mais em mau tempo. Confira também que na **baixa-mar** a embarcação, girando sobre a amarra, não encosta no fundo nem em outras embarcações."
+        },
+        {
+          "type": "example",
+          "title": "Amarra para a preamar",
+          "steps": [
+            "Sondagem 4,0 m; PM prevista 2,5 m; proa a 1,0 m da água.",
+            "Profundidade na PM = 4,0 + 2,5 = 6,5 m; mais a proa: 7,5 m.",
+            "Corrente, fator 3 a 5: 22,5 m a 37,5 m. Com cabo, fator 5 a 7: 37,5 m a 52,5 m.",
+            "Na BM (0,2 m): profundidade 4,2 m; calado 1,2 m → folga de 3,0 m. Ok."
+          ],
+          "answer": "Cerca de 22 a 38 m de corrente."
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "title": "Como cai",
+          "text": "Cai a conta de profundidade disponível (sondagem + maré), a altura de maré necessária (calado + folga − sondagem) e o horário em que se pode passar. Atenção ao sinal das alturas negativas."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "UKC e air draught",
+          "text": "A RYA chama a folga de *under keel clearance* (UKC) e ensina exatamente a mesma conta: *charted depth + height of tide − draught = clearance*. Para pontes usa-se *air draught* (altura do mastro) e *vertical clearance*, que nas cartas inglesas é referida ao HAT (*highest astronomical tide*). Nos EUA, a referência de pontes costuma ser o MHW.",
+          "country": "UK"
+        }
+      ],
+      "keyPoints": [
+        "Altura de maré necessária = calado + folga − sondagem.",
+        "Janela da barra: calcule a hora antes e depois da PM em que a maré atinge a altura necessária.",
+        "Ponte: espaço = altura da face inferior sobre o NR − maré − mastro.",
+        "Amarra calculada sobre a profundidade na PM mais a altura da proa.",
+        "Folga deve cobrir ondas, squat, erro de sondagem e maré meteorológica."
+      ],
+      "sources": [
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. I, cap. 10 (Marés e correntes de maré), 2ª revisão 2023",
+          "author": "Altineu Pires Miguens / Diretoria de Hidrografia e Navegação",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dhn/npublicacoes"
+        },
+        {
+          "title": "RYA Day Skipper / Yachtmaster Shorebased: Navigation and Tidal Calculations",
+          "author": "Royal Yachting Association",
+          "country": "UK",
+          "url": "https://www.rya.org.uk"
+        },
+        {
+          "title": "The American Practical Navigator (Bowditch), Pub. 9: Piloting, Dead Reckoning, Tides and Tidal Currents",
+          "author": "National Geospatial-Intelligence Agency",
+          "country": "US",
+          "url": "https://msi.nga.mil/Publications/APN"
+        }
+      ]
+    },
+    {
+      "id": "mares-07-correntes",
+      "title": "Correntes de maré e maré meteorológica",
+      "minutes": 9,
+      "objectives": [
+        "Entender enchente, vazante e estofo nas correntes de maré",
+        "Usar as Cartas de Correntes de Maré da DHN",
+        "Avaliar o efeito do vento e da pressão sobre o nível do mar"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A mesma força que levanta o mar o faz correr. Nas entradas de portos e canais a corrente de maré é **axial alternativa**: entra (enchente) e sai (vazante) ao longo do eixo do canal. No mar aberto ela tende a ser **rotatória**, mudando de direção ao longo do ciclo por efeito da rotação da Terra."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Corrente de enchente**: entrando, com a maré subindo.",
+            "**Corrente de vazante**: saindo, com a maré descendo.",
+            "**Estofo**: momento de corrente fraca ou nula, na inversão."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "PM não é estofo",
+          "text": "A hora da PM e da BM **nem sempre coincide** com a inversão da corrente. Em canais longos a corrente pode continuar entrando depois da PM. Por isso as Tábuas alertam que horas de PM e BM não são horas de estofo."
+        },
+        {
+          "type": "h",
+          "text": "Cartas de Correntes de Maré"
+        },
+        {
+          "type": "p",
+          "text": "Apesar do nome, são publicações: uma série de pequenas cartas do porto, uma para cada hora antes e depois da **preamar** do porto de referência, com setas de direção e números de velocidade. Existem para trechos como Rio Amazonas (Barra Norte a Santana), Rio Pará, Baía de São Marcos (São Luís e Itaqui), Natal, Salvador, Vitória, Baía de Guanabara, Santos e Paranaguá."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Ache a PM prevista mais próxima do instante desejado.",
+            "Calcule a diferença em horas e arredonde à hora inteira.",
+            "Escolha a carta correspondente (ex.: \"3 horas antes da PM\").",
+            "Leia direção e velocidade no ponto de interesse.",
+            "As velocidades valem para **sizígia**; fora dela, corrija com o fator do ábaco (entrada: amplitude prevista). As direções não se corrigem."
+          ],
+          "ordered": true
+        },
+        {
+          "type": "example",
+          "title": "Corrente na barra da Guanabara (Miguens)",
+          "steps": [
+            "Rio de Janeiro, Lua cheia: PM 0208 e 1458. Quer-se a corrente às 1200.",
+            "PM mais próxima: 1458. Diferença: 1458 − 1200 = 2 h 58 min ≈ 3 h.",
+            "Carta \"3 horas antes da PM\": na barra, 345° (NNW), 1,0 nó, enchendo.",
+            "Lua cheia é sizígia: não há correção de velocidade."
+          ],
+          "answer": "345°, 1,0 nó (enchente)."
+        },
+        {
+          "type": "example",
+          "title": "Barra do Potengi, Natal (Miguens)",
+          "steps": [
+            "PM às 0456, Lua nova. Quer-se às 0700.",
+            "0700 − 0456 = 2 h 04 min ≈ 2 h depois da PM.",
+            "Carta \"2 horas depois da PM\": 045° (NE), 1,9 nó, vazante."
+          ],
+          "answer": "045°, 1,9 nó (vazante), sem correção (sizígia)."
+        },
+        {
+          "type": "callout",
+          "variant": "dica",
+          "title": "Use a corrente a favor",
+          "text": "Corrente de maré contra o vento levanta mar curto e perigoso em barras e canais. Corrente a favor encurta a viagem: em travessias de estuário, sair no início da vazante ou da enchente certa pode valer horas."
+        },
+        {
+          "type": "h",
+          "text": "Maré meteorológica e ressaca"
+        },
+        {
+          "type": "p",
+          "text": "As Tábuas preveem só a maré astronômica. O nível real ainda sofre a **maré meteorológica**: diferença entre o observado e o previsto, causada por vento e pressão. Ela é frequente ao sul de Cabo Frio (RJ), onde a maré astronômica é pequena."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Pressão**: cerca de **1 cm de elevação para cada 1 hPa** abaixo do normal (efeito de barômetro invertido). Uma baixa de 993 hPa eleva o nível uns 20 cm em relação a 1013 hPa.",
+            "**Vento soprando para a costa** por muito tempo empilha água: nível mais alto e PM antecipadas ou atrasadas. **Vento soprando da costa** abaixa o nível.",
+            "**Ressaca**: mar grosso de ondulação forte, geralmente associado a ciclones extratropicais e frentes frias, somado à elevação do nível. Inunda orlas e torna barras intransitáveis."
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Efeito da pressão",
+          "steps": [
+            "Previsão: BM 0,3 m. Pressão observada 998 hPa (referência 1013 hPa).",
+            "Elevação ≈ 1013 − 998 = 15 hPa → cerca de 15 cm.",
+            "BM esperada ≈ 0,3 + 0,15 = 0,45 m, sem contar o vento."
+          ],
+          "answer": "≈ 0,4 a 0,5 m; com alta pressão (1030 hPa), o efeito seria o contrário: cerca de 17 cm a menos."
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "Pode faltar água",
+          "text": "Alta pressão e vento soprando da costa podem deixar a BM **mais baixa** que a prevista: menos água do que você calculou. Em barra crítica, some essa incerteza à folga."
+        },
+        {
+          "type": "callout",
+          "variant": "mundo",
+          "title": "Storm surge e tidal stream atlas",
+          "text": "A Admiralty e a RYA usam a mesma regra de 1 cm por hPa (*1 mb ≈ 1 cm*). Nos EUA fala-se em *storm surge* para a maré meteorológica de tempestade. As *tidal stream atlases* inglesas são o equivalente das nossas Cartas de Correntes de Maré, também organizadas por hora em relação à PM de um porto padrão.",
+          "country": "UK"
+        },
+        {
+          "type": "mnemonic",
+          "text": "Baixa sobe, alta desce",
+          "explain": "Pressão baixa: nível do mar sobe. Pressão alta: nível desce. Cerca de 1 cm por hPa."
+        },
+        {
+          "type": "chart",
+          "exerciseKind": "corrente",
+          "label": "Aplicar a corrente de maré no triângulo de corrente"
+        }
+      ],
+      "keyPoints": [
+        "Corrente de maré: enchente entra, vazante sai, estofo é a inversão.",
+        "Hora de PM/BM não é necessariamente hora de estofo.",
+        "Cartas de Correntes de Maré: uma por hora em relação à PM; velocidades para sizígia.",
+        "Maré meteorológica: vento e pressão; cerca de 1 cm por hPa.",
+        "Ao sul de Cabo Frio os efeitos meteorológicos são frequentes."
+      ],
+      "sources": [
+        {
+          "title": "Navegação: a Ciência e a Arte, vol. I, cap. 10 (Marés e correntes de maré), 2ª revisão 2023",
+          "author": "Altineu Pires Miguens / Diretoria de Hidrografia e Navegação",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/dhn/npublicacoes"
+        },
+        {
+          "title": "Tábuas das Marés (previsões para portos brasileiros)",
+          "author": "Centro de Hidrografia da Marinha / DHN",
+          "country": "BR",
+          "url": "https://www.marinha.mil.br/chm/tabuas-de-mare"
+        },
+        {
+          "title": "Admiralty Tide Tables, vol. 1: instructions and tidal curves",
+          "author": "UK Hydrographic Office",
+          "country": "UK",
+          "url": "https://www.admiralty.co.uk"
+        },
+        {
+          "title": "RYA Day Skipper / Yachtmaster Shorebased: Navigation and Tidal Calculations",
+          "author": "Royal Yachting Association",
+          "country": "UK",
+          "url": "https://www.rya.org.uk"
+        }
+      ]
+    }
+  ]
+}

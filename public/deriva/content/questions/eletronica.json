@@ -1,0 +1,1246 @@
+[
+ {
+  "id": "eletronica-q001",
+  "module": "eletronica",
+  "lesson": "eletronica-01-gnss-principio",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Qual é o número mínimo de satélites necessário para que um receptor GNSS calcule uma posição tridimensional (latitude, longitude e altitude)?",
+  "options": [
+   "Um",
+   "Dois",
+   "Três",
+   "Quatro",
+   "Seis"
+  ],
+  "answer": 3,
+  "explanation": "São quatro incógnitas: latitude, longitude, altitude e o erro do relógio do receptor. Quatro incógnitas exigem quatro pseudodistâncias, logo 4 satélites. Com 3 satélites o receptor só dá posição 2D, fixando a altitude. Dois não bastam nem para isso; seis melhora a precisão, mas não é o mínimo. Um satélite dá só uma esfera de distância, sem posição.",
+  "tags": [
+   "gnss",
+   "satelites"
+  ]
+ },
+ {
+  "id": "eletronica-q002",
+  "module": "eletronica",
+  "lesson": "eletronica-01-gnss-principio",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "O receptor GNSS determina a distância a cada satélite medindo:",
+  "options": [
+   "A intensidade do sinal recebido",
+   "A direção de chegada do sinal na antena",
+   "O tempo de trânsito do sinal, multiplicado pela velocidade da luz",
+   "O efeito Doppler causado pelo movimento do barco",
+   "O ângulo de elevação do satélite acima do horizonte"
+  ],
+  "answer": 2,
+  "explanation": "O princípio é a medida do tempo que o sinal leva do satélite ao receptor; distância = c × t. Por isso a posição é obtida por trilateração (distâncias), não por ângulos. A intensidade do sinal não mede distância de forma útil e o Doppler é usado no COSPAS-SARSAT, não para a posição GNSS. A antena GNSS não mede direção: a posição sai de distâncias, não de ângulos.",
+  "tags": [
+   "gnss",
+   "principio"
+  ]
+ },
+ {
+  "id": "eletronica-q003",
+  "module": "eletronica",
+  "lesson": "eletronica-01-gnss-principio",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "A distância medida pelo receptor GNSS é chamada de \"pseudodistância\" porque:",
+  "options": [
+   "Desconsidera a curvatura da Terra",
+   "É calculada só com dois satélites",
+   "É medida em milhas e não em quilômetros",
+   "Depende da altura da antena acima da água",
+   "Contém o erro do relógio do receptor, que não é sincronizado com os relógios atômicos dos satélites"
+  ],
+  "answer": 4,
+  "explanation": "O relógio de quartzo do receptor tem erro desconhecido; 1 µs vira cerca de 300 m. A distância \"contaminada\" por esse erro é a pseudodistância, e o erro é resolvido como quarta incógnita. As demais alternativas não têm relação com o termo. A altura da antena entra na altitude calculada, mas não explica o termo.",
+  "tags": [
+   "gnss",
+   "pseudodistancia"
+  ]
+ },
+ {
+  "id": "eletronica-q004",
+  "module": "eletronica",
+  "lesson": "eletronica-01-gnss-principio",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Assinale a associação correta entre sistema de navegação por satélite e operador:",
+  "options": [
+   "QZSS – China",
+   "Galileo – União Europeia",
+   "BeiDou – Japão",
+   "GPS – Rússia",
+   "GLONASS – Estados Unidos"
+  ],
+  "answer": 1,
+  "explanation": "GPS é dos EUA, GLONASS da Rússia, Galileo da União Europeia e BeiDou da China. O Japão tem o QZSS, sistema regional. O QZSS é o sistema regional japonês; o chinês é o BeiDou.",
+  "tags": [
+   "gnss",
+   "constelacoes"
+  ]
+ },
+ {
+  "id": "eletronica-q005",
+  "module": "eletronica",
+  "lesson": "eletronica-01-gnss-principio",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Um erro de sincronismo de 1 microssegundo no relógio do receptor, se não fosse corrigido, causaria um erro de distância de aproximadamente:",
+  "options": [
+   "0,3 m",
+   "300 m",
+   "30 m",
+   "3 m",
+   "3 000 m"
+  ],
+  "answer": 1,
+  "explanation": "Erro = c × Δt = 299 792 458 m/s × 0,000 001 s ≈ 300 m. Os distratores erram a potência de dez. 0,3 m também erra a potência de dez, para menos.",
+  "tags": [
+   "gnss",
+   "calculo"
+  ]
+ },
+ {
+  "id": "eletronica-q006",
+  "module": "eletronica",
+  "lesson": "eletronica-02-gnss-precisao",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "O receptor indica HDOP 4,5. Isso significa que:",
+  "options": [
+   "O receptor recebe correção diferencial com 4,5 m de precisão",
+   "A geometria dos satélites está ruim e a precisão horizontal da posição está degradada",
+   "A geometria dos satélites está excelente e a precisão é a máxima possível",
+   "A posição tem erro de 4,5 m",
+   "Há 4 satélites e meio em uso"
+  ],
+  "answer": 1,
+  "explanation": "HDOP é um fator de diluição da precisão horizontal, sem unidade, que multiplica o erro das medidas. Valores acima de 4 indicam geometria ruim (satélites agrupados). Não é o erro em metros nem o número de satélites. Geometria boa dá HDOP perto de 1; 4,5 indica geometria ruim.",
+  "tags": [
+   "hdop",
+   "precisao"
+  ]
+ },
+ {
+  "id": "eletronica-q007",
+  "module": "eletronica",
+  "lesson": "eletronica-02-gnss-precisao",
+  "difficulty": 2,
+  "weight": 3,
+  "stem": "Um receptor tem erro típico de medida (UERE) de 5 m e mostra HDOP 2,4. O erro horizontal aproximado da posição é:",
+  "options": [
+   "12 m",
+   "7,4 m",
+   "2,4 m",
+   "5 m",
+   "2,1 m"
+  ],
+  "answer": 0,
+  "explanation": "Erro ≈ HDOP × UERE = 2,4 × 5 m = 12 m. Somar (7,4 m) ou dividir (2,1 m) os valores é erro de raciocínio; 5 m ignora a geometria. 2,4 m lê o HDOP como se já fosse o erro em metros.",
+  "tags": [
+   "hdop",
+   "calculo"
+  ]
+ },
+ {
+  "id": "eletronica-q008",
+  "module": "eletronica",
+  "lesson": "eletronica-02-gnss-precisao",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "No DGNSS, a correção diferencial é obtida por:",
+  "options": [
+   "Uma estação de referência em terra, de posição conhecida, que compara a posição calculada com a verdadeira e transmite a diferença",
+   "A média das posições calculadas pelo próprio receptor nas últimas horas",
+   "Satélites adicionais lançados exclusivamente para navegação costeira",
+   "Um segundo receptor GNSS instalado no mesmo barco",
+   "A comparação da posição GNSS com a estima do navegante"
+  ],
+  "answer": 0,
+  "explanation": "A estação de referência conhece sua posição exata; o erro observado ali é quase igual ao dos usuários próximos e é transmitido como correção. No Brasil, a Marinha usa portadoras de radiofaróis para DGPS (ver Lista de Auxílios-Rádio). Dois receptores no mesmo barco não geram correção. A média de posições do próprio receptor não remove o erro comum; só uma referência de posição conhecida faz isso.",
+  "tags": [
+   "dgnss"
+  ]
+ },
+ {
+  "id": "eletronica-q009",
+  "module": "eletronica",
+  "lesson": "eletronica-02-gnss-precisao",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "O navegante plota na carta a posição do GPS (em WGS-84), mas a carta é antiga e está no datum Córrego Alegre, sem aplicar a correção indicada. A consequência mais provável é:",
+  "options": [
+   "Erro de várias milhas na posição",
+   "Erro apenas na altitude, sem efeito na carta",
+   "Nenhum erro, pois todos os datums são iguais no mar",
+   "Erro apenas na longitude, sem efeito na latitude",
+   "Posição deslocada algumas dezenas de metros, aparentemente precisa"
+  ],
+  "answer": 4,
+  "explanation": "Datums horizontais diferentes deslocam latitude e longitude; entre WGS-84 e Córrego Alegre/SAD-69 a diferença pode passar de 50 m. É pouco para o oceano, mas muito junto a lajes. Não chega a milhas, e afeta sim a posição horizontal. A troca de datum desloca latitude e longitude.",
+  "tags": [
+   "datum"
+  ]
+ },
+ {
+  "id": "eletronica-q010",
+  "module": "eletronica",
+  "lesson": "eletronica-02-gnss-precisao",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "WAAS e EGNOS são exemplos de:",
+  "options": [
+   "Constelações GNSS independentes do GPS",
+   "SBAS: sistemas de correção diferencial transmitida por satélites geoestacionários",
+   "Redes de radiofaróis em terra que transmitem correção DGPS",
+   "Sistemas de identificação automática",
+   "Padrões de carta eletrônica"
+  ],
+  "answer": 1,
+  "explanation": "SBAS (Satellite-Based Augmentation System) difunde correções por satélites geoestacionários: WAAS nos EUA, EGNOS na Europa. Não são constelações de posicionamento independentes. No Brasil não há SBAS operacional para o navegante. Radiofaróis transmitem DGPS a partir de terra; WAAS e EGNOS usam satélites geoestacionários.",
+  "tags": [
+   "sbas"
+  ]
+ },
+ {
+  "id": "eletronica-q011",
+  "module": "eletronica",
+  "lesson": "eletronica-03-gnss-operacao",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Navegando com proa verdadeira 000° e 6,0 nós na água, sob corrente para 090° de 2,0 nós, o receptor GNSS mostrará aproximadamente:",
+  "options": [
+   "COG 018° e SOG 8,0 nós",
+   "COG 018° e SOG 6,3 nós",
+   "COG 342° e SOG 6,3 nós",
+   "COG 000° e SOG 6,0 nós",
+   "COG 072° e SOG 6,3 nós"
+  ],
+  "answer": 1,
+  "explanation": "O GNSS mostra o movimento no fundo: soma vetorial de 6,0 nós ao norte com 2,0 nós a leste. SOG = √(36 + 4) = 6,3 nós; COG = arctg(2/6) = 018°. COG 000°/6,0 nós seria proa e velocidade na água; somar escalarmente dá 8,0; 072° troca os catetos. 342° aplica a corrente para W em vez de para E.",
+  "tags": [
+   "cog",
+   "sog",
+   "corrente"
+  ]
+ },
+ {
+  "id": "eletronica-q012",
+  "module": "eletronica",
+  "lesson": "eletronica-03-gnss-operacao",
+  "difficulty": 2,
+  "weight": 3,
+  "stem": "O receptor indica DTG 13,5 milhas para o waypoint e SOG 4,5 nós. São 09h40. A ETA é:",
+  "options": [
+   "10h00",
+   "12h40",
+   "12h10",
+   "13h00",
+   "10h40"
+  ],
+  "answer": 1,
+  "explanation": "TTG = DTG ÷ SOG = 13,5 ÷ 4,5 = 3,0 h. ETA = 09h40 + 3h00 = 12h40. 13h00 e 12h10 resultam de contas erradas; 10h40 multiplica por engano em vez de dividir. 10h00 inverte a divisão: 4,5 ÷ 13,5 ≈ 0,33 h = 20 min.",
+  "tags": [
+   "eta",
+   "ttg"
+  ]
+ },
+ {
+  "id": "eletronica-q013",
+  "module": "eletronica",
+  "lesson": "eletronica-03-gnss-operacao",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Na tela do receptor GNSS, a sigla XTE indica:",
+  "options": [
+   "O rumo no fundo",
+   "A marcação do waypoint",
+   "O tempo para chegar ao waypoint",
+   "A distância lateral entre o barco e a derrota planejada",
+   "A distância que falta para o waypoint"
+  ],
+  "answer": 3,
+  "explanation": "XTE (Cross Track Error) é o afastamento lateral da perna traçada. DTG é a distância ao waypoint, TTG o tempo e BRG a marcação. Rumo no fundo é o COG.",
+  "tags": [
+   "xte"
+  ]
+ },
+ {
+  "id": "eletronica-q014",
+  "module": "eletronica",
+  "lesson": "eletronica-03-gnss-operacao",
+  "difficulty": 1,
+  "weight": 2,
+  "stem": "Um tripulante cai na água. A primeira ação no receptor GNSS deve ser:",
+  "options": [
+   "Pressionar a tecla MOB para gravar a posição da queda",
+   "Ajustar o alarme de XTE",
+   "Anotar a posição no diário de bordo e só depois pressionar MOB",
+   "Criar uma rota de volta ao porto",
+   "Ativar o alarme de fundeio"
+  ],
+  "answer": 0,
+  "explanation": "A função MOB grava a posição no instante da queda e passa a mostrar marcação e distância até ela. As outras funções não ajudam a recuperar o náufrago. Anotar antes atrasa o registro; a tecla MOB grava a posição no instante.",
+  "tags": [
+   "mob"
+  ]
+ },
+ {
+  "id": "eletronica-q015",
+  "module": "eletronica",
+  "lesson": "eletronica-03-gnss-operacao",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Sobre o uso do GNSS na navegação costeira, é correto afirmar:",
+  "options": [
+   "É um auxílio; a posição deve ser conferida com marcações visuais, radar e profundidade",
+   "Com o barco parado, o COG indica a proa com precisão",
+   "Indica a proa do barco mesmo sem bússola eletrônica conectada",
+   "Sua posição é sempre mais confiável que qualquer marcação visual",
+   "Dispensa agulha magnética e cartas a bordo, conforme a NORMAM-211"
+  ],
+  "answer": 0,
+  "explanation": "A NORMAM-211 exige GNSS, mas mantém agulha e cartas; o GNSS pode falhar, estar em datum errado ou com geometria ruim. Com o barco parado o COG é instável e não indica proa. Sem bússola eletrônica o receptor só sabe o movimento no fundo (COG), não para onde a proa aponta.",
+  "tags": [
+   "seguranca"
+  ]
+ },
+ {
+  "id": "eletronica-q016",
+  "module": "eletronica",
+  "lesson": "eletronica-04-radar-principio",
+  "difficulty": 2,
+  "weight": 3,
+  "stem": "O eco de um alvo retorna ao radar 37,05 µs após a emissão do pulso. A distância do alvo é aproximadamente (c ≈ 300 000 km/s):",
+  "options": [
+   "5,6 milhas",
+   "1,5 milha",
+   "6,0 milhas",
+   "11,1 milhas",
+   "3,0 milhas"
+  ],
+  "answer": 4,
+  "explanation": "d = c × t ÷ 2 = 299 792 458 × 0,000 037 05 ÷ 2 ≈ 5 554 m ≈ 3,0 milhas. Esquecer o ÷ 2 dá 6,0 milhas; 11,1 é a ida e volta em quilômetros lida como milhas; 1,5 divide por 2 duas vezes. 5,6 milhas é a distância em quilômetros (5,6 km) lida como milhas.",
+  "tags": [
+   "radar",
+   "calculo"
+  ]
+ },
+ {
+  "id": "eletronica-q017",
+  "module": "eletronica",
+  "lesson": "eletronica-04-radar-principio",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "O radar de banda X opera em torno de:",
+  "options": [
+   "3 GHz, com comprimento de onda de cerca de 10 cm",
+   "156 MHz, com comprimento de onda de cerca de 2 m",
+   "9 GHz, com comprimento de onda de cerca de 10 cm",
+   "9 GHz, com comprimento de onda de cerca de 3 cm",
+   "406 MHz, com comprimento de onda de cerca de 75 cm"
+  ],
+  "answer": 3,
+  "explanation": "Banda X: ~9 GHz, 3 cm, melhor definição, a dos barcos de recreio e exigida pela NORMAM-211. Banda S: ~3 GHz, 10 cm. 156 MHz é VHF marítimo e 406 MHz é a EPIRB. 9 GHz corresponde a 3 cm; 10 cm é o comprimento de onda da banda S, de 3 GHz.",
+  "tags": [
+   "radar",
+   "bandas"
+  ]
+ },
+ {
+  "id": "eletronica-q018",
+  "module": "eletronica",
+  "lesson": "eletronica-04-radar-principio",
+  "difficulty": 2,
+  "weight": 3,
+  "stem": "Usando d = 2,2 (√h + √H), com d em milhas e alturas em metros, qual o alcance teórico de detecção de um costão de 36 m por um radar com antena a 9 m?",
+  "options": [
+   "14,8 milhas",
+   "13,2 milhas",
+   "19,8 milhas",
+   "99 milhas",
+   "6,6 milhas"
+  ],
+  "answer": 2,
+  "explanation": "d = 2,2 × (√9 + √36) = 2,2 × (3 + 6) = 19,8 milhas. 13,2 considera só o alvo; 6,6 só a antena; 99 multiplica as alturas em vez de usar raízes. 14,8 milhas tira a raiz da soma das alturas (√45) em vez de somar as raízes.",
+  "tags": [
+   "horizonte-radar",
+   "calculo"
+  ]
+ },
+ {
+  "id": "eletronica-q019",
+  "module": "eletronica",
+  "lesson": "eletronica-04-radar-principio",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Para melhorar a discriminação em distância (separar dois ecos próximos na mesma marcação), o operador deve:",
+  "options": [
+   "Mudar de proa acima para norte acima",
+   "Usar uma antena mais larga",
+   "Usar pulso curto",
+   "Usar pulso longo",
+   "Aumentar o filtro de chuva"
+  ],
+  "answer": 2,
+  "explanation": "A discriminação em distância vale cerca de metade do comprimento do pulso (c·τ/2). Pulso curto dá melhor discriminação; o longo dá mais alcance. Filtro de chuva e apresentação não mudam isso. Antena mais larga estreita o feixe e melhora a discriminação em marcação, não em distância.",
+  "tags": [
+   "discriminacao"
+  ]
+ },
+ {
+  "id": "eletronica-q020",
+  "module": "eletronica",
+  "lesson": "eletronica-04-radar-principio",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "A discriminação em marcação de um radar depende principalmente:",
+  "options": [
+   "Da altura da antena",
+   "Da duração do pulso",
+   "Da velocidade de rotação da antena",
+   "Da potência do transmissor",
+   "Da largura horizontal do feixe da antena"
+  ],
+  "answer": 4,
+  "explanation": "Dois alvos à mesma distância separados por menos que a largura do feixe aparecem como um só eco. Antenas maiores têm feixe mais estreito e melhor discriminação em marcação. O pulso afeta a discriminação em distância. A potência dá alcance; não separa ecos lado a lado.",
+  "tags": [
+   "discriminacao"
+  ]
+ },
+ {
+  "id": "eletronica-q021",
+  "module": "eletronica",
+  "lesson": "eletronica-05-radar-tela",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Para reduzir o retorno do mar próximo ao centro da tela, usa-se o controle:",
+  "options": [
+   "FTC (rain clutter)",
+   "Sintonia (tune)",
+   "Ganho (gain)",
+   "STC (sea clutter)",
+   "Brilho (brilliance)"
+  ],
+  "answer": 3,
+  "explanation": "O STC reduz o ganho nas distâncias curtas, onde as ondas refletem. O FTC atua sobre ecos extensos como chuva. Reduzir o ganho geral apaga alvos em toda a tela. Excesso de STC esconde barcos pequenos próximos. O brilho só ajusta a luminosidade da tela.",
+  "tags": [
+   "controles"
+  ]
+ },
+ {
+  "id": "eletronica-q022",
+  "module": "eletronica",
+  "lesson": "eletronica-05-radar-tela",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "No radar, a sigla VRM designa:",
+  "options": [
+   "O modo de movimento verdadeiro",
+   "O filtro de interferência",
+   "O círculo de distância variável, usado para medir distância a um eco",
+   "O anel fixo de distância",
+   "A linha eletrônica de marcação"
+  ],
+  "answer": 2,
+  "explanation": "VRM = Variable Range Marker (distância). EBL = Electronic Bearing Line (marcação). Movimento verdadeiro é true motion. Os anéis fixos ficam em intervalos fixos; o VRM é o que se ajusta até o eco.",
+  "tags": [
+   "ebl",
+   "vrm"
+  ]
+ },
+ {
+  "id": "eletronica-q023",
+  "module": "eletronica",
+  "lesson": "eletronica-05-radar-tela",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Na tela de um radar aparece uma linha de pontos codificada em Morse, começando logo atrás do eco de uma boia e se afastando do centro. Trata-se de:",
+  "options": [
+   "Um SART",
+   "Interferência de outro radar",
+   "Um RACON",
+   "Eco múltiplo",
+   "Um AIS AtoN"
+  ],
+  "answer": 2,
+  "explanation": "O RACON responde ao pulso com um sinal em Morse que aparece atrás do eco do auxílio, afastando-se do centro. O SART mostra 12 pontos iguais; interferência aparece em espirais que mudam a cada giro; eco múltiplo repete o alvo a distâncias múltiplas. O AIS AtoN aparece como losango na tela do AIS, não como Morse no radar.",
+  "tags": [
+   "racon"
+  ]
+ },
+ {
+  "id": "eletronica-q024",
+  "module": "eletronica",
+  "lesson": "eletronica-05-radar-tela",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Na apresentação \"proa acima\" (head-up) sem estabilização pela agulha:",
+  "options": [
+   "A imagem gira quando o barco guina e as marcações lidas são relativas",
+   "A imagem fica estável durante guinadas",
+   "O próprio barco se desloca pela tela",
+   "A imagem gira quando o barco guina e as marcações lidas são verdadeiras",
+   "O norte está sempre no topo da tela"
+  ],
+  "answer": 0,
+  "explanation": "Em head-up, a linha de proa fica no topo; ao guinar, toda a imagem gira e as marcações são relativas à proa. Norte acima e rumo acima são estabilizados. O deslocamento do barco pela tela é o movimento verdadeiro. Sem agulha o radar não sabe onde está o norte: em proa acima as marcações são relativas.",
+  "tags": [
+   "apresentacao"
+  ]
+ },
+ {
+  "id": "eletronica-q025",
+  "module": "eletronica",
+  "lesson": "eletronica-05-radar-tela",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Um navio grande, a pouca distância e de través, aparece repetido na mesma marcação em distâncias de 2 e 3 vezes a real. O fenômeno é:",
+  "options": [
+   "Eco múltiplo",
+   "Eco indireto",
+   "Setor de sombra",
+   "Lóbulo lateral",
+   "Segundo traço"
+  ],
+  "answer": 0,
+  "explanation": "Ecos múltiplos ocorrem com alvo grande e muito próximo de través: o pulso reflete várias vezes entre os dois cascos. Lóbulos laterais formam arcos ao lado do eco; setor de sombra é ausência de ecos; segundo traço é eco distante mostrado em distância errada. O eco indireto aparece na marcação da estrutura que o refletiu, não repetido em 2 e 3 vezes a distância na marcação do alvo.",
+  "tags": [
+   "ecos-falsos"
+  ]
+ },
+ {
+  "id": "eletronica-q026",
+  "module": "eletronica",
+  "lesson": "eletronica-06-radar-uso",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Para obter a posição mais precisa pelo radar, o navegante deve preferir:",
+  "options": [
+   "Duas ou três distâncias a pontos bem definidos",
+   "Duas distâncias radar a praias baixas",
+   "Duas marcações radar a pontos distantes",
+   "A marcação radar e a distância radar de uma praia baixa",
+   "Uma marcação radar a um ponto de praia baixa"
+  ],
+  "answer": 0,
+  "explanation": "A distância radar é muito mais precisa que a marcação radar (largura do feixe). Pontos nítidos e íngremes são melhores; praias baixas podem dar eco aquém ou além da linha d'água da carta. Praia baixa dá eco incerto; as distâncias devem ser a pontos nítidos e íngremes.",
+  "tags": [
+   "posicao-radar"
+  ]
+ },
+ {
+  "id": "eletronica-q027",
+  "module": "eletronica",
+  "lesson": "eletronica-06-radar-uso",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Em movimento relativo, o eco de um barco se aproxima mantendo a mesma marcação e diminuindo a distância. Isso indica:",
+  "options": [
+   "Que o barco vai passar pela proa com folga",
+   "Eco falso por interferência",
+   "Que o barco vai passar pela popa com segurança",
+   "Risco de colisão",
+   "Que o barco está fundeado"
+  ],
+  "answer": 3,
+  "explanation": "Marcação constante com distância diminuindo é o critério clássico de risco de colisão (RIPEAM, Regra 7). A linha de movimento relativo aponta para o centro: CPA próximo de zero. Com marcação constante não há folga: a linha de movimento relativo aponta para o centro.",
+  "tags": [
+   "colisao",
+   "cpa"
+  ]
+ },
+ {
+  "id": "eletronica-q028",
+  "module": "eletronica",
+  "lesson": "eletronica-06-radar-uso",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "CPA, na plotagem radar, significa:",
+  "options": [
+   "O ângulo entre a proa e o alvo",
+   "A menor distância a que o alvo passará do próprio navio",
+   "O tempo que falta para o alvo cruzar a proa",
+   "A distância atual ao alvo",
+   "A velocidade relativa do alvo"
+  ],
+  "answer": 1,
+  "explanation": "CPA = Closest Point of Approach, a distância mínima de passagem. O tempo até ela é o TCPA. A distância atual se lê com o VRM; o CPA é a menor distância futura.",
+  "tags": [
+   "cpa"
+  ]
+ },
+ {
+  "id": "eletronica-q029",
+  "module": "eletronica",
+  "lesson": "eletronica-06-radar-uso",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Segundo o RIPEAM, ao usar o radar para avaliar risco de colisão, o navegante:",
+  "options": [
+   "Pode desligar o radar quando houver vigia visual",
+   "Só precisa plotar alvos acima de 6 milhas",
+   "Deve confiar em uma única observação se o eco for forte",
+   "Não deve tirar conclusões de informações radar escassas",
+   "Pode dispensar a vigia visual se o radar tiver ARPA"
+  ],
+  "answer": 3,
+  "explanation": "A Regra 7 proíbe conclusões baseadas em informações escassas, especialmente radar. A Regra 5 exige vigia visual e auditiva sempre. Uma observação não permite saber se a marcação muda. O radar instalado e operando deve ser usado (Regra 7 b), com ou sem vigia.",
+  "tags": [
+   "ripeam",
+   "radar"
+  ]
+ },
+ {
+  "id": "eletronica-q030",
+  "module": "eletronica",
+  "lesson": "eletronica-06-radar-uso",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Na técnica de paralela indexada, o eco de uma ponta, que deveria deslizar sobre a linha traçada a 0,8 milha do centro, começa a cruzar a linha para o lado do centro. Isso indica que o barco:",
+  "options": [
+   "Reduziu a velocidade",
+   "Está se afastando da ponta",
+   "Está exatamente na derrota",
+   "Está com corrente a favor, sem mudar a distância à ponta",
+   "Está se aproximando da ponta mais do que o planejado"
+  ],
+  "answer": 4,
+  "explanation": "A paralela indexada marca a distância de través planejada. Se o eco entra para dentro da linha (mais perto do centro), a distância à ponta diminuiu: o barco está caindo para o lado dela. Corrente a favor muda a rapidez com que o eco desliza, não o faz cruzar a linha.",
+  "tags": [
+   "paralela-indexada"
+  ]
+ },
+ {
+  "id": "eletronica-q031",
+  "module": "eletronica",
+  "lesson": "eletronica-07-ecobatimetro",
+  "difficulty": 2,
+  "weight": 3,
+  "stem": "O ecobatímetro registra 0,020 s entre a emissão e o retorno do eco. Considerando v = 1 500 m/s e transdutor a 0,5 m abaixo da linha d'água, a profundidade local é:",
+  "options": [
+   "3,9 m",
+   "15,0 m",
+   "15,5 m",
+   "30,5 m",
+   "14,5 m"
+  ],
+  "answer": 2,
+  "explanation": "Abaixo do transdutor: 1 500 × 0,020 ÷ 2 = 15,0 m. Somando o calado do transdutor: 15,5 m. 30,5 m esquece de dividir por 2; 15,0 m é só abaixo do transdutor; 14,5 m subtrai o offset. 3,9 m usa 340 m/s, a velocidade do som no ar.",
+  "tags": [
+   "ecobatimetro",
+   "calculo"
+  ]
+ },
+ {
+  "id": "eletronica-q032",
+  "module": "eletronica",
+  "lesson": "eletronica-07-ecobatimetro",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "O ecobatímetro de um veleiro foi ajustado com offset negativo igual à distância do transdutor ao fundo da quilha. A leitura indica:",
+  "options": [
+   "A profundidade a partir da superfície",
+   "A distância do transdutor ao fundo",
+   "A água disponível sob a quilha",
+   "A altura da maré no local",
+   "A profundidade reduzida ao nível de redução"
+  ],
+  "answer": 2,
+  "explanation": "Offset negativo desconta a parte da quilha abaixo do transdutor: a tela mostra a água sob a quilha. Offset positivo mostraria a profundidade a partir da superfície. Redução ao NR exige a maré. O ecobatímetro não mede a maré; ela vem da tábua ou da curva de marés.",
+  "tags": [
+   "offset"
+  ]
+ },
+ {
+  "id": "eletronica-q033",
+  "module": "eletronica",
+  "lesson": "eletronica-07-ecobatimetro",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Navegando em águas rasas sobre fundo duro, o ecobatímetro mostra um segundo traço exatamente no dobro da profundidade. Trata-se de:",
+  "options": [
+   "Fundo falso causado por cardume",
+   "Interferência de outro ecobatímetro próximo",
+   "Aeração sob o casco",
+   "Eco duplo: o som refletiu no fundo, na superfície e novamente no fundo",
+   "Termoclina"
+  ],
+  "answer": 3,
+  "explanation": "O eco duplo aparece no dobro da profundidade real em fundos duros e águas rasas. Cardume e termoclina dão eco acima do fundo; aeração faz a leitura sumir ou pular. Interferência aparece como traços irregulares, não como uma cópia do fundo no dobro da profundidade.",
+  "tags": [
+   "ecos-falsos"
+  ]
+ },
+ {
+  "id": "eletronica-q034",
+  "module": "eletronica",
+  "lesson": "eletronica-07-ecobatimetro",
+  "difficulty": 3,
+  "weight": 3,
+  "stem": "O ecobatímetro (sem offset) lê 7,4 m; o transdutor está 0,6 m abaixo da superfície e a altura da maré no momento é 1,3 m. A profundidade que deveria constar na carta nessa posição é:",
+  "options": [
+   "9,3 m",
+   "5,5 m",
+   "8,0 m",
+   "6,7 m",
+   "6,1 m"
+  ],
+  "answer": 3,
+  "explanation": "Profundidade local = 7,4 + 0,6 = 8,0 m. Reduzida ao nível de redução: 8,0 − 1,3 = 6,7 m. 9,3 m soma a maré em vez de subtrair; 5,5 m subtrai o offset do transdutor. 6,1 m esquece de somar a imersão do transdutor.",
+  "tags": [
+   "reducao",
+   "mares"
+  ]
+ },
+ {
+  "id": "eletronica-q035",
+  "module": "eletronica",
+  "lesson": "eletronica-07-ecobatimetro",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "A velocidade do som na água do mar adotada pelos ecobatímetros é de aproximadamente:",
+  "options": [
+   "300 000 km/s",
+   "150 m/s",
+   "340 m/s",
+   "1 500 m/s",
+   "3 000 m/s"
+  ],
+  "answer": 3,
+  "explanation": "O som na água do mar viaja a cerca de 1 500 m/s (varia com temperatura, salinidade e pressão). 340 m/s é no ar; 300 000 km/s é a velocidade da luz. 3 000 m/s é o dobro do valor adotado.",
+  "tags": [
+   "ecobatimetro"
+  ]
+ },
+ {
+  "id": "eletronica-q036",
+  "module": "eletronica",
+  "lesson": "eletronica-07-ecobatimetro",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Para usar o ecobatímetro como defesa contra encalhe numa aproximação noturna, a técnica mais simples é:",
+  "options": [
+   "Ajustar o alarme de águas profundas para o calado do barco",
+   "Usar a sondagem da carta sem corrigir pela maré",
+   "Escolher uma isobática de segurança na carta e ajustar o alarme de águas rasas para ela, considerando a maré",
+   "Navegar sempre sobre a isobática de 2 m",
+   "Desligar o offset para ler a maior profundidade"
+  ],
+  "answer": 2,
+  "explanation": "A isobática de segurança, com alarme de rasas ajustado (corrigido pela maré), avisa quando o barco sai da faixa segura. O alarme de profundas avisa o contrário. Desligar o offset não ajuda. A profundidade real muda com a maré; o alarme deve levá-la em conta.",
+  "tags": [
+   "isobatica",
+   "seguranca"
+  ]
+ },
+ {
+  "id": "eletronica-q037",
+  "module": "eletronica",
+  "lesson": "eletronica-08-ais",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "O AIS transmite nos canais de VHF:",
+  "options": [
+   "16 e 70 (156,800 MHz e 156,525 MHz)",
+   "87B e 88B (161,975 MHz e 162,025 MHz)",
+   "87A e 88A (157,375 MHz e 157,425 MHz)",
+   "68 e 69",
+   "13 e 6"
+  ],
+  "answer": 1,
+  "explanation": "AIS 1 = canal 87B (161,975 MHz) e AIS 2 = 88B (162,025 MHz). O 16 é socorro e chamada em voz, o 70 é DSC; 13 é segurança da navegação entre navios. 87A e 88A são as frequências simplex de voz dos mesmos números de canal; o AIS usa a parte B.",
+  "tags": [
+   "ais",
+   "canais"
+  ]
+ },
+ {
+  "id": "eletronica-q038",
+  "module": "eletronica",
+  "lesson": "eletronica-08-ais",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Comparando AIS Classe A e Classe B, é correto afirmar:",
+  "options": [
+   "O Classe B é obrigatório para navios SOLAS",
+   "O Classe A transmite com mais potência e mais frequência; o Classe B é o usual em recreio",
+   "Ambos transmitem a cada 30 s com 12,5 W",
+   "O Classe B tem prioridade sobre o Classe A nos canais",
+   "O Classe B transmite com mais potência e é obrigatório para navios SOLAS"
+  ],
+  "answer": 1,
+  "explanation": "Classe A: 12,5 W, de 2 a 10 s navegando, obrigatório para navios SOLAS. Classe B: 2 ou 5 W, ~30 s, cede espaço ao Classe A. Por isso o Classe B pode aparecer com atraso. É o Classe A que transmite com 12,5 W e é obrigatório para navios SOLAS.",
+  "tags": [
+   "ais",
+   "classes"
+  ]
+ },
+ {
+  "id": "eletronica-q039",
+  "module": "eletronica",
+  "lesson": "eletronica-08-ais",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "O MMSI de uma embarcação brasileira começa com os algarismos:",
+  "options": [
+   "972",
+   "970",
+   "710",
+   "55",
+   "00"
+  ],
+  "answer": 2,
+  "explanation": "O MID do Brasil é 710; o MMSI de navio é 710 seguido de 6 dígitos. 55 é o DDI telefônico; 00 inicia estação costeira; 970 é AIS-SART. 972 inicia o identificador de um dispositivo MOB AIS.",
+  "tags": [
+   "mmsi"
+  ]
+ },
+ {
+  "id": "eletronica-q040",
+  "module": "eletronica",
+  "lesson": "eletronica-08-ais",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Sobre as limitações do AIS, assinale a afirmativa correta:",
+  "options": [
+   "A posição AIS de outro navio continua certa mesmo se o GNSS dele falhar",
+   "A posição AIS de outro navio é medida pelo seu próprio aparelho",
+   "O AIS dispensa a vigia quando todos os alvos têm Classe A",
+   "O AIS detecta qualquer objeto flutuante por reflexão",
+   "Embarcações sem AIS ou com o aparelho desligado não aparecem na tela"
+  ],
+  "answer": 4,
+  "explanation": "O AIS só recebe o que os outros transmitem; não detecta nada por reflexão (isso é o radar). A posição exibida é a do GNSS do outro navio. A vigia (Regra 5 do RIPEAM) é sempre obrigatória. Se o GNSS do outro navio falhar, a posição transmitida fica errada ou some.",
+  "tags": [
+   "ais",
+   "limitacoes"
+  ]
+ },
+ {
+  "id": "eletronica-q041",
+  "module": "eletronica",
+  "lesson": "eletronica-08-ais",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Um AIS-SART aparece na tela do plotter como:",
+  "options": [
+   "Um círculo com uma cruz",
+   "Uma linha de pontos em Morse atrás do eco",
+   "Uma linha de 12 pontos no radar",
+   "Um losango",
+   "Um triângulo com vetor de velocidade"
+  ],
+  "answer": 0,
+  "explanation": "AIS-SART: círculo com cruz. Losango é AIS AtoN. Os 12 pontos são do SART de radar. Triângulo com vetor é um navio comum. Morse atrás do eco é o RACON, e aparece no radar.",
+  "tags": [
+   "ais-sart"
+  ]
+ },
+ {
+  "id": "eletronica-q042",
+  "module": "eletronica",
+  "lesson": "eletronica-09-epirb",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "A frequência de alerta da EPIRB recebida pelo sistema COSPAS-SARSAT é:",
+  "options": [
+   "156,8 MHz",
+   "121,5 MHz",
+   "406 MHz",
+   "518 kHz",
+   "9 GHz"
+  ],
+  "answer": 2,
+  "explanation": "O alerta por satélite é em 406 MHz. 121,5 MHz é só para homing (busca final); os satélites deixaram de processá-la em 2009. 156,8 MHz é o canal 16; 9 GHz é o SART de radar. 518 kHz é a frequência do NAVTEX.",
+  "tags": [
+   "epirb"
+  ]
+ },
+ {
+  "id": "eletronica-q043",
+  "module": "eletronica",
+  "lesson": "eletronica-09-epirb",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Em uma EPIRB de categoria I, a liberação hidrostática:",
+  "options": [
+   "Solta a EPIRB do suporte quando o barco afunda alguns metros, e ela se ativa ao flutuar",
+   "Deve ser presa com cabo ao barco para não perder a baliza",
+   "Ativa a EPIRB ao detectar respingos de água no convés",
+   "Só funciona se a tripulação acionar o botão de teste",
+   "Solta a EPIRB do suporte só quando o barco afunda uns 50 m, e ela se ativa ao flutuar"
+  ],
+  "answer": 0,
+  "explanation": "A HRU (hydrostatic release unit) se rompe pela pressão da água a poucos metros de profundidade (tipicamente 1,5 a 4 m), a EPIRB sobe e liga ao contato com a água. Prendê-la ao barco a levaria para o fundo. A HRU se rompe a poucos metros, tipicamente 1,5 a 4 m, não a 50 m.",
+  "tags": [
+   "epirb",
+   "hru"
+  ]
+ },
+ {
+  "id": "eletronica-q044",
+  "module": "eletronica",
+  "lesson": "eletronica-09-epirb",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Segundo a NORMAM-211, a EPIRB de uma embarcação brasileira deve ser registrada:",
+  "options": [
+   "Na Capitania, no Título de Inscrição",
+   "No fabricante, que repassa ao SALVAMAR",
+   "Somente na ANATEL, junto com a licença do VHF",
+   "No SALVAMAR, pelo telefone 185",
+   "No BRMCC (Centro Brasileiro de Controle de Missão COSPAS-SARSAT)"
+  ],
+  "answer": 4,
+  "explanation": "A NORMAM-211 (ed. 2023) manda registrar no BRMCC (página infosar.decea.gov.br) e comunicar qualquer alteração. A ANATEL emite licença e MMSI, mas o cadastro da baliza é no BRMCC. O 185 serve para emergências e para cancelar alarmes falsos; o cadastro da baliza é no BRMCC.",
+  "tags": [
+   "epirb",
+   "registro"
+  ]
+ },
+ {
+  "id": "eletronica-q045",
+  "module": "eletronica",
+  "lesson": "eletronica-09-epirb",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "A EPIRB de bordo disparou por acidente durante a limpeza. O procedimento correto é:",
+  "options": [
+   "Desligá-la e esperar 24 horas para ver se algum meio de busca aparece",
+   "Retirar a bateria e guardá-la sem avisar ninguém",
+   "Deixá-la ligada até que um meio de busca apareça",
+   "Avisar somente o fabricante",
+   "Desligá-la e avisar imediatamente o SALVAMAR (185) ou a Capitania, informando a identificação e a hora"
+  ],
+  "answer": 4,
+  "explanation": "Um alarme falso deve ser cancelado comunicando o centro de salvamento, para não empenhar meios à toa. Esconder o fato não cancela o alerta já recebido pelo satélite. Esperar não cancela o alerta; o SALVAMAR ou a Capitania deve ser avisado na hora.",
+  "tags": [
+   "epirb",
+   "alarme-falso"
+  ]
+ },
+ {
+  "id": "eletronica-q046",
+  "module": "eletronica",
+  "lesson": "eletronica-09-epirb",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Qual equipamento não envia alerta aos centros de salvamento, servindo apenas para ser localizado no radar ou AIS de quem está próximo?",
+  "options": [
+   "SART",
+   "Rádio HF com DSC",
+   "PLB",
+   "EPIRB",
+   "VHF com DSC"
+  ],
+  "answer": 0,
+  "explanation": "O SART só responde a radares de 9 GHz (12 pontos) ou transmite no AIS; não alerta o RCC. EPIRB e PLB alertam por satélite; o DSC alerta estações costeiras e navios. O HF com DSC também envia alerta às estações costeiras, como o VHF com DSC.",
+  "tags": [
+   "sart",
+   "plb"
+  ]
+ },
+ {
+  "id": "eletronica-q047",
+  "module": "eletronica",
+  "lesson": "eletronica-05-radar-tela",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "No indicador do radar, os recursos usados para medir com precisão a marcação e a distância de um eco são, respectivamente:",
+  "options": [
+   "EBL e VRM",
+   "EBL e anéis fixos de distância",
+   "Ganho e sintonia",
+   "STC e FTC",
+   "VRM e EBL"
+  ],
+  "answer": 0,
+  "explanation": "**EBL** (*Electronic Bearing Line*) é a linha que se gira até cortar o eco: dá a **marcação**. **VRM** (*Variable Range Marker*) é o círculo que se ajusta até tocar o eco: dá a **distância**. STC e FTC são filtros de mar e de chuva; ganho e sintonia ajustam a imagem. Os anéis fixos só dão estimativa; a distância precisa sai do VRM.",
+  "tags": [
+   "radar",
+   "ebl",
+   "vrm",
+   "calibracao"
+  ]
+ },
+ {
+  "id": "eletronica-q048",
+  "module": "eletronica",
+  "lesson": "eletronica-05-radar-tela",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Para medir a distância de um eco com o VRM, o anel deve ser ajustado até tocar:",
+  "options": [
+   "O centro do eco",
+   "A borda externa do eco",
+   "A borda interna do eco, a mais próxima do centro da tela",
+   "O anel fixo de distância mais próximo",
+   "A borda do eco mais afastada da linha de proa"
+  ],
+  "answer": 2,
+  "explanation": "Encosta-se o VRM na **borda interna** (mais próxima) do eco, que corresponde à face do alvo voltada para o radar. A EBL, ao contrário, vai ao **centro** do eco pontual. Os anéis fixos só dão estimativa rápida. O VRM mede distância a partir do centro da tela; o lado em relação à linha de proa não importa.",
+  "tags": [
+   "radar",
+   "vrm",
+   "calibracao"
+  ]
+ },
+ {
+  "id": "eletronica-q049",
+  "module": "eletronica",
+  "lesson": "eletronica-05-radar-tela",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Num radar em apresentação **proa acima** (head-up), sem entrada de agulha, as marcações lidas com a EBL são:",
+  "options": [
+   "Verdadeiras",
+   "Magnéticas",
+   "Da agulha",
+   "Verdadeiras, corrigidas pelo GNSS",
+   "Relativas"
+  ],
+  "answer": 4,
+  "explanation": "Em proa acima a linha de proa aponta para o topo e a imagem gira quando o barco guina; sem agulha conectada, o radar não sabe onde está o norte, e a EBL mede o ângulo a partir da proa: **marcação relativa**. Para traçar na carta, some o rumo verdadeiro (Mv = Rv + Mr). O GNSS dá o COG, não a proa; sem agulha a EBL não tem o norte como referência.",
+  "tags": [
+   "radar",
+   "apresentacao",
+   "marcacao-relativa",
+   "calibracao"
+  ]
+ },
+ {
+  "id": "eletronica-q050",
+  "module": "eletronica",
+  "lesson": "eletronica-05-radar-tela",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "A apresentação do radar em que o norte verdadeiro fica no topo da tela e a imagem não gira quando a embarcação guina é chamada:",
+  "options": [
+   "Rumo acima, sem entrada de agulha",
+   "Proa acima, não estabilizada",
+   "Norte acima, estabilizada pela agulha",
+   "Rumo acima, estabilizada pela agulha",
+   "Movimento relativo, proa acima"
+  ],
+  "answer": 2,
+  "explanation": "**Norte acima** (*north-up*) exige agulha giroscópica ou bússola eletrônica conectada: por isso é dita **estabilizada**. A imagem fica parada como a carta e as marcações saem verdadeiras. Proa acima gira com o barco; rumo acima também é estabilizado, mas põe o rumo escolhido no topo. Rumo acima também é estabilizada, mas põe o rumo escolhido no topo, não o norte.",
+  "tags": [
+   "radar",
+   "apresentacao",
+   "estabilizada",
+   "calibracao"
+  ]
+ },
+ {
+  "id": "eletronica-q051",
+  "module": "eletronica",
+  "lesson": "eletronica-04-radar-principio",
+  "difficulty": 3,
+  "weight": 2,
+  "stem": "Um radar opera com pulso de 1,0 µs. Duas boias estão na mesma marcação, separadas de 100 m em distância. Na tela elas aparecerão:",
+  "options": [
+   "Como dois ecos, porque a discriminação em distância depende só da largura do feixe",
+   "Como um eco único, porque boias não refletem o radar",
+   "Como dois ecos, porque a discriminação em distância é cerca de 75 m",
+   "Como dois ecos nítidos, porque 100 m é muito pouco para o radar",
+   "Como um eco único, porque a discriminação em distância é cerca de 150 m"
+  ],
+  "answer": 4,
+  "explanation": "Discriminação em distância ≈ c × τ ÷ 2 = 299 792 458 × 0,000001 ÷ 2 ≈ **150 m**. Separadas de menos que isso na mesma marcação, as boias se fundem num **eco único**. Pulso curto (escalas pequenas) melhora a discriminação em distância; a largura do feixe governa a discriminação em **marcação**. 75 m divide por 4; c × τ ÷ 2 dá 150 m, maior que os 100 m de separação.",
+  "tags": [
+   "radar",
+   "discriminacao",
+   "pulso",
+   "calculo",
+   "calibracao"
+  ]
+ },
+ {
+  "id": "eletronica-q052",
+  "module": "eletronica",
+  "lesson": "eletronica-04-radar-principio",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "O horizonte radar fica um pouco além do horizonte visível porque:",
+  "options": [
+   "As micro-ondas são refletidas pela ionosfera",
+   "As ondas do radar acompanham a curvatura da Terra como as ondas de MF",
+   "O radar enxerga através da curvatura da Terra",
+   "A refração na atmosfera curva as micro-ondas um pouco mais que a luz",
+   "A antena do radar fica sempre mais alta que o olho do observador"
+  ],
+  "answer": 3,
+  "explanation": "As micro-ondas se propagam quase em linha reta, mas a **refração** atmosférica as curva um pouco mais que a luz, e o horizonte radar fica cerca de 6% além do visível; daí o coeficiente 2,2 em d = 2,2 (√h + √H). Reflexão ionosférica é coisa de HF; nada atravessa a curvatura da Terra. Onda de superfície que acompanha a Terra é coisa de MF; as micro-ondas de 3 cm vão quase em linha reta.",
+  "tags": [
+   "radar",
+   "horizonte-radar",
+   "calibracao"
+  ]
+ },
+ {
+  "id": "eletronica-q053",
+  "module": "eletronica",
+  "lesson": "eletronica-03-gnss-operacao",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Na tela do receptor GNSS, as siglas BRG e DTG indicam, em relação ao waypoint ativo:",
+  "options": [
+   "Marcação relativa e distância já percorrida",
+   "Marcação verdadeira e distância a percorrer",
+   "Hora estimada de chegada e marcação relativa",
+   "Rumo no fundo e velocidade no fundo",
+   "Afastamento lateral e tempo para chegar"
+  ],
+  "answer": 1,
+  "explanation": "**BRG** (*bearing*) é a marcação verdadeira do waypoint a partir do barco; **DTG** (*distance to go*) é a distância até ele. COG e SOG são rumo e velocidade no fundo; XTE é o afastamento lateral da derrota; TTG e ETA são tempo para chegar e hora estimada de chegada. BRG é marcação verdadeira, e DTG é o que falta, não o que já se percorreu.",
+  "tags": [
+   "gnss",
+   "siglas",
+   "calibracao"
+  ]
+ },
+ {
+  "id": "eletronica-q054",
+  "module": "eletronica",
+  "lesson": "eletronica-03-gnss-operacao",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "O receptor mostra DTG 13,5 milhas e SOG 9,0 nós. São 10h45. O TTG e a ETA são:",
+  "options": [
+   "TTG 40 min; ETA 11h25",
+   "TTG 1 h 50 min; ETA 12h35",
+   "TTG 1 h 30 min; ETA 11h15",
+   "TTG 1 h 30 min; ETA 12h15",
+   "TTG 2 h 30 min; ETA 13h15"
+  ],
+  "answer": 3,
+  "explanation": "TTG = DTG ÷ SOG = 13,5 ÷ 9,0 = 1,5 h = **1 h 30 min**. ETA = 10h45 + 1h30 = **12h15**. '1 h 50 min' lê 1,5 h como 1 h 50; 40 min vem de inverter a divisão (9 ÷ 13,5 ≈ 0,67 h). '2 h 30 min' lê 1,5 h como 150 minutos; 1,5 h são 90 minutos.",
+  "tags": [
+   "gnss",
+   "ttg",
+   "eta",
+   "calculo",
+   "calibracao"
+  ]
+ },
+ {
+  "id": "eletronica-q055",
+  "module": "eletronica",
+  "lesson": "eletronica-02-gnss-precisao",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "A correção diferencial (DGPS/DGNSS) funciona melhor para o receptor de bordo que está:",
+  "options": [
+   "Mais longe da estação, para receber mais satélites",
+   "Com mais satélites acima de 60° de elevação, qualquer que seja a distância à estação",
+   "Em qualquer distância, pois a correção vem dos satélites",
+   "Mais perto do equador, onde a ionosfera é mais estável",
+   "Mais perto da estação de referência em terra"
+  ],
+  "answer": 4,
+  "explanation": "A estação de referência compara a posição calculada com a sua posição conhecida e transmite a diferença. A correção funciona porque os erros atmosféricos são quase iguais para receptores **na mesma região**: quanto mais perto da estação, mais parecidos os erros e melhor a correção. No Brasil as correções vêm de radiofaróis em terra, não dos satélites. Perto do equador a ionosfera é mais ativa, não mais estável; o que conta é a distância à estação.",
+  "tags": [
+   "dgnss",
+   "precisao",
+   "calibracao"
+  ]
+ },
+ {
+  "id": "eletronica-q056",
+  "module": "eletronica",
+  "lesson": "eletronica-07-ecobatimetro",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "A sondagem da carta no local é 37 m. A altura da maré no instante é 1,2 m e o calado da embarcação é 1,6 m. Com o ecobatímetro ajustado para mostrar a água sob a quilha, a leitura esperada é de cerca de:",
+  "options": [
+   "34,2 m",
+   "36,6 m",
+   "37,0 m",
+   "38,2 m",
+   "39,8 m"
+  ],
+  "answer": 1,
+  "explanation": "Profundidade local = sondagem + altura da maré = 37,0 + 1,2 = 38,2 m (a sondagem é contada do nível de redução). Água sob a quilha = 38,2 − 1,6 = **36,6 m**. Somar o calado ou subtrair a maré são os erros típicos. Se a maré estivesse no nível de redução (perto da baixa-mar de sizígia), a leitura seria 37,0 − 1,6 = 35,4 m. 38,2 m é a profundidade local, antes de descontar o calado.",
+  "tags": [
+   "ecobatimetro",
+   "sondagem",
+   "nivel-de-reducao",
+   "calado",
+   "calculo",
+   "calibracao"
+  ]
+ },
+ {
+  "id": "eletronica-q057",
+  "module": "eletronica",
+  "lesson": "eletronica-03-gnss-operacao",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Na tela do receptor GNSS, as siglas COG, CTS e UTC significam, respectivamente:",
+  "options": [
+   "Rumo no fundo, distância a percorrer e tempo universal coordenado",
+   "Rumo no fundo, rumo a governar e tempo universal coordenado",
+   "Rumo da agulha, rumo a governar e hora estimada de chegada",
+   "Rumo a governar, rumo no fundo e tempo universal coordenado",
+   "Rumo no fundo, rumo verdadeiro e hora legal de Brasília"
+  ],
+  "explanation": "**COG** (*Course Over Ground*) é o rumo no fundo; **CTS** (*Course To Steer*) é o rumo a governar, calculado pelo receptor para seguir ou voltar à derrota até o waypoint; **UTC** é o tempo universal coordenado, a hora de Greenwich usada pelos satélites (Brasília = UTC − 3). Trocar COG e CTS de lugar é a pegadinha. UTC não é hora de Brasília nem ETA; distância a percorrer é o DTG; e o COG vem do movimento no fundo, não da agulha.",
+  "tags": [
+   "gnss",
+   "siglas",
+   "calibracao"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "eletronica-q058",
+  "module": "eletronica",
+  "lesson": "eletronica-03-gnss-operacao",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "A corrente afastou o barco da perna planejada. Qual sigla do receptor GNSS indica o rumo calculado para reduzir o afastamento e voltar à derrota até o waypoint?",
+  "options": [
+   "BRG",
+   "XTE",
+   "COG",
+   "CTS",
+   "SOG"
+  ],
+  "explanation": "O **CTS** (*Course To Steer*) é o rumo que o receptor sugere para anular o afastamento lateral e voltar à perna; quando o barco está sobre a derrota, ele coincide com o rumo da perna. O COG é o rumo que o barco está fazendo agora; o BRG aponta direto para o waypoint, sem voltar à perna; o XTE é o tamanho do afastamento, não um rumo; o SOG é velocidade.",
+  "tags": [
+   "gnss",
+   "siglas",
+   "cts",
+   "calibracao"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "eletronica-q059",
+  "module": "eletronica",
+  "lesson": "eletronica-03-gnss-operacao",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Com corrente atravessada, o receptor GNSS mostra COG 052°, e a proa verdadeira (agulha já corrigida de desvio e declinação) é 045°. É correto afirmar que:",
+  "options": [
+   "Os 7° de diferença são o efeito da corrente: o COG é o movimento no fundo e a proa é para onde o barco aponta",
+   "O COG é a proa medida por uma bússola interna do receptor",
+   "Os 7° de diferença são a declinação magnética do local",
+   "O receptor está com defeito, pois o COG deve ser igual à proa",
+   "Os 7° de diferença são o desvio da agulha, a lançar na curva de desvio"
+  ],
+  "explanation": "O GNSS mede o deslocamento sobre o fundo (COG); a agulha mede para onde a proa aponta. Com corrente de través os dois diferem, e a diferença é o caimento. O receptor não está com defeito e, sem bússola eletrônica, não mede a proa. Desvio e declinação já foram aplicados à proa, então não explicam os 7°.",
+  "tags": [
+   "gnss",
+   "cog",
+   "corrente",
+   "calibracao"
+  ],
+  "answer": 0
+ }
+]

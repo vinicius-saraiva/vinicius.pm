@@ -1,0 +1,506 @@
+[
+ {
+  "id": "agulhas-d001",
+  "module": "agulhas",
+  "lesson": "agulhas-01-direcoes",
+  "type": "tf",
+  "statement": "O ângulo entre o norte magnético e o norte da agulha chama-se declinação magnética.",
+  "answer": false,
+  "explanation": "Entre NM e Nag está o **desvio da agulha (Dag)**. A declinação (Dmg) fica entre NV e NM; a soma dos dois é a variação total."
+ },
+ {
+  "id": "agulhas-d002",
+  "module": "agulhas",
+  "lesson": "agulhas-01-direcoes",
+  "type": "tf",
+  "statement": "Sem vento nem corrente, a proa e o rumo da embarcação coincidem.",
+  "answer": true,
+  "explanation": "Proa é para onde o barco aponta; rumo é a direção do deslocamento. Só abatimento (vento) ou caimento (corrente) os separam."
+ },
+ {
+  "id": "agulhas-d003",
+  "module": "agulhas",
+  "lesson": "agulhas-01-direcoes",
+  "type": "tf",
+  "statement": "Na rosa em quartas, o círculo é dividido em 32 partes de 11° 15' cada.",
+  "answer": true,
+  "explanation": "360° / 32 = 11,25° = 11° 15'. A rosa circular de 000° a 360° é o padrão atual."
+ },
+ {
+  "id": "agulhas-d004",
+  "module": "agulhas",
+  "lesson": "agulhas-01-direcoes",
+  "type": "match",
+  "prompt": "Associe o ângulo ao seu nome",
+  "pairs": [
+   [
+    "Entre NV e NM",
+    "Declinação magnética"
+   ],
+   [
+    "Entre NM e Nag",
+    "Desvio da agulha"
+   ],
+   [
+    "Entre NV e Nag",
+    "Variação total"
+   ]
+  ],
+  "explanation": "Vt = Dmg + Dag (E +, W −)."
+ },
+ {
+  "id": "agulhas-d005",
+  "module": "agulhas",
+  "lesson": "agulhas-01-direcoes",
+  "type": "numeric",
+  "prompt": "Qual a recíproca de 058°?",
+  "answer": 238,
+  "tolerance": 0,
+  "unit": "°",
+  "pad": 3,
+  "explanation": "058° é menor que 180°: some 180°. 058 + 180 = **238°**."
+ },
+ {
+  "id": "agulhas-d006",
+  "module": "agulhas",
+  "lesson": "agulhas-01-direcoes",
+  "type": "match",
+  "prompt": "Associe o termo em inglês ao da Marinha",
+  "pairs": [
+   [
+    "Variation",
+    "Declinação"
+   ],
+   [
+    "Deviation",
+    "Desvio"
+   ],
+   [
+    "Bearing",
+    "Marcação"
+   ],
+   [
+    "Heading",
+    "Proa"
+   ],
+   [
+    "Course",
+    "Rumo"
+   ]
+  ],
+  "explanation": "Cuidado: *variation* é a declinação, e não a variação anual nem a variação total (*compass error*)."
+ },
+ {
+  "id": "agulhas-d007",
+  "module": "agulhas",
+  "lesson": "agulhas-02-declinacao",
+  "type": "tf",
+  "statement": "A variação anual impressa na rosa sempre aumenta a declinação com o passar dos anos.",
+  "answer": false,
+  "explanation": "Só aumenta quando tem o **mesmo sentido** da declinação (W com W, E com E). Em sentido oposto, diminui e pode até trocar de lado."
+ },
+ {
+  "id": "agulhas-d008",
+  "module": "agulhas",
+  "lesson": "agulhas-02-declinacao",
+  "type": "tf",
+  "statement": "A linha agônica une pontos de declinação magnética nula.",
+  "answer": true,
+  "explanation": "Isogônicas unem pontos de mesma declinação; a agônica é a isogônica de valor zero."
+ },
+ {
+  "id": "agulhas-d009",
+  "module": "agulhas",
+  "lesson": "agulhas-02-declinacao",
+  "type": "tf",
+  "statement": "Rosa com `1° 00' E 2006 (6' W)`. Em 2026 a declinação passou a ser W.",
+  "answer": true,
+  "explanation": "20 anos × 6' = 120' = 2° 00' W. Com sinais: +1° 00' − 2° 00' = −1° 00', ou seja, **1° 00' W**: trocou de lado."
+ },
+ {
+  "id": "agulhas-d010",
+  "module": "agulhas",
+  "lesson": "agulhas-02-declinacao",
+  "type": "numeric",
+  "prompt": "Rosa: `22° 20' W 2016 (8' E)`. Qual a declinação em 2026, em graus (o resultado continua W)?",
+  "answer": 21,
+  "tolerance": 0,
+  "unit": "° W",
+  "explanation": "Anos: 10. Acumulado: 10 × 8' = 80' = 1° 20' E. Sentido oposto: 22° 20' − 1° 20' = **21° 00' W**."
+ },
+ {
+  "id": "agulhas-d011",
+  "module": "agulhas",
+  "lesson": "agulhas-03-desvio",
+  "type": "tf",
+  "statement": "O desvio da agulha magnética é o mesmo em todos os rumos.",
+  "answer": false,
+  "explanation": "Os ferros de bordo giram com o barco e o campo da Terra não: o desvio **varia com a proa**. Quem é igual em todos os rumos é o desvio da **giro**."
+ },
+ {
+  "id": "agulhas-d012",
+  "module": "agulhas",
+  "lesson": "agulhas-03-desvio",
+  "type": "tf",
+  "statement": "Pela norma citada no Miguens, a agulha deve ser compensada quando os desvios excederem 3°.",
+  "answer": true,
+  "explanation": "Após a compensação, os desvios residuais vão para a tabela/curva de desvios e para o Certificado de Compensação."
+ },
+ {
+  "id": "agulhas-d013",
+  "module": "agulhas",
+  "lesson": "agulhas-03-desvio",
+  "type": "tf",
+  "statement": "Para tirar o desvio da tabela, entra-se com a marcação do objeto marcado.",
+  "answer": false,
+  "explanation": "Entra-se com a **proa da embarcação** (Rag ou Rmg). O desvio depende da orientação dos ferros de bordo, isto é, do rumo do barco."
+ },
+ {
+  "id": "agulhas-d014",
+  "module": "agulhas",
+  "lesson": "agulhas-03-desvio",
+  "type": "numeric",
+  "prompt": "Tabela: proa 090° → 4° E; proa 135° → 2° E. Qual o desvio na proa 112,5°? (E positivo, W negativo)",
+  "answer": 3,
+  "tolerance": 0,
+  "unit": "°",
+  "explanation": "112,5° está no meio do intervalo: 4 + (2 − 4) × 0,5 = **3** (3° E)."
+ },
+ {
+  "id": "agulhas-d015",
+  "module": "agulhas",
+  "lesson": "agulhas-03-desvio",
+  "type": "numeric",
+  "prompt": "Tabela: proa 180° → 1° W; proa 225° → 3° W. Qual o desvio na proa 202,5°? (E positivo, W negativo)",
+  "answer": -2,
+  "tolerance": 0,
+  "unit": "°",
+  "explanation": "Com sinais: −1 + (−3 − (−1)) × 0,5 = **−2**, ou seja, 2° W."
+ },
+ {
+  "id": "agulhas-d016",
+  "module": "agulhas",
+  "lesson": "agulhas-04-conversao-rumos",
+  "type": "tf",
+  "statement": "Ao descorrigir (do verdadeiro para a agulha), um desvio E é somado.",
+  "answer": false,
+  "explanation": "Descendo a escada, **E subtrai e W soma**. Somar E é a regra de **corrigir** (agulha → verdadeiro)."
+ },
+ {
+  "id": "agulhas-d017",
+  "module": "agulhas",
+  "lesson": "agulhas-04-conversao-rumos",
+  "type": "tf",
+  "statement": "Com variação total W, o rumo da agulha é maior que o rumo verdadeiro.",
+  "answer": true,
+  "explanation": "\"Error west, compass best\": Rv = Rag + Vt; com Vt negativa (W), Rag precisa ser maior que Rv."
+ },
+ {
+  "id": "agulhas-d018",
+  "module": "agulhas",
+  "lesson": "agulhas-04-conversao-rumos",
+  "type": "numeric",
+  "prompt": "Rag = 040°, Dag = 2° W, Dmg = 21° W. Rv?",
+  "answer": 17,
+  "tolerance": 0,
+  "unit": "°",
+  "pad": 3,
+  "explanation": "Rmg = 040 − 2 = 038°. Rv = 038 − 21 = **017°**. Conferência: Vt = 23° W; 040 − 23 = 017°."
+ },
+ {
+  "id": "agulhas-d019",
+  "module": "agulhas",
+  "lesson": "agulhas-04-conversao-rumos",
+  "type": "numeric",
+  "prompt": "Rv = 200°, Dmg = 22° W, Dag = 3° E. Qual o Rag a governar?",
+  "answer": 219,
+  "tolerance": 0,
+  "unit": "°",
+  "pad": 3,
+  "explanation": "Descorrigir: Rmg = Rv − Dmg = 200 − (−22) = 222°. Rag = Rmg − Dag = 222 − 3 = **219°**."
+ },
+ {
+  "id": "agulhas-d020",
+  "module": "agulhas",
+  "lesson": "agulhas-04-conversao-rumos",
+  "type": "numeric",
+  "prompt": "Rag = 350°, Dag = 2° E, Dmg = 15° E. Rv?",
+  "answer": 7,
+  "tolerance": 0,
+  "unit": "°",
+  "pad": 3,
+  "explanation": "Rmg = 350 + 2 = 352°. Rv = 352 + 15 = 367° → 367 − 360 = **007°**."
+ },
+ {
+  "id": "agulhas-d021",
+  "module": "agulhas",
+  "lesson": "agulhas-04-conversao-rumos",
+  "type": "order",
+  "prompt": "Ordene a escada da conversão, subindo (corrigir)",
+  "items": [
+   "Rag (rumo da agulha)",
+   "Rmg (rumo magnético)",
+   "Rv (rumo verdadeiro)"
+  ],
+  "explanation": "Rmg = Rag + Dag; Rv = Rmg + Dmg. Subindo, E soma e W subtrai."
+ },
+ {
+  "id": "agulhas-d022",
+  "module": "agulhas",
+  "lesson": "agulhas-04-conversao-rumos",
+  "type": "order",
+  "prompt": "Ordene a escada TVMDC, de cima para baixo",
+  "items": [
+   "Rv (True)",
+   "Dmg (Variation)",
+   "Rmg (Magnetic)",
+   "Dag (Deviation)",
+   "Rag (Compass)"
+  ],
+  "explanation": "True Virgins Make Dull Company: verdadeiro, declinação, magnético, desvio, agulha."
+ },
+ {
+  "id": "agulhas-d023",
+  "module": "agulhas",
+  "lesson": "agulhas-05-marcacoes",
+  "type": "tf",
+  "statement": "O desvio aplicado a uma marcação da agulha é o correspondente à direção marcada.",
+  "answer": false,
+  "explanation": "É o desvio da **proa da embarcação** no instante do marque. Usar o da direção marcada é o distrator clássico."
+ },
+ {
+  "id": "agulhas-d024",
+  "module": "agulhas",
+  "lesson": "agulhas-05-marcacoes",
+  "type": "numeric",
+  "prompt": "Rag = 090° (Dag nessa proa = 4° E), Mag do farol = 300°, Dmg = 21° W. Mv?",
+  "answer": 283,
+  "tolerance": 0,
+  "unit": "°",
+  "pad": 3,
+  "explanation": "Desvio da proa: 4° E. Mmg = 300 + 4 = 304°. Mv = 304 − 21 = **283°**."
+ },
+ {
+  "id": "agulhas-d025",
+  "module": "agulhas",
+  "lesson": "agulhas-05-marcacoes",
+  "type": "numeric",
+  "prompt": "Rv = 250°, ponta na marcação relativa 140°. Mv?",
+  "answer": 30,
+  "tolerance": 0,
+  "unit": "°",
+  "pad": 3,
+  "explanation": "Mv = Rv + Mr = 250 + 140 = 390° → 390 − 360 = **030°**."
+ },
+ {
+  "id": "agulhas-d026",
+  "module": "agulhas",
+  "lesson": "agulhas-05-marcacoes",
+  "type": "numeric",
+  "prompt": "Rv = 080°, farol a 45° por BB. Mv?",
+  "answer": 35,
+  "tolerance": 0,
+  "unit": "°",
+  "pad": 3,
+  "explanation": "Por BB, Mr = 360 − 45 = 315°. Mv = 080 + 315 = 395 → **035°**. Atalho: 080 − 45 = 035°."
+ },
+ {
+  "id": "agulhas-d027",
+  "module": "agulhas",
+  "lesson": "agulhas-05-marcacoes",
+  "type": "match",
+  "prompt": "Associe a marcação polar à relativa",
+  "pairs": [
+   [
+    "30° por BE",
+    "030°"
+   ],
+   [
+    "30° por BB",
+    "330°"
+   ],
+   [
+    "Través de BB",
+    "270°"
+   ],
+   [
+    "Pela popa",
+    "180°"
+   ]
+  ],
+  "explanation": "Por BE a relativa é o próprio valor; por BB, Mr = 360° − valor."
+ },
+ {
+  "id": "agulhas-d028",
+  "module": "agulhas",
+  "lesson": "agulhas-06-alinhamento",
+  "type": "tf",
+  "statement": "No alinhamento, se a Mag lida é menor que a Mmg do alinhamento, o desvio é E.",
+  "answer": true,
+  "explanation": "Dag = Mmg − Mag: positivo quando Mag é menor. Com desvio E, a agulha \"lê menos\"."
+ },
+ {
+  "id": "agulhas-d029",
+  "module": "agulhas",
+  "lesson": "agulhas-06-alinhamento",
+  "type": "tf",
+  "statement": "Para regular a agulha por marcação de ponto distante, basta um objeto a 2 milhas.",
+  "answer": false,
+  "explanation": "O objeto deve estar a pelo menos **6 milhas**, para que a marcação verdadeira fique praticamente constante enquanto o navio gira."
+ },
+ {
+  "id": "agulhas-d030",
+  "module": "agulhas",
+  "lesson": "agulhas-06-alinhamento",
+  "type": "numeric",
+  "prompt": "Alinhamento com Mv 120°, Dmg 21° W. No enfiamento, a agulha marca 138°. Desvio para essa proa? (E positivo, W negativo)",
+  "answer": 3,
+  "tolerance": 0,
+  "unit": "°",
+  "explanation": "Mmg = 120 − (−21) = 141°. Dag = Mmg − Mag = 141 − 138 = **+3** (3° E)."
+ },
+ {
+  "id": "agulhas-d031",
+  "module": "agulhas",
+  "lesson": "agulhas-06-alinhamento",
+  "type": "order",
+  "prompt": "Ordene a regulação da agulha pelo alinhamento",
+  "items": [
+   "Tirar da carta a Mv do alinhamento",
+   "Converter para Mmg com a declinação atualizada",
+   "Cruzar o alinhamento numa proa da agulha",
+   "Ler a Mag no instante do enfiamento",
+   "Calcular Dag = Mmg − Mag"
+  ],
+  "explanation": "Repete-se em várias proas equidistantes e monta-se a tabela e a curva."
+ },
+ {
+  "id": "agulhas-d032",
+  "module": "agulhas",
+  "lesson": "agulhas-07-instrumentos",
+  "type": "tf",
+  "statement": "O desvio da agulha giroscópica varia conforme o rumo da embarcação.",
+  "answer": false,
+  "explanation": "O **Dgi é o mesmo em todos os rumos**. Quem varia com o rumo é o desvio da agulha magnética."
+ },
+ {
+  "id": "agulhas-d033",
+  "module": "agulhas",
+  "lesson": "agulhas-07-instrumentos",
+  "type": "tf",
+  "statement": "A linha de fé da agulha é alinhada com a linha proa-popa da embarcação.",
+  "answer": true,
+  "explanation": "É contra a linha de fé, gravada na cuba, que se lê o rumo."
+ },
+ {
+  "id": "agulhas-d034",
+  "module": "agulhas",
+  "lesson": "agulhas-07-instrumentos",
+  "type": "numeric",
+  "prompt": "Rgi = 270°, Dgi = 2° E. Rv?",
+  "answer": 272,
+  "tolerance": 0,
+  "unit": "°",
+  "pad": 3,
+  "explanation": "Rv = Rgi + Dgi = 270 + 2 = **272°**."
+ },
+ {
+  "id": "agulhas-d035",
+  "module": "agulhas",
+  "lesson": "agulhas-07-instrumentos",
+  "type": "match",
+  "prompt": "Associe a peça da agulha à função",
+  "pairs": [
+   [
+    "Bitácula",
+    "Pedestal com corretores"
+   ],
+   [
+    "Cardan",
+    "Mantém a cuba nivelada"
+   ],
+   [
+    "Linha de fé",
+    "Indica a proa"
+   ],
+   [
+    "Líquido da cuba",
+    "Amortece oscilações"
+   ]
+  ],
+  "explanation": "Rosa com ímãs sobre estilete, cuba com líquido em cardan, montada na bitácula."
+ },
+ {
+  "id": "agulhas-d036",
+  "module": "agulhas",
+  "lesson": "agulhas-08-odometro-prumo",
+  "type": "tf",
+  "statement": "O odômetro de superfície (hélice rebocado) mede a velocidade em relação ao fundo.",
+  "answer": false,
+  "explanation": "Superfície, Pitot, eletromagnético e velocímetro medem velocidade **na água**. No fundo: Doppler com referência no fundo e GNSS."
+ },
+ {
+  "id": "agulhas-d037",
+  "module": "agulhas",
+  "lesson": "agulhas-08-odometro-prumo",
+  "type": "tf",
+  "statement": "O prumo de mão tende a indicar profundidade maior que a real.",
+  "answer": true,
+  "explanation": "A catenária da linha e a leitura fora do a pique aumentam o comprimento lido."
+ },
+ {
+  "id": "agulhas-d038",
+  "module": "agulhas",
+  "lesson": "agulhas-08-odometro-prumo",
+  "type": "numeric",
+  "prompt": "Corrida da milha (1 M): ida em 5 min, volta em 7 min 30 s. Velocidade na água, em nós?",
+  "answer": 10,
+  "tolerance": 0,
+  "unit": "nós",
+  "explanation": "Ida: 1 / (5/60) = 12 nós. Volta: 1 / (7,5/60) = 8 nós. Média: (12 + 8) / 2 = **10 nós** (corrente de 2 nós)."
+ },
+ {
+  "id": "agulhas-d039",
+  "module": "agulhas",
+  "lesson": "agulhas-08-odometro-prumo",
+  "type": "match",
+  "prompt": "Associe a profundidade à marca na linha do prumo",
+  "pairs": [
+   [
+    "1 m",
+    "Tira de couro"
+   ],
+   [
+    "4 m",
+    "2 nós de merlim"
+   ],
+   [
+    "10 m",
+    "1 pinha e filele branco"
+   ],
+   [
+    "20 m",
+    "2 pinhas e filele azul"
+   ],
+   [
+    "30 m",
+    "3 pinhas, filele encarnado"
+   ]
+  ],
+  "explanation": "Couro nos ímpares, nós de merlim nos pares (2 m = 1 nó), pinhas e filele nas dezenas."
+ },
+ {
+  "id": "agulhas-d040",
+  "module": "agulhas",
+  "lesson": "agulhas-08-odometro-prumo",
+  "type": "order",
+  "prompt": "Ordene a sondagem com prumo de mão",
+  "items": [
+   "Reduzir a no máximo 3 nós",
+   "Lançar a chumbada para vante",
+   "Ler com a linha a pique",
+   "Examinar o sebo do cavado"
+  ],
+  "explanation": "O sebo traz amostra do fundo: areia, lama, conchas, ou nada (pedra)."
+ }
+]

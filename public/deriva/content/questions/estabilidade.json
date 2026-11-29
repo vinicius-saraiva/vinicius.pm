@@ -1,0 +1,747 @@
+[
+ {
+  "id": "estabilidade-q001",
+  "module": "estabilidade",
+  "lesson": "estabilidade-01-flutuabilidade",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Segundo o princípio de Arquimedes, o empuxo que sustenta uma embarcação é igual:",
+  "options": [
+   "À pressão atmosférica sobre o convés",
+   "Ao peso do volume de água deslocado pelo casco",
+   "Ao peso da embarcação somado ao da água do porão",
+   "Ao volume total do casco, incluindo a parte emersa",
+   "Ao peso do casco vazio, sem carga nem tripulação"
+  ],
+  "answer": 1,
+  "explanation": "O empuxo é igual ao peso do líquido deslocado pela parte submersa (carena). O volume emerso não desloca água; ele é a reserva de flutuabilidade. O empuxo iguala o peso da embarcação inteira, com carga e tripulação, e não só o do casco vazio.",
+  "tags": [
+   "arquimedes"
+  ]
+ },
+ {
+  "id": "estabilidade-q002",
+  "module": "estabilidade",
+  "lesson": "estabilidade-01-flutuabilidade",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "A distância vertical entre a linha d'água e o convés, medida na borda, chama-se:",
+  "options": [
+   "Calado",
+   "Compasso",
+   "Boca",
+   "Borda-livre",
+   "Pontal"
+  ],
+  "answer": 3,
+  "explanation": "Borda-livre vai da linha d'água ao convés. Calado vai da quilha à linha d'água; pontal é a altura do casco da quilha ao convés; compasso é a diferença entre os calados a ré e a vante. Boca é a largura máxima do casco.",
+  "tags": [
+   "borda-livre"
+  ]
+ },
+ {
+  "id": "estabilidade-q003",
+  "module": "estabilidade",
+  "lesson": "estabilidade-01-flutuabilidade",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Uma lancha tem volume de carena de 4,0 m³ no mar (densidade 1,025 t/m³). Seu deslocamento é:",
+  "options": [
+   "4,25 t",
+   "4,1 t",
+   "3,9 t",
+   "4,0 t",
+   "5,0 t"
+  ],
+  "answer": 1,
+  "explanation": "Δ = V × ρ = 4,0 × 1,025 = 4,1 t. 4,0 t seria usar a densidade da água doce; 3,9 t seria dividir pela densidade. 5,0 t soma volume e densidade em vez de multiplicar.",
+  "tags": [
+   "deslocamento",
+   "calculo"
+  ]
+ },
+ {
+  "id": "estabilidade-q004",
+  "module": "estabilidade",
+  "lesson": "estabilidade-01-flutuabilidade",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Uma embarcação passa do mar para um rio de água doce sem alterar sua carga. O que acontece com o calado?",
+  "options": [
+   "Diminui, porque a água doce é mais densa",
+   "Aumenta só se houver correnteza",
+   "Aumenta, porque a água doce é menos densa",
+   "Diminui, porque a água doce é menos densa",
+   "Não muda, porque o peso é o mesmo"
+  ],
+  "answer": 2,
+  "explanation": "Na água menos densa o barco precisa deslocar mais volume para gerar o mesmo empuxo, então afunda mais: o calado aumenta, cerca de 2,5% num casco de costado reto. A água doce é menos densa que a do mar (1,000 contra 1,025 t/m³), e não mais.",
+  "tags": [
+   "densidade",
+   "calado"
+  ]
+ },
+ {
+  "id": "estabilidade-q005",
+  "module": "estabilidade",
+  "lesson": "estabilidade-01-flutuabilidade",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Reserva de flutuabilidade é:",
+  "options": [
+   "O volume da carena abaixo da linha d'água",
+   "O volume estanque do casco acima da linha d'água",
+   "O volume de combustível de reserva a bordo",
+   "O peso máximo de carga indicado pelo fabricante",
+   "A diferença entre o calado máximo e o calado atual"
+  ],
+  "answer": 1,
+  "explanation": "É o volume estanque acima da linha d'água, que passa a trabalhar quando a embarcação recebe peso ou embarca água. A carena é o volume submerso. Reserva de flutuabilidade é um volume, não uma diferença de calados.",
+  "tags": [
+   "reserva-flutuabilidade"
+  ]
+ },
+ {
+  "id": "estabilidade-q006",
+  "module": "estabilidade",
+  "lesson": "estabilidade-02-pontos-gm",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "O ponto de aplicação do empuxo, centro geométrico do volume submerso, é o:",
+  "options": [
+   "Metacentro (M)",
+   "Centro de flutuação (F)",
+   "Centro de carena (B)",
+   "Ponto K (quilha)",
+   "Centro de gravidade (G)"
+  ],
+  "answer": 2,
+  "explanation": "B é o centro de carena, onde atua o empuxo. G é onde atua o peso; M é o metacentro; K é a quilha, referência das alturas. O centro de flutuação é o centro da área do plano de flutuação, não do volume submerso.",
+  "tags": [
+   "pontos"
+  ]
+ },
+ {
+  "id": "estabilidade-q007",
+  "module": "estabilidade",
+  "lesson": "estabilidade-02-pontos-gm",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Uma embarcação está em equilíbrio estável quando:",
+  "options": [
+   "O centro de gravidade (G) está acima do metacentro (M)",
+   "O KG é maior que o KM",
+   "O centro de carena (B) está acima de G",
+   "O metacentro (M) está acima do centro de gravidade (G)",
+   "G coincide com M"
+  ],
+  "answer": 3,
+  "explanation": "Com M acima de G (GM positivo), o binário peso-empuxo endireita o barco. G acima de M é equilíbrio instável; G em M é indiferente. A posição de B em relação a G não define a estabilidade: em muitos barcos B fica abaixo de G e eles são estáveis. KG maior que KM põe G acima de M: GM negativo, equilíbrio instável.",
+  "tags": [
+   "equilibrio",
+   "gm"
+  ]
+ },
+ {
+  "id": "estabilidade-q008",
+  "module": "estabilidade",
+  "lesson": "estabilidade-02-pontos-gm",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "A figura mostra uma embarcação adernada por uma onda. Pela posição de G e M, ela:",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><path d=\"M122.2 75.1 L116.1 96.3 L114.9 109 L118.3 121.9 L125.9 133.5 L137 142.7 L150.6 148.7 L165.3 150.8 L179.7 148.9 L192.3 143.1 L201.9 134 L207.7 122.5 L213.7 101.3 Z\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.8\"/><line x1=\"83.5\" y1=\"116\" x2=\"236.5\" y2=\"116\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.4\"/><line x1=\"150.6\" y1=\"148.7\" x2=\"172.7\" y2=\"71.9\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"150.6\" cy=\"148.7\" r=\"3.2\" fill=\"var(--fig-ink)\"/><text x=\"158.6\" y=\"160.7\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">K</text><circle cx=\"178.7\" cy=\"50.6\" r=\"3.2\" fill=\"var(--fig-red)\"/><text x=\"168.7\" y=\"54.6\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\" font-weight=\"700\">G</text><circle cx=\"171.2\" cy=\"129.6\" r=\"3.2\" fill=\"var(--fig-green)\"/><text x=\"179.2\" y=\"133.6\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">B</text><circle cx=\"171.2\" cy=\"76.8\" r=\"3.2\" fill=\"var(--fig-accent)\"/><text x=\"179.2\" y=\"76.8\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">M</text><line x1=\"171.2\" y1=\"129.6\" x2=\"171.2\" y2=\"76.8\" fill=\"none\" stroke=\"var(--fig-green)\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><line x1=\"178.7\" y1=\"50.6\" x2=\"171.2\" y2=\"50.6\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"2\"/><circle cx=\"171.2\" cy=\"50.6\" r=\"2.6\" fill=\"var(--fig-ink)\"/><text x=\"177.2\" y=\"44.6\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">Z</text><text x=\"160\" y=\"174\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">embarcação adernada por uma onda</text></svg>",
+   "alt": "Casco adernado com o centro de gravidade G acima do metacentro M; B deslocado para o bordo baixo."
+  },
+  "options": [
+   "Voltará à posição direita porque o empuxo ficou maior que o peso",
+   "Está em equilíbrio estável e voltará à posição direita",
+   "Está em equilíbrio instável e tende a continuar adernando",
+   "Voltará à posição direita porque B foi para o bordo baixo",
+   "Está em equilíbrio indiferente"
+  ],
+  "answer": 2,
+  "explanation": "G está acima de M (GM negativo): o braço entre peso e empuxo empurra para o lado da inclinação, e o barco continua adernando. B ter ido para o bordo baixo não basta; o que decide é M estar acima ou abaixo de G. Empuxo e peso continuam iguais em valor; o que decide é o sentido do binário, que aqui aumenta a inclinação.",
+  "tags": [
+   "equilibrio",
+   "figura"
+  ]
+ },
+ {
+  "id": "estabilidade-q009",
+  "module": "estabilidade",
+  "lesson": "estabilidade-02-pontos-gm",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Para uma embarcação, KM = 1,30 m e KG = 0,95 m. A altura metacêntrica é:",
+  "options": [
+   "1,37 m, estável",
+   "−0,35 m, instável",
+   "0,35 m, instável",
+   "2,25 m, estável",
+   "0,35 m, estável"
+  ],
+  "answer": 4,
+  "explanation": "GM = KM − KG = 1,30 − 0,95 = 0,35 m. Positivo: M acima de G, equilíbrio estável. Somar as alturas ou inverter a subtração são erros de conta. 1,37 m divide KM por KG; GM é a diferença entre eles.",
+  "tags": [
+   "gm",
+   "calculo"
+  ]
+ },
+ {
+  "id": "estabilidade-q010",
+  "module": "estabilidade",
+  "lesson": "estabilidade-02-pontos-gm",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Quando uma embarcação aderna sem que nenhum peso mude de lugar:",
+  "options": [
+   "B e G se deslocam juntos para o bordo alto",
+   "O centro de carena B se desloca para o bordo que afunda, e G permanece no mesmo lugar",
+   "M desce até coincidir com B",
+   "G se desloca para o bordo que afunda, e B permanece fixo",
+   "B e G se deslocam juntos para o bordo que afunda"
+  ],
+  "answer": 1,
+  "explanation": "A forma da carena muda: entra mais volume do lado que afunda, e B vai para lá. G só se move se os pesos se moverem. G só se move se algum peso se mover; aqui só B corre para o bordo baixo.",
+  "tags": [
+   "pontos"
+  ]
+ },
+ {
+  "id": "estabilidade-q011",
+  "module": "estabilidade",
+  "lesson": "estabilidade-03-curva-gz",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "O braço de endireitamento GZ é:",
+  "options": [
+   "A distância vertical entre a quilha e G",
+   "A distância vertical entre B e M",
+   "A diferença entre o calado a ré e a vante",
+   "A distância vertical entre G e M",
+   "A distância horizontal entre as linhas de ação do peso (por G) e do empuxo (por B)"
+  ],
+  "answer": 4,
+  "explanation": "GZ é o braço do binário formado pelo peso em G e o empuxo em B, medido na horizontal. A distância vertical G a M é o GM; K a G é o KG; diferença de calados é o compasso. A distância vertical de B a M é o raio metacêntrico BM.",
+  "tags": [
+   "gz"
+  ]
+ },
+ {
+  "id": "estabilidade-q012",
+  "module": "estabilidade",
+  "lesson": "estabilidade-03-curva-gz",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Na curva de estabilidade estática, o ângulo em que o GZ volta a zero é o:",
+  "options": [
+   "Ângulo de GZ máximo",
+   "Ângulo de perda de estabilidade: além dele o barco emborca",
+   "Ângulo de alagamento, em que a água entra pelas aberturas",
+   "Ângulo de banda permanente",
+   "Ângulo em que a estabilidade é máxima"
+  ],
+  "answer": 1,
+  "explanation": "Quando GZ zera, deixa de haver momento de endireitamento; além desse ângulo o braço fica negativo e emborca o barco. O GZ máximo ocorre antes, num ângulo menor. O ângulo de alagamento depende de onde ficam as aberturas do casco, não do ponto em que o GZ zera.",
+  "tags": [
+   "curva-gz"
+  ]
+ },
+ {
+  "id": "estabilidade-q013",
+  "module": "estabilidade",
+  "lesson": "estabilidade-03-curva-gz",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Uma lancha tem GM = 0,60 m e deslocamento de 6 t. Para uma inclinação pequena de 10° (sen 10° ≈ 0,17), o momento de endireitamento é aproximadamente:",
+  "options": [
+   "3,6 t·m",
+   "0,1 t·m",
+   "1,0 t·m",
+   "6,0 t·m",
+   "0,6 t·m"
+  ],
+  "answer": 4,
+  "explanation": "GZ ≈ GM × sen θ = 0,60 × 0,17 ≈ 0,10 m. Momento = Δ × GZ = 6 × 0,10 ≈ 0,6 t·m. 3,6 seria Δ × GM sem o seno; 0,1 é só o GZ. 1,0 t·m multiplica o deslocamento pelo seno e esquece o GM.",
+  "tags": [
+   "gz",
+   "calculo"
+  ]
+ },
+ {
+  "id": "estabilidade-q014",
+  "module": "estabilidade",
+  "lesson": "estabilidade-03-curva-gz",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Comparado a um veleiro monocasco de quilha, um catamarã de cruzeiro tem:",
+  "options": [
+   "Estabilidade inicial menor e ângulo de perda maior",
+   "A mesma curva, porque a estabilidade depende só do peso",
+   "Estabilidade inicial muito maior, mas, se emborcar, tende a ficar estável de cabeça para baixo",
+   "Estabilidade inicial menor, mas se endireita sozinho depois de emborcar",
+   "Estabilidade de pesos, por ter quilha de lastro"
+  ],
+  "answer": 2,
+  "explanation": "O catamarã tem estabilidade de forma, enorme nos primeiros graus, com GZ máximo em ângulo pequeno; depois de emborcado é estável invertido. O veleiro de quilha tem estabilidade de pesos e se endireita de grandes ângulos. Catamarã emborcado não se endireita: fica estável de cabeça para baixo.",
+  "tags": [
+   "tipos-casco"
+  ]
+ },
+ {
+  "id": "estabilidade-q015",
+  "module": "estabilidade",
+  "lesson": "estabilidade-03-curva-gz",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Estabilidade de forma é a que resulta principalmente:",
+  "options": [
+   "Da boca larga do casco, que desloca muito o centro de carena ao adernar",
+   "Do lastro pesado na quilha, que baixa G",
+   "Do peso da tripulação sentada a barlavento",
+   "Da potência do motor",
+   "Da altura do mastro"
+  ],
+  "answer": 0,
+  "explanation": "A forma (boca, área de flutuação) faz B correr muito ao adernar. Lastro baixo dá estabilidade de pesos. Tripulação a barlavento é movimento de pesos, não forma do casco.",
+  "tags": [
+   "forma-pesos"
+  ]
+ },
+ {
+  "id": "estabilidade-q016",
+  "module": "estabilidade",
+  "lesson": "estabilidade-04-pesos",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Ao embarcar um peso, o centro de gravidade G da embarcação:",
+  "options": [
+   "Não se move, porque o deslocamento aumenta",
+   "Afasta-se do peso embarcado",
+   "Desloca-se na direção do centro de carena B",
+   "Sempre desce",
+   "Desloca-se na direção do peso embarcado"
+  ],
+  "answer": 4,
+  "explanation": "G é a média ponderada dos pesos: o peso novo o puxa na sua direção. Ao retirar um peso, G se afasta dele. G só desce se o peso embarcar abaixo de G. G vai na direção do peso embarcado, qualquer que seja a posição de B.",
+  "tags": [
+   "pesos"
+  ]
+ },
+ {
+  "id": "estabilidade-q017",
+  "module": "estabilidade",
+  "lesson": "estabilidade-04-pesos",
+  "difficulty": 3,
+  "weight": 3,
+  "stem": "Numa embarcação de deslocamento 4 t, um peso de 0,2 t é deslocado 1,5 m para bombordo. O deslocamento de G (GG') é:",
+  "options": [
+   "0,30 m para bombordo",
+   "0,13 m para bombordo",
+   "0,05 m para bombordo",
+   "0,075 m para boreste",
+   "0,075 m para bombordo"
+  ],
+  "answer": 4,
+  "explanation": "GG' = w × d / Δ = 0,2 × 1,5 / 4 = 0,075 m, no mesmo sentido do peso (bombordo). 0,30 m é w × d sem dividir por Δ. 0,05 m divide o peso pelo deslocamento e esquece a distância de 1,5 m.",
+  "tags": [
+   "gg",
+   "calculo"
+  ]
+ },
+ {
+  "id": "estabilidade-q018",
+  "module": "estabilidade",
+  "lesson": "estabilidade-04-pesos",
+  "difficulty": 3,
+  "weight": 3,
+  "stem": "Uma movimentação de pesos produziu GG' = 0,05 m para boreste numa embarcação com GM = 0,50 m. A banda resultante é de aproximadamente:",
+  "options": [
+   "6° para boreste",
+   "0,1° para boreste",
+   "6° para bombordo",
+   "10° para boreste",
+   "84° para boreste"
+  ],
+  "answer": 0,
+  "explanation": "tan θ = GG' / GM = 0,05 / 0,50 = 0,10; θ ≈ 5,7°, para o lado em que G se deslocou. 10° seria confundir 0,10 com graus. 84° inverte a razão (GM ÷ GG' = 10).",
+  "tags": [
+   "banda",
+   "calculo"
+  ]
+ },
+ {
+  "id": "estabilidade-q019",
+  "module": "estabilidade",
+  "lesson": "estabilidade-04-pesos",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Um bote de apoio é içado pela retranca aberta para o bordo. Para efeito de estabilidade, o peso do bote atua:",
+  "options": [
+   "No ponto de suspensão, na ponta da retranca",
+   "No centro de carena",
+   "No ponto onde o bote está, pendurado",
+   "No pé do mastro",
+   "No centro de gravidade da embarcação, sem efeito na estabilidade"
+  ],
+  "answer": 0,
+  "explanation": "Peso suspenso e livre para balançar age como se estivesse no ponto de suspensão: G sobe até lá e se desloca para o bordo, criando banda. Peso suspenso fora da linha de centro sobe e desloca G; não fica sem efeito.",
+  "tags": [
+   "peso-suspenso"
+  ]
+ },
+ {
+  "id": "estabilidade-q020",
+  "module": "estabilidade",
+  "lesson": "estabilidade-04-pesos",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "A diferença entre banda e adernamento é que:",
+  "options": [
+   "Banda ocorre só em veleiros e adernamento em lanchas",
+   "Banda é longitudinal e adernamento é transversal",
+   "Não há diferença; são sinônimos",
+   "Banda é inclinação permanente (pesos, água a bordo, GM negativo); adernamento é temporário (vento, onda, guinada)",
+   "Banda é causada pelo vento e pela onda; adernamento, por pesos mal distribuídos"
+  ],
+  "answer": 3,
+  "explanation": "Banda permanece enquanto a causa interna permanecer; o adernamento passa quando a força externa cessa. Inclinação longitudinal é compasso (trim). É o contrário: banda vem de causa interna e permanece; adernamento vem de força externa e passa.",
+  "tags": [
+   "banda"
+  ]
+ },
+ {
+  "id": "estabilidade-q021",
+  "module": "estabilidade",
+  "lesson": "estabilidade-04-pesos",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Numa embarcação com Δ = 4 t e KG = 1,00 m, embarcam-se 0,4 t de carga a 2,10 m acima da quilha. O novo KG é:",
+  "options": [
+   "3,10 m",
+   "1,55 m",
+   "1,21 m",
+   "1,10 m",
+   "1,00 m"
+  ],
+  "answer": 3,
+  "explanation": "KG novo = (4 × 1,00 + 0,4 × 2,10) / (4 + 0,4) = 4,84 / 4,4 = 1,10 m. G subiu 10 cm porque a carga ficou acima de G. 1,55 m é a média simples de 1,00 e 2,10, sem ponderar pelos pesos.",
+  "tags": [
+   "kg",
+   "calculo"
+  ]
+ },
+ {
+  "id": "estabilidade-q022",
+  "module": "estabilidade",
+  "lesson": "estabilidade-05-superficie-livre-avarias",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "O efeito de superfície livre de um tanque pela metade:",
+  "options": [
+   "Aumenta a estabilidade, por baixar G",
+   "Só afeta a estabilidade longitudinal",
+   "Equivale a uma subida virtual de G, reduzindo a estabilidade",
+   "Desaparece com mar agitado",
+   "Só ocorre em tanques completamente cheios"
+  ],
+  "answer": 2,
+  "explanation": "O líquido corre para o bordo baixo e o efeito é como se G subisse: GM diminui. Com mar agitado o efeito é ainda mais sentido. Tanque cheio não tem superfície que se mova; o efeito é dos tanques parcialmente cheios.",
+  "tags": [
+   "superficie-livre"
+  ]
+ },
+ {
+  "id": "estabilidade-q023",
+  "module": "estabilidade",
+  "lesson": "estabilidade-05-superficie-livre-avarias",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Para reduzir o efeito de superfície livre, deve-se:",
+  "options": [
+   "Transferir combustível de um bordo para o outro durante a viagem",
+   "Navegar sempre apopado",
+   "Manter todos os tanques pela metade para equilibrar",
+   "Manter os tanques cheios ou vazios e o porão seco",
+   "Abrir as interligações entre os tanques dos dois bordos"
+  ],
+  "answer": 3,
+  "explanation": "Tanque cheio ou vazio não tem superfície livre que se mova. Interligar tanques de bordos opostos aumenta a largura efetiva da superfície e piora o efeito. Transferir líquido entre bordos deixa os dois tanques pela metade, com superfície livre.",
+  "tags": [
+   "superficie-livre"
+  ]
+ },
+ {
+  "id": "estabilidade-q024",
+  "module": "estabilidade",
+  "lesson": "estabilidade-05-superficie-livre-avarias",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "O que mais influi na perda de estabilidade por superfície livre num tanque?",
+  "options": [
+   "A distância do tanque à proa",
+   "A quantidade de líquido no tanque",
+   "A largura da superfície do líquido",
+   "A altura do tanque",
+   "A cor do líquido"
+  ],
+  "answer": 2,
+  "explanation": "A perda depende do momento de inércia da superfície, proporcional à largura ao cubo. Por isso uma antepara longitudinal dividindo o tanque ao meio reduz o efeito a um quarto, mesmo com a mesma quantidade de líquido. A posição do tanque ao longo do casco não muda a perda transversal; o que pesa é a largura ao cubo.",
+  "tags": [
+   "superficie-livre"
+  ]
+ },
+ {
+  "id": "estabilidade-q025",
+  "module": "estabilidade",
+  "lesson": "estabilidade-05-superficie-livre-avarias",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Uma lancha embarcou água e o cockpit ficou cheio. A primeira preocupação deve ser:",
+  "options": [
+   "Passar a tripulação para a proa para compensar",
+   "Esgotar rapidamente, pois a água é peso alto e grande superfície livre",
+   "Fechar os embornais para impedir a entrada de mais água",
+   "Acelerar para que a água escoe pela proa",
+   "Encher os tanques de água doce para baixar G"
+  ],
+  "answer": 1,
+  "explanation": "Água no cockpit sobe G e cria superfície livre enorme, podendo zerar o GM; uma segunda onda pode emborcar. Esgote, reduza a marcha, aproe ao mar e mantenha os embornais livres. Os embornais devem ficar livres para a água escoar; fechados, mantêm o peso no cockpit.",
+  "tags": [
+   "agua-embarcada"
+  ]
+ },
+ {
+  "id": "estabilidade-q026",
+  "module": "estabilidade",
+  "lesson": "estabilidade-05-superficie-livre-avarias",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Ao detectar entrada de água por um passa-casco abaixo da linha d'água, a sequência correta é:",
+  "options": [
+   "Fechar a válvula ou tamponar com bujão, esgotar com as bombas e pedir ajuda cedo se a água não ceder",
+   "Esgotar com as bombas e procurar a origem só se a água continuar subindo",
+   "Abandonar a embarcação imediatamente",
+   "Ligar a bomba e aguardar, sem procurar a origem",
+   "Aumentar a velocidade para levantar a proa"
+  ],
+  "answer": 0,
+  "explanation": "Primeiro estanca-se a entrada (válvula, bujão cônico, panos), depois esgota-se e, se necessário, pede-se socorro pelo VHF enquanto há energia. Bomba sem estancar só adia o problema. Primeiro se estanca a entrada; bombear antes de procurar a origem gasta tempo e energia.",
+  "tags": [
+   "alagamento"
+  ]
+ },
+ {
+  "id": "estabilidade-q027",
+  "module": "estabilidade",
+  "lesson": "estabilidade-06-movimentos-carregamento",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "O movimento de rotação da embarcação em torno do eixo longitudinal, de bordo a bordo, chama-se:",
+  "options": [
+   "Balanço",
+   "Guinada",
+   "Arfagem",
+   "Afundamento",
+   "Deriva"
+  ],
+  "answer": 0,
+  "explanation": "Balanço é a rotação em torno do eixo longitudinal (roll). Arfagem ou caturro é em torno do eixo transversal (pitch); guinada, em torno do vertical (yaw); afundamento é o movimento vertical (heave). Deriva é deslocamento lateral, sem rotação.",
+  "tags": [
+   "movimentos"
+  ]
+ },
+ {
+  "id": "estabilidade-q028",
+  "module": "estabilidade",
+  "lesson": "estabilidade-06-movimentos-carregamento",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "O movimento em que a proa e a popa sobem e descem alternadamente chama-se:",
+  "options": [
+   "Arfagem (caturro)",
+   "Afundamento",
+   "Guinada",
+   "Deriva",
+   "Balanço"
+  ],
+  "answer": 0,
+  "explanation": "Arfagem ou caturro é a rotação em torno do eixo transversal. Deriva é deslocamento lateral. Afundamento é o sobe-e-desce do barco inteiro, sem rotação.",
+  "tags": [
+   "movimentos"
+  ]
+ },
+ {
+  "id": "estabilidade-q029",
+  "module": "estabilidade",
+  "lesson": "estabilidade-06-movimentos-carregamento",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Uma embarcação 'dura' (rígida) caracteriza-se por:",
+  "options": [
+   "GM grande e balanço rápido, curto e seco",
+   "GM pequeno e balanço rápido, curto e seco",
+   "GM negativo e banda permanente",
+   "GM pequeno e balanço lento",
+   "Calado grande e borda-livre pequena"
+  ],
+  "answer": 0,
+  "explanation": "GM grande dá momento de endireitamento forte e período de balanço curto: balanço rápido e desconfortável. GM pequeno dá a embarcação 'mole', de balanço lento. GM pequeno dá balanço lento: essa é a embarcação mole, não a dura.",
+  "tags": [
+   "duro-mole"
+  ]
+ },
+ {
+  "id": "estabilidade-q030",
+  "module": "estabilidade",
+  "lesson": "estabilidade-06-movimentos-carregamento",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Durante a viagem, o comandante percebe que o balanço da lancha ficou cada vez mais lento e que ela demora a voltar. A interpretação mais provável é:",
+  "options": [
+   "A embarcação ficou mais dura, por peso subindo ao tijupá",
+   "O motor está perdendo potência",
+   "É sincronismo com as ondas, sem relação com a estabilidade",
+   "A estabilidade está aumentando, pelo consumo de combustível",
+   "A estabilidade (GM) está diminuindo, por água a bordo, superfície livre ou peso alto"
+  ],
+  "answer": 4,
+  "explanation": "Período de balanço cresce quando o GM diminui. Água no porão, superfície livre ou peso subindo são as causas comuns. Investigue e esgote antes que GM chegue a zero. Peso alto reduz o GM e deixa a embarcação mole, de balanço lento, e não dura.",
+  "tags": [
+   "duro-mole",
+   "periodo-balanco"
+  ]
+ },
+ {
+  "id": "estabilidade-q031",
+  "module": "estabilidade",
+  "lesson": "estabilidade-06-movimentos-carregamento",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "O balanço da embarcação aumenta muito porque o período de encontro com as ondas coincide com o seu período natural de balanço. A providência adequada é:",
+  "options": [
+   "Encher os tanques pela metade",
+   "Alterar o rumo ou a velocidade",
+   "Manter rumo e velocidade para não perder o governo",
+   "Içar o bote de apoio pela retranca para fazer contrapeso",
+   "Passar a tripulação para o tijupá"
+  ],
+  "answer": 1,
+  "explanation": "É o balanço sincrônico (ressonância). Mudando rumo ou velocidade, muda o período de encontro com as ondas e a ressonância desaparece. Tanques pela metade e peso alto só pioram. Peso suspenso pela retranca sobe G e cria banda; não desfaz a ressonância.",
+  "tags": [
+   "sincronismo"
+  ]
+ },
+ {
+  "id": "estabilidade-q032",
+  "module": "estabilidade",
+  "lesson": "estabilidade-06-movimentos-carregamento",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Pelo teste simplificado da MCA britânica para pequenos barcos de pesca, uma embarcação com 2,5 m de boca e período de balanço de 3,4 s:",
+  "options": [
+   "É considerada 'dura' e aprovada",
+   "É aprovada, pois o critério admite período até o dobro da boca",
+   "É considerada 'mole' e precisa melhorar a estabilidade",
+   "Não pode ser avaliada, pois o teste usa o calado",
+   "Está em equilíbrio indiferente"
+  ],
+  "answer": 2,
+  "explanation": "O critério é período em segundos menor ou igual à boca em metros. 3,4 s > 2,5 m: embarcação 'mole', pede retirada ou rebaixamento de pesos altos. O critério é período em segundos até o valor da boca em metros, não até o dobro.",
+  "tags": [
+   "periodo-balanco",
+   "calculo"
+  ]
+ },
+ {
+  "id": "estabilidade-q033",
+  "module": "estabilidade",
+  "lesson": "estabilidade-06-movimentos-carregamento",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Ao carregar uma lancha pequena, a regra correta é:",
+  "options": [
+   "Pesos altos para melhorar a visibilidade",
+   "Pesos baixos, mas todos num mesmo bordo para facilitar o embarque",
+   "Toda a carga na proa para a lancha planar mais cedo",
+   "Pesos baixos e centrados, respeitando lotação e carga máxima",
+   "Pessoas em pé para distribuir melhor o peso"
+  ],
+  "answer": 3,
+  "explanation": "Pesos baixos e no centro mantêm G baixo e evitam banda e compasso excessivos. Peso alto reduz GM; peso concentrado na proa prejudica o governo; pessoas em pé sobem G. Peso concentrado num bordo cria banda; o certo é baixo e centrado.",
+  "tags": [
+   "carregamento"
+  ]
+ },
+ {
+  "id": "estabilidade-q034",
+  "module": "estabilidade",
+  "lesson": "estabilidade-03-curva-gz",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Na curva de estabilidade estática mostrada, o ponto em que a curva corta o eixo horizontal, perto de 75°, representa:",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"44\" y1=\"150\" x2=\"304\" y2=\"150\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><line x1=\"44\" y1=\"150\" x2=\"44\" y2=\"30\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><line x1=\"44\" y1=\"150\" x2=\"44\" y2=\"154\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><text x=\"44\" y=\"166\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">0°</text><line x1=\"130.7\" y1=\"150\" x2=\"130.7\" y2=\"154\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><text x=\"130.7\" y=\"166\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">30°</text><line x1=\"217.3\" y1=\"150\" x2=\"217.3\" y2=\"154\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><text x=\"217.3\" y=\"166\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">60°</text><line x1=\"304\" y1=\"150\" x2=\"304\" y2=\"154\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><text x=\"304\" y=\"166\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">90°</text><text x=\"40\" y=\"34\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">GZ</text><text x=\"304\" y=\"180\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-muted)\">ângulo de inclinação</text><path d=\"M44 150 L49.8 142.3 L55.6 134.6 L61.3 127.1 L67.1 119.7 L72.9 112.4 L78.7 105.4 L84.4 98.7 L90.2 92.3 L96 86.2 L101.8 80.6 L107.6 75.3 L113.3 70.6 L119.1 66.3 L124.9 62.5 L130.7 59.3 L136.4 56.6 L142.2 54.5 L148 53 L153.8 52.1 L159.6 51.8 L165.3 52.2 L171.1 53.4 L176.9 55.4 L182.7 58.1 L188.4 61.5 L194.2 65.7 L200 70.6 L205.8 76.1 L211.6 82.2 L217.3 88.8 L223.1 95.9 L228.9 103.5 L234.7 111.4 L240.4 119.7 L246.2 128.2 L252 136.8 L257.8 145.6 L263.6 154.4 L269.3 163.2 L275.1 171.8\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"2.4\"/><line x1=\"159.6\" y1=\"51.8\" x2=\"159.6\" y2=\"150\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><circle cx=\"260.7\" cy=\"150\" r=\"3.5\" fill=\"var(--fig-ink)\"/><line x1=\"49.8\" y1=\"146\" x2=\"251.9\" y2=\"146\" fill=\"none\" stroke=\"var(--fig-muted)\" stroke-width=\"1\"/><polygon points=\"254.9,146 250.6,148.5 250.6,143.5\" fill=\"var(--fig-muted)\"/></svg>",
+   "alt": "Curva de GZ em função do ângulo, com máximo perto de 40 graus e cruzando o eixo perto de 75 graus."
+  },
+  "options": [
+   "A altura metacêntrica",
+   "O ângulo de banda permanente",
+   "O ângulo de equilíbrio estável",
+   "O ângulo de perda de estabilidade",
+   "O GZ máximo"
+  ],
+  "answer": 3,
+  "explanation": "Onde GZ volta a zero termina a faixa positiva de estabilidade: é o ângulo de perda (de anulação). O GZ máximo é o topo da curva, perto de 40°. Ali o GZ zera, mas o equilíbrio é instável: qualquer inclinação a mais emborca o barco; equilíbrio estável é a posição direita, a 0°.",
+  "tags": [
+   "curva-gz",
+   "figura"
+  ]
+ },
+ {
+  "id": "estabilidade-q035",
+  "module": "estabilidade",
+  "lesson": "estabilidade-04-pesos",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Ao desembarcar um peso que estava no fundo do porão, abaixo do centro de gravidade G, o ponto G:",
+  "options": [
+   "Desce, aproximando-se do peso retirado",
+   "Não se altera",
+   "Desloca-se para a proa",
+   "Sobe, e a estabilidade inicial aumenta",
+   "Sobe, afastando-se do peso retirado"
+  ],
+  "answer": 4,
+  "explanation": "Regra do movimento de G: ele se move **para longe do peso retirado**. Retirar peso de baixo faz **G subir**, o que reduz GM e a estabilidade inicial. G só não se altera se o peso estiver exatamente sobre ele. G sobe, mas isso reduz o GM; dizer que a estabilidade aumenta inverte o efeito.",
+  "tags": [
+   "centro-de-gravidade",
+   "pesos",
+   "calibracao"
+  ]
+ },
+ {
+  "id": "estabilidade-q036",
+  "module": "estabilidade",
+  "lesson": "estabilidade-04-pesos",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Desembarca-se um peso que estava junto ao costado de boreste. O centro de gravidade G se move:",
+  "options": [
+   "Para bombordo, e a embarcação tende a adernar para bombordo",
+   "Para boreste, e a embarcação tende a adernar para boreste",
+   "Para cima, sem tendência de banda",
+   "Para bombordo, e a embarcação tende a adernar para boreste",
+   "Para baixo, e a embarcação fica mais dura"
+  ],
+  "answer": 0,
+  "explanation": "G se afasta do peso retirado: tirando peso de boreste, **G vai para bombordo**, sai da linha de centro e a embarcação toma **banda para bombordo**. É o mesmo raciocínio de embarcar peso a bombordo. Com G a bombordo, a banda é para bombordo, o lado para onde G foi.",
+  "tags": [
+   "centro-de-gravidade",
+   "pesos",
+   "banda",
+   "calibracao"
+  ]
+ }
+]

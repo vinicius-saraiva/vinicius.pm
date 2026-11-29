@@ -1,0 +1,618 @@
+{
+  "facts": [
+    {
+      "label": "Formato",
+      "value": "Prova única, eletrônica ou escrita, com 40 questões de múltipla escolha de pesos diferentes",
+      "note": "Quatro das 40 questões usam a carta náutica. O valor de cada questão vem indicado na prova.",
+      "source": {
+        "title": "NORMAM-211/DPC (ed. 2023), Anexo 5-A, item 2, alínea c"
+      }
+    },
+    {
+      "label": "Alternativas",
+      "value": "5 por questão (A a E)",
+      "note": "Em todas as provas e simulados de escolas consultados, inclusive a prova oficial de Capitão-Amador do CIAGA. Um chute acerta 20%.",
+      "source": {
+        "title": "Levantamento em docs/calibracao-prova.md (fontes 2, 5, 6, 7 e 9)"
+      }
+    },
+    {
+      "label": "Questões com carta náutica",
+      "value": "4 de 40",
+      "note": "São as 4 primeiras e valem cerca de 46% da nota (relato de escolas). Treine carta em toda sessão.",
+      "source": {
+        "title": "NORMAM-211/DPC (ed. 2023), Anexo 5-A, item 2, alínea c"
+      }
+    },
+    {
+      "label": "Carta usada na prova",
+      "value": "Relatos indicam a Carta Especial para Instrução nº 13006 da DHN (Rio de Janeiro a Cabo Frio)",
+      "note": "Citada em apostila de escola; não confirmada em fonte oficial. As questões costumam pedir leitura da carta (coordenadas, símbolos, profundidade com maré e calado, característica e setor de luz) além de rumo, distância e tempo. Treine também na carta de papel, com seus instrumentos. Confirme na CPRJ qual carta é usada e se ela é fornecida.",
+      "source": {
+        "title": "Portal do Amador, apostila de Mestre-Amador (amostra); ver docs/calibracao-prova.md",
+        "url": "https://portaldoamador.com.br/downloads/msademo.pdf"
+      }
+    },
+    {
+      "label": "Nota e aprovação",
+      "value": "Máximo 10 pontos; aprovado com pelo menos 5,0 (50%)",
+      "note": "Como as questões têm pesos diferentes, 20 acertos não garantem 5,0. Acertar as questões de carta e de cálculo faz diferença.",
+      "source": {
+        "title": "NORMAM-211/DPC (ed. 2023), Anexo 5-A, item 2, alínea d"
+      }
+    },
+    {
+      "label": "Valor de cada questão",
+      "value": "Carta: 1,15 ponto cada. Demais: 0,15 ponto cada",
+      "note": "Relatado por duas fontes independentes; não consta da norma. 4 × 1,15 + 36 × 0,15 = 10,0. As 4 questões de carta valem 46% da nota: acertando as 4, bastam 3 das outras 36; errando as 4, é preciso acertar 34. Confirme os valores no caderno de prova.",
+      "source": {
+        "title": "eNauti, prova de Mestre-Amador resolvida (2023), e material do instrutor Tenente Flávio; ver docs/calibracao-prova.md",
+        "url": "https://enauti.com/wp-content/uploads/2023/12/Simulado-3-pagina-eNauti.pdf"
+      }
+    },
+    {
+      "label": "Duração",
+      "value": "Até 3 horas",
+      "note": "Texto da norma: \"40 questões de múltipla escolha, sendo quatro com utilização de carta náutica, com a duração máxima de três horas\". Arrais-Amador tem 2 h e Capitão-Amador 4 h, daí a confusão em algumas páginas. Confirme na sua Capitania se a edição vigente mudou.",
+      "source": {
+        "title": "NORMAM-211/DPC (ed. 2023), Anexo 5-A, item 2"
+      }
+    },
+    {
+      "label": "Pré-requisito",
+      "value": "Ser habilitado como Arrais-Amador (CHA de Arrais-Amador)",
+      "note": "Idade mínima geral de 18 anos para as categorias de amador. Não há exigência de curso ou atestado de treinamento para o Mestre (essa exigência é do Arrais e do Motonauta).",
+      "source": {
+        "title": "NORMAM-211/DPC (ed. 2023), Anexo 5-A, item 2, alínea a"
+      }
+    },
+    {
+      "label": "O que a habilitação permite",
+      "value": "Conduzir embarcações de esporte e/ou recreio entre portos nacionais e estrangeiros nos limites da navegação costeira, exceto moto aquática",
+      "note": "Navegação costeira: dentro do limite da visibilidade da costa, não excedendo 20 milhas náuticas.",
+      "source": {
+        "title": "NORMAM-211/DPC (ed. 2023), Capítulo 5, categorias de amadores"
+      }
+    },
+    {
+      "label": "Programa",
+      "value": "16 itens do Anexo 5-A, item 2.1, todos de navegação costeira",
+      "note": "Veja a lista completa na Biblioteca e nos módulos da plataforma.",
+      "source": {
+        "title": "Portal do Amador — Programa para o exame de amadores (reproduz o Anexo 5-A, item 2.1)",
+        "url": "https://www.portaldoamador.com.br/amd_exames"
+      }
+    },
+    {
+      "label": "Material permitido na prova",
+      "value": "Caneta esferográfica azul ou preta; lápis ou lapiseira, régua, par de esquadros ou régua paralela, transferidor, compasso e borracha",
+      "note": "Lista da própria norma (Anexo 5-A, item 2, alínea e). Calculadora não está na lista: treine contas de cabeça e no papel.",
+      "source": {
+        "title": "NORMAM-211/DPC (ed. 2023), Anexo 5-A, item 2"
+      }
+    },
+    {
+      "label": "O que levar no dia",
+      "value": "Protocolo da inscrição, documento oficial de identificação, caneta e o material de desenho",
+      "note": "Exigido pela norma (Anexo 5-A, item 2, alínea e). Confirme na CPRJ se a carta é fornecida no local.",
+      "source": {
+        "title": "NORMAM-211/DPC (ed. 2023), Anexo 5-A, item 2"
+      }
+    },
+    {
+      "label": "Inscrição em geral",
+      "value": "Presencial na Capitania, Delegacia ou Agência, com GRU paga e agendamento eletrônico de atendimento",
+      "note": "Não se envia documentação pela internet ou correio. GRU emitida pelo site da DPC; agendamento pelo sistema SISAP da DPC com login gov.br (sistemas.dpc.mar.mil.br/sisap/agendamento).",
+      "source": {
+        "title": "Portal do Amador — Dúvidas frequentes, itens 3, 4, 10, 12, 14 e 15 (cita a NORMAM-211/DPC)",
+        "url": "https://www.portaldoamador.com.br/duvidas_frequentes"
+      }
+    },
+    {
+      "label": "Documentos usuais",
+      "value": "Requerimento, documento de identidade, CPF, CHA de Arrais-Amador e comprovante de pagamento da GRU",
+      "note": "Lista de outras Capitanias e do texto da norma; o comprovante do agendamento da CPRJ informa a lista exata. A CPRJ não tira cópias: leve as fotocópias.",
+      "source": {
+        "title": "CPRJ — Carta de Serviços ao Usuário 2024 (via resultado de busca; PDF não abriu deste ambiente)",
+        "url": "https://assets.marinha.mil.br/cprj/cprj/sites/www.marinha.mil.br.cprj/files/CARTA-DE-SERVICOS-AO-USUARIO-2024-Ver_05SET.pdf"
+      }
+    },
+    {
+      "label": "Taxa (GRU)",
+      "value": "Não confirmada para a CPRJ",
+      "note": "Fontes de outras Capitanias e sites citam valores diferentes (R$ 49,00 e R$ 60,32 em 2026). Gere a GRU no site da DPC no dia e confira o valor ali.",
+      "source": {
+        "title": "Portal do Amador — Dúvidas frequentes, itens 3, 4, 10, 12, 14 e 15 (cita a NORMAM-211/DPC)",
+        "url": "https://www.portaldoamador.com.br/duvidas_frequentes"
+      }
+    },
+    {
+      "label": "Reprovação ou falta",
+      "value": "Novo exame após 5 dias da última prova, com nova inscrição e nova GRU",
+      "note": "A GRU paga não é reaproveitada.",
+      "source": {
+        "title": "Portal do Amador — Dúvidas frequentes, itens 3, 4, 10, 12, 14 e 15 (cita a NORMAM-211/DPC)",
+        "url": "https://www.portaldoamador.com.br/duvidas_frequentes"
+      }
+    },
+    {
+      "label": "Validade da CHA",
+      "value": "10 anos a partir da emissão (5 anos para quem tem 65 anos ou mais)",
+      "note": "Na renovação pede-se atestado médico de bom estado psicofísico emitido há menos de um ano, dispensado com CNH válida.",
+      "source": {
+        "title": "Portal do Amador — Dúvidas frequentes, itens 3, 4, 10, 12, 14 e 15 (cita a NORMAM-211/DPC)",
+        "url": "https://www.portaldoamador.com.br/duvidas_frequentes"
+      }
+    },
+    {
+      "label": "Datas",
+      "value": "Definidas pela Capitania, Delegacia ou Agência (sem calendário nacional para o Mestre)",
+      "note": "Só o Capitão-Amador tem prova semestral com edital. O Mestre-Amador é agendado localmente.",
+      "source": {
+        "title": "Portal do Amador — Programa para o exame de amadores (reproduz o Anexo 5-A, item 2.1)",
+        "url": "https://www.portaldoamador.com.br/amd_exames"
+      }
+    },
+    {
+      "label": "CPRJ — onde fica",
+      "value": "Capitania dos Portos do Rio de Janeiro, Av. Alfred Agache, s/nº, Centro, Rio de Janeiro (RJ)",
+      "note": "CPRJ, dado de documento da própria CPRJ de 2026. Confirme na CPRJ o setor e a sala da prova no comprovante de inscrição.",
+      "source": {
+        "title": "CPRJ — Edital 08 PS CFAQ 2026, Anexo I (traz o endereço da CPRJ; via resultado de busca)",
+        "url": "https://assets.marinha.mil.br/cprj/sites/www.marinha.mil.br.cprj/files/Anexo%20I%20-%20Calend%C3%A1rio%20de%20eventos.pdf"
+      }
+    },
+    {
+      "label": "CPRJ — agendamento",
+      "value": "Agendamento eletrônico: escolher a Capitania dos Portos do Rio de Janeiro, filtrar por 'AMADOR' e escolher serviço, dia e hora",
+      "note": "CPRJ, documento sem data. O comprovante do agendamento traz a documentação exigida e deve ser impresso ou salvo.",
+      "source": {
+        "title": "CPRJ — Descrição das opções do Agendamento Eletrônico (via resultado de busca)",
+        "url": "https://www.marinha.mil.br/cprj/sites/www.marinha.mil.br.cprj/files/como_agendar.pdf"
+      }
+    },
+    {
+      "label": "CPRJ — dia e hora da prova escrita",
+      "value": "Terças-feiras, das 9h às 11h, na própria Capitania (data marcada no ato da inscrição)",
+      "note": "CPRJ, Carta de Serviços ao Usuário (2024). O trecho citado fala da prova de amador em geral; a janela de 2 h pode não valer para as 3 h do Mestre. Confirme na CPRJ.",
+      "source": {
+        "title": "CPRJ — Carta de Serviços ao Usuário 2024 (via resultado de busca; PDF não abriu deste ambiente)",
+        "url": "https://assets.marinha.mil.br/cprj/cprj/sites/www.marinha.mil.br.cprj/files/CARTA-DE-SERVICOS-AO-USUARIO-2024-Ver_05SET.pdf"
+      }
+    },
+    {
+      "label": "CPRJ — atendimento sem agendamento (Capitão-Amador)",
+      "value": "Inscrições presenciais no Grupo de Atendimento ao Público, 2ª a 5ª das 08h20 às 14h e 6ª das 08h20 às 11h",
+      "note": "CPRJ, editais de Capitão-Amador 2025/2026. Serve de referência do horário do GAP; para o Mestre-Amador vale o agendamento. Confirme na CPRJ.",
+      "source": {
+        "title": "CPRJ — Edital do Exame de Capitão-Amador I/2026 (via resultado de busca)",
+        "url": "https://assets.marinha.mil.br/cprj/sites/www.marinha.mil.br.cprj/files/CPA%20I-2026%20EDITAL.pdf"
+      }
+    },
+    {
+      "label": "CPRJ — formato eletrônico",
+      "value": "Confirme na CPRJ",
+      "note": "A NORMAM-211 admite prova eletrônica ou escrita; não encontramos fonte que diga qual a CPRJ aplica hoje ao Mestre-Amador.",
+      "source": {
+        "title": "CPRJ — Categoria de Amadores (via resultado de busca)",
+        "url": "https://www.marinha.mil.br/cprj/catamadores"
+      }
+    },
+    {
+      "label": "Resultado e emissão da CHA",
+      "value": "Confirme na CPRJ",
+      "note": "As provas são corrigidas pela Capitania e o resultado é informado ao candidato; a CPRJ publica listas de resultado de amadores no seu site. Prazo e forma de retirada da nova CHA não foram confirmados.",
+      "source": {
+        "title": "CPRJ — Categoria de Amadores (via resultado de busca)",
+        "url": "https://www.marinha.mil.br/cprj/catamadores"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "prova-estrutura",
+      "title": "Como a prova é feita e onde estão os pontos",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "São **40 questões de múltipla escolha com pesos diferentes**, nota máxima 10 e aprovação com **5,0**. Quatro questões exigem trabalhar na **carta náutica**. O peso de cada questão vem impresso na prova: leia antes de começar."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Bloco",
+            "Itens do programa",
+            "O que cobra"
+          ],
+          "rows": [
+            [
+              "Carta e navegação",
+              "1, 2, 3, 7, 12",
+              "Símbolos, conversões de rumo, marcações, estima, corrente, problemas na carta"
+            ],
+            [
+              "Marés",
+              "6",
+              "Tábua das Marés, altura num instante, nível de redução"
+            ],
+            [
+              "Eletrônica",
+              "4, 9, 10, 14",
+              "GNSS, radar, ecobatímetro, AIS e EPIRB"
+            ],
+            [
+              "Sinalização e regras",
+              "8, 16",
+              "IALA B, características de luzes, RIPEAM"
+            ],
+            [
+              "Meteorologia",
+              "11",
+              "Cartas sinóticas, frentes, nevoeiros, ventos da costa"
+            ],
+            [
+              "Segurança",
+              "5, 13, 15",
+              "Estabilidade, VHF e socorro, sobrevivência"
+            ]
+          ],
+          "caption": "Agrupamento do programa do Anexo 5-A, item 2.1"
+        },
+        {
+          "type": "callout",
+          "variant": "prova",
+          "title": "Onde se ganha a prova",
+          "text": "Navegação (carta, agulhas, costeira) é mais da metade do programa e concentra as questões de cálculo, que tendem a valer mais. Quem domina conversão de rumos e carta chega perto dos 5,0 só com esse bloco."
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "title": "Duração",
+          "text": "A NORMAM-211 fala em até 3 h (segundo o Portal do Amador), mas Capitanias ainda citam 2 h. Treine simulados completos em **2 h** e confirme na CPRJ."
+        }
+      ]
+    },
+    {
+      "id": "metodo",
+      "title": "Método de estudo nesta plataforma",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "**Sessão de hoje todo dia**: revisões vencidas, uma lição nova e um problema de carta. Dez a vinte minutos bem feitos valem mais que duas horas no fim de semana.",
+            "**Recordação ativa**: depois de ler uma lição, feche e responda as questões sem consultar. Errar e corrigir fixa mais que reler.",
+            "**Repetição espaçada**: os flashcards voltam no dia em que você está para esquecer. Não pule as revisões.",
+            "**Intercalação**: no Feed, misture módulos. A prova mistura assuntos e você precisa reconhecer qual técnica usar.",
+            "**Carta em toda sessão**: um exercício no laboratório de carta por dia, com régua e compasso virtuais ou, melhor, numa carta de papel.",
+            "**Simulado semanal**: uma prova completa por semana, cronometrada, a partir da segunda semana.",
+            "**Caderno de erros**: para cada erro, anote a causa (sinal trocado, leitura de escala, regra confundida) e revise essa lista antes de cada simulado."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "dica",
+          "text": "Compre ou imprima uma carta de treinamento e uma régua paralela. A prova é no papel ou com carta fornecida, e a destreza com os instrumentos só vem fazendo."
+        }
+      ]
+    },
+    {
+      "id": "dia-da-prova",
+      "title": "Estratégia no dia da prova",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Leia o peso das questões e passe uma vez respondendo as fáceis de 1 ponto (fatos decorados).",
+            "Faça em seguida as questões de carta e cálculo: valem mais e exigem calma.",
+            "Em conversões, escreva a coluna Rv, Dmg, Rmg, Dag, Rag antes de calcular e confira o sinal (E soma, W subtrai no sentido Rag para Rv).",
+            "Na carta, meça distâncias sempre na escala de latitude, na altura do trecho medido.",
+            "Elimine alternativas absurdas: rumo fora de 000°–360°, distância incompatível com velocidade e tempo.",
+            "Não deixe nada em branco: não há desconto por erro.",
+            "Reserve os últimos 15 minutos para revisar as questões de maior peso."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "atencao",
+          "text": "Leve o material de desenho permitido (régua paralela ou esquadros, compasso, transferidor, lápis e borracha) e o comprovante de inscrição com documento de identidade. Calculadora não consta da lista que encontramos."
+        }
+      ]
+    },
+    {
+      "id": "armadilhas",
+      "title": "As armadilhas mais comuns por módulo",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Módulo",
+            "Armadilha",
+            "Como evitar"
+          ],
+          "rows": [
+            [
+              "Agulhas",
+              "Sinal da declinação e do desvio",
+              "E positivo e W negativo indo de agulha para verdadeiro; ao contrário de verdadeiro para agulha."
+            ],
+            [
+              "Agulhas",
+              "Usar o desvio da proa errada",
+              "O desvio depende da **proa**: em marcações, use o desvio do rumo do barco, não da marcação."
+            ],
+            [
+              "Carta",
+              "Declinação desatualizada",
+              "Atualize a declinação da rosa para o ano da navegação com a variação anual."
+            ],
+            [
+              "Carta",
+              "Medir milha na escala de longitude",
+              "Distância só na escala de latitude, na altura do trecho."
+            ],
+            [
+              "Costeira",
+              "Confundir rumo na superfície e no fundo",
+              "Corrente: o barco governa na superfície e anda no fundo."
+            ],
+            [
+              "Marés",
+              "Somar altura da maré à sondagem errada",
+              "Profundidade = sondagem da carta + altura da maré acima do nível de redução."
+            ],
+            [
+              "Balizamento",
+              "Pensar em IALA A",
+              "No Brasil, IALA B: encarnado a boreste de quem entra no porto."
+            ],
+            [
+              "RIPEAM",
+              "Vela sempre tem preferência",
+              "Não diante de quem está sem governo, com capacidade restrita de manobra ou ao ultrapassar."
+            ],
+            [
+              "Meteorologia",
+              "Giro do vento do hemisfério norte",
+              "No hemisfério sul, o vento gira no sentido horário em torno da baixa e anti-horário em torno da alta."
+            ],
+            [
+              "Estabilidade",
+              "Achar que peso alto estabiliza",
+              "Peso alto sobe G e reduz GM; superfície livre também reduz GM."
+            ],
+            [
+              "VHF",
+              "Canal de socorro",
+              "Socorro, urgência e segurança em voz pelo canal 16; DSC pelo canal 70."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "semana-final",
+      "title": "Checklist da semana anterior",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Confirmar na CPRJ data, hora, local, duração e documentos do comprovante de agendamento.",
+            "Pagar a GRU com antecedência e guardar o comprovante.",
+            "Separar documento de identidade, CHA de Arrais-Amador e cópias.",
+            "Conferir o material de desenho: régua paralela ou par de esquadros, compasso, transferidor, lápis, borracha, caneta azul ou preta.",
+            "Fazer dois simulados completos cronometrados e revisar o caderno de erros.",
+            "Revisar os flashcards de luzes, boias, sinais sonoros e abreviaturas da carta.",
+            "Refazer um problema de cada tipo no laboratório de carta.",
+            "Na véspera, revisão leve e dormir cedo; chegar 30 minutos antes."
+          ]
+        }
+      ]
+    }
+  ],
+  "plans": [
+    {
+      "id": "4-semanas",
+      "title": "4 semanas (intensivo, cerca de 10 h por semana)",
+      "weeks": [
+        {
+          "n": 1,
+          "focus": "Carta, agulhas e conversões; um exercício de carta por dia",
+          "lessons": [
+            "carta",
+            "agulhas",
+            "costeira"
+          ],
+          "hours": 10
+        },
+        {
+          "n": 2,
+          "focus": "Navegação costeira e marés; primeiro simulado",
+          "lessons": [
+            "costeira",
+            "mares",
+            "carta"
+          ],
+          "hours": 10
+        },
+        {
+          "n": 3,
+          "focus": "Balizamento, RIPEAM, eletrônica e meteorologia; carta diária",
+          "lessons": [
+            "balizamento",
+            "ripeam",
+            "eletronica",
+            "meteorologia",
+            "costeira"
+          ],
+          "hours": 10
+        },
+        {
+          "n": 4,
+          "focus": "Estabilidade, VHF, sobrevivência; dois simulados e caderno de erros",
+          "lessons": [
+            "estabilidade",
+            "comunicacoes",
+            "sobrevivencia",
+            "costeira",
+            "agulhas"
+          ],
+          "hours": 10
+        }
+      ]
+    },
+    {
+      "id": "6-semanas",
+      "title": "6 semanas (cerca de 6 a 7 h por semana)",
+      "weeks": [
+        {
+          "n": 1,
+          "focus": "Carta náutica e publicações; agulhas",
+          "lessons": [
+            "carta",
+            "agulhas"
+          ],
+          "hours": 6
+        },
+        {
+          "n": 2,
+          "focus": "Conversões e marcações; início da costeira",
+          "lessons": [
+            "agulhas",
+            "costeira",
+            "carta"
+          ],
+          "hours": 7
+        },
+        {
+          "n": 3,
+          "focus": "Navegação costeira e estimada; primeiro simulado",
+          "lessons": [
+            "costeira",
+            "mares"
+          ],
+          "hours": 7
+        },
+        {
+          "n": 4,
+          "focus": "Marés, balizamento e eletrônica; carta diária",
+          "lessons": [
+            "mares",
+            "balizamento",
+            "eletronica",
+            "costeira"
+          ],
+          "hours": 6
+        },
+        {
+          "n": 5,
+          "focus": "RIPEAM e meteorologia; simulado",
+          "lessons": [
+            "ripeam",
+            "meteorologia",
+            "costeira"
+          ],
+          "hours": 6
+        },
+        {
+          "n": 6,
+          "focus": "Estabilidade, VHF, sobrevivência; revisão geral e simulados",
+          "lessons": [
+            "estabilidade",
+            "comunicacoes",
+            "sobrevivencia",
+            "carta",
+            "agulhas",
+            "costeira"
+          ],
+          "hours": 7
+        }
+      ]
+    },
+    {
+      "id": "8-semanas",
+      "title": "8 semanas (cerca de 5 h por semana)",
+      "weeks": [
+        {
+          "n": 1,
+          "focus": "Carta náutica e Carta 12000",
+          "lessons": [
+            "carta"
+          ],
+          "hours": 5
+        },
+        {
+          "n": 2,
+          "focus": "Agulhas, declinação, desvio e conversões",
+          "lessons": [
+            "agulhas",
+            "carta"
+          ],
+          "hours": 5
+        },
+        {
+          "n": 3,
+          "focus": "Navegação costeira: marcações e posição",
+          "lessons": [
+            "costeira",
+            "agulhas"
+          ],
+          "hours": 5
+        },
+        {
+          "n": 4,
+          "focus": "Estima, corrente e vento; primeiro simulado",
+          "lessons": [
+            "costeira",
+            "mares"
+          ],
+          "hours": 5
+        },
+        {
+          "n": 5,
+          "focus": "Marés e balizamento; carta diária",
+          "lessons": [
+            "mares",
+            "balizamento",
+            "costeira"
+          ],
+          "hours": 5
+        },
+        {
+          "n": 6,
+          "focus": "RIPEAM e eletrônica; simulado",
+          "lessons": [
+            "ripeam",
+            "eletronica",
+            "costeira"
+          ],
+          "hours": 5
+        },
+        {
+          "n": 7,
+          "focus": "Meteorologia, estabilidade, VHF e sobrevivência",
+          "lessons": [
+            "meteorologia",
+            "estabilidade",
+            "comunicacoes",
+            "sobrevivencia",
+            "carta"
+          ],
+          "hours": 5
+        },
+        {
+          "n": 8,
+          "focus": "Revisão pelo caderno de erros e dois simulados",
+          "lessons": [
+            "carta",
+            "agulhas",
+            "costeira",
+            "ripeam",
+            "balizamento"
+          ],
+          "hours": 6
+        }
+      ]
+    }
+  ]
+}

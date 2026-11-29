@@ -1,0 +1,1056 @@
+[
+ {
+  "id": "meteorologia-q001",
+  "module": "meteorologia",
+  "lesson": "meteorologia-01-atmosfera-instrumentos",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Qual instrumento meteorológico registra continuamente a pressão atmosférica ao longo do tempo?",
+  "options": [
+   "Higrômetro",
+   "Anemoscópio",
+   "Barógrafo",
+   "Psicrômetro",
+   "Pluviômetro"
+  ],
+  "answer": 2,
+  "explanation": "O barógrafo é um barômetro aneroide que registra a pressão num tambor ou memória, mostrando a tendência. O psicrômetro mede umidade, o anemoscópio indica a direção do vento e o pluviômetro mede chuva acumulada. O higrômetro dá a umidade relativa por leitura direta, sem registrar pressão.",
+  "tags": [
+   "instrumentos"
+  ]
+ },
+ {
+  "id": "meteorologia-q002",
+  "module": "meteorologia",
+  "lesson": "meteorologia-01-atmosfera-instrumentos",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "O psicrômetro, formado por um termômetro de bulbo seco e outro de bulbo úmido, é usado para determinar:",
+  "options": [
+   "A altura da base das nuvens altas",
+   "A temperatura da água do mar",
+   "A umidade relativa e o ponto de orvalho",
+   "A velocidade do vento real",
+   "A pressão atmosférica corrigida"
+  ],
+  "answer": 2,
+  "explanation": "A diferença entre os bulbos seco e úmido, entrada numa tabela psicrométrica, dá a umidade relativa e o ponto de orvalho. Pressão se mede com barômetro, vento com anemômetro. A temperatura da água se mede com termômetro na água, não com o par de bulbos seco e úmido.",
+  "tags": [
+   "instrumentos",
+   "umidade"
+  ]
+ },
+ {
+  "id": "meteorologia-q003",
+  "module": "meteorologia",
+  "lesson": "meteorologia-01-atmosfera-instrumentos",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "A bordo, o barômetro marcava 1018 hPa às 09h00 e 1009 hPa às 12h00, no litoral de SC em julho. A interpretação correta é:",
+  "options": [
+   "Subida rápida: chegada de alta pressão e bom tempo",
+   "Queda muito rápida (9 hPa em 3 h): sistema intenso se aproximando, vento forte provável",
+   "Variação diurna normal da pressão, sem significado",
+   "Queda lenta, típica de brisa marítima",
+   "Queda rápida (faixa de 3,6 a 6,0 hPa em 3 h), sem risco de vento forte"
+  ],
+  "answer": 1,
+  "explanation": "1009 − 1018 = −9 hPa em 3 h, acima dos 6 hPa em 3 h que o Met Office chama de 'very rapidly'. A variação diurna é de poucos hPa e no Sul é pequena. A pressão caiu, não subiu, e brisa não causa queda dessa ordem. Os 9 hPa passam do limite de 6 hPa da faixa 'rápido' e já são queda 'muito rápida', com vento forte provável.",
+  "tags": [
+   "tendencia",
+   "barometro"
+  ]
+ },
+ {
+  "id": "meteorologia-q004",
+  "module": "meteorologia",
+  "lesson": "meteorologia-01-atmosfera-instrumentos",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "A temperatura do ar é 22 °C e o ponto de orvalho 21 °C, no fim da tarde, com o ar passando sobre água mais fria. O que esperar?",
+  "options": [
+   "Aumento da visibilidade com o resfriamento noturno",
+   "Trovoada imediata, pois o ponto de orvalho é alto",
+   "Névoa úmida ou nevoeiro, pois o ar está quase saturado",
+   "Céu limpo e boa visibilidade, pois a umidade é baixa",
+   "Queda brusca da pressão"
+  ],
+  "answer": 2,
+  "explanation": "T − Td = 1 °C indica umidade relativa perto de 94%. Basta um pequeno resfriamento para saturar e formar névoa ou nevoeiro. Ponto de orvalho alto sozinho não causa trovoada e não diz nada sobre a pressão. O resfriamento leva o ar à saturação e derruba a visibilidade; não a melhora.",
+  "tags": [
+   "ponto-de-orvalho",
+   "nevoeiro"
+  ]
+ },
+ {
+  "id": "meteorologia-q005",
+  "module": "meteorologia",
+  "lesson": "meteorologia-01-atmosfera-instrumentos",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "O anemômetro instalado no mastro de uma lancha em movimento mede:",
+  "options": [
+   "O vento real",
+   "O vento aparente",
+   "A pressão dinâmica sobre o casco",
+   "A velocidade do barco em relação à água",
+   "A direção verdadeira do vento"
+  ],
+  "answer": 1,
+  "explanation": "Com o barco andando, o anemômetro sente a soma do vento real com o vento do deslocamento: o vento aparente. Para comparar com o boletim é preciso descontar o movimento. Direção é medida pelo anemoscópio ou cata-vento. Velocidade na água é o que mede o odômetro de superfície.",
+  "tags": [
+   "instrumentos",
+   "vento-aparente"
+  ]
+ },
+ {
+  "id": "meteorologia-q006",
+  "module": "meteorologia",
+  "lesson": "meteorologia-02-vento-circulacao",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "No Hemisfério Sul, o vento à superfície em torno de um centro de baixa pressão gira:",
+  "options": [
+   "No sentido anti-horário, convergindo para o centro",
+   "No sentido horário, convergindo para o centro",
+   "No sentido anti-horário, divergindo do centro",
+   "No sentido horário, divergindo do centro",
+   "Em linha reta, cortando as isóbaras em ângulo reto rumo ao centro"
+  ],
+  "answer": 1,
+  "explanation": "No HS o Coriolis desvia o movimento para a esquerda, e o vento gira no sentido horário em torno da baixa. Pelo atrito ele cruza as isóbaras para dentro (converge). O sentido anti-horário convergente é o da baixa no Hemisfério Norte. Vento cortando as isóbaras em ângulo reto só existiria se a Terra não girasse; o Coriolis o desvia.",
+  "tags": [
+   "circulacao",
+   "baixa"
+  ]
+ },
+ {
+  "id": "meteorologia-q007",
+  "module": "meteorologia",
+  "lesson": "meteorologia-02-vento-circulacao",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "A figura mostra o vento à superfície em torno de um centro de pressão no Hemisfério Sul. Trata-se de:",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><ellipse cx=\"160\" cy=\"84\" rx=\"22\" ry=\"17.2\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1.2\"/><ellipse cx=\"160\" cy=\"84\" rx=\"40\" ry=\"31.2\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1.2\"/><ellipse cx=\"160\" cy=\"84\" rx=\"58\" ry=\"45.2\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1.2\"/><text x=\"160\" y=\"90\" font-family=\"inherit\" font-size=\"20\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">?</text><line x1=\"204.5\" y1=\"86.8\" x2=\"194.4\" y2=\"97.1\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\"/><polygon points=\"191.9,99.7 193.4,93.8 197.7,98\" fill=\"var(--fig-accent)\"/><line x1=\"177.6\" y1=\"116.5\" x2=\"163.6\" y2=\"113.2\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\"/><polygon points=\"160.1,112.4 165.8,110.6 164.5,116.5\" fill=\"var(--fig-accent)\"/><line x1=\"134.3\" y1=\"113.4\" x2=\"128.5\" y2=\"100.3\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\"/><polygon points=\"127,97 131.9,100.5 126.4,102.9\" fill=\"var(--fig-accent)\"/><line x1=\"115.5\" y1=\"81.2\" x2=\"125.6\" y2=\"70.9\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\"/><polygon points=\"128.1,68.3 126.6,74.2 122.3,70\" fill=\"var(--fig-accent)\"/><line x1=\"142.4\" y1=\"51.5\" x2=\"156.4\" y2=\"54.8\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\"/><polygon points=\"159.9,55.6 154.2,57.4 155.5,51.5\" fill=\"var(--fig-accent)\"/><line x1=\"185.7\" y1=\"54.6\" x2=\"191.5\" y2=\"67.7\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.6\"/><polygon points=\"193,71 188.1,67.5 193.6,65.1\" fill=\"var(--fig-accent)\"/><text x=\"160\" y=\"152\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">vento à superfície no Hemisfério Sul</text></svg>",
+   "alt": "Isóbaras fechadas em volta de um centro marcado com interrogação; setas de vento girando no sentido horário e apontando para dentro."
+  },
+  "options": [
+   "Uma frente fria",
+   "Uma crista de alta pressão",
+   "Uma frente estacionária",
+   "Uma alta pressão (anticiclone)",
+   "Uma baixa pressão (ciclone)"
+  ],
+  "answer": 4,
+  "explanation": "As setas giram no sentido horário e entram em direção ao centro: no Hemisfério Sul isso é uma baixa. A alta no HS gira no sentido anti-horário e o vento sai do centro. Frente fria é uma linha com triângulos na carta, não um centro com o vento girando.",
+  "tags": [
+   "circulacao",
+   "figura"
+  ]
+ },
+ {
+  "id": "meteorologia-q008",
+  "module": "meteorologia",
+  "lesson": "meteorologia-02-vento-circulacao",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Um barco ao largo de Santos tem vento de NW. Pela lei de Buys-Ballot, onde fica aproximadamente o centro de baixa pressão?",
+  "options": [
+   "A SW, um pouco para W",
+   "A SE, um pouco para S",
+   "A SW, um pouco para S",
+   "A NE, um pouco para E",
+   "A NW, de onde vem o vento"
+  ],
+  "answer": 2,
+  "explanation": "No HS, de costas para o vento a baixa fica à direita. De costas para o NW você olha para SE; à sua direita fica SW. Como o atrito faz o vento cruzar as isóbaras em direção à baixa, ela fica também um pouco à frente de quem está de costas para o vento: entre SW e S. NE seria a resposta pela regra do Hemisfério Norte. Puxar a baixa para W a põe atrás de quem está de costas para o vento; o atrito a deixa um pouco à frente, para S.",
+  "tags": [
+   "buys-ballot"
+  ]
+ },
+ {
+  "id": "meteorologia-q009",
+  "module": "meteorologia",
+  "lesson": "meteorologia-02-vento-circulacao",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "A brisa marítima:",
+  "options": [
+   "Sopra do mar para a terra, de dia, e atinge o máximo no meio da tarde",
+   "Sopra do mar para a terra, à noite, por ser a água mais fria",
+   "Sopra da terra para o mar, de madrugada",
+   "Sopra do mar para a terra, de madrugada, e cessa ao nascer do sol",
+   "Só ocorre com a passagem de frentes frias"
+  ],
+  "answer": 0,
+  "explanation": "De dia a terra aquece mais que o mar, o ar sobe sobre a terra e o ar do mar entra: brisa marítima, máxima à tarde. À noite ocorre o inverso, a brisa terrestre. Nenhuma das duas depende de frente. Quem sopra de madrugada e cessa perto do nascer do sol é o terral, e ele vem da terra para o mar.",
+  "tags": [
+   "brisa"
+  ]
+ },
+ {
+  "id": "meteorologia-q010",
+  "module": "meteorologia",
+  "lesson": "meteorologia-02-vento-circulacao",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Livros do Hemisfério Norte ensinam 'de costas para o vento, a baixa fica à esquerda'. Para navegar na costa brasileira ao sul do equador, a regra correta é:",
+  "options": [
+   "De costas para o vento, a alta fica à direita",
+   "De costas para o vento, a baixa fica à esquerda",
+   "A baixa fica sempre na direção de onde vem o vento",
+   "De costas para o vento, a baixa fica à direita",
+   "De frente para o vento, a baixa fica à direita"
+  ],
+  "answer": 3,
+  "explanation": "O Coriolis inverte de sentido no Hemisfério Sul, e a regra de Buys-Ballot se espelha: de costas para o vento, baixa à direita. 'De frente para o vento, baixa à direita' é a regra do Norte vista de outro jeito. A baixa não fica de onde vem o vento. No HS, de costas para o vento, a alta fica à esquerda; alta à direita é a regra do Hemisfério Norte.",
+  "tags": [
+   "buys-ballot",
+   "hemisferios"
+  ]
+ },
+ {
+  "id": "meteorologia-q011",
+  "module": "meteorologia",
+  "lesson": "meteorologia-03-beaufort-mar",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Na escala Beaufort, a força 7 (vento forte) corresponde a:",
+  "options": [
+   "34 a 40 nós",
+   "28 a 33 nós",
+   "41 a 47 nós",
+   "17 a 21 nós",
+   "22 a 27 nós"
+  ],
+  "answer": 1,
+  "explanation": "Força 7: 28 a 33 nós. Força 6 é 22–27, força 8 é 34–40 e força 5 é 17–21 nós. 41 a 47 nós é força 9.",
+  "tags": [
+   "beaufort"
+  ]
+ },
+ {
+  "id": "meteorologia-q012",
+  "module": "meteorologia",
+  "lesson": "meteorologia-03-beaufort-mar",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "O boletim prevê 'VENTO NE 6 COM RAJADAS 7'. Em nós, isso significa:",
+  "options": [
+   "Vento médio de 6 nós com rajadas de 7 nós",
+   "Vento médio de 28 a 33 nós com rajadas a partir de 34 nós",
+   "Vento médio de 22 a 27 nós com rajadas a partir de 28 nós",
+   "Vento médio de 11 a 16 nós com rajadas de 17 a 21 nós",
+   "Vento médio de 34 a 40 nós com rajadas de 41 a 47 nós"
+  ],
+  "answer": 2,
+  "explanation": "Os números são forças Beaufort, não nós. Força 6 = 22–27 nós e força 7 = 28–33 nós. '11 a 16 nós com rajadas de 17 a 21' corresponde às forças 4 e 5; '34 a 40 nós com rajadas de 41 a 47', às forças 8 e 9. '28 a 33 nós com rajadas a partir de 34' desloca tudo uma força para cima, lendo 7 e 8.",
+  "tags": [
+   "beaufort",
+   "boletim"
+  ]
+ },
+ {
+  "id": "meteorologia-q013",
+  "module": "meteorologia",
+  "lesson": "meteorologia-03-beaufort-mar",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Os três fatores que determinam a altura da vaga gerada pelo vento são:",
+  "options": [
+   "Pressão, temperatura e umidade",
+   "Força do vento, pressão e temperatura da água",
+   "Força do vento, duração e pista (fetch)",
+   "Latitude, longitude e hora do dia",
+   "Profundidade, maré e corrente"
+  ],
+  "answer": 2,
+  "explanation": "A vaga cresce com a força do vento, o tempo em que ele sopra e a extensão de mar sobre a qual sopra (pista). Profundidade e corrente modificam a onda perto da costa, mas não a geram. Pressão e temperatura da água não geram vaga: entram só força, duração e pista.",
+  "tags": [
+   "vaga",
+   "fetch"
+  ]
+ },
+ {
+  "id": "meteorologia-q014",
+  "module": "meteorologia",
+  "lesson": "meteorologia-03-beaufort-mar",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Ondas longas, regulares e arredondadas que chegam com vento fraco no local, vindas de uma tempestade distante, são chamadas de:",
+  "options": [
+   "Mar de vento",
+   "Carneiros",
+   "Vaga",
+   "Marulho",
+   "Maré meteorológica"
+  ],
+  "answer": 3,
+  "explanation": "Marulho (swell) é a onda que saiu da área onde foi gerada. Vaga ou mar de vento é a onda do vento local, curta e irregular. Carneiros são as cristas brancas que quebram. Maré meteorológica é a elevação do nível do mar pelo vento e pela pressão, não um tipo de onda.",
+  "tags": [
+   "marulho"
+  ]
+ },
+ {
+  "id": "meteorologia-q015",
+  "module": "meteorologia",
+  "lesson": "meteorologia-03-beaufort-mar",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "No boletim, a expressão 'ONDAS DE SW 2.5/3.0' indica:",
+  "options": [
+   "Ondas indo para sudoeste, com período de 2,5 a 3,0 s",
+   "Ondas indo para sudoeste, com altura de 2,5 a 3,0 m",
+   "Ondas vindas de sudoeste, com altura de 2,5 a 3,0 pés",
+   "Ondas vindas de sudoeste, com altura de 2,5 a 3,0 m",
+   "Ondas vindas de sudoeste, com período de 2,5 a 3,0 s"
+  ],
+  "answer": 3,
+  "explanation": "Como o vento, a direção da onda é de onde ela vem, e os boletins dão a altura em metros. Período não aparece nesse formato. Só corrente é dada para onde vai. Os boletins brasileiros dão a altura em metros, nunca em pés.",
+  "tags": [
+   "ondas",
+   "boletim"
+  ]
+ },
+ {
+  "id": "meteorologia-q016",
+  "module": "meteorologia",
+  "lesson": "meteorologia-04-nuvens",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Qual nuvem está associada a trovoadas, rajadas violentas, granizo e raios?",
+  "options": [
+   "Cumulonimbus",
+   "Cirrostratus",
+   "Altostratus",
+   "Stratocumulus",
+   "Nimbostratus"
+  ],
+  "answer": 0,
+  "explanation": "O cumulonimbo (Cb) é a nuvem de tempestade, com topo em bigorna. O nimbostrato dá chuva contínua sem trovoada; o cirrostrato é um véu alto de gelo; o estratocúmulo é camada baixa de pouca chuva. O altostrato é camada média cinza que deixa o sol fosco e anuncia chuva, sem trovoada.",
+  "tags": [
+   "nuvens",
+   "cb"
+  ]
+ },
+ {
+  "id": "meteorologia-q017",
+  "module": "meteorologia",
+  "lesson": "meteorologia-04-nuvens",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "As nuvens altas (cirros, cirrocúmulos e cirrostratos) são formadas principalmente por:",
+  "options": [
+   "Poeira e sal marinho",
+   "Gotículas de água quente",
+   "Cristais de gelo",
+   "Granizo",
+   "Vapor d'água não condensado"
+  ],
+  "answer": 2,
+  "explanation": "Acima de cerca de 6 km a temperatura é muito negativa, e as nuvens altas são de cristais de gelo, o que explica o halo do cirrostrato. Vapor d'água é invisível; nuvem é água já condensada ou congelada.",
+  "tags": [
+   "nuvens"
+  ]
+ },
+ {
+  "id": "meteorologia-q018",
+  "module": "meteorologia",
+  "lesson": "meteorologia-04-nuvens",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Um véu branco e fino cobre o céu e forma um halo em volta do sol, enquanto cirros vinham aumentando de oeste. Isso costuma indicar:",
+  "options": [
+   "Entrada de ar polar seco, com céu limpo em seguida",
+   "Bom tempo estável pelos próximos dias",
+   "Trovoada isolada em poucos minutos",
+   "Aproximação de sistema frontal, com chuva possível em 12 a 24 horas",
+   "Nevoeiro de radiação na madrugada seguinte"
+  ],
+  "answer": 3,
+  "explanation": "O halo é típico do cirrostrato, que vem depois dos cirros quando a umidade cresce em altitude à frente de uma frente. Não indica bom tempo estável; trovoada imediata viria com Cb, e nevoeiro de radiação depende de noite clara e calma. Ar seco e céu limpo vêm depois da passagem da frente; o véu que faz halo é umidade crescendo antes dela.",
+  "tags": [
+   "nuvens",
+   "previsao-local"
+  ]
+ },
+ {
+  "id": "meteorologia-q019",
+  "module": "meteorologia",
+  "lesson": "meteorologia-04-nuvens",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Você vê um relâmpago e ouve o trovão 12 segundos depois. A distância aproximada da trovoada é:",
+  "options": [
+   "36 km",
+   "18 km",
+   "12 km",
+   "1,2 km",
+   "4 km"
+  ],
+  "answer": 4,
+  "explanation": "O som anda cerca de 340 m/s, perto de 1 km a cada 3 s. 12 ÷ 3 = 4 km. 12 km seria usar 1 s por km; 36 km seria multiplicar por 3 em vez de dividir. 18 km sai de usar 1 500 m/s, a velocidade do som na água, e não no ar.",
+  "tags": [
+   "cb",
+   "calculo"
+  ]
+ },
+ {
+  "id": "meteorologia-q020",
+  "module": "meteorologia",
+  "lesson": "meteorologia-04-nuvens",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "A nuvem cinza-escura, espessa, de base baixa, que dá chuva ou chuvisco contínuo por horas é o:",
+  "options": [
+   "Cumulus humilis",
+   "Cirrostratus",
+   "Cirrocumulus",
+   "Altocumulus",
+   "Nimbostratus"
+  ],
+  "answer": 4,
+  "explanation": "O nimbostrato é a camada espessa de chuva contínua. O cúmulo humilde é de bom tempo; o cirrocúmulo é alto e fino; o altocúmulo é médio, em flocos. O cirrostrato é véu alto e fino de gelo, que faz halo e não dá chuva contínua.",
+  "tags": [
+   "nuvens"
+  ]
+ },
+ {
+  "id": "meteorologia-q021",
+  "module": "meteorologia",
+  "lesson": "meteorologia-05-nevoeiros",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "O nevoeiro mais comum no mar, formado quando ar quente e úmido se desloca sobre água mais fria, é o nevoeiro de:",
+  "options": [
+   "Radiação",
+   "Encosta",
+   "Vapor",
+   "Advecção",
+   "Frontal"
+  ],
+  "answer": 3,
+  "explanation": "Advecção é o transporte horizontal de ar quente e úmido sobre superfície fria, que o resfria até o ponto de orvalho. O de radiação forma-se sobre terra em noite clara; o de vapor é ar frio sobre água quente; o de encosta, ar subindo um morro. O frontal vem da chuva mais quente que evapora no ar frio junto às frentes.",
+  "tags": [
+   "nevoeiro"
+  ]
+ },
+ {
+  "id": "meteorologia-q022",
+  "module": "meteorologia",
+  "lesson": "meteorologia-05-nevoeiros",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Numa baía, o nevoeiro surgiu de madrugada após uma noite clara e sem vento e se dissipou por volta das 9 h com o sol. Trata-se de nevoeiro de:",
+  "options": [
+   "Vapor",
+   "Radiação",
+   "Frontal",
+   "Encosta",
+   "Advecção"
+  ],
+  "answer": 1,
+  "explanation": "Noite clara e calma, resfriamento da terra, formação de madrugada e dissipação com o sol da manhã são características do nevoeiro de radiação. O de advecção persiste de dia enquanto o vento traz ar úmido sobre água fria. O de encosta exige ar subindo um morro, não noite clara e calma.",
+  "tags": [
+   "nevoeiro"
+  ]
+ },
+ {
+  "id": "meteorologia-q023",
+  "module": "meteorologia",
+  "lesson": "meteorologia-05-nevoeiros",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Para efeitos meteorológicos, há nevoeiro quando a visibilidade horizontal é:",
+  "options": [
+   "Menor que 2 km",
+   "Menor que 1 milha",
+   "Menor que 5 km",
+   "Menor que 100 m",
+   "Menor que 1 km"
+  ],
+  "answer": 4,
+  "explanation": "Nevoeiro: visibilidade abaixo de 1 km. Com 1 km ou mais e ar úmido chama-se névoa úmida. O aviso de baixa visibilidade da Marinha também usa o limiar de 1 km. Visibilidade entre 1 e 2 km com ar úmido ainda é névoa úmida, não nevoeiro.",
+  "tags": [
+   "nevoeiro",
+   "visibilidade"
+  ]
+ },
+ {
+  "id": "meteorologia-q024",
+  "module": "meteorologia",
+  "lesson": "meteorologia-05-nevoeiros",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Uma lancha a motor, com seguimento, navega em nevoeiro. Pelo RIPEAM, ela deve emitir:",
+  "options": [
+   "Um apito longo seguido de três curtos a cada 2 minutos",
+   "Um apito longo seguido de dois curtos a cada 2 minutos",
+   "Dois apitos longos a cada 2 minutos",
+   "Cinco apitos curtos a cada minuto",
+   "Um apito longo em intervalos não maiores que 2 minutos"
+  ],
+  "answer": 4,
+  "explanation": "Regra 35: propulsão mecânica com seguimento, um longo a cada 2 minutos no máximo. Dois longos é para quem está parado sem seguimento; longo e dois curtos é para veleiro e embarcações com restrições; cinco curtos é sinal de dúvida, não de nevoeiro. Um longo e três curtos é o sinal da embarcação rebocada, quando tripulada.",
+  "tags": [
+   "ripeam",
+   "nevoeiro"
+  ]
+ },
+ {
+  "id": "meteorologia-q025",
+  "module": "meteorologia",
+  "lesson": "meteorologia-05-nevoeiros",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "No litoral do Rio Grande do Sul, no inverno, sopra vento NE quente e úmido antes de uma frente fria. A visibilidade cai muito durante o dia, mesmo com vento moderado. O fenômeno mais provável é:",
+  "options": [
+   "Nevoeiro de vapor, porque o ar é mais frio que a água",
+   "Nevoeiro de advecção sobre a água costeira fria",
+   "Nevoeiro de encosta, formado pelo ar subindo a serra do litoral",
+   "Nevoeiro de radiação, que se forma com vento moderado",
+   "Névoa seca por poeira"
+  ],
+  "answer": 1,
+  "explanation": "Ar quente e úmido de NE sobre a água costeira fria do Sul é a receita do nevoeiro de advecção, que persiste de dia e com vento. O de radiação exige noite calma; o de vapor exige ar mais frio que a água, o oposto da situação. O de encosta se forma no morro, com ar subindo a serra; não explica a visibilidade baixa sobre a água.",
+  "tags": [
+   "nevoeiro",
+   "brasil"
+  ]
+ },
+ {
+  "id": "meteorologia-q026",
+  "module": "meteorologia",
+  "lesson": "meteorologia-06-massas-frentes",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Na carta sinótica, o símbolo mostrado na figura representa uma frente:",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><path d=\"M30 70 L110 60 L190 72 L290 58\" fill=\"none\" stroke=\"var(--fig-red)\" stroke-width=\"2.2\"/><path d=\"M38.9 68.9 A6 6 0 0 1 50.8 67.4 Z\" fill=\"var(--fig-red)\"/><path d=\"M68.7 65.2 A6 6 0 0 1 80.6 63.7 Z\" fill=\"var(--fig-red)\"/><path d=\"M98.5 61.4 A6 6 0 0 1 110.4 60 Z\" fill=\"var(--fig-red)\"/><path d=\"M128.2 62.7 A6 6 0 0 1 140 64.5 Z\" fill=\"var(--fig-red)\"/><path d=\"M157.8 67.2 A6 6 0 0 1 169.7 69 Z\" fill=\"var(--fig-red)\"/><path d=\"M187.5 72.3 A6 6 0 0 1 199.4 70.7 Z\" fill=\"var(--fig-red)\"/><path d=\"M217.2 68.2 A6 6 0 0 1 229.1 66.5 Z\" fill=\"var(--fig-red)\"/><path d=\"M246.9 64 A6 6 0 0 1 258.8 62.4 Z\" fill=\"var(--fig-red)\"/><path d=\"M276.6 59.9 A6 6 0 0 1 288.5 58.2 Z\" fill=\"var(--fig-red)\"/><text x=\"160\" y=\"140\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">símbolo de carta sinótica</text></svg>",
+   "alt": "Linha de frente com semicírculos, todos do mesmo lado."
+  },
+  "options": [
+   "Quase-estacionária",
+   "Estacionária",
+   "Fria",
+   "Oclusa",
+   "Quente"
+  ],
+  "answer": 4,
+  "explanation": "Semicírculos de um só lado indicam frente quente. Triângulos indicam fria; triângulos e semicírculos alternados do mesmo lado, oclusa; em lados opostos, estacionária. 'Quase-estacionária' é termo do boletim para a frente que quase não avança, desenhada como a estacionária, com símbolos em lados opostos.",
+  "tags": [
+   "frentes",
+   "figura"
+  ]
+ },
+ {
+  "id": "meteorologia-q027",
+  "module": "meteorologia",
+  "lesson": "meteorologia-06-massas-frentes",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Na carta sinótica, o símbolo da figura representa uma frente:",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><path d=\"M30 70 L110 60 L190 72 L290 58\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"2.2\"/><polygon points=\"38.4,68.9 51.3,67.3 43.8,59.1\" fill=\"var(--fig-accent)\"/><path d=\"M68.2 65.2 A6.5 6.5 0 0 1 81.1 63.6 Z\" fill=\"var(--fig-accent)\"/><polygon points=\"98,61.5 110.9,59.9 103.3,51.7\" fill=\"var(--fig-accent)\"/><path d=\"M127.7 62.7 A6.5 6.5 0 0 1 140.5 64.6 Z\" fill=\"var(--fig-accent)\"/><polygon points=\"157.3,67.1 170.2,69 165.1,59.1\" fill=\"var(--fig-accent)\"/><path d=\"M187 72.4 A6.5 6.5 0 0 1 199.9 70.6 Z\" fill=\"var(--fig-accent)\"/><polygon points=\"216.7,68.3 229.6,66.5 221.9,58.3\" fill=\"var(--fig-accent)\"/><path d=\"M246.4 64.1 A6.5 6.5 0 0 1 259.3 62.3 Z\" fill=\"var(--fig-accent)\"/><polygon points=\"276.1,59.9 289,58.1 281.3,50\" fill=\"var(--fig-accent)\"/><text x=\"160\" y=\"140\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">símbolo de carta sinótica</text></svg>",
+   "alt": "Linha de frente com triângulos e semicírculos alternados, todos do mesmo lado."
+  },
+  "options": [
+   "Fria",
+   "Quente",
+   "Oclusa",
+   "Estacionária",
+   "Quase-estacionária"
+  ],
+  "answer": 2,
+  "explanation": "Triângulos e semicírculos alternados, do mesmo lado da linha, são o símbolo da frente oclusa. Na estacionária eles ficam em lados opostos. 'Quase-estacionária' é termo do boletim para a frente que quase não avança, desenhada como a estacionária, com símbolos em lados opostos.",
+  "tags": [
+   "frentes",
+   "figura"
+  ]
+ },
+ {
+  "id": "meteorologia-q028",
+  "module": "meteorologia",
+  "lesson": "meteorologia-06-massas-frentes",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "No litoral do Sul do Brasil, na passagem de uma frente fria, o vento normalmente:",
+  "options": [
+   "Ronda de N/NW para SW/S, com rajadas",
+   "Ronda de SW para NW, como nos livros ingleses",
+   "Passa de S para NE e enfraquece",
+   "Mantém-se de NE, só aumentando de força",
+   "Ronda de SW/S para N/NW, com rajadas"
+  ],
+  "answer": 0,
+  "explanation": "Antes da frente o vento é N/NW; na passagem vira bruscamente para SW ou S, com rajadas (sentido anti-horário no HS). SW para NW é a sequência do Hemisfério Norte. A volta para NE acontece dias depois, com a alta pós-frontal. De SW/S para N/NW é a sequência ao contrário: o N/NW sopra antes da frente e o SW/S depois.",
+  "tags": [
+   "frente-fria",
+   "brasil"
+  ]
+ },
+ {
+  "id": "meteorologia-q029",
+  "module": "meteorologia",
+  "lesson": "meteorologia-06-massas-frentes",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Qual é o comportamento da pressão atmosférica na passagem de uma frente fria?",
+  "options": [
+   "Cai antes, atinge o mínimo na passagem e sobe rápido depois",
+   "Sobe antes e cai depois da passagem",
+   "Sobe antes, atinge o máximo na passagem e cai depois",
+   "Permanece constante, só a temperatura muda",
+   "Cai continuamente por dois dias após a passagem"
+  ],
+  "answer": 0,
+  "explanation": "A frente fria fica num cavado de baixa pressão: a pressão cai com a aproximação, tem o mínimo na passagem e sobe rápido com a entrada do ar frio e denso. A frente fica num cavado: na passagem a pressão passa pelo mínimo, não pelo máximo.",
+  "tags": [
+   "frente-fria",
+   "pressao"
+  ]
+ },
+ {
+  "id": "meteorologia-q030",
+  "module": "meteorologia",
+  "lesson": "meteorologia-06-massas-frentes",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Depois da passagem de uma frente fria pelo litoral do Sudeste, espera-se:",
+  "options": [
+   "Nevoeiro de advecção persistente",
+   "Cumulonimbos e pancadas fortes por vários dias",
+   "Vento NE fraco e pressão caindo",
+   "Aumento de temperatura e de umidade",
+   "Queda de temperatura, ar mais seco e boa visibilidade"
+  ],
+  "answer": 4,
+  "explanation": "Atrás da frente entra a massa polar: fria, seca, com céu clareando e ótima visibilidade, vento S/SW a S/SE e pressão subindo. Calor, umidade e NE com pressão caindo são condições pré-frontais. Cb e pancadas ficam na faixa estreita da passagem; atrás dela o ar frio e seco limpa o céu.",
+  "tags": [
+   "frente-fria"
+  ]
+ },
+ {
+  "id": "meteorologia-q031",
+  "module": "meteorologia",
+  "lesson": "meteorologia-06-massas-frentes",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "No Rio Grande do Sul, o vento de SW frio, seco e muitas vezes violento que chega com a passagem de frentes frias é chamado de:",
+  "options": [
+   "Pampeiro",
+   "Alísio",
+   "Nordestão",
+   "Terral",
+   "Calafate"
+  ],
+  "answer": 0,
+  "explanation": "Pampeiro é o SW frio dos pampas (RS, Uruguai, Argentina). Nordestão é o NE forte do Sudeste; calafate é nome registrado para o vento leste em Cabo Frio; alísios são os ventos de E do Norte e Nordeste. Terral é a brisa terrestre da noite, fraca, soprando da terra para o mar.",
+  "tags": [
+   "ventos-regionais"
+  ]
+ },
+ {
+  "id": "meteorologia-q032",
+  "module": "meteorologia",
+  "lesson": "meteorologia-07-ciclones-ventos-brasil",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Ciclones extratropicais que afetam a costa Sul do Brasil normalmente:",
+  "options": [
+   "São alimentados só por água quente acima de 26 °C, como os furacões",
+   "Formam-se associados a frentes e se deslocam para E/SE, afastando-se do continente",
+   "Formam-se perto do equador e se deslocam para o sul ao longo da costa",
+   "Giram no sentido anti-horário, como no Hemisfério Norte",
+   "Deslocam-se para W, entrando no continente pelo litoral gaúcho"
+  ],
+  "answer": 1,
+  "explanation": "Os extratropicais nascem do contraste de massas de ar em frentes, em geral junto à costa do Sul, Uruguai ou Argentina, e seguem para leste ou sudeste. Origem equatorial e dependência exclusiva de água muito quente descrevem ciclones tropicais; e no HS a baixa gira no sentido horário. A maioria segue para E/SE, afastando-se do continente, não para W.",
+  "tags": [
+   "ciclone-extratropical"
+  ]
+ },
+ {
+  "id": "meteorologia-q033",
+  "module": "meteorologia",
+  "lesson": "meteorologia-07-ciclones-ventos-brasil",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Por que ciclones tropicais (furacões) são raríssimos no Atlântico Sul?",
+  "options": [
+   "Porque a Corrente do Brasil leva água fria do sul para o norte",
+   "Porque a água do Atlântico Sul é mais quente que a do Atlântico Norte",
+   "Porque o efeito Coriolis é nulo no Hemisfério Sul",
+   "Porque a Alta Subtropical do Atlântico Sul impede qualquer baixa pressão",
+   "Água mais fria e forte cisalhamento do vento em altitude, com a ZCIT raramente ao sul do equador"
+  ],
+  "answer": 4,
+  "explanation": "As condições de formação (água bem quente, pouco cisalhamento, perturbação inicial na ZCIT) raramente coincidem no Atlântico Sul. O Coriolis existe no HS, só tem sentido oposto; a ASAS não impede baixas; e a água é mais fria, não mais quente. Catarina (2004) foi a exceção. A Corrente do Brasil é quente e corre para o sul; ela não explica a raridade dos furacões.",
+  "tags": [
+   "ciclone-tropical",
+   "catarina"
+  ]
+ },
+ {
+  "id": "meteorologia-q034",
+  "module": "meteorologia",
+  "lesson": "meteorologia-07-ciclones-ventos-brasil",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "O vento predominante de NE na costa do Sudeste do Brasil é associado principalmente:",
+  "options": [
+   "À brisa terrestre",
+   "Aos ciclones extratropicais",
+   "À massa Polar Atlântica (mPa)",
+   "À Alta Subtropical do Atlântico Sul (ASAS)",
+   "À Zona de Convergência Intertropical (ZCIT)"
+  ],
+  "answer": 3,
+  "explanation": "No lado oeste da ASAS, que gira no sentido anti-horário, o vento junto à costa do Sudeste sopra de NE/E. A ZCIT fica perto do equador; ciclones trazem vento S/SW; a brisa terrestre é noturna e fraca. A massa polar entra atrás das frentes frias, com vento S/SW, e interrompe o NE.",
+  "tags": [
+   "asas",
+   "ventos-predominantes"
+  ]
+ },
+ {
+  "id": "meteorologia-q035",
+  "module": "meteorologia",
+  "lesson": "meteorologia-07-ciclones-ventos-brasil",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "A Zona de Convergência do Atlântico Sul (ZCAS) caracteriza-se por:",
+  "options": [
+   "Centro de alta pressão semipermanente no oceano",
+   "Faixa estreita de Cb que passa em poucas horas, típica do inverno",
+   "Faixa de Cb sobre o equador, de leste a oeste, o ano todo",
+   "Faixa de nuvens orientada de NW para SE, persistente no verão, com chuva prolongada no Sudeste",
+   "Vento SW forte após frentes frias no inverno"
+  ],
+  "answer": 3,
+  "explanation": "A ZCAS é a banda NW–SE da Amazônia ao Sudeste e ao Atlântico, típica do verão, que estaciona por dias. A faixa equatorial é a ZCIT; o centro de alta é a ASAS; o SW pós-frontal é outro fenômeno. Faixa estreita que passa em poucas horas é a frente fria; a ZCAS fica parada por dias no verão.",
+  "tags": [
+   "zcas"
+  ]
+ },
+ {
+  "id": "meteorologia-q036",
+  "module": "meteorologia",
+  "lesson": "meteorologia-07-ciclones-ventos-brasil",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Um ciclone extratropical intenso está ao largo do Uruguai, com vento forte de S/SW sobre uma grande pista. No litoral de SP, dois dias depois, com vento fraco no local, espera-se:",
+  "options": [
+   "Vento forte de S/SW no local, trazido pelo marulho",
+   "Mar espelhado, porque o vento local é fraco",
+   "Nevoeiro de radiação provocado pelo ciclone",
+   "Ondas de NE causadas pela ASAS",
+   "Ressaca, pela chegada de marulho de S/SE"
+  ],
+  "answer": 4,
+  "explanation": "O marulho gerado pelo vento forte sobre a pista longa viaja centenas de milhas e chega à costa como ressaca, mesmo com vento fraco no local. Vento local fraco não impede a chegada do marulho. O marulho viaja sem o vento que o gerou: o vento local continua fraco.",
+  "tags": [
+   "ressaca",
+   "ciclone-extratropical"
+  ]
+ },
+ {
+  "id": "meteorologia-q037",
+  "module": "meteorologia",
+  "lesson": "meteorologia-08-cartas-sinoticas-satelite",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Na carta sinótica, a barba de vento da figura (Hemisfério Sul) indica vento:",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><circle cx=\"160\" cy=\"80\" r=\"4.5\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><line x1=\"163.2\" y1=\"83.2\" x2=\"192.5\" y2=\"112.5\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><line x1=\"192.5\" y1=\"112.5\" x2=\"204.5\" y2=\"106.2\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><line x1=\"188.3\" y1=\"108.3\" x2=\"200.3\" y2=\"101.9\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><line x1=\"184\" y1=\"104\" x2=\"196.1\" y2=\"97.7\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><line x1=\"179.8\" y1=\"99.8\" x2=\"185.8\" y2=\"96.6\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.6\"/><text x=\"160\" y=\"18\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">N</text><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"27.6\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\"/><polygon points=\"160,24 163,29.2 157,29.2\" fill=\"var(--fig-ink)\"/><text x=\"160\" y=\"152\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">estação no centro; norte para cima</text></svg>",
+   "alt": "Círculo de estação com haste apontando para sudeste, com três barbas inteiras e uma meia barba na ponta."
+  },
+  "options": [
+   "Para SE com 35 nós",
+   "De NW com 35 nós",
+   "De SE com 35 nós",
+   "De SE com 3,5 nós",
+   "De SE com 40 nós"
+  ],
+  "answer": 2,
+  "explanation": "A haste aponta para de onde o vento vem: SE. Três barbas inteiras (30) mais uma meia barba (5) = 35 nós. Ler 'para SE' ou 'de NW' é confundir a convenção; 3,5 nós ignora o valor de 10 nós da barba. 40 nós lê a meia barba como se fosse barba inteira.",
+  "tags": [
+   "barbas",
+   "figura"
+  ]
+ },
+ {
+  "id": "meteorologia-q038",
+  "module": "meteorologia",
+  "lesson": "meteorologia-08-cartas-sinoticas-satelite",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Nas barbas de vento das cartas sinóticas, uma flâmula (triângulo cheio) vale:",
+  "options": [
+   "50 nós",
+   "25 nós",
+   "5 nós",
+   "10 nós",
+   "100 nós"
+  ],
+  "answer": 0,
+  "explanation": "Meia barba 5 nós, barba inteira 10 nós, flâmula 50 nós. Nenhum símbolo vale 25 nós; 25 se desenha com duas barbas inteiras e uma meia.",
+  "tags": [
+   "barbas"
+  ]
+ },
+ {
+  "id": "meteorologia-q039",
+  "module": "meteorologia",
+  "lesson": "meteorologia-08-cartas-sinoticas-satelite",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Numa carta sinótica do Hemisfério Sul, há uma baixa ao sul do seu barco e isóbaras quase paralelas, orientadas de W para E e bem próximas. O vento esperado é:",
+  "options": [
+   "De W, fraco",
+   "De W, forte",
+   "De S, fraco",
+   "De E, forte",
+   "De N, forte"
+  ],
+  "answer": 1,
+  "explanation": "No HS o vento corre ao longo das isóbaras com a baixa à direita de quem olha para onde ele vai. Com a baixa ao sul, quem olha para E tem o sul à direita: vento de W. Isóbaras próximas = gradiente forte = vento forte. Vento de N sopraria direto para a baixa, cortando as isóbaras; ele corre quase paralelo a elas.",
+  "tags": [
+   "isobaras",
+   "buys-ballot"
+  ]
+ },
+ {
+  "id": "meteorologia-q040",
+  "module": "meteorologia",
+  "lesson": "meteorologia-08-cartas-sinoticas-satelite",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Qual canal de satélite permite ver as nuvens também à noite, indicando a temperatura do topo?",
+  "options": [
+   "Infravermelho",
+   "Visível de alta resolução",
+   "Radar meteorológico",
+   "Ultravioleta",
+   "Visível"
+  ],
+  "answer": 0,
+  "explanation": "O infravermelho mede a radiação térmica emitida pelo topo das nuvens, dia e noite: topo frio (alto) aparece branco. O visível depende da luz do sol. Radar não é canal de satélite. Qualquer canal visível, de alta resolução ou não, depende da luz do sol.",
+  "tags": [
+   "satelite"
+  ]
+ },
+ {
+  "id": "meteorologia-q041",
+  "module": "meteorologia",
+  "lesson": "meteorologia-08-cartas-sinoticas-satelite",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Numa imagem de satélite, uma faixa longa e contínua de nuvens, orientada de NW para SE do Sul do Brasil para o oceano e avançando para NE, indica:",
+  "options": [
+   "Nevoeiro costeiro",
+   "Uma frente fria",
+   "A Alta Subtropical do Atlântico Sul",
+   "Um ciclone tropical",
+   "A ZCIT"
+  ],
+  "answer": 1,
+  "explanation": "É a assinatura da frente fria no Sul e Sudeste. A ZCIT é uma faixa de Cb perto do equador, de leste a oeste. Nevoeiro aparece como mancha lisa colada à costa. Uma alta aparece como área de céu limpo. Ciclone tropical aparece como espiral compacta em torno de um olho, não como faixa longa.",
+  "tags": [
+   "satelite",
+   "frente-fria"
+  ]
+ },
+ {
+  "id": "meteorologia-q042",
+  "module": "meteorologia",
+  "lesson": "meteorologia-09-boletins-avisos",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "O METEOROMARINHA está dividido em:",
+  "options": [
+   "Uma única parte com a previsão de 5 dias",
+   "Parte Um, previsão por área; Parte Dois, avisos; Parte Três, tábua de marés",
+   "Parte Um, avisos aos navegantes; Parte Dois, carta sinótica; Parte Três, satélite",
+   "Parte Um, análise do tempo; Parte Dois, avisos de mau tempo; Parte Três, previsão por área",
+   "Parte Um, avisos de mau tempo; Parte Dois, análise do tempo; Parte Três, previsão por área"
+  ],
+  "answer": 4,
+  "explanation": "O boletim abre com os avisos de mau tempo, segue com a análise sinótica (altas, baixas, frentes, ZCIT) e termina com a previsão por área para 24 e 48 horas. Tábuas de marés e avisos aos navegantes são outras publicações. Trocar as Partes Um e Dois é a pegadinha: os avisos vêm primeiro, a análise depois.",
+  "tags": [
+   "meteoromarinha"
+  ]
+ },
+ {
+  "id": "meteorologia-q043",
+  "module": "meteorologia",
+  "lesson": "meteorologia-09-boletins-avisos",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "A Marinha emite aviso de vento forte quando a previsão indica vento de:",
+  "options": [
+   "Força 7 ou mais na escala Beaufort (28 nós ou mais)",
+   "Força 5 ou mais (17 nós ou mais)",
+   "Qualquer intensidade com rajadas",
+   "Força 6 ou mais na escala Beaufort (22 nós ou mais)",
+   "Força 9 ou mais (41 nós ou mais)"
+  ],
+  "answer": 0,
+  "explanation": "O critério divulgado pela DHN é vento de força 7 ou mais, 28 nós ou mais. Força 8 aparece como 'vento muito forte'. Força 6 (22 a 27 nós) ainda não gera aviso de vento forte.",
+  "tags": [
+   "avisos"
+  ]
+ },
+ {
+  "id": "meteorologia-q044",
+  "module": "meteorologia",
+  "lesson": "meteorologia-09-boletins-avisos",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Um aviso diz 'VALIDO ATE 272100'. Em hora de Brasília, ele vale até:",
+  "options": [
+   "Dia 27 às 18h00",
+   "Dia 27 às 19h00",
+   "Dia 27 às 21h00",
+   "Dia 28 às 00h00",
+   "Dia 28 às 02h00"
+  ],
+  "answer": 0,
+  "explanation": "O grupo DDHHMM está em UTC: dia 27, 21h00 UTC. Brasília é UTC − 3, então 18h00 do dia 27. Ler 21h00 é esquecer que o horário é UTC; somar 3 h leva ao dia 28. 19h00 subtrai só 2 horas, como no antigo horário de verão, extinto em 2019.",
+  "tags": [
+   "avisos",
+   "utc"
+  ]
+ },
+ {
+  "id": "meteorologia-q045",
+  "module": "meteorologia",
+  "lesson": "meteorologia-09-boletins-avisos",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Você vai navegar de Florianópolis a Paranaguá, perto da costa. Qual área do METEOROMARINHA deve consultar?",
+  "options": [
+   "CHARLIE (de Laguna até Arraial do Cabo, costeira)",
+   "ECHO (de Caravelas até Salvador)",
+   "DELTA (de Arraial do Cabo até Caravelas)",
+   "ALFA (do Chuí até Laguna)",
+   "BRAVO (de Laguna até Arraial do Cabo, oceânica)"
+  ],
+  "answer": 0,
+  "explanation": "Florianópolis e Paranaguá ficam entre Laguna e Arraial do Cabo. Perto da costa vale a área CHARLIE, a costeira. BRAVO cobre o mesmo trecho, mas ao largo. ALFA fica ao sul de Laguna e DELTA ao norte de Arraial do Cabo. ECHO cobre o litoral da Bahia, longe da rota.",
+  "tags": [
+   "meteoromarinha",
+   "areas"
+  ]
+ },
+ {
+  "id": "meteorologia-q046",
+  "module": "meteorologia",
+  "lesson": "meteorologia-09-boletins-avisos",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "O aviso de ressaca é emitido quando se preveem:",
+  "options": [
+   "Ondas de 1 m na entrada de barras",
+   "Vento de força 9 em alto-mar",
+   "Ondas de 3 m ou mais em águas profundas",
+   "Ondas de 2,5 m ou mais atingindo a costa",
+   "Marés de sizígia acima de 2 m"
+  ],
+  "answer": 3,
+  "explanation": "Critério divulgado pela DHN: ondas de 2,5 m ou mais atingindo a costa. Ressaca não é maré astronômica nem é definida só pelo vento. Ondas de 3 m ou mais em águas profundas é o critério do aviso de mar grosso, não o de ressaca.",
+  "tags": [
+   "avisos",
+   "ressaca"
+  ]
+ },
+ {
+  "id": "meteorologia-q047",
+  "module": "meteorologia",
+  "lesson": "meteorologia-09-boletins-avisos",
+  "difficulty": 2,
+  "weight": 2,
+  "stem": "Os horários do METEOROMARINHA e dos avisos de mau tempo são expressos em:",
+  "options": [
+   "Hora legal de Brasília",
+   "Hora de verão, quando vigente",
+   "Hora de Fernando de Noronha (UTC − 2)",
+   "UTC (hora Zulu)",
+   "Hora local de cada área"
+  ],
+  "answer": 3,
+  "explanation": "O cabeçalho diz 'data e hora referenciada no fuso Zulu': UTC. Para Brasília, subtraia 3 horas. Fernando de Noronha usa UTC − 2 na vida civil, mas o boletim não usa hora local de lugar nenhum.",
+  "tags": [
+   "meteoromarinha",
+   "utc"
+  ]
+ },
+ {
+  "id": "meteorologia-q048",
+  "module": "meteorologia",
+  "lesson": "meteorologia-09-boletins-avisos",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "Pelas regras práticas de previsão a bordo, quando o vento já sopra forte logo de manhã cedo, o tempo tende a:",
+  "options": [
+   "Ficar estável até a entrada da brisa da tarde",
+   "Melhorar rapidamente depois do nascer do sol",
+   "Piorar",
+   "Melhorar ao longo do dia",
+   "Continuar bom, pois é só o terral da madrugada"
+  ],
+  "explanation": "Com tempo bom o vento tem ritmo diário: fraco de madrugada e de manhã cedo, com a brisa do mar entrando só entre 9 e 11 h. Vento forte cedo não é brisa: é gradiente de pressão de um sistema que se aproxima, e o Miguens o lista entre os sinais de que o tempo vai piorar. O terral é fraco e não explica vento forte; e nada nesse sinal indica melhora, rápida ou lenta, nem estabilidade até a tarde.",
+  "tags": [
+   "sinais-locais",
+   "previsao",
+   "calibracao"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "meteorologia-q049",
+  "module": "meteorologia",
+  "lesson": "meteorologia-09-boletins-avisos",
+  "difficulty": 1,
+  "weight": 1,
+  "stem": "A ressaca que atinge as praias e barras do Sul e do Sudeste é causada principalmente por:",
+  "options": [
+   "Marés de sizígia, que elevam o nível do mar nas luas cheia e nova",
+   "Correntes de retorno que saem da praia em direção ao largo",
+   "Vaga curta levantada pela brisa marítima no fim da tarde",
+   "Marulho de grande comprimento de onda, gerado por ciclones e frentes distantes, chegando à costa",
+   "Chuva forte, que aumenta a vazão dos rios nas barras"
+  ],
+  "explanation": "Ressaca é a chegada à costa de ondas longas e altas, em geral marulho gerado por ciclones extratropicais e frentes no Atlântico Sul, às vezes com vento fraco e céu limpo no local; o CHM emite aviso quando prevê ondas de 2,5 m ou mais atingindo a costa. Maré de sizígia é maré astronômica, não onda. A brisa gera vaga curta e pequena. Corrente de retorno é efeito da arrebentação, não a sua causa. Chuva e vazão dos rios mudam a corrente na barra, mas não geram ondas.",
+  "tags": [
+   "ressaca",
+   "ondas",
+   "sinais-locais",
+   "calibracao"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "meteorologia-q050",
+  "module": "meteorologia",
+  "lesson": "meteorologia-09-boletins-avisos",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Qual destes sinais observados a bordo é o mais confiável para anunciar a chegada de mau tempo?",
+  "options": [
+   "Gaivotas voando em direção à terra",
+   "Barômetro caindo rápido e sem parar, com cirros engrossando para um véu que faz halo",
+   "Brisa marítima entrando às 11 h e terral regular à noite",
+   "Lua nova ou cheia na noite anterior",
+   "Céu avermelhado no pôr do sol"
+  ],
+  "explanation": "Queda rápida e contínua da pressão e cirros que viram cirrostrato (halo) são os sinais clássicos de sistema frontal se aproximando. Fase da Lua e comportamento de aves são folclore, sem valor para prever o tempo. Céu avermelhado no pôr do sol, no ditado, anuncia bom tempo, e mesmo assim só funciona bem onde os sistemas chegam de oeste. Brisa e terral regulares indicam tempo estável, não mau tempo.",
+  "tags": [
+   "sinais-locais",
+   "barometro",
+   "nuvens",
+   "calibracao"
+  ],
+  "answer": 1
+ }
+]

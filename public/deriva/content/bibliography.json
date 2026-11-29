@@ -1,0 +1,1041 @@
+{
+  "sections": [
+    {
+      "id": "oficial",
+      "title": "Oficial e obrigatório",
+      "intro": "O que a prova usa como base: a norma que define o exame (NORMAM-211/DPC, Anexo 5-A), o RIPEAM, a Carta 12000 e as publicações náuticas da DHN. O item 2.2 do Anexo 5-A (edição 2023) recomenda 21 títulos, avisa que eles \"não esgotam a literatura\" e que, havendo conflito com outras fontes, vale para a prova o que está na bibliografia recomendada.",
+      "items": [
+        {
+          "id": "b-normam-211",
+          "title": "NORMAM-211/DPC — Normas da Autoridade Marítima para Atividades de Esporte e/ou Recreio",
+          "author": "Diretoria de Portos e Costas (DPC)",
+          "publisher": "Marinha do Brasil",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "norma",
+          "official": true,
+          "free": true,
+          "url": "https://assets.marinha.mil.br/sites/default/files/atos-normativos/dpc/normam/normam-211.pdf",
+          "note": "A norma que cria as categorias de amador e define a navegação costeira (até 20 milhas). Leia o capítulo de habilitação de amadores e as regras de condução e equipamentos obrigatórios.",
+          "modules": [
+            "carta",
+            "sobrevivencia",
+            "comunicacoes"
+          ]
+        },
+        {
+          "id": "b-normam-211-anexo-5a",
+          "title": "NORMAM-211/DPC, Anexo 5-A — Instruções gerais e programa para os exames de amadores",
+          "author": "Diretoria de Portos e Costas (DPC)",
+          "publisher": "Marinha do Brasil",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "norma",
+          "official": true,
+          "free": true,
+          "url": "https://assets.marinha.mil.br/cpaor/sites/www.marinha.mil.br.cpaor/files/NORMAM%20211%20-%20ANEXO%205-A.pdf",
+          "note": "O edital permanente da prova: formato, nota mínima, programa do Mestre-Amador (item 2.1) e bibliografia recomendada (item 2.2). Leia o item 2 inteiro antes de começar.",
+          "modules": [
+            "carta",
+            "agulhas",
+            "costeira",
+            "mares",
+            "eletronica",
+            "balizamento",
+            "ripeam",
+            "meteorologia",
+            "estabilidade",
+            "comunicacoes",
+            "sobrevivencia"
+          ]
+        },
+        {
+          "id": "b-ripeam",
+          "title": "RIPEAM-72 — Regulamento Internacional para Evitar Abalroamentos no Mar (Decreto nº 80.068/1977)",
+          "author": "Organização Marítima Internacional (IMO); promulgado pelo Brasil",
+          "publisher": "Presidência da República / Senado Federal",
+          "year": "1977",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "norma",
+          "official": true,
+          "free": true,
+          "url": "https://legis.senado.leg.br/norma/502708",
+          "note": "Texto legal do RIPEAM no Brasil. Estude as Partes B (regras de governo), C (luzes e marcas) e D (sinais sonoros e luminosos) e o Anexo IV (sinais de perigo).",
+          "modules": [
+            "ripeam"
+          ]
+        },
+        {
+          "id": "b-ripeam-emendas",
+          "title": "Emendas ao RIPEAM adotadas pela IMO entre 1981 e 2013 (Decreto nº 10.901/2021)",
+          "author": "Presidência da República",
+          "publisher": "Presidência da República",
+          "year": "2021",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "norma",
+          "official": true,
+          "free": true,
+          "url": "https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/Decreto/D10901.htm",
+          "note": "Promulga no Brasil as emendas posteriores a 1972. Use para conferir a redação atual de regras que mudaram (por exemplo, sinais sonoros e luzes).",
+          "modules": [
+            "ripeam"
+          ]
+        },
+        {
+          "id": "b-carta-12000",
+          "title": "Carta 12000 (INT 1) — Símbolos, Abreviaturas e Termos usados nas Cartas Náuticas Brasileiras",
+          "author": "Diretoria de Hidrografia e Navegação (DHN)",
+          "publisher": "Marinha do Brasil (DHN/CHM); venda pela EMGEPRON",
+          "year": "2022 (5ª edição)",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "publicacao",
+          "official": true,
+          "free": false,
+          "url": "https://www.marinha.mil.br/chm/node/90119",
+          "note": "Item 1 do programa. Folheie seção por seção (relevo, sondagens, natureza do fundo, perigos, luzes, boias) e treine ler a carta com ela ao lado. A página do CHM informa as folhas de correção.",
+          "modules": [
+            "carta",
+            "balizamento"
+          ]
+        },
+        {
+          "id": "b-miguens-1",
+          "title": "Navegação: a Ciência e a Arte, vol. I — Navegação Costeira, Estimada e em Águas Restritas",
+          "author": "Altineu Pires Miguens",
+          "publisher": "Diretoria de Hidrografia e Navegação (DHN)",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "livro",
+          "official": true,
+          "free": true,
+          "note": "A referência técnica oficial de quase todo o programa: carta, agulhas e conversões, LDP, marcações simultâneas e sucessivas, estima, corrente, marés e auxílios visuais. Distribuído pela DHN; consulte a biblioteca virtual da DHN.",
+          "modules": [
+            "carta",
+            "agulhas",
+            "costeira",
+            "mares",
+            "balizamento"
+          ]
+        },
+        {
+          "id": "b-miguens-2",
+          "title": "Navegação: a Ciência e a Arte, vol. II — Navegação Astronômica e Derrotas",
+          "author": "Altineu Pires Miguens",
+          "publisher": "Diretoria de Hidrografia e Navegação (DHN)",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "livro",
+          "official": true,
+          "free": true,
+          "note": "Fora do programa do Mestre-Amador (é base do Capitão-Amador), mas os capítulos sobre derrotas e meteorologia ajudam no planejamento da travessia costeira.",
+          "modules": [
+            "meteorologia"
+          ]
+        },
+        {
+          "id": "b-miguens-3",
+          "title": "Navegação: a Ciência e a Arte, vol. III — Navegação Eletrônica e em Condições Especiais",
+          "author": "Altineu Pires Miguens",
+          "publisher": "Diretoria de Hidrografia e Navegação (DHN)",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "livro",
+          "official": true,
+          "free": true,
+          "note": "Consta da bibliografia do Mestre-Amador. Leia os capítulos de radar, ecobatímetro e GPS/DGPS e o de navegação com mau tempo e visibilidade restrita.",
+          "modules": [
+            "eletronica"
+          ]
+        },
+        {
+          "id": "b-tabuas-mares",
+          "title": "Tábuas das Marés",
+          "author": "Centro de Hidrografia da Marinha (CHM)",
+          "publisher": "Marinha do Brasil (DHN/CHM)",
+          "year": "2026 (63ª edição)",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "publicacao",
+          "official": true,
+          "free": true,
+          "url": "https://www.marinha.mil.br/chm/tabuas-de-mare",
+          "note": "Previsões de preamar e baixa-mar para os portos brasileiros, com alturas referidas ao nível de redução da carta. Pratique com o Rio de Janeiro (Ilha Fiscal) e leia as instruções de uso no início da publicação.",
+          "modules": [
+            "mares"
+          ]
+        },
+        {
+          "id": "b-lista-farois",
+          "title": "Lista de Faróis",
+          "author": "Diretoria de Hidrografia e Navegação (DHN); atualização pelo CHM",
+          "publisher": "Marinha do Brasil (DHN/CHM)",
+          "year": "2026–2027 (40ª edição)",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "publicacao",
+          "official": true,
+          "free": true,
+          "url": "https://www.marinha.mil.br/chm/dados-do-segnav-publicacoes/lista-de-farois",
+          "note": "Características completas de faróis, faroletes e boias luminosas (cor, ritmo, período, altitude, alcance). Compare uma entrada com o rótulo da mesma luz na carta.",
+          "modules": [
+            "balizamento",
+            "carta"
+          ]
+        },
+        {
+          "id": "b-roteiro",
+          "title": "Roteiro (Costa Norte, Costa Leste e Costa Sul)",
+          "author": "Diretoria de Hidrografia e Navegação (DHN)",
+          "publisher": "Marinha do Brasil (DHN/CHM)",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "publicacao",
+          "official": true,
+          "free": true,
+          "note": "Descrição da costa, portos, perigos, ventos e correntes trecho a trecho. Para o Rio de Janeiro, leia o volume da Costa Sul na parte da Baía de Guanabara.",
+          "modules": [
+            "carta",
+            "costeira",
+            "meteorologia"
+          ]
+        },
+        {
+          "id": "b-avisos-navegantes",
+          "title": "Avisos aos Navegantes (folheto quinzenal)",
+          "author": "Centro de Hidrografia da Marinha (CHM)",
+          "publisher": "Marinha do Brasil (DHN/CHM)",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "publicacao",
+          "official": true,
+          "free": true,
+          "note": "Como cartas e publicações são mantidas atualizadas: saiba o que é um aviso permanente, temporário e preliminar e como se lança uma correção na carta.",
+          "modules": [
+            "carta"
+          ]
+        },
+        {
+          "id": "b-auxilios-radio",
+          "title": "Lista de Auxílios-Rádio",
+          "author": "Diretoria de Hidrografia e Navegação (DHN)",
+          "publisher": "Marinha do Brasil (DHN/CHM)",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "publicacao",
+          "official": true,
+          "free": true,
+          "note": "Estações costeiras, horários de transmissão de boletins e avisos. Consta da bibliografia do Anexo 5-A na versão que consultamos; útil para o item de comunicações e RENEC.",
+          "modules": [
+            "comunicacoes",
+            "meteorologia"
+          ]
+        },
+        {
+          "id": "b-catalogo-cartas",
+          "title": "Catálogo de Cartas e Publicações",
+          "author": "Diretoria de Hidrografia e Navegação (DHN)",
+          "publisher": "Marinha do Brasil (DHN/CHM)",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "publicacao",
+          "official": true,
+          "free": true,
+          "note": "Mostra a numeração e a cobertura das cartas brasileiras e as publicações de auxílio à navegação; ajuda a responder 'qual publicação traz tal informação'.",
+          "modules": [
+            "carta"
+          ]
+        },
+        {
+          "id": "b-cartas-correntes",
+          "title": "Cartas de Correntes de Maré",
+          "author": "Diretoria de Hidrografia e Navegação (DHN)",
+          "publisher": "Marinha do Brasil (DHN/CHM)",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "publicacao",
+          "official": true,
+          "free": true,
+          "note": "Direção e velocidade da corrente de maré hora a hora em relação à preamar, em portos como Santos e Rio de Janeiro. Base dos problemas de corrente.",
+          "modules": [
+            "mares",
+            "costeira"
+          ]
+        },
+        {
+          "id": "b-normam-601",
+          "title": "NORMAM-601/DHN — Normas da Autoridade Marítima para Auxílios à Navegação (ex-NORMAM-17/DHN)",
+          "author": "Diretoria de Hidrografia e Navegação (DHN)",
+          "publisher": "Marinha do Brasil",
+          "year": "2023",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "norma",
+          "official": true,
+          "free": true,
+          "url": "https://www.marinha.mil.br/sites/default/files/atos-normativos/dhn/normam/normam-601.html",
+          "note": "A norma brasileira de sinalização náutica, que adota o sistema IALA região B. Leia a parte que descreve os sinais (laterais, cardinais, perigo isolado, águas seguras, especiais) e as responsabilidades do navegante.",
+          "modules": [
+            "balizamento"
+          ]
+        },
+        {
+          "id": "b-iala-r1001",
+          "title": "IALA Recommendation R1001 — The IALA Maritime Buoyage System (MBS)",
+          "author": "IALA",
+          "publisher": "IALA (Saint-Germain-en-Laye, França)",
+          "year": "2022 (Ed. 2.0)",
+          "country": "INT",
+          "lang": "en",
+          "kind": "norma",
+          "official": true,
+          "free": true,
+          "url": "https://iala.int/content/uploads/2022/05/C75-10.3.7-Revised-Recommendation-R1001-Ed2.0-The-IALA-Maritime-Buoyage-System-June-2022.pdf",
+          "note": "O documento de origem do balizamento usado no Brasil. Leia as figuras das marcas laterais nas regiões A e B: no Brasil (região B) o encarnado fica a boreste de quem entra.",
+          "modules": [
+            "balizamento"
+          ]
+        },
+        {
+          "id": "b-lesta",
+          "title": "LESTA — Lei de Segurança do Tráfego Aquaviário (Lei nº 9.537/1997)",
+          "author": "Presidência da República",
+          "publisher": "Presidência da República",
+          "year": "1997",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "norma",
+          "official": true,
+          "free": true,
+          "note": "Base legal da autoridade marítima e da habilitação de amadores. Leitura rápida: definições e infrações.",
+          "modules": [
+            "comunicacoes",
+            "sobrevivencia"
+          ]
+        },
+        {
+          "id": "b-rlesta",
+          "title": "RLESTA — Regulamento da LESTA (Decreto nº 2.596/1998)",
+          "author": "Presidência da República",
+          "publisher": "Presidência da República",
+          "year": "1998",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "norma",
+          "official": true,
+          "free": true,
+          "note": "Infrações e penalidades aplicáveis a amadores. Citado na bibliografia do Anexo 5-A; mais cobrado no Arrais-Amador, mas vale revisar.",
+          "modules": [
+            "sobrevivencia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brasil",
+      "title": "Livros e sites brasileiros",
+      "intro": "Livros indicados na bibliografia do Mestre-Amador e referências brasileiras de apoio. Edições e editoras mudam; onde não confirmamos o dado, ele foi omitido.",
+      "items": [
+        {
+          "id": "b-navegar-facil",
+          "title": "Navegar é Fácil",
+          "author": "Geraldo Luiz Miranda de Barros",
+          "publisher": "Edições Marítimas (edições antigas); Lilian Machado de Barros (edições recentes, 14ª ed.)",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "livro",
+          "official": false,
+          "free": false,
+          "note": "O manual clássico do amador brasileiro e primeiro título da bibliografia do Mestre-Amador. Use para carta, agulhas, marcações, marés e RIPEAM em linguagem simples. Prefira a edição mais recente, atualizada para as normas novas.",
+          "modules": [
+            "carta",
+            "agulhas",
+            "costeira",
+            "mares",
+            "balizamento",
+            "ripeam"
+          ]
+        },
+        {
+          "id": "b-navegue-tranquilo",
+          "title": "Navegue Tranquilo",
+          "author": "Hilvir W. Catanhede",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "livro",
+          "official": false,
+          "free": false,
+          "note": "Consta da bibliografia recomendada do Mestre-Amador no Anexo 5-A. Livro de navegação costeira para amadores; bom como segunda explicação dos mesmos temas.",
+          "modules": [
+            "costeira",
+            "carta"
+          ]
+        },
+        {
+          "id": "b-capitao-navegando-seguro",
+          "title": "Capitão-Amador: Navegando Seguro em Cruzeiros de Alto Mar",
+          "author": "Jaime Roberto da Costa Felipe",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "livro",
+          "official": false,
+          "free": false,
+          "note": "Listado também na bibliografia do Mestre-Amador. Útil para meteorologia, segurança e planejamento de travessias, um passo além do exigido.",
+          "modules": [
+            "meteorologia",
+            "sobrevivencia",
+            "costeira"
+          ]
+        },
+        {
+          "id": "b-gps-abordagem",
+          "title": "GPS — Uma Abordagem Prática",
+          "author": "José Antônio M. R. Rocha",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "livro",
+          "official": false,
+          "free": false,
+          "note": "Indicado no Anexo 5-A para o item de GNSS/GPS. Leia funcionamento, erros, datum e uso de waypoints.",
+          "modules": [
+            "eletronica"
+          ]
+        },
+        {
+          "id": "b-meteo-oceano",
+          "title": "Meteorologia e Oceanografia — Usuário Navegante",
+          "author": "Paulo Roberto Valgas Lobo e Carlos Alberto Soares",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "livro",
+          "official": false,
+          "free": false,
+          "note": "Título da bibliografia oficial para meteorologia: massas de ar, frentes, ciclones extratropicais, nevoeiros e o tempo na costa brasileira, escrito para quem navega.",
+          "modules": [
+            "meteorologia"
+          ]
+        },
+        {
+          "id": "b-sobrevivencia-rezende",
+          "title": "Sobrevivência no Mar",
+          "author": "Celso A. J. de Rezende",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "livro",
+          "official": false,
+          "free": false,
+          "note": "Título da bibliografia oficial para o item 15: equipamentos de salvatagem, abandono, balsa e sua palamenta, hipotermia e resgate.",
+          "modules": [
+            "sobrevivencia"
+          ]
+        },
+        {
+          "id": "b-arte-naval",
+          "title": "Arte Naval, vols. I e II",
+          "author": "Maurílio M. Fonseca",
+          "publisher": "Serviço de Documentação da Marinha (SDM)",
+          "year": "2019 (nova edição revisada)",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "livro",
+          "official": false,
+          "free": false,
+          "note": "A obra de referência de marinharia da Marinha. Não é da bibliografia do Mestre-Amador, mas é ótima para estabilidade, flutuabilidade, nomenclatura do casco e equipamentos.",
+          "modules": [
+            "estabilidade",
+            "sobrevivencia"
+          ]
+        },
+        {
+          "id": "b-portal-amador",
+          "title": "Portal do Amador — programa dos exames e dúvidas frequentes",
+          "publisher": "Portal do Amador",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "site",
+          "official": false,
+          "free": true,
+          "url": "https://www.portaldoamador.com.br/amd_exames",
+          "note": "Reproduz o programa oficial do Anexo 5-A e responde dúvidas de inscrição, validade e reprovação, citando a NORMAM-211. Bom para conferir o programa quando o site da Marinha não abrir.",
+          "modules": [
+            "carta",
+            "agulhas",
+            "costeira",
+            "mares",
+            "eletronica",
+            "balizamento",
+            "ripeam",
+            "meteorologia",
+            "estabilidade",
+            "comunicacoes",
+            "sobrevivencia"
+          ]
+        },
+        {
+          "id": "b-capitao-amador-apostila",
+          "title": "Apostila e simulado gratuitos de Mestre-Amador",
+          "publisher": "capitao-amador.com",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "site",
+          "official": false,
+          "free": true,
+          "url": "https://www.capitao-amador.com/mestre-amador/apostila/",
+          "note": "Apostila organizada pelo programa da NORMAM-211 e simulados. Use como material complementar; confira qualquer dado numérico no Miguens ou nas publicações da DHN.",
+          "modules": [
+            "carta",
+            "agulhas",
+            "costeira",
+            "mares",
+            "eletronica",
+            "balizamento",
+            "ripeam",
+            "meteorologia",
+            "estabilidade",
+            "comunicacoes",
+            "sobrevivencia"
+          ]
+        },
+        {
+          "id": "b-chm-meteo",
+          "title": "Centro de Hidrografia da Marinha — meteorologia marinha (METEOROMARINHA, avisos de mau tempo, cartas sinóticas)",
+          "publisher": "Marinha do Brasil (CHM)",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "site",
+          "official": true,
+          "free": true,
+          "url": "https://www.marinha.mil.br/chm/",
+          "note": "Onde saem o boletim METEOROMARINHA (duas vezes ao dia) e os avisos de mau tempo da METAREA V. Acompanhe a carta sinótica da semana enquanto estuda o módulo.",
+          "modules": [
+            "meteorologia"
+          ]
+        },
+        {
+          "id": "b-cptec",
+          "title": "CPTEC/INPE — previsão do tempo e imagens de satélite",
+          "publisher": "Instituto Nacional de Pesquisas Espaciais (INPE)",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "site",
+          "official": true,
+          "free": true,
+          "url": "https://www.cptec.inpe.br/",
+          "note": "Citado no programa de Arrais como fonte de previsão. Use as imagens de satélite e as cartas de superfície para reconhecer frentes chegando ao Sul e Sudeste.",
+          "modules": [
+            "meteorologia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mundo",
+      "title": "Estado da arte internacional",
+      "intro": "Referências dos EUA, Reino Unido, Europa, Austrália/NZ e América do Sul que explicam muito bem os mesmos assuntos. Sempre confira a diferença: no Brasil vale IALA B, o hemisfério é o sul e a terminologia é a da Marinha (declinação, desvio, boreste, encarnado).",
+      "items": [
+        {
+          "id": "b-bowditch",
+          "title": "The American Practical Navigator (Bowditch), Pub. 9",
+          "author": "Nathaniel Bowditch (ed. atual: NGA)",
+          "publisher": "National Geospatial-Intelligence Agency (NGA)",
+          "year": "2019 (edição mais recente encontrada em catálogos)",
+          "country": "US",
+          "lang": "en",
+          "kind": "livro",
+          "official": true,
+          "free": true,
+          "note": "O 'Miguens' americano, gratuito no portal MSI da NGA (msi.nga.mil). Ótimo para marés, correntes, radar e meteorologia; atenção: exemplos com IALA B nos EUA (como o Brasil) e meteorologia do hemisfério norte.",
+          "modules": [
+            "costeira",
+            "mares",
+            "eletronica",
+            "meteorologia"
+          ]
+        },
+        {
+          "id": "b-noaa-chart1",
+          "title": "U.S. Chart No. 1 — Symbols, Abbreviations and Terms used on Paper and Electronic Navigational Charts",
+          "author": "NOAA e NGA",
+          "publisher": "NOAA Office of Coast Survey",
+          "country": "US",
+          "lang": "en",
+          "kind": "publicacao",
+          "official": true,
+          "free": true,
+          "url": "https://nauticalcharts.noaa.gov/publications/us-chart-1.html",
+          "note": "Equivalente americano da Carta 12000, também baseado no INT 1; traz em paralelo os símbolos de cartas eletrônicas (ENC). Útil para entender cartas em vídeos americanos.",
+          "modules": [
+            "carta"
+          ]
+        },
+        {
+          "id": "b-np5011",
+          "title": "Symbols and Abbreviations used on ADMIRALTY Paper Charts (NP5011)",
+          "author": "United Kingdom Hydrographic Office (UKHO)",
+          "publisher": "UKHO",
+          "year": "2026 (9ª ed., segundo revendedores)",
+          "country": "UK",
+          "lang": "en",
+          "kind": "publicacao",
+          "official": true,
+          "free": false,
+          "note": "Versão britânica do INT 1, usada nos cursos RYA. Símbolos quase idênticos aos da Carta 12000; as abreviaturas são em inglês (por exemplo Fl em vez de Lp, Q em vez de R).",
+          "modules": [
+            "carta"
+          ]
+        },
+        {
+          "id": "b-iho-int1",
+          "title": "IHO S-4 / INT 1 — Especificações e abreviaturas internacionais de cartas",
+          "publisher": "Organização Hidrográfica Internacional (IHO), Mônaco",
+          "country": "INT",
+          "lang": "es",
+          "kind": "norma",
+          "official": true,
+          "free": true,
+          "url": "https://legacy.iho.int/iho_pubs/standard/S-4/INT_abreviaturas_S-04_e4.8.0_Oct%202018_SPA.pdf",
+          "note": "A norma internacional da qual derivam a Carta 12000, a Chart No. 1 e a NP5011. Este arquivo é a lista de abreviaturas INT em espanhol, útil para comparar termos.",
+          "modules": [
+            "carta"
+          ]
+        },
+        {
+          "id": "b-shoa-carta1",
+          "title": "Carta Nº 1 — Símbolos, abreviaturas y términos (SHOA, Chile)",
+          "publisher": "Servicio Hidrográfico y Oceanográfico de la Armada de Chile (SHOA)",
+          "year": "2013",
+          "country": "CL",
+          "lang": "es",
+          "kind": "publicacao",
+          "official": true,
+          "free": true,
+          "url": "https://www.directemar.cl/directemar/site/docs/20180105/20180105122619/cartauno_2013_web.pdf",
+          "note": "Versão chilena do INT 1, em espanhol e também em IALA B. Boa para quem estuda com material do Cone Sul.",
+          "modules": [
+            "carta"
+          ]
+        },
+        {
+          "id": "b-uscg-navrules",
+          "title": "Navigation Rules and Regulations Handbook (International — Inland)",
+          "author": "U.S. Coast Guard",
+          "publisher": "U.S. Coast Guard / GPO",
+          "country": "US",
+          "lang": "en",
+          "kind": "norma",
+          "official": true,
+          "free": true,
+          "url": "https://www.dco.uscg.mil/NavRules/",
+          "note": "COLREG-72 em inglês com as figuras de luzes e marcas mais claras que existem. Ignore as Inland Rules (só valem em águas interiores dos EUA); o RIPEAM brasileiro corresponde à parte International.",
+          "modules": [
+            "ripeam"
+          ]
+        },
+        {
+          "id": "b-rya-day-skipper",
+          "title": "RYA Day Skipper Handbook e RYA Navigation Handbook",
+          "author": "Royal Yachting Association (RYA)",
+          "publisher": "RYA",
+          "country": "UK",
+          "lang": "en",
+          "kind": "livro",
+          "official": false,
+          "free": false,
+          "url": "https://www.rya.org.uk/shop",
+          "note": "Os livros-texto do curso britânico Day Skipper: chartwork com 'course to steer', fixes e marés explicados com desenhos excelentes. Atenção: IALA A, almanaques britânicos e marés de grande amplitude.",
+          "modules": [
+            "costeira",
+            "mares",
+            "carta"
+          ]
+        },
+        {
+          "id": "b-cunliffe-day-skipper",
+          "title": "The Complete Day Skipper",
+          "author": "Tom Cunliffe",
+          "publisher": "Adlard Coles (Bloomsbury)",
+          "country": "UK",
+          "lang": "en",
+          "kind": "livro",
+          "official": false,
+          "free": false,
+          "note": "Navegação costeira e marinharia para o nível Day Skipper, com texto muito didático. Mesmas ressalvas: IALA A e marés do Canal da Mancha.",
+          "modules": [
+            "costeira",
+            "ripeam",
+            "meteorologia"
+          ]
+        },
+        {
+          "id": "b-cunliffe-yachtmaster",
+          "title": "The Complete Yachtmaster",
+          "author": "Tom Cunliffe",
+          "publisher": "Adlard Coles (Bloomsbury)",
+          "country": "UK",
+          "lang": "en",
+          "kind": "livro",
+          "official": false,
+          "free": false,
+          "note": "Nível acima do Mestre-Amador; ótimo para estima com corrente, radar, mau tempo e planejamento de travessias.",
+          "modules": [
+            "costeira",
+            "eletronica",
+            "meteorologia"
+          ]
+        },
+        {
+          "id": "b-reeds",
+          "title": "Reeds Nautical Almanac",
+          "author": "Vários",
+          "publisher": "Adlard Coles (Bloomsbury), anual",
+          "country": "UK",
+          "lang": "en",
+          "kind": "publicacao",
+          "official": false,
+          "free": false,
+          "note": "O almanaque náutico britânico (marés, luzes, rádio, regras). Veja como uma única publicação reúne o que no Brasil está em Tábuas, Lista de Faróis, Roteiro e Auxílios-Rádio.",
+          "modules": [
+            "mares",
+            "carta",
+            "comunicacoes"
+          ]
+        },
+        {
+          "id": "b-chapman",
+          "title": "Chapman Piloting & Seamanship",
+          "author": "Charles F. Chapman (edições atualizadas por vários autores)",
+          "publisher": "Hearst",
+          "country": "US",
+          "lang": "en",
+          "kind": "livro",
+          "official": false,
+          "free": false,
+          "note": "A enciclopédia americana do barco de recreio: piloting, regras, meteorologia, rádio e segurança. Os EUA também usam IALA B, então o balizamento lateral bate com o brasileiro.",
+          "modules": [
+            "costeira",
+            "balizamento",
+            "ripeam",
+            "comunicacoes"
+          ]
+        },
+        {
+          "id": "b-dutton",
+          "title": "Dutton's Nautical Navigation",
+          "author": "Thomas J. Cutler (editor das edições recentes)",
+          "publisher": "Naval Institute Press",
+          "country": "US",
+          "lang": "en",
+          "kind": "livro",
+          "official": false,
+          "free": false,
+          "note": "Texto de navegação da Marinha americana, mais profundo que o necessário; consulte para agulhas, estima, corrente e radar.",
+          "modules": [
+            "agulhas",
+            "costeira",
+            "eletronica"
+          ]
+        },
+        {
+          "id": "b-admiralty-manual",
+          "title": "Admiralty Manual of Navigation, vol. 1 (BR 45)",
+          "author": "Royal Navy",
+          "country": "UK",
+          "lang": "en",
+          "kind": "livro",
+          "official": false,
+          "free": false,
+          "note": "Manual da Marinha britânica; leia apenas como visão geral dos princípios de navegação costeira e da lógica de 'fix' e 'EP'.",
+          "modules": [
+            "costeira"
+          ]
+        },
+        {
+          "id": "b-noaa-marine",
+          "title": "NOAA National Weather Service — Marine Forecasts",
+          "publisher": "NOAA / National Weather Service",
+          "country": "US",
+          "lang": "en",
+          "kind": "site",
+          "official": true,
+          "free": true,
+          "url": "https://www.weather.gov/marine/",
+          "note": "Exemplos de previsão e avisos marítimos americanos. Atenção: hemisfério norte, os ventos giram ao contrário dos nossos nas baixas e altas.",
+          "modules": [
+            "meteorologia"
+          ]
+        },
+        {
+          "id": "b-metoffice-coast",
+          "title": "Met Office — Coast and Sea forecasts (Shipping Forecast)",
+          "publisher": "Met Office (Reino Unido)",
+          "country": "UK",
+          "lang": "en",
+          "kind": "site",
+          "official": true,
+          "free": true,
+          "url": "https://www.metoffice.gov.uk/weather/specialist-forecasts/coast-and-sea",
+          "note": "Modelo clássico de boletim marítimo por áreas, equivalente ao METEOROMARINHA. Hemisfério norte e escala Beaufort usada da mesma forma.",
+          "modules": [
+            "meteorologia"
+          ]
+        },
+        {
+          "id": "b-bom-marine",
+          "title": "Bureau of Meteorology — Marine and Ocean",
+          "publisher": "Bureau of Meteorology (Austrália)",
+          "country": "AU",
+          "lang": "en",
+          "kind": "site",
+          "official": true,
+          "free": true,
+          "url": "https://www.bom.gov.au/marine/",
+          "note": "Meteorologia marinha do hemisfério sul: cartas sinóticas e frentes frias se comportam como no Sul do Brasil. A melhor comparação internacional para o módulo.",
+          "modules": [
+            "meteorologia"
+          ]
+        },
+        {
+          "id": "b-noaa-tides",
+          "title": "NOAA Tides & Currents",
+          "publisher": "NOAA CO-OPS",
+          "country": "US",
+          "lang": "en",
+          "kind": "site",
+          "official": true,
+          "free": true,
+          "url": "https://tidesandcurrents.noaa.gov/",
+          "note": "Previsões e curvas de maré interativas; bom para visualizar maré semidiurna, diurna e mista e a diferença entre sizígia e quadratura.",
+          "modules": [
+            "mares"
+          ]
+        },
+        {
+          "id": "b-boatus",
+          "title": "BoatUS Foundation — cursos e guias gratuitos de segurança",
+          "publisher": "BoatUS Foundation",
+          "country": "US",
+          "lang": "en",
+          "kind": "site",
+          "official": false,
+          "free": true,
+          "url": "https://www.boatus.org/",
+          "note": "Cursos online gratuitos de segurança náutica (cartas, regras, equipamentos). Material americano em IALA B.",
+          "modules": [
+            "carta",
+            "ripeam",
+            "sobrevivencia"
+          ]
+        },
+        {
+          "id": "b-americas-boating-club",
+          "title": "America's Boating Club — cursos de piloting e navegação",
+          "publisher": "United States Power Squadrons / America's Boating Club",
+          "country": "US",
+          "lang": "en",
+          "kind": "curso",
+          "official": false,
+          "free": false,
+          "url": "https://americasboatingclub.org/",
+          "note": "Cursos 'Marine Navigation' e 'Advanced Marine Navigation' de clubes voluntários americanos; o canal deles tem animações de regras de governo.",
+          "modules": [
+            "costeira",
+            "ripeam"
+          ]
+        },
+        {
+          "id": "b-per-espanha",
+          "title": "Patrón de Embarcaciones de Recreo (PER) — Real Decreto 875/2014 e programa oficial",
+          "author": "Ministerio de Transportes (Espanha)",
+          "publisher": "Gobierno de España",
+          "year": "2014",
+          "country": "ES",
+          "lang": "es",
+          "kind": "norma",
+          "official": true,
+          "free": true,
+          "note": "O exame espanhol equivalente ao Mestre-Amador, com prova de carta (carta do Estreito de Gibraltar). Os livros e vídeos do PER treinam 'corrección total', demoras e corrente em espanhol. Atenção: Espanha usa IALA A.",
+          "modules": [
+            "agulhas",
+            "costeira",
+            "carta"
+          ]
+        },
+        {
+          "id": "b-prefectura-argentina",
+          "title": "Prefectura Naval Argentina — navegação desportiva (timonel, patrón)",
+          "publisher": "Prefectura Naval Argentina",
+          "country": "AR",
+          "lang": "es",
+          "kind": "site",
+          "official": true,
+          "free": true,
+          "url": "https://www.argentina.gob.ar/prefecturanaval",
+          "note": "Autoridade marítima argentina; suas habilitações desportivas cobram conteúdo próximo ao nosso e a Argentina também usa IALA B.",
+          "modules": [
+            "balizamento",
+            "ripeam"
+          ]
+        },
+        {
+          "id": "b-au-nz-handbooks",
+          "title": "Manuais oficiais de náutica da Austrália e Nova Zelândia (Transport for NSW Boating Handbook; Maritime NZ)",
+          "publisher": "Transport for NSW; Maritime New Zealand",
+          "country": "AU",
+          "lang": "en",
+          "kind": "publicacao",
+          "official": true,
+          "free": true,
+          "note": "Manuais curtos e muito visuais sobre coletes, EPIRB, rádio e regras, de países do hemisfério sul. Atenção: IALA A.",
+          "modules": [
+            "sobrevivencia",
+            "comunicacoes",
+            "ripeam"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ferramentas",
+      "title": "Apps e ferramentas",
+      "intro": "Aplicativos e sites para treinar carta, marés e meteorologia fora da plataforma.",
+      "items": [
+        {
+          "id": "b-app-boletim-ao-mar",
+          "title": "Boletim ao Mar (app)",
+          "publisher": "Marinha do Brasil (DHN/CHM) com o Instituto Rumo ao Mar",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "app",
+          "official": true,
+          "free": true,
+          "url": "https://www.gov.br/pt-br/apps/boletim-ao-mar",
+          "note": "App oficial com METEOROMARINHA, avisos de mau tempo e cartas sinóticas para o litoral brasileiro. Citado no programa oficial; instale e consulte todo dia durante o módulo de meteorologia.",
+          "modules": [
+            "meteorologia",
+            "comunicacoes"
+          ]
+        },
+        {
+          "id": "b-tool-tabuas-chm",
+          "title": "Previsões de maré do CHM (página das Tábuas das Marés)",
+          "publisher": "Marinha do Brasil (CHM)",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "site",
+          "official": true,
+          "free": true,
+          "url": "https://www.marinha.mil.br/chm/tabuas-de-mare",
+          "note": "Baixe a tábua do porto do Rio de Janeiro e faça um exercício de altura da maré por semana.",
+          "modules": [
+            "mares"
+          ]
+        },
+        {
+          "id": "b-opencpn",
+          "title": "OpenCPN",
+          "publisher": "OpenCPN (projeto de código aberto)",
+          "country": "INT",
+          "lang": "en",
+          "kind": "app",
+          "official": false,
+          "free": true,
+          "url": "https://opencpn.org/",
+          "note": "Plotter de carta gratuito para computador. Abra uma carta eletrônica, trace rumos e marcações e confira medidas feitas à mão; não substitui a carta de papel na prova.",
+          "modules": [
+            "carta",
+            "costeira",
+            "eletronica"
+          ]
+        },
+        {
+          "id": "b-navionics",
+          "title": "Navionics (Boating app)",
+          "publisher": "Garmin / Navionics",
+          "country": "INT",
+          "lang": "en",
+          "kind": "app",
+          "official": false,
+          "free": false,
+          "url": "https://www.navionics.com/",
+          "note": "Cartas no celular, úteis para reconhecer a Baía de Guanabara e a costa do Rio. Use para familiarização; as cartas oficiais são as da DHN.",
+          "modules": [
+            "carta",
+            "eletronica"
+          ]
+        },
+        {
+          "id": "b-windy",
+          "title": "Windy",
+          "publisher": "Windy.com",
+          "country": "INT",
+          "lang": "en",
+          "kind": "app",
+          "official": false,
+          "free": true,
+          "url": "https://www.windy.com/",
+          "note": "Visualização de vento, pressão e ondas por modelo numérico. Ótimo para ver uma frente fria passar pelo litoral; para decisões, cruze com o METEOROMARINHA.",
+          "modules": [
+            "meteorologia"
+          ]
+        },
+        {
+          "id": "b-noaa-enc",
+          "title": "NOAA ENC — cartas náuticas eletrônicas gratuitas",
+          "publisher": "NOAA Office of Coast Survey",
+          "country": "US",
+          "lang": "en",
+          "kind": "site",
+          "official": true,
+          "free": true,
+          "url": "https://www.nauticalcharts.noaa.gov/charts/noaa-enc.html",
+          "note": "Cartas eletrônicas oficiais americanas gratuitas para treinar no OpenCPN quando não tiver uma carta brasileira eletrônica à mão.",
+          "modules": [
+            "carta"
+          ]
+        },
+        {
+          "id": "b-apple-boletim",
+          "title": "Boletim ao Mar na App Store",
+          "publisher": "Marinha do Brasil",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "app",
+          "official": true,
+          "free": true,
+          "url": "https://apps.apple.com/BR/app/id1562769509",
+          "note": "Link direto da versão para iPhone do app oficial.",
+          "modules": [
+            "meteorologia"
+          ]
+        },
+        {
+          "id": "b-capitao-amador-simulado",
+          "title": "Simulado de Mestre-Amador (capitao-amador.com)",
+          "publisher": "capitao-amador.com",
+          "country": "BR",
+          "lang": "pt",
+          "kind": "site",
+          "official": false,
+          "free": true,
+          "url": "https://www.capitao-amador.com/mestre-amador/simulado/",
+          "note": "Simulado online extra para variar o banco de questões; continue registrando os erros no caderno de erros desta plataforma.",
+          "modules": [
+            "carta",
+            "agulhas",
+            "costeira",
+            "mares",
+            "eletronica",
+            "balizamento",
+            "ripeam",
+            "meteorologia",
+            "estabilidade",
+            "comunicacoes",
+            "sobrevivencia"
+          ]
+        }
+      ]
+    }
+  ]
+}

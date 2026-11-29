@@ -1,0 +1,498 @@
+[
+ {
+  "id": "costeira-d001",
+  "module": "costeira",
+  "lesson": "costeira-01-ldp",
+  "type": "tf",
+  "statement": "O alinhamento é a LDP mais precisa da navegação costeira e não exige instrumento.",
+  "answer": true,
+  "explanation": "Basta ver as duas marcas enfiadas. A marca posterior deve ser mais alta que a anterior."
+ },
+ {
+  "id": "costeira-d002",
+  "module": "costeira",
+  "lesson": "costeira-01-ldp",
+  "type": "tf",
+  "statement": "A profundidade lida no ecobatímetro pode ser comparada direto com a isóbata da carta, sem correção.",
+  "answer": false,
+  "explanation": "A leitura costuma ser abaixo da quilha ou do transdutor, e a carta refere-se ao NR. Some o calado e subtraia a altura da maré antes de comparar."
+ },
+ {
+  "id": "costeira-d003",
+  "module": "costeira",
+  "lesson": "costeira-01-ldp",
+  "type": "match",
+  "prompt": "Associe a LDP ao meio de obtê-la",
+  "pairs": [
+   [
+    "Alinhamento",
+    "Sem instrumento"
+   ],
+   [
+    "Reta de marcação",
+    "Agulha ou alidade"
+   ],
+   [
+    "Circunferência de distância",
+    "Radar"
+   ],
+   [
+    "Isóbata",
+    "Ecobatímetro"
+   ],
+   [
+    "Segmento capaz",
+    "Sextante"
+   ]
+  ],
+  "explanation": "O segmento capaz também sai da diferença entre duas marcações; a distância também por ângulo vertical."
+ },
+ {
+  "id": "costeira-d004",
+  "module": "costeira",
+  "lesson": "costeira-01-ldp",
+  "type": "order",
+  "prompt": "Ordene estas LDP da mais precisa para a mais aproximada",
+  "items": [
+   "Alinhamento",
+   "Reta de marcação",
+   "Isóbata"
+  ],
+  "explanation": "Miguens: o alinhamento é a LDP de maior precisão e dispensa instrumento; a reta de marcação depende da agulha ou alidade e cresce em erro com a distância ao objeto; a isóbata é uma LDP aproximada, que só tem valor real onde o relevo do fundo é regular."
+ },
+ {
+  "id": "costeira-d005",
+  "module": "costeira",
+  "lesson": "costeira-02-simultaneas",
+  "type": "tf",
+  "statement": "Se o farol marca 045° da embarcação, a embarcação está a 225° do farol.",
+  "answer": true,
+  "explanation": "A marcação vai da embarcação para o objeto. A reta é traçada a partir do farol, na recíproca: 045 + 180 = 225°."
+ },
+ {
+  "id": "costeira-d006",
+  "module": "costeira",
+  "lesson": "costeira-02-simultaneas",
+  "type": "tf",
+  "statement": "Com marcações, a hora adotada para a posição é a da LDP que varia mais lentamente.",
+  "answer": false,
+  "explanation": "É a da LDP que varia **mais rapidamente**: a do objeto perto do través. Por isso marcam-se por último os objetos do través e adota-se a hora da última marcação."
+ },
+ {
+  "id": "costeira-d007",
+  "module": "costeira",
+  "lesson": "costeira-02-simultaneas",
+  "type": "tf",
+  "statement": "Triângulo de incerteza próximo de um perigo: adote o vértice mais próximo do perigo e obtenha nova posição logo.",
+  "answer": true,
+  "explanation": "Triângulo pequeno: o centro. Perto de perigo: o vértice mais desfavorável. Grande: abandone e refaça."
+ },
+ {
+  "id": "costeira-d008",
+  "module": "costeira",
+  "lesson": "costeira-02-simultaneas",
+  "type": "order",
+  "prompt": "Ordene a posição por marcações simultâneas",
+  "items": [
+   "Marcar os objetos e anotar hora e odômetro",
+   "Converter as marcações para verdadeiras",
+   "Traçar cada reta a partir do objeto",
+   "Marcar o cruzamento com hora e odômetro"
+  ],
+  "explanation": "Só se traça marcação verdadeira, a partir do objeto e só perto da estimada."
+ },
+ {
+  "id": "costeira-d009",
+  "module": "costeira",
+  "lesson": "costeira-03-plotagem",
+  "type": "tf",
+  "statement": "A posição estimada já inclui o efeito da corrente conhecida.",
+  "answer": false,
+  "explanation": "A estimada usa só rumo e velocidade na superfície. Com a corrente aplicada, vira **estimada corrigida** (EC)."
+ },
+ {
+  "id": "costeira-d010",
+  "module": "costeira",
+  "lesson": "costeira-03-plotagem",
+  "type": "match",
+  "prompt": "Associe a posição ao símbolo do Miguens",
+  "pairs": [
+   [
+    "Observada",
+    "Pequena circunferência"
+   ],
+   [
+    "Estimada corrigida",
+    "Losango com EC"
+   ],
+   [
+    "Carteada",
+    "Traço cortando o rumo"
+   ]
+  ],
+  "explanation": "Horas sempre com quatro algarismos ao lado do símbolo."
+ },
+ {
+  "id": "costeira-d011",
+  "module": "costeira",
+  "lesson": "costeira-03-plotagem",
+  "type": "order",
+  "prompt": "Ordene as posições da mais certa para a mais especulativa",
+  "items": [
+   "Observada",
+   "Estimada corrigida",
+   "Estimada",
+   "Carteada"
+  ],
+  "explanation": "A estimada corrigida aplica a corrente determinada e, segundo o Miguens, é mais precisa que a estimada simples, embora ainda aproximada. A carteada é uma previsão de posição futura: a mais especulativa."
+ },
+ {
+  "id": "costeira-d012",
+  "module": "costeira",
+  "lesson": "costeira-04-dvt",
+  "type": "tf",
+  "statement": "1 h 24 min equivale a 1,24 h na fórmula D = V × T.",
+  "answer": false,
+  "explanation": "Minutos não são decimais: 24 ÷ 60 = 0,4. Logo 1 h 24 min = **1,4 h**."
+ },
+ {
+  "id": "costeira-d013",
+  "module": "costeira",
+  "lesson": "costeira-04-dvt",
+  "type": "numeric",
+  "prompt": "A 9 nós, que distância se navega em 40 minutos?",
+  "answer": 6,
+  "tolerance": 0,
+  "unit": "M",
+  "explanation": "T = 40 ÷ 60 = 0,667 h. D = 9 × 40 ÷ 60 = **6 M**."
+ },
+ {
+  "id": "costeira-d014",
+  "module": "costeira",
+  "lesson": "costeira-04-dvt",
+  "type": "numeric",
+  "prompt": "Pernada de 15 M a 6 nós. Quantos minutos leva?",
+  "answer": 150,
+  "tolerance": 0,
+  "unit": "min",
+  "explanation": "T = 15 ÷ 6 = 2,5 h = **150 min** (2 h 30 min)."
+ },
+ {
+  "id": "costeira-d015",
+  "module": "costeira",
+  "lesson": "costeira-04-dvt",
+  "type": "numeric",
+  "prompt": "Partida às 0920 para uma pernada de 21 M a 7 nós. ETA (hora em quatro algarismos)?",
+  "answer": 1220,
+  "tolerance": 0,
+  "pad": 4,
+  "explanation": "T = 21 ÷ 7 = 3 h. 0920 + 3 h = **1220**."
+ },
+ {
+  "id": "costeira-d016",
+  "module": "costeira",
+  "lesson": "costeira-05-estima",
+  "type": "tf",
+  "statement": "Uma LDP que cruza a linha de rumo dá uma posição determinada.",
+  "answer": false,
+  "explanation": "A linha de rumo **não é LDP**: mostra para onde você quer ir, não onde está. Com uma LDP só, plota-se a estimada no instante, sem ajustar a estima."
+ },
+ {
+  "id": "costeira-d017",
+  "module": "costeira",
+  "lesson": "costeira-05-estima",
+  "type": "numeric",
+  "prompt": "Navegou 25 M desde a última posição observada. Pela regra empírica, qual o raio da zona de incerteza da estimada?",
+  "answer": 2.5,
+  "tolerance": 0,
+  "unit": "M",
+  "explanation": "Consistência de 10% da distância navegada: 0,1 × 25 = **2,5 M**."
+ },
+ {
+  "id": "costeira-d018",
+  "module": "costeira",
+  "lesson": "costeira-06-sucessivas",
+  "type": "tf",
+  "statement": "A LDP transportada é paralela à original, deslocada do rumo e da distância navegados no intervalo.",
+  "answer": true,
+  "explanation": "É o princípio da posição por marcações sucessivas: a LDP \"viaja\" com a embarcação. Rótulo: 1805-1830."
+ },
+ {
+  "id": "costeira-d019",
+  "module": "costeira",
+  "lesson": "costeira-06-sucessivas",
+  "type": "order",
+  "prompt": "Ordene a construção da posição por marcações sucessivas",
+  "items": [
+   "Traçar a LDP do primeiro instante",
+   "Calcular a distância navegada",
+   "De um ponto da LDP, traçar o segmento no rumo",
+   "Pela ponta, traçar a paralela à primeira LDP",
+   "Traçar a segunda LDP e cruzar"
+  ],
+  "explanation": "O cruzamento da LDP transportada com a segunda LDP é a posição do segundo instante."
+ },
+ {
+  "id": "costeira-d020",
+  "module": "costeira",
+  "lesson": "costeira-07-especiais",
+  "type": "tf",
+  "statement": "Entre as marcações polares de 26,5° e 45°, a distância navegada é igual à distância em que o objeto ficará pelo través.",
+  "answer": true,
+  "explanation": "É a regra de previsão do través: dá aviso antecipado da distância de passagem."
+ },
+ {
+  "id": "costeira-d021",
+  "module": "costeira",
+  "lesson": "costeira-07-especiais",
+  "type": "tf",
+  "statement": "Uma corrente atravessada não altera o resultado da regra de dobrar o ângulo na proa.",
+  "answer": false,
+  "explanation": "Todas essas regras supõem rumo e velocidade **no fundo** constantes. Corrente atravessada deixa os resultados errados."
+ },
+ {
+  "id": "costeira-d022",
+  "module": "costeira",
+  "lesson": "costeira-07-especiais",
+  "type": "numeric",
+  "prompt": "10 nós. Às 0912 o farol está a 45° por BE; às 0930, pelo través. Distância no través, em milhas?",
+  "answer": 3,
+  "tolerance": 0,
+  "unit": "M",
+  "explanation": "Quatro quartas: distância navegada = distância pelo través. 18 min a 10 nós: 10 × 18 ÷ 60 = **3 M**."
+ },
+ {
+  "id": "costeira-d023",
+  "module": "costeira",
+  "lesson": "costeira-07-especiais",
+  "type": "numeric",
+  "prompt": "Antena a 30° por BB com odômetro 0230,0; a 60° por BB com odômetro 0234,5. Distância à antena na segunda marcação?",
+  "answer": 4.5,
+  "tolerance": 0,
+  "unit": "M",
+  "explanation": "Dobrou o ângulo: distância ao objeto = distância navegada = 0234,5 − 0230,0 = **4,5 M**."
+ },
+ {
+  "id": "costeira-d024",
+  "module": "costeira",
+  "lesson": "costeira-07-especiais",
+  "type": "numeric",
+  "prompt": "Série de Traub a 9 nós, uma marcação a cada 20 minutos. Distância pelo través?",
+  "answer": 6,
+  "tolerance": 0,
+  "unit": "M",
+  "explanation": "d = 9 × 20 ÷ 60 = 3 M entre marcações. Través a **2d = 6 M**."
+ },
+ {
+  "id": "costeira-d025",
+  "module": "costeira",
+  "lesson": "costeira-07-especiais",
+  "type": "match",
+  "prompt": "Associe o par de marcações polares à distância no través",
+  "pairs": [
+   [
+    "22,5° e 45°",
+    "≈ 7/10 de d"
+   ],
+   [
+    "30° e 60°",
+    "≈ 7/8 de d"
+   ],
+   [
+    "45° e 90°",
+    "Igual a d"
+   ],
+   [
+    "Série de Traub",
+    "2d"
+   ]
+  ],
+  "explanation": "d é a distância navegada entre as marcações (na Traub, entre marcações consecutivas)."
+ },
+ {
+  "id": "costeira-d026",
+  "module": "costeira",
+  "lesson": "costeira-08-corrente",
+  "type": "tf",
+  "statement": "Uma corrente de 090° vem de leste.",
+  "answer": false,
+  "explanation": "Corrente vai, vento vem: corrente de 090° **corre para** leste. Vento de 090° é que vem de leste."
+ },
+ {
+  "id": "costeira-d027",
+  "module": "costeira",
+  "lesson": "costeira-08-corrente",
+  "type": "tf",
+  "statement": "Para compensar o abatimento causado pelo vento, governa-se para barlavento.",
+  "answer": true,
+  "explanation": "O vento empurra para sotavento; governe para o lado de onde ele vem o valor do abatimento."
+ },
+ {
+  "id": "costeira-d028",
+  "module": "costeira",
+  "lesson": "costeira-08-corrente",
+  "type": "numeric",
+  "prompt": "Rumo desejado 270°. Vento de sul (pelo través de BB), abatimento estimado 5°. Rumo a governar?",
+  "answer": 265,
+  "tolerance": 0,
+  "unit": "°",
+  "pad": 3,
+  "explanation": "O vento de sul empurra para o norte (caminho 275°). Governe 5° para barlavento (sul): 270 − 5 = **265°**."
+ },
+ {
+  "id": "costeira-d029",
+  "module": "costeira",
+  "lesson": "costeira-08-corrente",
+  "type": "numeric",
+  "prompt": "Após 30 M navegados, a posição está 2 M fora da derrota. Pela regra do 1 em 60, qual o erro de rumo?",
+  "answer": 4,
+  "tolerance": 0,
+  "unit": "°",
+  "explanation": "Erro = afastamento × 60 ÷ distância = 2 × 60 ÷ 30 = **4°**."
+ },
+ {
+  "id": "costeira-d030",
+  "module": "costeira",
+  "lesson": "costeira-08-corrente",
+  "type": "numeric",
+  "prompt": "A posição observada fica 3 M ao sul da estimada do mesmo instante, 2 h após a última observada. Velocidade da corrente, em nós?",
+  "answer": 1.5,
+  "tolerance": 0,
+  "unit": "nós",
+  "explanation": "Vetor da estimada para a observada: 3 M em 2 h = **1,5 nó**, rumo 180°."
+ },
+ {
+  "id": "costeira-d031",
+  "module": "costeira",
+  "lesson": "costeira-08-corrente",
+  "type": "match",
+  "prompt": "Associe o termo em inglês",
+  "pairs": [
+   [
+    "Running fix",
+    "Marcações sucessivas"
+   ],
+   [
+    "Cocked hat",
+    "Triângulo de incerteza"
+   ],
+   [
+    "Leeway",
+    "Abatimento pelo vento"
+   ],
+   [
+    "Set and drift",
+    "Rumo e vel. da corrente"
+   ],
+   [
+    "Clearing bearing",
+    "Marcação de perigo"
+   ]
+  ],
+  "explanation": "No Miguens, abatimento é o ângulo total entre RN e Rfd; *leeway* é só a parte do vento."
+ },
+ {
+  "id": "costeira-d032",
+  "module": "costeira",
+  "lesson": "costeira-09-auxilios",
+  "type": "tf",
+  "statement": "Farolete é a estrutura fixa com luz de alcance luminoso noturno maior que 10 milhas.",
+  "answer": false,
+  "explanation": "Maior que 10 M é **farol**; farolete tem alcance luminoso noturno menor ou igual a 10 M."
+ },
+ {
+  "id": "costeira-d033",
+  "module": "costeira",
+  "lesson": "costeira-09-auxilios",
+  "type": "tf",
+  "statement": "Alcance nominal é o alcance luminoso para visibilidade meteorológica de 10 milhas.",
+  "answer": true,
+  "explanation": "É uma referência padrão. O luminoso depende da visibilidade do momento; o geográfico, da curvatura da Terra."
+ },
+ {
+  "id": "costeira-d034",
+  "module": "costeira",
+  "lesson": "costeira-09-auxilios",
+  "type": "numeric",
+  "prompt": "Olho a 4 m, luz a 36 m. Alcance geográfico com D = 1,93 × (√H + √h), em milhas (uma casa decimal)?",
+  "answer": 15.4,
+  "tolerance": 0.1,
+  "unit": "M",
+  "explanation": "√4 = 2; √36 = 6. D = 1,93 × 8 = 15,44 ≈ **15,4 M**."
+ },
+ {
+  "id": "costeira-d035",
+  "module": "costeira",
+  "lesson": "costeira-09-auxilios",
+  "type": "match",
+  "prompt": "Associe o alcance ao que o determina",
+  "pairs": [
+   [
+    "Luminoso",
+    "Intensidade e visibilidade"
+   ],
+   [
+    "Nominal",
+    "Visibilidade de 10 M"
+   ],
+   [
+    "Geográfico",
+    "Curvatura da Terra"
+   ]
+  ],
+  "explanation": "Mnemônico L-N-G. Vê-se a luz até o menor entre luminoso e geográfico."
+ },
+ {
+  "id": "costeira-d036",
+  "module": "costeira",
+  "lesson": "costeira-10-derrota",
+  "type": "tf",
+  "statement": "Na marcação de perigo, NMT 340° significa que o objeto não deve marcar mais que 340°.",
+  "answer": true,
+  "explanation": "NMT = não mais que; NLT = não menos que. Hachure o lado perigoso da reta."
+ },
+ {
+  "id": "costeira-d037",
+  "module": "costeira",
+  "lesson": "costeira-10-derrota",
+  "type": "tf",
+  "statement": "Se um perigo cai dentro da margem de segurança planejada, a solução é estreitar a margem.",
+  "answer": false,
+  "explanation": "A margem é decisão de planejamento: **mude a derrota, não a margem**."
+ },
+ {
+  "id": "costeira-d038",
+  "module": "costeira",
+  "lesson": "costeira-10-derrota",
+  "type": "order",
+  "prompt": "Ordene as etapas do processo da derrota (Miguens, RYA)",
+  "items": [
+   "Avaliação",
+   "Planejamento",
+   "Execução",
+   "Monitoramento"
+  ],
+  "explanation": "APEM: *Appraisal, Planning, Execution, Monitoring*."
+ },
+ {
+  "id": "costeira-d039",
+  "module": "costeira",
+  "lesson": "costeira-11-problemas",
+  "type": "tf",
+  "statement": "Nos problemas de corrente, o vetor corrente vai da posição observada para a estimada.",
+  "answer": false,
+  "explanation": "Vai da **estimada para a observada**. Invertido, dá a corrente com rumo trocado em 180°, distrator preferido da prova."
+ },
+ {
+  "id": "costeira-d040",
+  "module": "costeira",
+  "lesson": "costeira-11-problemas",
+  "type": "numeric",
+  "prompt": "Mag do farol = 100°, Dag = 2° E, Dmg = 22° W. Em que direção, a partir do farol, se traça a reta na carta?",
+  "answer": 260,
+  "tolerance": 0,
+  "unit": "°",
+  "pad": 3,
+  "explanation": "Mmg = 100 + 2 = 102°. Mv = 102 − 22 = 080°. Reta a partir do farol na recíproca: 080 + 180 = **260°**."
+ }
+]

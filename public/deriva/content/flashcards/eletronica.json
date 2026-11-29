@@ -1,0 +1,345 @@
+[
+ {
+  "id": "eletronica-f001",
+  "module": "eletronica",
+  "lesson": "eletronica-01-gnss-principio",
+  "front": "Princípio de posição do GNSS",
+  "back": "Trilateração: distâncias aos satélites obtidas pelo tempo de trânsito do sinal (d = c × t)."
+ },
+ {
+  "id": "eletronica-f002",
+  "module": "eletronica",
+  "lesson": "eletronica-01-gnss-principio",
+  "front": "Mínimo de satélites para posição 3D",
+  "back": "4 (latitude, longitude, altitude e erro do relógio do receptor)."
+ },
+ {
+  "id": "eletronica-f003",
+  "module": "eletronica",
+  "lesson": "eletronica-01-gnss-principio",
+  "front": "O que é pseudodistância?",
+  "back": "Distância medida ao satélite que ainda contém o erro do relógio do receptor."
+ },
+ {
+  "id": "eletronica-f004",
+  "module": "eletronica",
+  "lesson": "eletronica-01-gnss-principio",
+  "front": "Constelações GNSS globais e seus donos",
+  "back": "GPS (EUA), GLONASS (Rússia), Galileo (União Europeia), BeiDou (China)."
+ },
+ {
+  "id": "eletronica-f005",
+  "module": "eletronica",
+  "lesson": "eletronica-01-gnss-principio",
+  "front": "Três segmentos do GNSS",
+  "back": "Espacial (satélites), de controle (estações em terra) e do usuário (receptores)."
+ },
+ {
+  "id": "eletronica-f006",
+  "module": "eletronica",
+  "lesson": "eletronica-02-gnss-precisao",
+  "front": "HDOP baixo ou alto: qual é bom?",
+  "back": "Baixo (1 a 2). Alto (acima de 4–5) indica satélites mal distribuídos e posição degradada."
+ },
+ {
+  "id": "eletronica-f007",
+  "module": "eletronica",
+  "lesson": "eletronica-02-gnss-precisao",
+  "front": "Erro de posição pelo HDOP",
+  "back": "Erro ≈ HDOP × erro de medida (UERE)."
+ },
+ {
+  "id": "eletronica-f008",
+  "module": "eletronica",
+  "lesson": "eletronica-02-gnss-precisao",
+  "front": "Princípio do DGNSS",
+  "back": "Estação de referência de posição conhecida calcula o erro local e transmite a correção aos usuários próximos."
+ },
+ {
+  "id": "eletronica-f009",
+  "module": "eletronica",
+  "lesson": "eletronica-02-gnss-precisao",
+  "front": "Onde conferir as estações DGPS do Brasil",
+  "back": "Lista de Auxílios-Rádio (CHM/DHN) e Avisos aos Navegantes; transmitidas por radiofaróis."
+ },
+ {
+  "id": "eletronica-f010",
+  "module": "eletronica",
+  "lesson": "eletronica-02-gnss-precisao",
+  "front": "O que é SBAS? Exemplos",
+  "back": "Correção diferencial por satélite geoestacionário: WAAS (EUA), EGNOS (Europa), MSAS, GAGAN. Não há SBAS operacional no Brasil."
+ },
+ {
+  "id": "eletronica-f011",
+  "module": "eletronica",
+  "lesson": "eletronica-02-gnss-precisao",
+  "front": "Datum do GPS e das cartas brasileiras atuais",
+  "back": "GPS: WGS-84. Cartas atuais: SIRGAS 2000, equivalente ao WGS-84 na navegação. Cartas antigas: Córrego Alegre ou SAD-69."
+ },
+ {
+  "id": "eletronica-f012",
+  "module": "eletronica",
+  "lesson": "eletronica-03-gnss-operacao",
+  "front": "COG e SOG",
+  "back": "Rumo e velocidade no fundo, medidos pelo GNSS. Diferem da proa e da velocidade na água por causa de corrente e vento."
+ },
+ {
+  "id": "eletronica-f013",
+  "module": "eletronica",
+  "lesson": "eletronica-03-gnss-operacao",
+  "front": "XTE",
+  "back": "Cross Track Error: afastamento lateral da derrota planejada."
+ },
+ {
+  "id": "eletronica-f014",
+  "module": "eletronica",
+  "lesson": "eletronica-03-gnss-operacao",
+  "front": "BRG e DTG",
+  "back": "Marcação e distância do barco ao waypoint ativo."
+ },
+ {
+  "id": "eletronica-f015",
+  "module": "eletronica",
+  "lesson": "eletronica-03-gnss-operacao",
+  "front": "TTG e ETA",
+  "back": "TTG = DTG ÷ SOG. ETA = hora atual + TTG."
+ },
+ {
+  "id": "eletronica-f016",
+  "module": "eletronica",
+  "lesson": "eletronica-03-gnss-operacao",
+  "front": "Função MOB",
+  "back": "Grava a posição no instante da queda e mostra marcação e distância até ela."
+ },
+ {
+  "id": "eletronica-f017",
+  "module": "eletronica",
+  "lesson": "eletronica-03-gnss-operacao",
+  "front": "Onde não colocar um waypoint",
+  "back": "Em cima de boia, farolete, laje ou qualquer perigo. Coloque em águas livres e confira a perna na carta."
+ },
+ {
+  "id": "eletronica-f018",
+  "module": "eletronica",
+  "lesson": "eletronica-04-radar-principio",
+  "front": "Distância radar pelo tempo de eco",
+  "back": "d = c × t ÷ 2. Uma milha ≈ 12,36 µs de ida e volta."
+ },
+ {
+  "id": "eletronica-f019",
+  "module": "eletronica",
+  "lesson": "eletronica-04-radar-principio",
+  "front": "Banda X",
+  "back": "~9 GHz, 3 cm. Melhor definição; usada em recreio; RACON e SART operam nela."
+ },
+ {
+  "id": "eletronica-f020",
+  "module": "eletronica",
+  "lesson": "eletronica-04-radar-principio",
+  "front": "Banda S",
+  "back": "~3 GHz, 10 cm. Menos afetada por chuva e mar; antena maior."
+ },
+ {
+  "id": "eletronica-f021",
+  "module": "eletronica",
+  "lesson": "eletronica-04-radar-principio",
+  "front": "Horizonte radar (fórmula)",
+  "back": "d = 2,2 (√h + √H), d em milhas, alturas em metros."
+ },
+ {
+  "id": "eletronica-f022",
+  "module": "eletronica",
+  "lesson": "eletronica-04-radar-principio",
+  "front": "O que melhora a discriminação em distância?",
+  "back": "Pulso curto (discriminação ≈ c × τ ÷ 2)."
+ },
+ {
+  "id": "eletronica-f023",
+  "module": "eletronica",
+  "lesson": "eletronica-04-radar-principio",
+  "front": "O que melhora a discriminação em marcação?",
+  "back": "Feixe horizontal estreito (antena maior)."
+ },
+ {
+  "id": "eletronica-f024",
+  "module": "eletronica",
+  "lesson": "eletronica-05-radar-tela",
+  "front": "STC (SEA)",
+  "back": "Filtro de retorno do mar: reduz o ganho perto do centro. Excesso apaga alvos próximos."
+ },
+ {
+  "id": "eletronica-f025",
+  "module": "eletronica",
+  "lesson": "eletronica-05-radar-tela",
+  "front": "FTC (RAIN)",
+  "back": "Filtro de chuva: mostra só a borda de ecos extensos."
+ },
+ {
+  "id": "eletronica-f026",
+  "module": "eletronica",
+  "lesson": "eletronica-05-radar-tela",
+  "front": "EBL e VRM",
+  "back": "EBL: linha de marcação. VRM: círculo de distância variável."
+ },
+ {
+  "id": "eletronica-f027",
+  "module": "eletronica",
+  "lesson": "eletronica-05-radar-tela",
+  "front": "Head-up, North-up, Course-up",
+  "back": "Proa acima (gira com o barco), norte acima (como a carta) e rumo acima (estabilizado no rumo)."
+ },
+ {
+  "id": "eletronica-f028",
+  "module": "eletronica",
+  "lesson": "eletronica-05-radar-tela",
+  "front": "RACON na tela",
+  "back": "Traço em código Morse que começa atrás do eco do auxílio e se afasta do centro."
+ },
+ {
+  "id": "eletronica-f029",
+  "module": "eletronica",
+  "lesson": "eletronica-05-radar-tela",
+  "front": "SART de radar na tela",
+  "back": "Linha de 12 pontos se afastando do centro; o ponto mais próximo marca o SART. Perto: arcos e círculos."
+ },
+ {
+  "id": "eletronica-f030",
+  "module": "eletronica",
+  "lesson": "eletronica-05-radar-tela",
+  "front": "Eco múltiplo",
+  "back": "Alvo grande e próximo, de través, repetido a 2× e 3× a distância real."
+ },
+ {
+  "id": "eletronica-f031",
+  "module": "eletronica",
+  "lesson": "eletronica-06-radar-uso",
+  "front": "Melhor posição radar",
+  "back": "Cruzamento de duas ou três distâncias (VRM) a pontos nítidos."
+ },
+ {
+  "id": "eletronica-f032",
+  "module": "eletronica",
+  "lesson": "eletronica-06-radar-uso",
+  "front": "Critério radar de risco de colisão",
+  "back": "Marcação constante e distância diminuindo."
+ },
+ {
+  "id": "eletronica-f033",
+  "module": "eletronica",
+  "lesson": "eletronica-06-radar-uso",
+  "front": "CPA e TCPA",
+  "back": "Menor distância de passagem e tempo até ela."
+ },
+ {
+  "id": "eletronica-f034",
+  "module": "eletronica",
+  "lesson": "eletronica-07-ecobatimetro",
+  "front": "Profundidade pelo tempo de eco",
+  "back": "Profundidade = 1 500 × t ÷ 2 (metros, t em segundos)."
+ },
+ {
+  "id": "eletronica-f035",
+  "module": "eletronica",
+  "lesson": "eletronica-07-ecobatimetro",
+  "front": "Offset negativo do ecobatímetro",
+  "back": "Faz a tela mostrar a água sob a quilha."
+ },
+ {
+  "id": "eletronica-f036",
+  "module": "eletronica",
+  "lesson": "eletronica-07-ecobatimetro",
+  "front": "Eco duplo",
+  "back": "Segundo traço no dobro da profundidade; fundo duro e águas rasas."
+ },
+ {
+  "id": "eletronica-f037",
+  "module": "eletronica",
+  "lesson": "eletronica-07-ecobatimetro",
+  "front": "Causas de fundo falso",
+  "back": "Cardumes, plâncton, termoclinas; aeração faz a leitura sumir."
+ },
+ {
+  "id": "eletronica-f038",
+  "module": "eletronica",
+  "lesson": "eletronica-07-ecobatimetro",
+  "front": "Redução da sondagem ao NR",
+  "back": "Sonda reduzida = leitura + offset do transdutor − altura da maré."
+ },
+ {
+  "id": "eletronica-f039",
+  "module": "eletronica",
+  "lesson": "eletronica-08-ais",
+  "front": "Canais do AIS",
+  "back": "87B (161,975 MHz) e 88B (162,025 MHz)."
+ },
+ {
+  "id": "eletronica-f040",
+  "module": "eletronica",
+  "lesson": "eletronica-08-ais",
+  "front": "AIS Classe A × Classe B",
+  "back": "A: 12,5 W, 2–10 s, navios SOLAS. B: 2 ou 5 W, ~30 s, recreio."
+ },
+ {
+  "id": "eletronica-f041",
+  "module": "eletronica",
+  "lesson": "eletronica-08-ais",
+  "front": "MID do Brasil no MMSI",
+  "back": "710."
+ },
+ {
+  "id": "eletronica-f042",
+  "module": "eletronica",
+  "lesson": "eletronica-08-ais",
+  "front": "Símbolo de AIS-SART e de AIS AtoN",
+  "back": "AIS-SART: círculo com cruz. AtoN: losango."
+ },
+ {
+  "id": "eletronica-f043",
+  "module": "eletronica",
+  "lesson": "eletronica-09-epirb",
+  "front": "Frequência de alerta e de homing da EPIRB",
+  "back": "Alerta: 406 MHz (satélite). Homing: 121,5 MHz (busca final)."
+ },
+ {
+  "id": "eletronica-f044",
+  "module": "eletronica",
+  "lesson": "eletronica-09-epirb",
+  "front": "Cadeia do alerta EPIRB",
+  "back": "EPIRB → satélite → LUT → MCC (BRMCC) → RCC (SALVAMAR) → meios SAR."
+ },
+ {
+  "id": "eletronica-f045",
+  "module": "eletronica",
+  "lesson": "eletronica-09-epirb",
+  "front": "Onde registrar a EPIRB no Brasil",
+  "back": "No BRMCC (infosar.decea.gov.br), conforme a NORMAM-211."
+ },
+ {
+  "id": "eletronica-f046",
+  "module": "eletronica",
+  "lesson": "eletronica-09-epirb",
+  "front": "Autonomia mínima da bateria da EPIRB",
+  "back": "48 horas transmitindo."
+ },
+ {
+  "id": "eletronica-f047",
+  "module": "eletronica",
+  "lesson": "eletronica-09-epirb",
+  "front": "EPIRB × PLB × SART",
+  "back": "EPIRB: barco, alerta. PLB: pessoa, alerta, manual. SART: só localização no radar/AIS próximo."
+ },
+ {
+  "id": "eletronica-f048",
+  "module": "eletronica",
+  "lesson": "eletronica-03-gnss-operacao",
+  "front": "CTS no receptor GNSS",
+  "back": "Course To Steer: rumo a governar, calculado para seguir ou voltar à derrota até o waypoint. Compare com o COG."
+ },
+ {
+  "id": "eletronica-f049",
+  "module": "eletronica",
+  "lesson": "eletronica-03-gnss-operacao",
+  "front": "COG × proa (HDG)",
+  "back": "COG: rumo no fundo, medido pelo GNSS. HDG: para onde a proa aponta, medida pela agulha. A diferença é corrente e vento."
+ }
+]

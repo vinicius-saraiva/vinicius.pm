@@ -1,0 +1,426 @@
+[
+ {
+  "id": "costeira-f001",
+  "module": "costeira",
+  "lesson": "costeira-01-ldp",
+  "front": "O que é uma linha de posição (LDP)?",
+  "back": "Lugar geométrico das posições possíveis da embarcação após uma observação, num instante."
+ },
+ {
+  "id": "costeira-f002",
+  "module": "costeira",
+  "lesson": "costeira-01-ldp",
+  "front": "Qual a LDP mais precisa e sem instrumento?",
+  "back": "O alinhamento."
+ },
+ {
+  "id": "costeira-f003",
+  "module": "costeira",
+  "lesson": "costeira-01-ldp",
+  "front": "Condição de altura num alinhamento",
+  "back": "A marca posterior deve ser mais alta que a anterior."
+ },
+ {
+  "id": "costeira-f004",
+  "module": "costeira",
+  "lesson": "costeira-01-ldp",
+  "front": "Que marcação se traça na carta?",
+  "back": "Somente a marcação verdadeira (corrigida de desvio e declinação)."
+ },
+ {
+  "id": "costeira-f005",
+  "module": "costeira",
+  "lesson": "costeira-01-ldp",
+  "front": "Como rotular uma LDP isolada?",
+  "back": "Hora com 4 algarismos acima da linha; marcação ou distância abaixo."
+ },
+ {
+  "id": "costeira-f006",
+  "module": "costeira",
+  "lesson": "costeira-01-ldp",
+  "front": "Isóbata como LDP: que correções?",
+  "back": "Somar o calado (se o ecobatímetro mede abaixo da quilha) e subtrair a altura da maré."
+ },
+ {
+  "id": "costeira-f007",
+  "module": "costeira",
+  "lesson": "costeira-01-ldp",
+  "front": "Segmento capaz vem de qual observação?",
+  "back": "Ângulo horizontal entre dois pontos notáveis."
+ },
+ {
+  "id": "costeira-f008",
+  "module": "costeira",
+  "lesson": "costeira-02-simultaneas",
+  "front": "Ângulo ideal de cruzamento de n LDP",
+  "back": "180° ÷ n: 90° para duas, 60° para três."
+ },
+ {
+  "id": "costeira-f009",
+  "module": "costeira",
+  "lesson": "costeira-02-simultaneas",
+  "front": "Limites de cruzamento com duas LDP",
+  "back": "Evitar menos de 30° e mais de 150°."
+ },
+ {
+  "id": "costeira-f010",
+  "module": "costeira",
+  "lesson": "costeira-02-simultaneas",
+  "front": "Triângulo de incerteza pequeno",
+  "back": "Adota-se o centro."
+ },
+ {
+  "id": "costeira-f011",
+  "module": "costeira",
+  "lesson": "costeira-02-simultaneas",
+  "front": "Triângulo de incerteza perto de perigo",
+  "back": "Adota-se o vértice mais próximo do perigo e obtém-se nova posição logo."
+ },
+ {
+  "id": "costeira-f012",
+  "module": "costeira",
+  "lesson": "costeira-02-simultaneas",
+  "front": "Triângulo de incerteza grande",
+  "back": "Abandona-se a posição e determina-se outra."
+ },
+ {
+  "id": "costeira-f013",
+  "module": "costeira",
+  "lesson": "costeira-02-simultaneas",
+  "front": "Hora da posição por marcações simultâneas",
+  "back": "A hora da LDP que varia mais rapidamente (objeto perto do través)."
+ },
+ {
+  "id": "costeira-f014",
+  "module": "costeira",
+  "lesson": "costeira-02-simultaneas",
+  "front": "Farol marca 060°. Direção da reta a partir do farol?",
+  "back": "240° (a recíproca)."
+ },
+ {
+  "id": "costeira-f015",
+  "module": "costeira",
+  "lesson": "costeira-02-simultaneas",
+  "front": "Por que preferir objetos próximos?",
+  "back": "O mesmo erro angular gera erro linear menor."
+ },
+ {
+  "id": "costeira-f016",
+  "module": "costeira",
+  "lesson": "costeira-03-plotagem",
+  "front": "Símbolo da posição observada (Miguens)",
+  "back": "Pequena circunferência, com hora e odômetro."
+ },
+ {
+  "id": "costeira-f017",
+  "module": "costeira",
+  "lesson": "costeira-03-plotagem",
+  "front": "Símbolo da estimada corrigida (Miguens)",
+  "back": "Losango, com a hora seguida de EC."
+ },
+ {
+  "id": "costeira-f018",
+  "module": "costeira",
+  "lesson": "costeira-03-plotagem",
+  "front": "Símbolo da posição carteada",
+  "back": "Pequeno traço cortando a linha de rumo, com a hora."
+ },
+ {
+  "id": "costeira-f019",
+  "module": "costeira",
+  "lesson": "costeira-03-plotagem",
+  "front": "Estimada × estimada corrigida",
+  "back": "A estimada usa só rumo e velocidade na superfície; a corrigida aplica também a corrente."
+ },
+ {
+  "id": "costeira-f020",
+  "module": "costeira",
+  "lesson": "costeira-03-plotagem",
+  "front": "Onde se mede distância na carta de Mercator?",
+  "back": "Na escala de latitudes, na altura da latitude média: 1' = 1 milha."
+ },
+ {
+  "id": "costeira-f021",
+  "module": "costeira",
+  "lesson": "costeira-03-plotagem",
+  "front": "EP inglês equivale a...",
+  "back": "Posição estimada corrigida."
+ },
+ {
+  "id": "costeira-f022",
+  "module": "costeira",
+  "lesson": "costeira-04-dvt",
+  "front": "D = ?",
+  "back": "D = V × T (milhas, nós, horas)."
+ },
+ {
+  "id": "costeira-f023",
+  "module": "costeira",
+  "lesson": "costeira-04-dvt",
+  "front": "Regra dos seis minutos",
+  "back": "Milhas em 6 min = velocidade ÷ 10."
+ },
+ {
+  "id": "costeira-f024",
+  "module": "costeira",
+  "lesson": "costeira-04-dvt",
+  "front": "Regra dos três minutos",
+  "back": "Jardas em 3 min ≈ velocidade × 100."
+ },
+ {
+  "id": "costeira-f025",
+  "module": "costeira",
+  "lesson": "costeira-04-dvt",
+  "front": "2,75 h em horas e minutos",
+  "back": "2 h 45 min."
+ },
+ {
+  "id": "costeira-f026",
+  "module": "costeira",
+  "lesson": "costeira-04-dvt",
+  "front": "1 nó equivale a",
+  "back": "1 milha náutica (1.852 m) por hora."
+ },
+ {
+  "id": "costeira-f027",
+  "module": "costeira",
+  "lesson": "costeira-05-estima",
+  "front": "As seis regras da estima",
+  "back": "Hora cheia; mudança de rumo; mudança de velocidade; posição determinada; LDP única; nova estima de cada posição."
+ },
+ {
+  "id": "costeira-f028",
+  "module": "costeira",
+  "lesson": "costeira-05-estima",
+  "front": "LDP cruzando a linha de rumo é posição?",
+  "back": "Não. A linha de rumo não é LDP."
+ },
+ {
+  "id": "costeira-f029",
+  "module": "costeira",
+  "lesson": "costeira-05-estima",
+  "front": "Consistência empírica da estima",
+  "back": "10% da distância navegada desde a última posição observada."
+ },
+ {
+  "id": "costeira-f030",
+  "module": "costeira",
+  "lesson": "costeira-05-estima",
+  "front": "Estimada × observada no mesmo instante revela...",
+  "back": "O efeito da corrente no período."
+ },
+ {
+  "id": "costeira-f031",
+  "module": "costeira",
+  "lesson": "costeira-06-sucessivas",
+  "front": "O que é transportar uma LDP?",
+  "back": "Deslocá-la paralelamente pelo rumo e pela distância navegada entre os dois instantes."
+ },
+ {
+  "id": "costeira-f032",
+  "module": "costeira",
+  "lesson": "costeira-06-sucessivas",
+  "front": "Intervalo máximo para marcações sucessivas na costeira",
+  "back": "30 minutos."
+ },
+ {
+  "id": "costeira-f033",
+  "module": "costeira",
+  "lesson": "costeira-06-sucessivas",
+  "front": "Rótulo da LDP transportada",
+  "back": "Hora original e nova hora: 1805-1830."
+ },
+ {
+  "id": "costeira-f034",
+  "module": "costeira",
+  "lesson": "costeira-06-sucessivas",
+  "front": "Transporte com mudança de rumo",
+  "back": "Paralelo à linha que une as estimadas dos dois instantes, pela distância entre elas."
+ },
+ {
+  "id": "costeira-f035",
+  "module": "costeira",
+  "lesson": "costeira-07-especiais",
+  "front": "Dobrar o ângulo na proa",
+  "back": "Distância ao objeto na 2ª marcação = distância navegada."
+ },
+ {
+  "id": "costeira-f036",
+  "module": "costeira",
+  "lesson": "costeira-07-especiais",
+  "front": "Marcação de quatro quartas",
+  "back": "45° e 90°: distância navegada = distância pelo través."
+ },
+ {
+  "id": "costeira-f037",
+  "module": "costeira",
+  "lesson": "costeira-07-especiais",
+  "front": "Par 26,5° e 45°",
+  "back": "Distância navegada = distância em que o objeto ficará pelo través."
+ },
+ {
+  "id": "costeira-f038",
+  "module": "costeira",
+  "lesson": "costeira-07-especiais",
+  "front": "Série de Traub: distância no través",
+  "back": "2d, sendo d a distância entre marcações consecutivas."
+ },
+ {
+  "id": "costeira-f039",
+  "module": "costeira",
+  "lesson": "costeira-07-especiais",
+  "front": "Traub com intervalos decrescentes",
+  "back": "Corrente empurrando para o objeto."
+ },
+ {
+  "id": "costeira-f040",
+  "module": "costeira",
+  "lesson": "costeira-08-corrente",
+  "front": "Rumo da corrente indica...",
+  "back": "Para onde ela flui."
+ },
+ {
+  "id": "costeira-f041",
+  "module": "costeira",
+  "lesson": "costeira-08-corrente",
+  "front": "Abatimento (Miguens)",
+  "back": "Ângulo entre rumo na superfície e rumo no fundo, para BE ou BB."
+ },
+ {
+  "id": "costeira-f042",
+  "module": "costeira",
+  "lesson": "costeira-08-corrente",
+  "front": "Caimento",
+  "back": "Componente lateral do deslocamento entre estimada e observada."
+ },
+ {
+  "id": "costeira-f043",
+  "module": "costeira",
+  "lesson": "costeira-08-corrente",
+  "front": "Avanço",
+  "back": "Quando a distância no fundo é maior que na superfície (velfd > velN)."
+ },
+ {
+  "id": "costeira-f044",
+  "module": "costeira",
+  "lesson": "costeira-08-corrente",
+  "front": "Triângulo de corrente",
+  "back": "Superfície + corrente = fundo."
+ },
+ {
+  "id": "costeira-f045",
+  "module": "costeira",
+  "lesson": "costeira-08-corrente",
+  "front": "Abatimento pelo vento: como corrigir?",
+  "back": "Governar para barlavento o valor do abatimento."
+ },
+ {
+  "id": "costeira-f046",
+  "module": "costeira",
+  "lesson": "costeira-08-corrente",
+  "front": "Regra do 1 em 60",
+  "back": "1° de erro = 1 milha de afastamento a cada 60 milhas."
+ },
+ {
+  "id": "costeira-f047",
+  "module": "costeira",
+  "lesson": "costeira-08-corrente",
+  "front": "Set and drift",
+  "back": "Rumo e velocidade da corrente."
+ },
+ {
+  "id": "costeira-f048",
+  "module": "costeira",
+  "lesson": "costeira-09-auxilios",
+  "front": "Farol × farolete",
+  "back": "Farol: alcance luminoso noturno > 10 M; farolete: ≤ 10 M."
+ },
+ {
+  "id": "costeira-f049",
+  "module": "costeira",
+  "lesson": "costeira-09-auxilios",
+  "front": "Alcance nominal",
+  "back": "Alcance luminoso com visibilidade meteorológica de 10 M."
+ },
+ {
+  "id": "costeira-f050",
+  "module": "costeira",
+  "lesson": "costeira-09-auxilios",
+  "front": "Fórmula do alcance geográfico (Miguens)",
+  "back": "D = 1,93 (√H + √h), alturas em metros, D em milhas."
+ },
+ {
+  "id": "costeira-f051",
+  "module": "costeira",
+  "lesson": "costeira-09-auxilios",
+  "front": "Qual alcance vale?",
+  "back": "O menor entre o luminoso e o geográfico; é o que a carta da DHN mostra."
+ },
+ {
+  "id": "costeira-f052",
+  "module": "costeira",
+  "lesson": "costeira-09-auxilios",
+  "front": "Limites de setores de luz",
+  "back": "Marcações verdadeiras do largo para o sinal, no sentido horário."
+ },
+ {
+  "id": "costeira-f053",
+  "module": "costeira",
+  "lesson": "costeira-09-auxilios",
+  "front": "Farol que boia",
+  "back": "A luz surge no horizonte: a distância é o alcance geográfico."
+ },
+ {
+  "id": "costeira-f054",
+  "module": "costeira",
+  "lesson": "costeira-10-derrota",
+  "front": "NMT",
+  "back": "Não mais que: marcação-limite que não deve ser excedida."
+ },
+ {
+  "id": "costeira-f055",
+  "module": "costeira",
+  "lesson": "costeira-10-derrota",
+  "front": "NLT",
+  "back": "Não menos que."
+ },
+ {
+  "id": "costeira-f056",
+  "module": "costeira",
+  "lesson": "costeira-10-derrota",
+  "front": "Cartas para a navegação costeira",
+  "back": "As de maior escala do trecho."
+ },
+ {
+  "id": "costeira-f057",
+  "module": "costeira",
+  "lesson": "costeira-10-derrota",
+  "front": "Correções de cartas e publicações",
+  "back": "Avisos aos Navegantes."
+ },
+ {
+  "id": "costeira-f058",
+  "module": "costeira",
+  "lesson": "costeira-11-problemas",
+  "front": "Ordem de trabalho num problema de carta",
+  "back": "Converter para verdadeiro, plotar, construir, medir, conferir."
+ },
+ {
+  "id": "costeira-f059",
+  "module": "costeira",
+  "lesson": "costeira-11-problemas",
+  "front": "Rumo a governar com corrente de través",
+  "back": "sen x = velcor ÷ velN; governar x graus contra a corrente."
+ },
+ {
+  "id": "costeira-f060",
+  "module": "costeira",
+  "lesson": "costeira-07-especiais",
+  "front": "Que regra a figura mostra?",
+  "back": "Dobrar o ângulo na proa: a distância ao farol na 2ª marcação (BO) é igual à distância navegada (AB).",
+  "figure": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 208\"><line x1=\"40\" y1=\"184\" x2=\"40\" y2=\"60\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><polygon points=\"40,60 42.7,66.4 37.3,66.4\" fill=\"var(--fig-ink)\" stroke=\"none\"/><line x1=\"40\" y1=\"172\" x2=\"120\" y2=\"92\" stroke=\"var(--fig-accent)\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"40\" y1=\"92\" x2=\"120\" y2=\"92\" stroke=\"var(--fig-accent)\" stroke-width=\"1.5\" fill=\"none\"/><circle cx=\"120\" cy=\"92\" r=\"4\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><circle cx=\"120\" cy=\"92\" r=\"1.2\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"127\" y=\"96\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Farol</text><circle cx=\"40\" cy=\"172\" r=\"2.5\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"32\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">A</text><circle cx=\"40\" cy=\"92\" r=\"2.5\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"32\" y=\"96\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">B</text><text x=\"46\" y=\"164\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">45°</text><text x=\"46\" y=\"84\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">90°</text><text x=\"34\" y=\"136\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\" font-weight=\"600\">d</text><text x=\"78\" y=\"86\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-accent)\" font-weight=\"600\">d</text><text x=\"80\" y=\"200\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">45° e 90°: BO = AB</text><line x1=\"200\" y1=\"184\" x2=\"200\" y2=\"60\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><polygon points=\"200,60 202.7,66.4 197.3,66.4\" fill=\"var(--fig-ink)\" stroke=\"none\"/><line x1=\"200\" y1=\"172\" x2=\"269.3\" y2=\"52\" stroke=\"var(--fig-accent)\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"200\" y1=\"92\" x2=\"269.3\" y2=\"52\" stroke=\"var(--fig-accent)\" stroke-width=\"1.5\" fill=\"none\"/><circle cx=\"269.3\" cy=\"52\" r=\"4\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\"/><circle cx=\"269.3\" cy=\"52\" r=\"1.2\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"276.3\" y=\"56\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">Farol</text><circle cx=\"200\" cy=\"172\" r=\"2.5\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"192\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">A</text><circle cx=\"200\" cy=\"92\" r=\"2.5\" fill=\"var(--fig-ink)\" stroke=\"none\"/><text x=\"192\" y=\"96\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">B</text><text x=\"206\" y=\"164\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">30°</text><text x=\"206\" y=\"84\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">60°</text><text x=\"194\" y=\"136\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\" font-weight=\"600\">d</text><text x=\"232.6\" y=\"66\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-accent)\" font-weight=\"600\">d</text><text x=\"240\" y=\"200\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">30° e 60°: BO = AB</text><line x1=\"160\" y1=\"10\" x2=\"160\" y2=\"185\" stroke=\"var(--fig-line)\" stroke-width=\"1\" fill=\"none\"/></svg>",
+   "alt": "Marcações de 45° e 90° e de 30° e 60° formando triângulos isósceles."
+  }
+ }
+]
