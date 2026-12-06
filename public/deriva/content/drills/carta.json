@@ -379,7 +379,7 @@
   "type": "tf",
   "statement": "O alcance impresso na característica da luz, como 17M, é o alcance geográfico.",
   "answer": false,
-  "explanation": "O alcance da carta é o **nominal**, em milhas náuticas."
+  "explanation": "O alcance da carta é em milhas náuticas e, nas cartas brasileiras, é o **luminoso** (introdução da Carta 12000), não o geográfico."
  },
  {
   "id": "carta-d032",
@@ -453,7 +453,7 @@
    "B: cor",
    "10s: período",
    "28m: altitude do foco",
-   "17M: alcance nominal"
+   "17M: alcance"
   ],
   "explanation": "A característica vem sempre na ordem ritmo, cor, período, altitude do foco e alcance."
  },

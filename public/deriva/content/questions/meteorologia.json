@@ -72,7 +72,7 @@
    "Aumento da visibilidade com o resfriamento noturno",
    "Trovoada imediata, pois o ponto de orvalho é alto",
    "Névoa úmida ou nevoeiro, pois o ar está quase saturado",
-   "Céu limpo e boa visibilidade, pois a umidade é baixa",
+   "Céu limpo e boa visibilidade, pois a umidade do ar é baixa",
    "Queda brusca da pressão"
   ],
   "answer": 2,
@@ -180,7 +180,7 @@
    "Sopra do mar para a terra, de dia, e atinge o máximo no meio da tarde",
    "Sopra do mar para a terra, à noite, por ser a água mais fria",
    "Sopra da terra para o mar, de madrugada",
-   "Sopra do mar para a terra, de madrugada, e cessa ao nascer do sol",
+   "Sopra do mar para a terra, de madrugada, e cessa logo ao nascer do sol",
    "Só ocorre com a passagem de frentes frias"
   ],
   "answer": 0,
@@ -643,10 +643,10 @@
    "Alísio",
    "Nordestão",
    "Terral",
-   "Calafate"
+   "Bafagem"
   ],
   "answer": 0,
-  "explanation": "Pampeiro é o SW frio dos pampas (RS, Uruguai, Argentina). Nordestão é o NE forte do Sudeste; calafate é nome registrado para o vento leste em Cabo Frio; alísios são os ventos de E do Norte e Nordeste. Terral é a brisa terrestre da noite, fraca, soprando da terra para o mar.",
+  "explanation": "Pampeiro é o SW frio dos pampas (RS, Uruguai, Argentina). Nordestão é o NE forte do Sudeste; bafagem é o nome da força 1 da escala Beaufort, não de um vento regional; alísios são os ventos de E do Norte e Nordeste. Terral é a brisa terrestre da noite, fraca, soprando da terra para o mar.",
   "tags": [
    "ventos-regionais"
   ]
@@ -745,10 +745,10 @@
    "Mar espelhado, porque o vento local é fraco",
    "Nevoeiro de radiação provocado pelo ciclone",
    "Ondas de NE causadas pela ASAS",
-   "Ressaca, pela chegada de marulho de S/SE"
+   "Ressaca, pela chegada de marulho de S/SW"
   ],
   "answer": 4,
-  "explanation": "O marulho gerado pelo vento forte sobre a pista longa viaja centenas de milhas e chega à costa como ressaca, mesmo com vento fraco no local. Vento local fraco não impede a chegada do marulho. O marulho viaja sem o vento que o gerou: o vento local continua fraco.",
+  "explanation": "O marulho gerado pelo vento forte sobre a pista longa viaja centenas de milhas, na direção para onde o vento soprava, e chega à costa como ressaca vinda de S/SW, mesmo com vento fraco no local. O marulho viaja sem o vento que o gerou: não traz vento forte consigo, e o mar não fica espelhado só porque o vento local é fraco.",
   "tags": [
    "ressaca",
    "ciclone-extratropical"
@@ -934,7 +934,7 @@
    "ECHO (de Caravelas até Salvador)",
    "DELTA (de Arraial do Cabo até Caravelas)",
    "ALFA (do Chuí até Laguna)",
-   "BRAVO (de Laguna até Arraial do Cabo, oceânica)"
+   "BRAVO (de Laguna até Arraial do Cabo, área oceânica)"
   ],
   "answer": 0,
   "explanation": "Florianópolis e Paranaguá ficam entre Laguna e Arraial do Cabo. Perto da costa vale a área CHARLIE, a costeira. BRAVO cobre o mesmo trecho, mas ao largo. ALFA fica ao sul de Laguna e DELTA ao norte de Arraial do Cabo. ECHO cobre o litoral da Bahia, longe da rota.",
@@ -953,7 +953,7 @@
   "options": [
    "Ondas de 1 m na entrada de barras",
    "Vento de força 9 em alto-mar",
-   "Ondas de 3 m ou mais em águas profundas",
+   "Ondas de 3 m ou mais em águas profundas, ao largo",
    "Ondas de 2,5 m ou mais atingindo a costa",
    "Marés de sizígia acima de 2 m"
   ],

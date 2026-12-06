@@ -28,7 +28,7 @@
           "type": "list",
           "items": [
             "**Proteção**: colete vestido, roupa, abrigo na balsa, contra água, frio, sol e vento.",
-            "**Localização**: fazer-se achar: alerta (VHF/DSC, EPIRB), sinais visuais, SART.",
+            "**Localização**: fazer-se achar: alerta pelo rádio VHF (frequência muito alta, o rádio marítimo) com chamada seletiva digital (DSC) e pela radiobaliza de emergência (EPIRB), sinais visuais, respondedor radar de busca e salvamento (SART).",
             "**Água**: sem ela, poucos dias; sem comida, semanas.",
             "**Alimento**: a menor das prioridades no curto prazo."
           ],
@@ -69,12 +69,12 @@
         {
           "type": "list",
           "items": [
-            "Alerta: **MAYDAY** por VHF (DSC + voz no 16), com posição; ative a **EPIRB**.",
+            "Alerta: **MAYDAY**, a chamada de socorro, por VHF (DSC + voz no canal 16), com posição; ative a **EPIRB**.",
             "Todos vestem **colete** e roupa quente, inclusive gorro; corta-vento por cima.",
             "Beba água à vontade antes de sair, se der tempo: é água que você não precisará racionar.",
             "Tome remédio contra enjoo.",
             "Junte a **bolsa de abandono** e água extra.",
-            "Lance a balsa a sotavento (ou como o manual indicar), com a boça amarrada ao barco."
+            "Lance a balsa a sotavento, o lado para onde vai o vento (ou como o manual indicar), com a boça (cabo da balsa) amarrada ao barco."
           ],
           "ordered": true
         },
@@ -84,13 +84,13 @@
         },
         {
           "type": "p",
-          "text": "A *grab bag* é uma bolsa estanque, flutuante e de cor viva, perto da saída, com o que a balsa não tem:"
+          "text": "A *grab bag* é uma bolsa estanque (à prova d'água), flutuante e de cor viva, perto da saída, com o que a balsa não tem:"
         },
         {
           "type": "list",
           "items": [
-            "VHF portátil e PLB (ou a EPIRB, se for portátil), com baterias carregadas.",
-            "Pirotécnicos extras, lanterna, espelho de sinalização, apito.",
+            "VHF portátil e radiobaliza pessoal (PLB), ou a EPIRB, se for portátil, com baterias carregadas.",
+            "Pirotécnicos (foguetes, fachos e sinais de fumaça) extras, lanterna, espelho de sinalização, apito.",
             "Água, remédios de uso contínuo, remédio para enjoo, protetor solar.",
             "Documentos, cópia da lista de pessoas, óculos, faca."
           ]
@@ -129,20 +129,20 @@
           "items": [
             "Mostre onde estão coletes, boias, extintores, pirotécnicos, balsa, EPIRB e bolsa de abandono.",
             "Ensine a vestir o colete e a disparar o inflável manualmente.",
-            "Ensine a chamar no VHF: tecla DISTRESS, canal 16, o cartão de MAYDAY ao lado do rádio.",
+            "Ensine a chamar no VHF: tecla DISTRESS (botão de socorro), canal 16, o cartão de MAYDAY ao lado do rádio.",
             "Defina um substituto: se o comandante cair na água, alguém precisa saber parar o barco e pedir ajuda.",
             "Deixe em terra o plano de navegação: rota, horários, pessoas, equipamentos."
           ]
         },
         {
           "type": "p",
-          "text": "Revise o material antes da temporada: validade dos pirotécnicos, revisão da balsa e do colete inflável, bateria da EPIRB e do VHF portátil, e se a liberação hidrostática não está vencida."
+          "text": "Revise o material antes da temporada: validade dos pirotécnicos, revisão da balsa e do colete inflável, bateria da EPIRB e do VHF portátil, e se a liberação hidrostática (que solta a balsa se o barco afundar) não está vencida."
         },
         {
           "type": "callout",
           "variant": "mundo",
           "title": "RYA Sea Survival",
-          "text": "A RYA ensina \"step up into the liferaft\" e lembra que a maioria dos sobreviventes do Fastnet de 1979 que ficaram nos barcos sobreviveu, enquanto várias balsas foram perdidas.",
+          "text": "A RYA (Royal Yachting Association, a associação britânica de vela) ensina \"step up into the liferaft\" (suba para a balsa) e lembra a regata Fastnet de 1979: dos 24 barcos abandonados, só 5 afundaram, enquanto várias tripulações se perderam nas balsas.",
           "country": "UK"
         },
         {
@@ -155,8 +155,8 @@
       "keyPoints": [
         "Prioridades: proteção, localização, água, alimento.",
         "Só abandone quando o barco estiver afundando; incêndio incontrolável é exceção.",
-        "Antes: MAYDAY, EPIRB, coletes, roupa, beber água, remédio para enjoo.",
-        "Bolsa de abandono: VHF portátil, PLB, sinais, água, remédios.",
+        "Antes: MAYDAY (socorro pelo rádio), EPIRB (radiobaliza de emergência), coletes, roupa, beber água, remédio para enjoo.",
+        "Bolsa de abandono: rádio VHF portátil, radiobaliza pessoal (PLB), sinais, água, remédios.",
         "Pule com pés primeiro, segurando o colete e tampando nariz e boca."
       ],
       "sources": [
@@ -192,7 +192,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "O colete é o equipamento de salvatagem mais importante, porque é o único que está **no corpo** quando você cai na água. A NORMAM-211 classifica os coletes e define quantos e quais cada embarcação deve ter."
+          "text": "O colete é o equipamento de salvatagem (salva-vidas) mais importante, porque é o único que está **no corpo** quando você cai na água. A NORMAM-211 (norma da Autoridade Marítima para esporte e recreio) classifica os coletes e define quantos e quais cada embarcação deve ter."
         },
         {
           "type": "h",
@@ -208,7 +208,7 @@
           "rows": [
             [
               "I",
-              "Conforme a SOLAS",
+              "Conforme a SOLAS (convenção internacional de salvaguarda da vida humana no mar)",
               "Navegação oceânica"
             ],
             [
@@ -238,11 +238,11 @@
           "type": "callout",
           "variant": "regra",
           "title": "Dotação de coletes",
-          "text": "Pelo menos um por pessoa a bordo, com tamanhos para crianças. **Costeira: classe II. Oceânica: classe I.** Interior: médio porte III ou V; grande porte III. Miúdas: III ou V. Estivados em local acessível e indicado."
+          "text": "Pelo menos um por pessoa a bordo, com tamanhos para crianças. **Costeira: classe II. Oceânica: classe I.** Interior: médio porte III ou V; grande porte III. Miúdas: III ou V. Estivados (guardados) em local acessível e indicado."
         },
         {
           "type": "p",
-          "text": "Os coletes devem ser **certificados** (homologação da DPC; a norma remete à NORMAM-321) e trazer marcados o certificado, fabricante, modelo, classe, número de série e data de fabricação."
+          "text": "Os coletes devem ser **certificados** (homologação da Diretoria de Portos e Costas, DPC; a norma remete à NORMAM-321, de homologação de material) e trazer marcados o certificado, fabricante, modelo, classe, número de série e data de fabricação."
         },
         {
           "type": "p",
@@ -256,7 +256,7 @@
           "type": "list",
           "items": [
             "**Rígido** (espuma): flutua sempre, sem manutenção; volumoso.",
-            "**Inflável** (automático ou manual): confortável, por isso é usado de fato; exige revisão do cilindro de CO₂ e da cápsula de disparo.",
+            "**Inflável** (automático ou manual): confortável, por isso é usado de fato; exige revisão do cilindro de CO₂ (gás carbônico) e da cápsula de disparo.",
             "Coletes de abandono de boa qualidade viram a pessoa inconsciente de costas, com a boca fora d'água."
           ]
         },
@@ -277,7 +277,7 @@
           "type": "callout",
           "variant": "atencao",
           "title": "Colete guardado não salva",
-          "text": "A maioria dos afogados em acidentes de recreio tinha colete a bordo, mas não vestido. Num emborcamento ou numa queda súbita, não há tempo de pegar."
+          "text": "Nas estatísticas da Guarda Costeira americana, cerca de 85% dos afogados em acidentes de recreio não estavam de colete. Num emborcamento (barco virado) ou numa queda súbita, não há tempo de pegar."
         },
         {
           "type": "h",
@@ -298,7 +298,7 @@
         {
           "type": "figure",
           "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><path d=\"M0 150 L320 150 L320 200 L0 200 Z\" fill=\"var(--fig-water)\" stroke=\"none\" stroke-width=\"1.5\"/><circle cx=\"110\" cy=\"100\" r=\"48\" fill=\"none\" stroke=\"var(--fig-red)\" stroke-width=\"22\"/><path d=\"M136 126 L152 142\" fill=\"none\" stroke=\"var(--fig-white)\" stroke-width=\"10\"/><path d=\"M84 126 L68 142\" fill=\"none\" stroke=\"var(--fig-white)\" stroke-width=\"10\"/><path d=\"M84 74 L68 58\" fill=\"none\" stroke=\"var(--fig-white)\" stroke-width=\"10\"/><path d=\"M136 74 L152 58\" fill=\"none\" stroke=\"var(--fig-white)\" stroke-width=\"10\"/><circle cx=\"110\" cy=\"100\" r=\"48\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><rect x=\"160\" y=\"50\" width=\"14\" height=\"26\" rx=\"3\" fill=\"var(--fig-yellow)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><line x1=\"158\" y1=\"70\" x2=\"154\" y2=\"78\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"180\" y=\"48\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">luz automática</text><path d=\"M60 120 Q20 170 70 180 Q160 192 240 170\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"2\" stroke-dasharray=\"6 3\"/><text x=\"196\" y=\"150\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">retinida flutuante</text><text x=\"196\" y=\"164\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">2× altura ou 20 m</text><text x=\"110\" y=\"24\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"600\">boia circular</text></svg>",
-          "caption": "Boia circular com luz de acendimento automático e retinida flutuante.",
+          "caption": "Boia circular com luz de acendimento automático e retinida flutuante (cabo fino para puxar quem está na água).",
           "alt": "Boia circular encarnada e branca com uma luz amarela presa e um cabo tracejado indo até a água, com legendas."
         },
         {
@@ -342,13 +342,13 @@
           "type": "callout",
           "variant": "dica",
           "title": "Lançamento",
-          "text": "Lance a boia na hora, a barlavento da pessoa se possível, para que o vento a leve até ela; não mire na cabeça. À noite, a luz da boia marca o local da queda."
+          "text": "Lance a boia na hora, a barlavento (do lado de onde vem o vento) da pessoa se possível, para que o vento a leve até ela; não mire na cabeça. À noite, a luz da boia marca o local da queda."
         },
         {
           "type": "callout",
           "variant": "mundo",
           "title": "EUA: Types I a V",
-          "text": "A USCG usava \"Types I a V\" de PFD (hoje por níveis de flutuação). A numeração não coincide com as classes da NORMAM: o Type I americano é o de alto-mar, como a classe I, mas o Type V americano é de uso especial. Na prova vale a NORMAM.",
+          "text": "A Guarda Costeira dos EUA (USCG) classificava os coletes (PFD, na sigla americana) em \"Types I a V\" (hoje por níveis de flutuação). A numeração não coincide com as classes da NORMAM: o Type I americano é o de alto-mar, como a classe I, mas o Type V americano é de uso especial. Na prova vale a NORMAM.",
           "country": "US"
         },
         {
@@ -359,7 +359,7 @@
         }
       ],
       "keyPoints": [
-        "Classe I: SOLAS/oceânica; II: costeira; III: interior; IV: trabalho junto à borda; V: esportes e miúdas.",
+        "Classe I: padrão da convenção SOLAS, oceânica; II: costeira; III: interior; IV: trabalho junto à borda; V: esportes e miúdas.",
         "Coletes: um por pessoa, com tamanhos infantis.",
         "Boias: médio porte < 12 m, 1; ≥ 12 m e grande porte, 2; miúdas dispensadas.",
         "Luz automática em cada boia (exceto interior); retinida de 2× a altura ou 20 m.",
@@ -407,8 +407,8 @@
         {
           "type": "figure",
           "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"30\" y=\"120\" width=\"16\" height=\"60\" rx=\"3\" fill=\"var(--fig-red)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><line x1=\"38\" y1=\"115\" x2=\"38\" y2=\"50\" stroke=\"var(--fig-muted)\" stroke-width=\"1.2\" fill=\"none\" stroke-dasharray=\"3 3\"/><polygon points=\"38.0,50.0 40.7,56.4 35.3,56.4\" fill=\"var(--fig-muted)\" stroke=\"none\" stroke-width=\"1\"/><circle cx=\"38\" cy=\"40\" r=\"8\" fill=\"var(--fig-red)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M24 26 Q38 8 52 26 Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><text x=\"38\" y=\"196\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">foguete</text><text x=\"64\" y=\"40\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">300 m</text><text x=\"64\" y=\"54\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">30 000 cd</text><text x=\"64\" y=\"68\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">40 s</text><rect x=\"140\" y=\"110\" width=\"14\" height=\"70\" rx=\"3\" fill=\"var(--fig-red)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><circle cx=\"147\" cy=\"100\" r=\"10\" fill=\"var(--fig-red)\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"147\" y=\"196\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">facho manual</text><text x=\"164\" y=\"90\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">15 000 cd</text><text x=\"164\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">60 s</text><path d=\"M220 170 L320 170 L320 200 L220 200 Z\" fill=\"var(--fig-water)\" stroke=\"none\" stroke-width=\"1.5\"/><rect x=\"240\" y=\"156\" width=\"28\" height=\"18\" rx=\"3\" fill=\"var(--fig-yellow)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M254 154 Q240 120 262 100 Q284 80 270 50\" fill=\"none\" stroke=\"var(--fig-yellow)\" stroke-width=\"12\"/><text x=\"254\" y=\"196\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">fumígeno laranja</text><text x=\"280\" y=\"110\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">3 ou</text><text x=\"280\" y=\"124\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">15 min</text><text x=\"84\" y=\"140\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">noite (e dia)</text><text x=\"190\" y=\"140\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">noite: guia</text><text x=\"290\" y=\"140\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">dia</text></svg>",
-          "caption": "Foguete com paraquedas, facho manual e sinal fumígeno flutuante, com seus dados.",
-          "alt": "Três dispositivos: um foguete encarnado que sobe e abre paraquedas, com 300 m, 30 000 cd, 40 s; um facho encarnado aceso com 15 000 cd, 60 s; um fumígeno amarelo flutuando com fumaça, 3 ou 15 min."
+          "caption": "Foguete com paraquedas, facho manual (tocha de mão) e sinal fumígeno (de fumaça) flutuante, com seus dados.",
+          "alt": "Três dispositivos: um foguete encarnado que sobe e abre paraquedas, com 300 m, 30 000 cd, 40 s; um facho encarnado aceso com 15 000 cd, 60 s; um fumígeno laranja flutuando com fumaça, 3 ou 15 min."
         },
         {
           "type": "table",
@@ -449,7 +449,7 @@
         {
           "type": "list",
           "items": [
-            "**Foguete**: segure firme na vertical, braço esticado, a sotavento, ligeiramente inclinado a favor do vento forte; nunca aponte para aeronaves. Com teto baixo, incline um pouco para que a estrela fique abaixo das nuvens.",
+            "**Foguete**: segure firme na vertical, braço esticado, a sotavento (do lado para onde vai o vento), ligeiramente inclinado a favor do vento forte; nunca aponte para aeronaves. Com teto baixo, incline um pouco para que a estrela fique abaixo das nuvens. Siga sempre as instruções impressas no sinal.",
             "**Facho**: segure com o braço estendido para fora da borda, a sotavento, inclinado, de luva; a borra quente pinga e queima a balsa.",
             "**Fumígeno**: acenda e jogue na água a **sotavento**, para a fumaça não cobrir a balsa. Fumaça baixa com vento forte é pouco visível."
           ]
@@ -458,7 +458,7 @@
           "type": "callout",
           "variant": "atencao",
           "title": "Validade e guarda",
-          "text": "Pirotécnicos vencem (em geral 3 a 4 anos) e falham com umidade. Guarde em caixa estanque, acessível, e descarte os vencidos pelos meios indicados pelo fabricante ou pela Capitania. Não dispare em festa: um foguete vermelho é sinal de socorro."
+          "text": "Pirotécnicos vencem (em geral 3 a 4 anos) e falham com umidade. Guarde em caixa estanque (à prova d'água), acessível, e descarte os vencidos pelos meios indicados pelo fabricante ou pela Capitania. Não dispare em festa: um foguete vermelho é sinal de socorro."
         },
         {
           "type": "h",
@@ -495,13 +495,13 @@
             "**Lanterna** com luz estroboscópica e sinal SOS (· · · — — — · · ·).",
             "**Corante** (*dye marker*) verde-fluorescente: mancha visível de avião.",
             "Braços estendidos, subindo e descendo lentamente: sinal de socorro.",
-            "Bandeira quadrada com uma bola, ou o sinal de código NC.",
-            "EPIRB, SART, PLB e VHF portátil: os mais eficazes."
+            "Bandeira quadrada com uma bola, ou o sinal NC (bandeiras N e C do Código Internacional de Sinais).",
+            "Radiobaliza de emergência (EPIRB), respondedor radar (SART), radiobaliza pessoal (PLB) e rádio VHF portátil: os mais eficazes."
           ]
         },
         {
           "type": "p",
-          "text": "Os sinais de perigo estão no **Anexo IV do RIPEAM**. Usá-los sem estar em perigo é proibido."
+          "text": "Os sinais de perigo estão no **Anexo IV do RIPEAM** (Regulamento Internacional para Evitar Abalroamentos no Mar). Usá-los sem estar em perigo é proibido."
         },
         {
           "type": "p",
@@ -513,13 +513,13 @@
         },
         {
           "type": "p",
-          "text": "A NORMAM-211 menciona também os **sinais de salvamento**: sinais manuais com estrelas **vermelha, verde ou branca**, usados nas comunicações durante as fainas de salvamento (por exemplo, para indicar local de desembarque). A **Tabela de Sinais de Salvamento** deve estar a bordo de embarcações de grande porte."
+          "text": "A NORMAM-211 (norma da Autoridade Marítima para esporte e recreio) menciona também os **sinais de salvamento**: sinais manuais com estrelas **vermelha, verde ou branca**, usados nas comunicações durante as fainas (trabalhos) de salvamento (por exemplo, para indicar local de desembarque). A **Tabela de Sinais de Salvamento** é um dos quadros obrigatórios a bordo das embarcações de médio e de grande porte (item 4.21); só as miúdas estão dispensadas."
         },
         {
           "type": "callout",
           "variant": "mundo",
           "title": "SOLAS: pacote da balsa",
-          "text": "A balsa SOLAS com pacote A traz 4 foguetes, 6 fachos e 2 fumígenos. Muitos países europeus aceitam sinais eletrônicos (*electronic visual distress signal*, EVDS) para recreio; no Brasil, a dotação exigida é pirotécnica.",
+          "text": "A balsa no padrão da SOLAS (convenção internacional de segurança da vida no mar) com pacote A traz 4 foguetes, 6 fachos e 2 fumígenos. Alguns países já aceitam sinais eletrônicos (*electronic visual distress signal*, EVDS) para recreio; no Brasil, a dotação exigida é pirotécnica.",
           "country": "INT"
         },
         {
@@ -568,7 +568,7 @@
       "minutes": 10,
       "objectives": [
         "Conhecer tipos de embarcações de sobrevivência e a dotação da NORMAM-211",
-        "Lançar, embarcar e desemborcar uma balsa",
+        "Lançar, embarcar e desemborcar (desvirar) uma balsa",
         "Saber o que há na palamenta e como a balsa é mantida"
       ],
       "blocks": [
@@ -578,7 +578,7 @@
         },
         {
           "type": "h",
-          "text": "O que a NORMAM-211 exige"
+          "text": "O que a norma de recreio (NORMAM-211) exige"
         },
         {
           "type": "list",
@@ -600,11 +600,11 @@
         },
         {
           "type": "p",
-          "text": "O **bote inflável** recomendado pela NORMAM para a costeira é, em geral, o bote de apoio do barco. Ele flutua e transporta, mas não tem toldo, lastro nem palamenta: protege mal do frio e emborca com facilidade. Se for o seu meio de abandono, deixe-o inflado e preso, com remos, bomba, cuia, faca e a bolsa de abandono."
+          "text": "O **bote inflável** recomendado pela NORMAM para a costeira é, em geral, o bote de apoio do barco. Ele flutua e transporta, mas não tem toldo, lastro (peso no fundo que estabiliza) nem palamenta (o kit de equipamentos da balsa): protege mal do frio e emborca (vira de cabeça para baixo) com facilidade. Se for o seu meio de abandono, deixe-o inflado e preso, com remos, bomba, cuia, faca e a bolsa de abandono."
         },
         {
           "type": "p",
-          "text": "Navios usam **baleeiras** (botes de abandono rígidos, a motor, abertos ou totalmente fechados, lançados por turcos ou em queda livre pela popa) e **aparelhos flutuantes**, estruturas que flutuam e em volta das quais os náufragos se seguram na água. No recreio, os aparelhos flutuantes são raros."
+          "text": "Navios usam **baleeiras** (botes de abandono rígidos, a motor, abertos ou totalmente fechados, lançados por turcos (pequenos guindastes de bordo) ou em queda livre pela popa) e **aparelhos flutuantes**, estruturas que flutuam e em volta das quais os náufragos se seguram na água. No recreio, os aparelhos flutuantes são raros."
         },
         {
           "type": "h",
@@ -636,8 +636,8 @@
           "type": "list",
           "items": [
             "Confira que a **boça está amarrada** a um ponto forte do barco.",
-            "Lance o contêiner (casulo ou maleta) ao mar, a sotavento.",
-            "Puxe a boça até o fim (vários metros) e dê um tranco: o cilindro de CO₂ dispara e a balsa infla em segundos.",
+            "Lance o contêiner (casulo ou maleta) ao mar, a sotavento (do lado para onde vai o vento).",
+            "Puxe a boça até o fim (vários metros) e dê um tranco: o cilindro de CO₂ (gás carbônico) dispara e a balsa infla em segundos.",
             "Aproxime-a pela boça e embarque seco, se possível."
           ]
         },
@@ -652,7 +652,7 @@
         {
           "type": "list",
           "items": [
-            "Os mais fortes entram primeiro, para puxar os outros. Para puxar alguém, segure-o pelo colete, afunde-o um pouco e use o empuxo para trazê-lo de costas para dentro.",
+            "Os mais fortes entram primeiro, para puxar os outros. Para puxar alguém, segure-o pelo colete, afunde-o um pouco e use o empuxo (a força da água para cima) para trazê-lo de costas para dentro.",
             "Distribua o peso; não pule em cima do toldo.",
             "**Balsa emborcada**: vá até o lado onde está o cilindro (marcado \"righting side\"), suba no fundo, segure a cinta de desemborque, fique de pé na borda do cilindro e jogue o peso para trás. Saia de baixo dela logo."
           ]
@@ -663,13 +663,13 @@
         },
         {
           "type": "p",
-          "text": "Palamenta é o conjunto de equipamentos da balsa. O conteúdo depende do tipo de pacote; o pacote SOLAS A (código LSA da IMO) inclui, entre outros:"
+          "text": "Palamenta é o conjunto de equipamentos da balsa. O conteúdo depende do tipo de pacote; o pacote SOLAS A, previsto na convenção internacional de salvaguarda da vida humana no mar (SOLAS) e no código de equipamentos salva-vidas (LSA) da Organização Marítima Internacional (IMO), inclui, entre outros:"
         },
         {
           "type": "list",
           "items": [
             "Âncora flutuante (e uma reserva), faca, cuia de esgoto e esponjas, remos, bomba ou fole de enchimento, kit de reparo.",
-            "Retinida com aro flutuante de pelo menos 30 m.",
+            "Retinida (cabo fino de lançar) com aro flutuante de pelo menos 30 m.",
             "Pirotécnicos (4 foguetes, 6 fachos, 2 fumígenos), lanterna, espelho de sinalização, apito, refletor radar.",
             "Água potável (1,5 L por pessoa) e ração (10 000 kJ por pessoa), copo graduado.",
             "Remédio contra enjoo e sacos de vômito, kit de primeiros socorros, protetores térmicos.",
@@ -692,7 +692,7 @@
         },
         {
           "type": "p",
-          "text": "A balsa precisa de **revisão periódica** em estação de serviço credenciada (em geral anual), assim como a liberação hidrostática. Uma balsa vencida pode não inflar."
+          "text": "A balsa precisa de **revisão periódica** em estação de serviço credenciada (no intervalo do fabricante; em navios SOLAS, a cada 12 meses), assim como a liberação hidrostática. Uma balsa vencida pode não inflar."
         },
         {
           "type": "callout",
@@ -735,7 +735,7 @@
       "minutes": 9,
       "objectives": [
         "Explicar o choque térmico e a regra 1-10-1",
-        "Usar as posições HELP e grupo",
+        "Usar as posições HELP (encolhida, para poupar calor) e grupo",
         "Reconhecer e tratar hipotermia e vítimas de afogamento"
       ],
       "blocks": [
@@ -775,7 +775,7 @@
         {
           "type": "list",
           "items": [
-            "**HELP** (*Heat Escape Lessening Posture*): de colete, cruze os braços sobre o peito, junte as pernas e traga os joelhos para o peito. Protege axilas, virilha e tronco, onde se perde mais calor.",
+            "**HELP** (*Heat Escape Lessening Posture*, postura que reduz a perda de calor): de colete, cruze os braços sobre o peito, junte as pernas e traga os joelhos para o peito. Protege axilas, virilha e tronco, onde se perde mais calor.",
             "**Grupo** (*huddle*): duas ou mais pessoas, lado a lado, abraçadas, pernas entrelaçadas, crianças e feridos no meio. Também facilita ser visto."
           ]
         },
@@ -797,7 +797,7 @@
         },
         {
           "type": "p",
-          "text": "Na água, mantenha a roupa: mesmo molhada, ela retém uma camada de água que o corpo aquece e reduz a troca com a água fria. Gorro ajuda, pois a cabeça perde muito calor. Roupas de sobrevivência e de mergulho aumentam muito o tempo de sobrevivência. Fique o máximo possível **fora da água**: em cima de destroços, do barco emborcado ou dentro da balsa."
+          "text": "Na água, mantenha a roupa: mesmo molhada, ela retém uma camada de água que o corpo aquece e reduz a troca com a água fria. Gorro ajuda a reduzir a perda de calor pela cabeça. Roupas de sobrevivência e de mergulho aumentam muito o tempo de sobrevivência. Fique o máximo possível **fora da água**: em cima de destroços, do barco emborcado (virado) ou dentro da balsa."
         },
         {
           "type": "p",
@@ -823,7 +823,7 @@
             [
               "Moderada",
               "32 a 28 °C",
-              "Tremores param, confusão, fala arrastada"
+              "Tremores diminuem ou param, confusão, fala arrastada"
             ],
             [
               "Grave",
@@ -850,7 +850,7 @@
         },
         {
           "type": "p",
-          "text": "A melhor defesa contra a hipotermia é **não cair na água**: linha de vida e cinto de segurança (*harness*) no convés com mau tempo e à noite, mãos livres para se segurar, e nada de urinar pela borda, causa clássica de quedas de homens à noite."
+          "text": "A melhor defesa contra a hipotermia é **não cair na água**: linha de vida (cabo no convés onde se prende o cinto) e cinto de segurança (*harness*) no convés com mau tempo e à noite, mãos livres para se segurar, e nada de urinar pela borda, causa clássica de quedas de homens à noite."
         },
         {
           "type": "h",
@@ -858,13 +858,13 @@
         },
         {
           "type": "p",
-          "text": "Vítima que aspirou água: se não respira, inicie a **reanimação** (ventilações e compressões), com prioridade às ventilações. Mesmo quem se recupera bem deve ser avaliado em terra: pode haver complicação pulmonar nas horas seguintes. A NORMAM-211 indica o aplicativo da Cruz Vermelha para orientações de primeiros socorros."
+          "text": "Vítima que aspirou água: se não respira, inicie a **reanimação** (ventilações e compressões), com prioridade às ventilações. Mesmo quem se recupera bem deve ser avaliado em terra: pode haver complicação pulmonar nas horas seguintes. A NORMAM-211 (norma da Autoridade Marítima para esporte e recreio) indica o aplicativo da Cruz Vermelha para orientações de primeiros socorros. Esta lição dá orientação geral: não substitui atendimento médico nem um curso de primeiros socorros."
         },
         {
           "type": "callout",
           "variant": "mundo",
           "title": "Canadá",
-          "text": "A regra 1-10-1 é do fisiologista canadense Gordon Giesbrecht, divulgada pelo programa *Cold Water Boot Camp*. A RYA e a US Sailing ensinam o mesmo: colete vestido, controlar a respiração, HELP ou grupo.",
+          "text": "A regra 1-10-1 é do fisiologista canadense Gordon Giesbrecht, divulgada pelo programa *Cold Water Boot Camp*. A RYA (associação britânica de vela) e a US Sailing (entidade americana de vela) ensinam o mesmo: colete vestido, controlar a respiração, HELP ou grupo.",
           "country": "CA"
         },
         {
@@ -877,7 +877,7 @@
       "keyPoints": [
         "Choque térmico: suspiro involuntário e hiperventilação no 1º minuto; colete mantém a boca fora d'água.",
         "1-10-1: 1 min respiração, 10 min movimento útil, ~1 h até desmaiar.",
-        "HELP sozinho; grupo com outros; não nade à toa.",
+        "Posição HELP (encolhida) sozinho; grupo com outros; não nade à toa.",
         "Hipotermia: leve 35–32 °C, moderada 32–28 °C, grave < 28 °C.",
         "Aqueça o tronco, horizontal, sem álcool e sem esfregar."
       ],
@@ -929,7 +929,7 @@
         {
           "type": "list",
           "items": [
-            "**Cortar** a boça (faca junto à entrada) quando todos estiverem a bordo, ou antes se o barco ameaçar afundar com a balsa presa.",
+            "**Cortar** a boça, cabo que prende a balsa ao barco (faca junto à entrada), quando todos estiverem a bordo, ou antes se o barco ameaçar afundar com a balsa presa.",
             "**Afastar-se** do barco que afunda e de destroços.",
             "**Lançar a âncora flutuante**: reduz a deriva, mantendo a balsa perto da posição do alerta, e estabiliza contra emborcamento.",
             "**Fechar** as entradas; esgotar a água; inflar o piso.",
@@ -940,7 +940,7 @@
         {
           "type": "mnemonic",
           "text": "Cortar, lançar, fechar, manter",
-          "explain": "Sequência da RYA (*cut, stream, close, maintain*): cortar a boça, lançar a âncora flutuante, fechar o toldo, manter a balsa."
+          "explain": "Sequência ensinada pela RYA, associação britânica de vela (*cut, stream, close, maintain*): cortar a boça, lançar a âncora flutuante, fechar o toldo, manter a balsa."
         },
         {
           "type": "h",
@@ -951,7 +951,7 @@
           "items": [
             "Escolha um líder; distribua tarefas.",
             "Monte **vigia** em turnos curtos (uma hora), presa à balsa por um cabo, procurando navios, aeronaves e terra.",
-            "Prepare os sinais: EPIRB fora da balsa com antena livre, SART alto, pirotécnicos à mão.",
+            "Prepare os sinais: radiobaliza de emergência (EPIRB) fora da balsa com antena livre, respondedor radar (SART) alto, pirotécnicos (foguetes, fachos, fumaça) à mão.",
             "Mantenha o diário: hora, pessoas, água consumida, sinais vistos."
           ]
         },
@@ -961,7 +961,7 @@
         },
         {
           "type": "p",
-          "text": "A água é a prioridade depois da proteção e da localização. Regras clássicas dos manuais de sobrevivência da IMO:"
+          "text": "A água é a prioridade depois da proteção e da localização. Regras clássicas dos cursos e manuais de sobrevivência no mar (valores de referência; siga também as instruções da sua balsa):"
         },
         {
           "type": "list",
@@ -1054,7 +1054,7 @@
       ],
       "keyPoints": [
         "Cortar a boça, afastar-se, lançar âncora flutuante, fechar e manter a balsa.",
-        "Vigia em turnos; EPIRB fora da balsa; sinais à mão.",
+        "Vigia em turnos; radiobaliza (EPIRB) fora da balsa; sinais à mão.",
         "Água: nada nas primeiras 24 h (exceto feridos), depois ~0,5 L por pessoa/dia.",
         "Nunca água do mar nem urina; colete chuva.",
         "Remédio contra enjoo logo ao embarcar; coma só se houver água."
@@ -1085,7 +1085,7 @@
       "title": "Resgate: sinalização, helicóptero e homem ao mar",
       "minutes": 10,
       "objectives": [
-        "Saber como se fazer achar e o que esperar do SAR",
+        "Saber como se fazer achar e o que esperar do serviço de busca e salvamento (SAR)",
         "Seguir o procedimento de içamento por helicóptero",
         "Executar as manobras de homem ao mar: Williamson, Anderson, Scharnow e quick-stop"
       ],
@@ -1101,9 +1101,9 @@
         {
           "type": "list",
           "items": [
-            "O alerta da **EPIRB** ou do **DSC** leva ao **SALVAMAR**, que traça a área de busca e aciona navios, aeronaves e embarcações.",
-            "Ao ouvir ou ver uma aeronave, use o VHF portátil no 16, o espelho de dia e pirotécnicos na hora certa.",
-            "O **SART** aparece no radar do navio de busca como 12 pontos; o AIS-SART, no AIS.",
+            "O alerta da radiobaliza (**EPIRB**) ou da chamada digital do rádio (**DSC**) leva ao **SALVAMAR** (serviço de busca e salvamento da Marinha, telefone 185), que traça a área de busca e aciona navios, aeronaves e embarcações.",
+            "Ao ouvir ou ver uma aeronave, use o rádio VHF portátil no canal 16, o espelho de dia e pirotécnicos (foguetes, fachos, fumaça) na hora certa.",
+            "O respondedor radar (**SART**) aparece no radar do navio de busca como 12 pontos; o transmissor AIS-SART, na tela do AIS (sistema de identificação automática).",
             "Navios de passagem podem ser chamados pelo VHF portátil no 16."
           ]
         },
@@ -1113,7 +1113,7 @@
         },
         {
           "type": "p",
-          "text": "Um navio grande que vem resgatar pode se posicionar a barlavento da balsa para fazer sombra no mar, e baixar escada de quebra-peito, rede ou bote. Não se aproxime do costado pela popa (hélice) e espere instruções. Subir uma escada no balanço exige força: os mais fracos sobem primeiro, presos por um cabo, e ninguém fica entre a balsa e o costado. Se a tripulação do navio lançar uma retinida, prenda-a à balsa e deixe que puxem."
+          "text": "Um navio grande que vem resgatar pode se posicionar a barlavento (do lado de onde vem o vento) da balsa para fazer sombra no mar, e baixar escada de quebra-peito, rede ou bote. Não se aproxime do costado (lado do casco) pela popa (hélice) e espere instruções. Subir uma escada no balanço exige força: os mais fracos sobem primeiro, presos por um cabo, e ninguém fica entre a balsa e o costado. Se a tripulação do navio lançar uma retinida (cabo fino de lançar), prenda-a à balsa e deixe que puxem."
         },
         {
           "type": "h",
@@ -1123,7 +1123,7 @@
           "type": "list",
           "items": [
             "Siga as instruções do helicóptero pelo rádio (geralmente canal 16, ou 06/outro indicado).",
-            "Num barco: baixe velas, recolha antenas e cabos soltos no convés; mantenha rumo e velocidade indicados, em geral com vento a 30° pela bochecha de bombordo.",
+            "Num barco: baixe velas, recolha antenas e cabos soltos no convés; mantenha rumo e velocidade indicados, em geral com vento a 30° pela bochecha (entre a proa e o través) de bombordo.",
             "**Não toque** no gancho ou no cabo antes de ele encostar na água ou no convés: há **eletricidade estática** que dá choque.",
             "**Nunca amarre** o cabo do guincho ao barco.",
             "Na alça de resgate (*strop*): passe-a pelas costas e sob as axilas, aperte, abaixe os braços junto ao corpo e não levante os braços na subida.",
@@ -1143,11 +1143,11 @@
         {
           "type": "list",
           "items": [
-            "Grite \"**homem ao mar** a boreste/bombordo\" e aponte, sem tirar os olhos da pessoa (designe um observador).",
+            "Grite \"**homem ao mar** a boreste/bombordo\" (lado direito/esquerdo) e aponte, sem tirar os olhos da pessoa (designe um observador).",
             "Lance a **boia** com luz e o que flutuar.",
-            "Aperte **MOB** no GNSS.",
+            "Aperte a tecla **MOB** (homem ao mar, do inglês *man overboard*) no GNSS, o receptor de satélite (o \"GPS\" do barco), para gravar a posição da queda.",
             "Pare o hélice do lado da pessoa (num barco a motor, guine a popa para o lado oposto da queda).",
-            "Transmita MAYDAY ou PAN PAN conforme o caso."
+            "Transmita MAYDAY (socorro) ou PAN PAN (urgência) conforme o caso."
           ]
         },
         {
@@ -1157,7 +1157,7 @@
         {
           "type": "figure",
           "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-14 -4 338 208\"><line x1=\"160\" y1=\"195\" x2=\"160\" y2=\"150\" stroke=\"var(--fig-ink)\" stroke-width=\"1.5\" fill=\"none\"/><polygon points=\"160.0,150.0 162.7,156.4 157.3,156.4\" fill=\"var(--fig-ink)\" stroke=\"none\" stroke-width=\"1\"/><text x=\"166\" y=\"190\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">rumo original</text><circle cx=\"160\" cy=\"145\" r=\"5\" fill=\"var(--fig-red)\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"152\" y=\"150\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">queda</text><path d=\"M160 145 Q160 110 190 95 Q220 75 200 45 Q175 15 150 40 Q138 58 160 82 L160 118\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"2\"/><polygon points=\"160,128 155,116 165,116\" fill=\"var(--fig-accent)\" stroke=\"none\" stroke-width=\"1\"/><text x=\"198\" y=\"104\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">60° de guinada:</text><text x=\"198\" y=\"118\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">leme ao outro bordo</text><text x=\"146\" y=\"84\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">rumo recíproco,</text><text x=\"146\" y=\"98\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">volta pela esteira</text><text x=\"60\" y=\"30\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"600\">Curva de Williamson</text></svg>",
-          "caption": "Curva de Williamson: leme todo a um bordo, ao defasar 60° do rumo original, leme todo ao outro bordo até o rumo recíproco, voltando pela própria esteira.",
+          "caption": "Curva de Williamson: leme todo a um bordo (para um lado), ao defasar 60° do rumo original, leme todo ao outro bordo até o rumo recíproco (oposto), voltando pela própria esteira (rastro na água).",
           "alt": "Seta do rumo original subindo; ponto encarnado da queda; uma curva que sai para a direita, faz uma volta por cima e desce de volta pela mesma linha em sentido contrário."
         },
         {
@@ -1170,7 +1170,7 @@
           "rows": [
             [
               "Williamson",
-              "Leme todo a um bordo; após 60° de guinada, leme todo ao outro até o rumo recíproco",
+              "Leme todo a um bordo; após 60° de guinada (mudança de rumo), leme todo ao outro até o rumo recíproco",
               "À noite e em visibilidade restrita, ou quando a queda foi há algum tempo: volta pela esteira"
             ],
             [
@@ -1187,7 +1187,7 @@
         },
         {
           "type": "p",
-          "text": "Em qualquer manobra, quem governa deve ouvir o observador que aponta para a pessoa. Reduza a velocidade bem antes de chegar e pare ao lado dela, a barlavento num barco grande (para que o barco abata sobre ela e faça sombra), ou a sotavento num pequeno, como indicar o procedimento de bordo."
+          "text": "Em qualquer manobra, quem governa deve ouvir o observador que aponta para a pessoa. Reduza a velocidade bem antes de chegar e pare ao lado dela, a barlavento num barco grande (para que o barco abata, empurrado pelo vento, sobre ela e faça sombra), ou a sotavento (do lado para onde vai o vento) num pequeno, como indicar o procedimento de bordo."
         },
         {
           "type": "h",
@@ -1195,7 +1195,7 @@
         },
         {
           "type": "p",
-          "text": "No **quick-stop**, o veleiro orça imediatamente e cambia (vira por davante) sem soltar a escota da genoa, ficando aquartelado e parando perto da pessoa; dá voltas em torno dela em pequena velocidade e se aproxima por sotavento, com a vela solta, ou liga o motor (cuidado com cabos no hélice). Mantém o barco perto, o que é o mais importante."
+          "text": "No **quick-stop**, o veleiro orça (aproxima a proa do vento) imediatamente e cambia (vira por davante) sem soltar a escota (cabo que regula a vela) da genoa (vela grande de proa), ficando aquartelado (com a vela presa a barlavento, que freia) e parando perto da pessoa; dá voltas em torno dela em pequena velocidade e se aproxima por sotavento, com a vela solta, ou liga o motor (cuidado com cabos no hélice). Mantém o barco perto, o que é o mais importante."
         },
         {
           "type": "h",
@@ -1203,13 +1203,13 @@
         },
         {
           "type": "p",
-          "text": "Aproxime-se com pouco seguimento, motor em neutro junto da pessoa e o hélice longe dela. Recolher alguém pesado e molhado é difícil: use uma talha, a retinida de recuperação ou um laço (*Lifesling*), e se possível na horizontal, por causa da hipotermia."
+          "text": "Aproxime-se com pouco seguimento, motor em neutro junto da pessoa e o hélice longe dela. Recolher alguém pesado e molhado é difícil: use uma talha (conjunto de roldanas), a retinida de recuperação ou um laço (*Lifesling*), e se possível na horizontal, por causa da hipotermia."
         },
         {
           "type": "callout",
           "variant": "mundo",
           "title": "US Sailing",
-          "text": "A US Sailing recomenda o *Lifesling* e o *quick-stop* para veleiros de tripulação reduzida, porque manter o barco perto da vítima importa mais que a manobra perfeita.",
+          "text": "A US Sailing (entidade americana de vela) recomenda o *Lifesling* e o *quick-stop* para veleiros de tripulação reduzida, porque manter o barco perto da vítima importa mais que a manobra perfeita.",
           "country": "US"
         },
         {
@@ -1220,9 +1220,9 @@
         }
       ],
       "keyPoints": [
-        "Alerta (EPIRB/DSC) → SALVAMAR → área de busca; SART e AIS-SART guiam na cena.",
+        "Alerta (radiobaliza EPIRB ou chamada digital DSC do rádio) → SALVAMAR (busca e salvamento da Marinha) → área de busca; os respondedores SART e AIS-SART guiam na cena.",
         "Helicóptero: não tocar no cabo antes de ele encostar na água; nunca amarrar ao barco.",
-        "Homem ao mar: gritar, apontar com observador, boia, MOB, alerta.",
+        "Homem ao mar: gritar, apontar com observador, boia, posição marcada (tecla MOB), alerta.",
         "Williamson: 60° e leme ao outro bordo, volta pela esteira; Anderson: uma volta rápida; Scharnow: 240° e volta atrás.",
         "Veleiro: quick-stop mantém o barco perto da pessoa."
       ],

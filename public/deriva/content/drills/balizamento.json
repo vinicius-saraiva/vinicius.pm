@@ -90,7 +90,7 @@
     "X amarelo"
    ]
   ],
-  "explanation": "Na baliza fixa, o tope é o elemento que fala ao navegante."
+  "explanation": "Na baliza fixa, o tope é obrigatório e é o principal elemento de identificação."
  },
  {
   "id": "balizamento-d009",
@@ -451,7 +451,7 @@
   "type": "tf",
   "statement": "Baliza é uma haste fixa, cega, sempre com marca de tope.",
   "answer": true,
-  "explanation": "Na baliza, só o tope tem significado de sistema IALA."
+  "explanation": "NORMAM-17, item 0208: a marca de tope é obrigatória e é o principal elemento de identificação da baliza."
  },
  {
   "id": "balizamento-d035",

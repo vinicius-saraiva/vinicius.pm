@@ -11,14 +11,14 @@
       "title": "O sistema VHF marítimo: alcance, equipamento e licença",
       "minutes": 10,
       "objectives": [
-        "Explicar por que o alcance do VHF é limitado à linha de visada e estimá-lo",
-        "Conhecer os controles do rádio: potência, squelch, dual watch",
-        "Saber o que a NORMAM-211 exige em rádio e o que a ANATEL exige da estação"
+        "Explicar por que o alcance do VHF (rádio marítimo de frequência muito alta) é limitado à linha de visada e estimá-lo",
+        "Conhecer os controles do rádio: potência, squelch (corta o chiado), dual watch (escuta dupla)",
+        "Saber o que a NORMAM-211 exige em rádio e o que a ANATEL (Agência Nacional de Telecomunicações) exige da estação"
       ],
       "blocks": [
         {
           "type": "p",
-          "text": "O **VHF marítimo** é o rádio de voz usado entre embarcações e entre embarcações e estações em terra a curta distância. Faz parte do **Serviço Móvel Marítimo** e é o primeiro meio de pedir socorro na navegação costeira: qualquer barco com rádio ligado no canal 16 por perto ouve o seu chamado."
+          "text": "O **VHF marítimo** (de *Very High Frequency*, frequência muito alta) é o rádio de voz usado entre embarcações e entre embarcações e estações em terra a curta distância. Faz parte do **Serviço Móvel Marítimo** e é o primeiro meio de pedir socorro na navegação costeira: qualquer barco com rádio ligado no canal 16 por perto ouve o seu chamado."
         },
         {
           "type": "h",
@@ -26,7 +26,7 @@
         },
         {
           "type": "p",
-          "text": "Os canais marítimos ficam entre **156 e 174 MHz**. Nessa frequência as ondas se propagam praticamente em **linha reta** (linha de visada), um pouco além do horizonte visível por refração. Não contornam a curvatura da Terra nem morros. Por isso, o que manda no alcance é a **altura das antenas**, mais que a potência."
+          "text": "Os canais marítimos ficam entre **156 e 174 MHz**. Nessa frequência as ondas se propagam praticamente em **linha reta** (linha de visada), um pouco além do horizonte visível por refração (leve encurvamento das ondas no ar). Não contornam a curvatura da Terra nem morros. Por isso, o que manda no alcance é a **altura das antenas**, mais que a potência."
         },
         {
           "type": "formula",
@@ -43,7 +43,7 @@
           "type": "example",
           "title": "Alcance até uma estação costeira",
           "given": [
-            "Antena no tope do mastro: 16 m",
+            "Antena no tope (topo) do mastro: 16 m",
             "Antena da estação costeira num morro: 100 m"
           ],
           "steps": [
@@ -66,7 +66,7 @@
         {
           "type": "list",
           "items": [
-            "**VHF fixo**: até **25 W** (alta potência) e 1 W (baixa). A NORMAM-211 exige transceptor fixo de **potência mínima de 25 W** para operar no limite da navegação costeira. Modelos atuais têm **DSC** e entrada para GNSS.",
+            "**VHF fixo**: até **25 W** (alta potência) e 1 W (baixa). A NORMAM-211 (norma da Autoridade Marítima para esporte e recreio) exige transceptor (transmissor e receptor) fixo de **potência mínima de 25 W** para operar no limite da navegação costeira. Modelos atuais têm **DSC** (chamada seletiva digital) e entrada para GNSS (receptor de satélite, o \"GPS\").",
             "**VHF portátil**: 5 a 6 W, bateria própria. A NORMAM-211 pede bateria para no mínimo **4 horas** com ciclo de 1 minuto de transmissão para 9 de escuta, e recomenda revestimento à prova d'água.",
             "**Antena**: a parte mais importante. Uma antena no tope do mastro quebra junto com ele: veleiros com antena no tope devem ter **antena de emergência**."
           ]
@@ -87,11 +87,11 @@
               "Corta o chiado de fundo. Ajuste até o chiado sumir; demais, corta sinais fracos"
             ],
             [
-              "Alta/baixa (H/L)",
+              "Alta/baixa (H/L, de *high/low*)",
               "25 W ou 1 W. Use baixa para conversas próximas, na marina"
             ],
             [
-              "Dual watch (DW)",
+              "Dual watch (DW, escuta dupla)",
               "Escuta o 16 e mais um canal, alternando"
             ],
             [
@@ -99,8 +99,8 @@
               "Volta direto ao canal 16"
             ],
             [
-              "Distress (DSC)",
-              "Envia alerta digital de socorro com MMSI e posição"
+              "Distress (socorro, pelo DSC)",
+              "Envia alerta digital de socorro com MMSI (número de identificação do rádio) e posição"
             ]
           ]
         },
@@ -135,7 +135,7 @@
             ],
             [
               "Grande porte/iate (≥ 24 m)",
-              "VHF com DSC, HF com DSC (ou telefone satelital), transponder radar 9 GHz e EPIRB 406 MHz"
+              "VHF com DSC, HF (alta frequência, longo alcance) com DSC (ou telefone satelital), transponder radar 9 GHz e EPIRB (radiobaliza de emergência) 406 MHz"
             ]
           ],
           "caption": "NORMAM-211 (ed. 2023), itens 4.24 e 4.34. Confirme na versão vigente."
@@ -150,7 +150,7 @@
         },
         {
           "type": "p",
-          "text": "Rádio a bordo é uma **estação de navio**. A NORMAM-211 manda obter a **Licença de Estação de Navio** na ANATEL; os equipamentos devem ser homologados pela ANATEL (ou, se estrangeiros, conforme as regras de certificação). Junto vêm o **indicativo de chamada** e o **MMSI** (9 dígitos, começando por 710). O licenciamento é feito pelo sistema eletrônico da ANATEL (módulo marítimo do Mosaico)."
+          "text": "Rádio a bordo é uma **estação de navio**. A NORMAM-211 manda obter a **Licença de Estação de Navio** na Agência Nacional de Telecomunicações (ANATEL); os equipamentos devem ser homologados pela ANATEL (ou, se estrangeiros, conforme as regras de certificação). Junto vêm o **indicativo de chamada** (identificação de rádio da estação) e o **MMSI** (*Maritime Mobile Service Identity*, identidade do serviço móvel marítimo: 9 dígitos, começando por 710). O licenciamento é feito pelo sistema eletrônico da ANATEL (módulo marítimo do Mosaico)."
         },
         {
           "type": "callout",
@@ -162,7 +162,7 @@
           "type": "callout",
           "variant": "mundo",
           "title": "Licença de operador lá fora",
-          "text": "No Reino Unido é preciso o certificado SRC (*Short Range Certificate*) para operar VHF com DSC; nos EUA, barcos de recreio em águas domésticas são dispensados da licença de estação, mas precisam dela para viagens internacionais. Não vale para o Brasil.",
+          "text": "No Reino Unido é preciso o certificado SRC (*Short Range Certificate*, certificado de curto alcance), ou a supervisão de quem o tenha, para operar VHF marítimo, com ou sem DSC; nos EUA, barcos de recreio em águas domésticas são dispensados da licença de estação, mas precisam dela para viagens internacionais. Não vale para o Brasil.",
           "country": "UK"
         }
       ],
@@ -170,8 +170,8 @@
         "VHF marítimo: 156–174 MHz, alcance por linha de visada.",
         "Alcance ≈ 2,2 (√h1 + √h2) milhas, alturas em metros: antena alta vale mais que potência.",
         "Fixo: 25 W/1 W; portátil 5–6 W com bateria para 4 h (NORMAM-211).",
-        "Escuta permanente no 16 (ou 70 se DSC) enquanto navegando.",
-        "Médio porte na costeira: VHF fixo com DSC; licença de estação na ANATEL, com indicativo e MMSI."
+        "Escuta permanente no 16 (ou 70 se o rádio tiver DSC, chamada seletiva digital) enquanto navegando.",
+        "Médio porte na costeira: VHF fixo com DSC; licença de estação na ANATEL (Agência Nacional de Telecomunicações), com indicativo e MMSI (número de identificação do rádio)."
       ],
       "sources": [
         {
@@ -212,7 +212,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Os canais do VHF marítimo são numerados por uma tabela internacional (Apêndice 18 do Regulamento de Radiocomunicações da UIT). Cada canal tem uma finalidade. Usar o canal certo é questão de segurança: um bate-papo no canal 16 pode encobrir um MAYDAY."
+          "text": "Os canais do rádio VHF marítimo são numerados por uma tabela internacional (Apêndice 18 do Regulamento de Radiocomunicações da União Internacional de Telecomunicações, UIT). Cada canal tem uma finalidade. Usar o canal certo é questão de segurança: um bate-papo no canal 16 pode encobrir um MAYDAY (pedido de socorro)."
         },
         {
           "type": "h",
@@ -234,22 +234,22 @@
             [
               "70",
               "156,525 MHz",
-              "Exclusivo DSC: chamada digital, inclusive socorro. Proibido voz"
+              "Exclusivo DSC (chamada seletiva digital), inclusive socorro. Proibido voz"
             ],
             [
               "13",
               "156,650 MHz",
-              "Segurança da navegação navio-navio (passadiço a passadiço)"
+              "Segurança da navegação navio-navio (passadiço a passadiço, isto é, de ponte de comando a ponte de comando)"
             ],
             [
               "06",
               "156,300 MHz",
-              "Navio-navio; coordenação SAR na cena com aeronaves"
+              "Navio-navio; coordenação de busca e salvamento (SAR) na cena com aeronaves"
             ],
             [
               "12 e 14",
               "156,600 / 156,700 MHz",
-              "Operações portuárias (praticagem, autoridade do porto)"
+              "Operações portuárias (praticagem, os pilotos locais que conduzem navios; autoridade do porto)"
             ],
             [
               "68",
@@ -262,7 +262,7 @@
               "Embarcações de pequeno porte"
             ]
           ],
-          "caption": "Canais 68, 69 e 71: uso indicado pela DHN para a Rede Costeira de Apoio ao Iatismo."
+          "caption": "Canais 68, 69 e 71: uso indicado pela Diretoria de Hidrografia e Navegação (DHN) para a Rede Costeira de Apoio ao Iatismo."
         },
         {
           "type": "h",
@@ -292,7 +292,7 @@
         },
         {
           "type": "p",
-          "text": "Canais simplex como 06, 08, 72 e 77 são usados para conversa entre embarcações, conforme a tabela da UIT. O **06** tem uso especial em operações de busca e salvamento, inclusive para comunicação com aeronaves na cena. O **13** é o canal de **segurança da navegação**: é por ele que um navio avisa sua manobra a outro num canal ou numa barra."
+          "text": "Canais simplex (um fala por vez) como 06, 08, 72 e 77 são usados para conversa entre embarcações, conforme a tabela da UIT. O **06** tem uso especial em operações de busca e salvamento, inclusive para comunicação com aeronaves na cena. O **13** é o canal de **segurança da navegação**: é por ele que um navio avisa sua manobra a outro num canal ou numa barra (entrada de porto ou rio vinda do mar)."
         },
         {
           "type": "h",
@@ -300,7 +300,7 @@
         },
         {
           "type": "p",
-          "text": "Segundo o Roteiro da DHN (Rede Costeira de Apoio ao Iatismo), os iates clubes e marinas usam usualmente: **canal 68** para iatismo e **canais 69 e 71** para embarcações de pequeno porte, além do 16 para chamada e socorro e dos canais **12 e 14** para operações portuárias. A NORMAM-211 lista como frequências obrigatórias do VHF de recreio os canais **16, 68 e 69**, admitindo o **70** (DSC) em vez do 16 para a escuta."
+          "text": "Segundo o Roteiro da DHN (Rede Costeira de Apoio ao Iatismo), os iates clubes e marinas usam usualmente: **canal 68** para iatismo e **canais 69 e 71** para embarcações de pequeno porte, além do 16 para chamada e socorro e dos canais **12 e 14** para operações portuárias. A NORMAM-211 (norma da Autoridade Marítima para esporte e recreio) lista como frequências obrigatórias do VHF de recreio os canais **16, 68 e 69**, admitindo o **70** (DSC) em vez do 16 para a escuta."
         },
         {
           "type": "p",
@@ -326,7 +326,7 @@
         },
         {
           "type": "p",
-          "text": "Os canais **87B** (161,975 MHz) e **88B** (162,025 MHz) são reservados ao AIS, dados digitais automáticos. Não são canais de voz."
+          "text": "Os canais **87B** (161,975 MHz) e **88B** (162,025 MHz) são reservados ao AIS (sistema de identificação automática), dados digitais automáticos. Não são canais de voz."
         },
         {
           "type": "callout",
@@ -339,14 +339,14 @@
           "type": "callout",
           "variant": "mundo",
           "title": "Reino Unido",
-          "text": "A RYA ensina que os canais navio-navio preferenciais para recreio são 06, 08, 72 e 77; as marinas britânicas usam o 80 e o M (157,850 MHz). Isso não vale para o Brasil, onde o Roteiro indica 68, 69 e 71.",
+          "text": "A RYA (Royal Yachting Association, associação britânica de vela) ensina que os canais navio-navio preferenciais para recreio são 06, 08, 72 e 77; as marinas britânicas usam o 80 e o M (157,850 MHz). Isso não vale para o Brasil, onde o Roteiro indica 68, 69 e 71.",
           "country": "UK"
         },
         {
           "type": "callout",
           "variant": "prova",
           "title": "Como cai",
-          "text": "A prova pergunta o canal e a frequência de socorro (16, 156,8 MHz), o canal DSC (70), o uso do 16 para chamada e a obrigação de mudar para canal de trabalho, e a escuta permanente no 16. Às vezes cita a frequência de socorro em HF: **4.125 kHz** no Atlântico Sul (NORMAM-211), além de **2.182 kHz** em MF."
+          "text": "A prova pergunta o canal e a frequência de socorro (16, 156,8 MHz), o canal DSC (70), o uso do 16 para chamada e a obrigação de mudar para canal de trabalho, e a escuta permanente no 16. Às vezes cita a frequência de socorro em HF (alta frequência): **4.125 kHz** no Atlântico Sul (NORMAM-211), além de **2.182 kHz** em MF (média frequência)."
         },
         {
           "type": "callout",
@@ -357,10 +357,10 @@
       ],
       "keyPoints": [
         "16 (156,8 MHz): socorro, urgência, segurança e chamada.",
-        "70 (156,525 MHz): só DSC, nunca voz.",
-        "13: segurança da navegação; 06: navio-navio e SAR na cena.",
-        "12 e 14: operações portuárias; 68 (iatismo), 69 e 71 (pequeno porte) segundo a DHN.",
-        "AIS: 87B e 88B. HF de socorro no Atlântico Sul: 4.125 kHz."
+        "70 (156,525 MHz): só DSC (chamada seletiva digital), nunca voz.",
+        "13: segurança da navegação; 06: navio-navio e busca e salvamento (SAR) na cena.",
+        "12 e 14: operações portuárias; 68 (iatismo), 69 e 71 (pequeno porte) segundo a Diretoria de Hidrografia e Navegação (DHN).",
+        "AIS (identificação automática): 87B e 88B. HF (alta frequência) de socorro no Atlântico Sul: 4.125 kHz."
       ],
       "sources": [
         {
@@ -406,7 +406,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "A fonia marítima segue um protocolo simples. Ele existe porque o rádio é simplex (um fala de cada vez), porque muita gente divide o mesmo canal e porque, numa emergência, cada segundo de clareza conta."
+          "text": "A fonia (comunicação por voz) marítima segue um protocolo simples. Ele existe porque o rádio é simplex (um fala de cada vez), porque muita gente divide o mesmo canal e porque, numa emergência, cada segundo de clareza conta."
         },
         {
           "type": "h",
@@ -418,7 +418,7 @@
             "Escute antes de falar: não transmita por cima de ninguém.",
             "Saiba o que vai dizer: nome do barco, indicativo, posição.",
             "Fale claro, devagar, com o microfone a 5 cm da boca, sem gritar.",
-            "Solte o PTT ao terminar, ou ninguém consegue responder."
+            "Solte o PTT (botão de falar do microfone) ao terminar, ou ninguém consegue responder."
           ]
         },
         {
@@ -557,7 +557,7 @@
               "Zulu"
             ]
           ],
-          "caption": "Alfabeto do Apêndice 14 do Regulamento de Radiocomunicações, igual ao da aviação (ICAO)."
+          "caption": "Alfabeto do Apêndice 14 do Regulamento de Radiocomunicações, igual ao da aviação (ICAO, Organização da Aviação Civil Internacional)."
         },
         {
           "type": "example",
@@ -670,7 +670,7 @@
           "type": "callout",
           "variant": "mundo",
           "title": "Períodos de silêncio",
-          "text": "Antes do GMDSS, havia **períodos de silêncio** obrigatórios em 2.182 kHz (3 minutos após a hora e após a meia hora). No VHF nunca houve períodos fixos; com o GMDSS, a regra internacional caiu, embora alguns mostradores de relógio de rádio ainda tragam os setores pintados. Confira se alguma norma local ainda os exige.",
+          "text": "Antes do GMDSS (sistema marítimo global de socorro e segurança), havia **períodos de silêncio** obrigatórios em 2.182 kHz (3 minutos após a hora e após a meia hora). No rádio VHF nunca houve períodos fixos; com o GMDSS, a regra internacional caiu, embora alguns mostradores de relógio de rádio ainda tragam os setores pintados. Confira se alguma norma local ainda os exige.",
           "country": "INT"
         },
         {
@@ -681,7 +681,7 @@
         }
       ],
       "keyPoints": [
-        "Escute antes de falar; mensagem curta; solte o PTT.",
+        "Escute antes de falar; mensagem curta; solte o PTT (botão de falar).",
         "Chame no 16 e passe a um canal de trabalho.",
         "Alfabeto: Alfa, Bravo, Charlie, Delta, Echo, Foxtrot... Zulu.",
         "Números algarismo por algarismo.",
@@ -714,8 +714,8 @@
       "minutes": 12,
       "objectives": [
         "Distinguir socorro, urgência e segurança",
-        "Transmitir uma mensagem MAYDAY completa em português e inglês",
-        "Responder a um MAYDAY, fazer MAYDAY RELAY e controlar o silêncio"
+        "Transmitir uma mensagem MAYDAY (socorro) completa em português e inglês",
+        "Responder a um MAYDAY, fazer MAYDAY RELAY (retransmissão de socorro) e controlar o silêncio"
       ],
       "blocks": [
         {
@@ -759,7 +759,7 @@
         },
         {
           "type": "p",
-          "text": "Se o rádio tem DSC, **primeiro aperte a tecla de socorro** (alerta digital) e depois transmita a mensagem por voz no 16. A mensagem tem duas partes: a **chamada** e a **mensagem**."
+          "text": "Se o rádio tem DSC (chamada seletiva digital), **primeiro aperte a tecla de socorro** (alerta digital) e depois transmita a mensagem por voz no 16. A mensagem tem duas partes: a **chamada** e a **mensagem**."
         },
         {
           "type": "figure",
@@ -771,14 +771,14 @@
           "type": "example",
           "title": "MAYDAY completo em português",
           "given": [
-            "Veleiro Ariel, indicativo PY2345, MMSI 710123456",
+            "Veleiro Ariel, indicativo (identificação de rádio) PY2345, MMSI (número de identificação do rádio) 710123456",
             "4 pessoas, alagamento, 3 milhas ao sul da Ilha Rasa"
           ],
           "steps": [
             "\"MAYDAY, MAYDAY, MAYDAY.\"",
             "\"Aqui veleiro Ariel, Ariel, Ariel, Papa Yankee dois três quatro cinco, MMSI sete um zero um dois três quatro cinco seis.\"",
             "\"MAYDAY veleiro Ariel, Papa Yankee dois três quatro cinco, MMSI sete um zero um dois três quatro cinco seis.\"",
-            "\"Minha posição: Ilha Rasa marcação um oito zero, três milhas.\" (ou latitude e longitude)",
+            "\"Minha posição: três milhas ao sul da Ilha Rasa.\" (ou latitude e longitude)",
             "\"Estou alagando, sem conseguir esgotar.\"",
             "\"Necessito assistência imediata.\"",
             "\"Quatro pessoas a bordo.\"",
@@ -788,7 +788,7 @@
         },
         {
           "type": "p",
-          "text": "Para a posição, prefira latitude e longitude lidas no GNSS. Se usar um ponto de terra, diga a distância e a direção em que você está em relação a ele, como \"três milhas ao sul da Ilha Rasa\", sem ambiguidade."
+          "text": "Para a posição, prefira latitude e longitude lidas no GNSS (o receptor de satélite, \"GPS\"). Se usar um ponto de terra, diga a distância e a direção em que você está em relação a ele, como \"três milhas ao sul da Ilha Rasa\", sem ambiguidade."
         },
         {
           "type": "h",
@@ -796,12 +796,12 @@
         },
         {
           "type": "p",
-          "text": "\"MAYDAY MAYDAY MAYDAY, THIS IS sailing yacht ARIEL ARIEL ARIEL, call sign PY2345, MMSI 710123456. MAYDAY ARIEL, call sign PY2345, MMSI 710123456. POSITION two three degrees zero four minutes south, zero four three degrees one two minutes west. I AM SINKING. I REQUIRE IMMEDIATE ASSISTANCE. FOUR PERSONS ON BOARD. ABANDONING TO LIFERAFT. OVER.\""
+          "text": "\"MAYDAY MAYDAY MAYDAY, THIS IS sailing yacht ARIEL ARIEL ARIEL, call sign PY2345, MMSI 710123456. MAYDAY ARIEL, call sign PY2345, MMSI 710123456. POSITION two three degrees zero seven minutes south, zero four three degrees zero nine minutes west. I AM SINKING. I REQUIRE IMMEDIATE ASSISTANCE. FOUR PERSONS ON BOARD. ABANDONING TO LIFERAFT. OVER.\""
         },
         {
           "type": "mnemonic",
           "text": "MIPDANIO",
-          "explain": "**M**ayday, **I**dentificação, **P**osição, **D**escrição do perigo, **A**ssistência pedida, **N**úmero de pessoas, **I**nformações, **O**ver (câmbio). Mnemônico da RYA que serve igual em português."
+          "explain": "**M**ayday, **I**dentificação, **P**osição, **D**escrição do perigo, **A**ssistência pedida, **N**úmero de pessoas, **I**nformações, **O**ver (câmbio). Mnemônico da RYA (associação britânica de vela) que serve igual em português."
         },
         {
           "type": "h",
@@ -813,7 +813,7 @@
         },
         {
           "type": "p",
-          "text": "\"MAYDAY veleiro Ariel, Ariel, Ariel, aqui lancha Netuno, Netuno, Netuno, **recebido MAYDAY**.\" Em inglês: *RECEIVED MAYDAY*. Em seguida informe sua posição, velocidade e tempo estimado para chegar, e avise o SALVAMAR."
+          "text": "\"MAYDAY veleiro Ariel, Ariel, Ariel, aqui lancha Netuno, Netuno, Netuno, **recebido MAYDAY**.\" Em inglês: *RECEIVED MAYDAY*. Em seguida informe sua posição, velocidade e tempo estimado para chegar, e avise o SALVAMAR (serviço de busca e salvamento da Marinha, telefone 185)."
         },
         {
           "type": "h",
@@ -858,7 +858,7 @@
           "type": "callout",
           "variant": "mundo",
           "title": "Homem ao mar",
-          "text": "A RYA ensina que homem ao mar justifica MAYDAY quando a pessoa não está à vista ou não pode ser recuperada de imediato; com a pessoa à vista e manobra em andamento, um PAN PAN pode bastar. Na dúvida, MAYDAY: é mais fácil cancelar que esperar.",
+          "text": "A RYA manda, com homem ao mar, marcar a posição no plotter (tela de carta eletrônica) e transmitir MAYDAY ou alerta DSC, porque a recuperação não é garantida. Se a pessoa já está a bordo, cancele. Na dúvida, MAYDAY: é mais fácil cancelar que esperar.",
           "country": "UK"
         },
         {
@@ -872,7 +872,7 @@
         "MAYDAY: socorro, perigo grave e iminente; PAN PAN: urgência; SÉCURITÉ: segurança.",
         "Ditos 3 vezes, no canal 16; com DSC, alerta digital primeiro.",
         "Mensagem: MAYDAY, identificação, posição, natureza, assistência, pessoas, informações, câmbio (MIPDANIO).",
-        "Acuse com \"recebido MAYDAY\" e avise o SALVAMAR.",
+        "Acuse com \"recebido MAYDAY\" e avise o SALVAMAR (busca e salvamento da Marinha).",
         "MAYDAY RELAY: retransmissão por quem não está em perigo.",
         "SEELONCE MAYDAY impõe silêncio; SEELONCE FEENEE encerra."
       ],
@@ -902,14 +902,14 @@
       "title": "DSC, GMDSS e informações de segurança marítima",
       "minutes": 10,
       "objectives": [
-        "Usar o DSC para socorro e para chamadas individuais",
+        "Usar o DSC (chamada seletiva digital) para socorro e para chamadas individuais",
         "Cancelar um alerta DSC falso",
-        "Entender as áreas marítimas do GMDSS e como chegam avisos-rádio e meteorologia"
+        "Entender as áreas marítimas do GMDSS (sistema marítimo global de socorro e segurança) e como chegam avisos-rádio e meteorologia"
       ],
       "blocks": [
         {
           "type": "p",
-          "text": "O **GMDSS** (*Global Maritime Distress and Safety System*) é o sistema mundial de comunicações de socorro e segurança da IMO, em vigor desde 1999 para navios SOLAS. Ele trocou a escuta humana por alertas automáticos: DSC, EPIRB, SART e difusão automática de avisos. Barcos de recreio não são obrigados ao GMDSS completo, mas usam suas peças: VHF com DSC, EPIRB, SART."
+          "text": "O **GMDSS** (*Global Maritime Distress and Safety System*) é o sistema mundial de comunicações de socorro e segurança da Organização Marítima Internacional (IMO), em vigor desde 1999 para navios sujeitos à convenção SOLAS (de salvaguarda da vida humana no mar). Ele trocou a escuta humana por alertas automáticos: DSC (chamada digital pelo rádio), EPIRB (radiobaliza de emergência), SART (respondedor radar de busca e salvamento) e difusão automática de avisos. Barcos de recreio não são obrigados ao GMDSS completo, mas usam suas peças: rádio VHF com DSC, EPIRB, SART."
         },
         {
           "type": "h",
@@ -917,20 +917,20 @@
         },
         {
           "type": "p",
-          "text": "O **DSC** (*Digital Selective Calling*) envia mensagens digitais curtas no **canal 70**. Cada rádio tem um **MMSI** gravado; com um GNSS ligado ao rádio, a posição vai junto automaticamente. Tipos de chamada:"
+          "text": "O **DSC** (*Digital Selective Calling*) envia mensagens digitais curtas no **canal 70**. Cada rádio tem um **MMSI** (*Maritime Mobile Service Identity*, número de 9 dígitos que identifica a estação) gravado; com um GNSS (receptor de satélite) ligado ao rádio, a posição vai junto automaticamente. Tipos de chamada:"
         },
         {
           "type": "list",
           "items": [
             "**Socorro** (*distress*): a todos, com MMSI, posição, hora e, se escolhida, a natureza.",
             "**Urgência** e **segurança**: a todos ou a uma estação.",
-            "**Individual**: chama um MMSI específico (lido no AIS, por exemplo), como um telefone; o rádio dele toca e muda para o canal de trabalho proposto.",
+            "**Individual**: chama um MMSI específico (lido no AIS, o sistema de identificação automática, por exemplo), como um telefone; o rádio dele toca e muda para o canal de trabalho proposto.",
             "**Grupo** e **todos os navios**."
           ]
         },
         {
           "type": "p",
-          "text": "Rádios de recreio são em geral **classe D** (VHF DSC simplificado). As classes A e B são de navios SOLAS; a classe E é de MF/HF."
+          "text": "Rádios de recreio são em geral **classe D** (VHF DSC simplificado). As classes A e B atendem aos requisitos do GMDSS (a A, completa, é a dos navios SOLAS); a classe E é de MF/HF (média e alta frequência, de maior alcance)."
         },
         {
           "type": "h",
@@ -943,7 +943,7 @@
             "Se houver tempo, escolha a natureza (incêndio, alagamento, abandono...).",
             "Mantenha a tecla pressionada por cerca de **5 segundos** até o rádio confirmar a transmissão.",
             "O rádio muda para o 16 e **repete o alerta automaticamente** a cada 3,5 a 4,5 minutos até receber confirmação.",
-            "Transmita imediatamente o **MAYDAY por voz** no 16."
+            "Transmita imediatamente o **MAYDAY por voz** (a chamada de socorro falada) no 16."
           ],
           "ordered": true
         },
@@ -959,7 +959,7 @@
         },
         {
           "type": "p",
-          "text": "Um barco de recreio que recebe um alerta DSC de socorro **não deve confirmá-lo por DSC**; quem confirma é a estação costeira ou o RCC. Escute o 16, anote os dados e, se a embarcação estiver claramente em perigo e ninguém responder, acuse por voz no 16 e avise o SALVAMAR. Se o alerta veio de longe, retransmita ao SALVAMAR por qualquer meio."
+          "text": "Um barco de recreio que recebe um alerta DSC de socorro **não deve confirmá-lo por DSC**; quem confirma é a estação costeira ou o RCC (centro de coordenação de salvamento). Escute o 16, anote os dados e, se a embarcação estiver claramente em perigo e ninguém responder, acuse por voz no 16 e avise o SALVAMAR (serviço de busca e salvamento da Marinha). Se o alerta veio de longe, retransmita ao SALVAMAR por qualquer meio."
         },
         {
           "type": "h",
@@ -987,7 +987,7 @@
         {
           "type": "figure",
           "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><path d=\"M0 0 L40 0 Q55 100 40 200 L0 200 Z\" fill=\"var(--fig-land)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M40 -160 A260 260 0 0 1 40 360 Z\" fill=\"var(--fig-water)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M40 -50 A150 150 0 0 1 40 250 Z\" fill=\"var(--fig-water)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><path d=\"M40 30 A70 70 0 0 1 40 170 Z\" fill=\"var(--fig-shallow)\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><circle cx=\"40\" cy=\"100\" r=\"4\" fill=\"var(--fig-accent)\" stroke=\"none\" stroke-width=\"1.5\"/><text x=\"68\" y=\"104\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">A1</text><text x=\"132\" y=\"104\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">A2</text><text x=\"220\" y=\"104\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">A3</text><text x=\"70\" y=\"30\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">~20-30 M</text><text x=\"140\" y=\"20\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"start\" fill=\"var(--fig-ink)\">~100-150 M</text><text x=\"300\" y=\"190\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"end\" fill=\"var(--fig-ink)\">A4: regiões polares</text></svg>",
-          "caption": "Áreas marítimas do GMDSS: A1 sob alcance de VHF/DSC costeira; A2 de MF/DSC; A3 de satélites geoestacionários Inmarsat; A4 o restante (polar).",
+          "caption": "Áreas marítimas do GMDSS: A1 sob alcance de VHF/DSC costeira; A2 de MF/DSC; A3 de satélite reconhecido (Inmarsat; desde 2020 também Iridium); A4 o restante (polar).",
           "alt": "Faixa de terra à esquerda com três semicírculos concêntricos crescentes para o mar marcados A1, A2 e A3; nota A4 regiões polares."
         },
         {
@@ -1010,7 +1010,7 @@
             ],
             [
               "A3",
-              "Satélites geoestacionários (~70° N a 70° S)",
+              "Satélite reconhecido: Inmarsat (geoestacionário, ~70° N a 70° S) e, desde 2020, Iridium",
               "Inmarsat ou HF"
             ],
             [
@@ -1030,7 +1030,7 @@
         },
         {
           "type": "p",
-          "text": "O GMDSS também leva avisos aos navios: **avisos-rádio náuticos** e **boletins meteorológicos**. O Brasil coordena a **NAVAREA V** e a **METAREA V** no Atlântico Sul. Segundo o relatório brasileiro à OHI de 2024, **não há serviço NAVTEX** na NAVAREA V; os avisos são difundidos pelo **SafetyNET** (Inmarsat), duas vezes por dia, e publicados pelo CHM. Barcos de recreio recebem avisos e meteorologia pelo rádio (estações costeiras e da Marinha) e pela internet."
+          "text": "O GMDSS também leva avisos aos navios: **avisos-rádio náuticos** e **boletins meteorológicos**. O Brasil coordena a **NAVAREA V** (área de avisos à navegação) e a **METAREA V** (área de boletins meteorológicos) no Atlântico Sul. Segundo o relatório brasileiro à Organização Hidrográfica Internacional (OHI) de 2024, **não há serviço NAVTEX** (avisos automáticos em texto por rádio) na NAVAREA V; os avisos são difundidos pelo **SafetyNET** (serviço de avisos por satélite da Inmarsat), duas vezes por dia, e publicados pelo Centro de Hidrografia da Marinha (CHM). Barcos de recreio recebem avisos e meteorologia pelo rádio (estações costeiras e da Marinha) e pela internet."
         },
         {
           "type": "callout",
@@ -1047,12 +1047,12 @@
         }
       ],
       "keyPoints": [
-        "DSC: mensagens digitais no canal 70, identificadas pelo MMSI.",
-        "Tecla DISTRESS por ~5 s; repete até confirmação; depois MAYDAY por voz no 16.",
-        "Recreio não confirma alerta DSC por DSC; escuta o 16 e avisa o SALVAMAR.",
+        "DSC: mensagens digitais no canal 70, identificadas pelo MMSI (número de identificação do rádio).",
+        "Tecla DISTRESS (socorro) por ~5 s; repete até confirmação; depois MAYDAY (socorro) por voz no 16.",
+        "Recreio não confirma alerta DSC por DSC; escuta o 16 e avisa o SALVAMAR (busca e salvamento da Marinha).",
         "Alerta falso: reset, cancelar por voz no 16 a todas as estações e avisar o SALVAMAR.",
-        "Áreas GMDSS: A1 VHF, A2 MF, A3 Inmarsat, A4 polar.",
-        "NAVAREA V: sem NAVTEX; avisos por SafetyNET e CHM."
+        "Áreas do GMDSS (sistema global de socorro): A1 VHF, A2 MF (média frequência), A3 Inmarsat (satélite), A4 polar.",
+        "NAVAREA V (área de avisos do Brasil): sem NAVTEX (avisos automáticos em texto); avisos por SafetyNET (satélite) e pelo CHM (Centro de Hidrografia da Marinha)."
       ],
       "sources": [
         {
@@ -1092,9 +1092,9 @@
       "title": "RENEC, SALVAMAR, 185 e boletins meteorológicos",
       "minutes": 9,
       "objectives": [
-        "Saber o que é a RENEC e que serviços presta",
+        "Saber o que é a RENEC (Rede Nacional de Estações Costeiras) e que serviços presta",
         "Conhecer a organização de busca e salvamento no Brasil e o telefone 185",
-        "Saber onde ouvir o Meteoromarinha e os avisos-rádio"
+        "Saber onde ouvir o Meteoromarinha (boletim do tempo para o mar) e os avisos-rádio"
       ],
       "blocks": [
         {
@@ -1107,7 +1107,7 @@
         },
         {
           "type": "p",
-          "text": "A **Rede Nacional de Estações Costeiras (RENEC)** é o conjunto de estações de rádio em terra do Serviço Móvel Marítimo no Brasil. Segundo o Roteiro da DHN, ela é **operada pela Embratel**, de forma centralizada a partir do Centro de Operações do Serviço Móvel Marítimo (COSMM), em Guaratiba (RJ), e é formada por cerca de **40 estações** ao longo do litoral e nos rios Amazonas e Pará: uma principal no Rio de Janeiro, estações regionais e muitas locais restritas, em VHF e HF."
+          "text": "A **Rede Nacional de Estações Costeiras (RENEC)** é o conjunto de estações de rádio em terra do Serviço Móvel Marítimo no Brasil. Segundo o Roteiro da DHN, ela é **operada pela Embratel**, de forma centralizada a partir do Centro de Operações do Serviço Móvel Marítimo (COSMM), em Guaratiba (RJ), e é formada por cerca de **40 estações** ao longo do litoral e nos rios Amazonas e Pará: uma principal no Rio de Janeiro, estações regionais e muitas locais restritas, em VHF (frequência muito alta, curto alcance) e HF (alta frequência, longo alcance)."
         },
         {
           "type": "p",
@@ -1117,8 +1117,8 @@
           "type": "list",
           "items": [
             "**Tráfego comercial** pago: ligações telefônicas terra–bordo e bordo–terra e telegramas.",
-            "**Tráfego de segurança, gratuito**, em colaboração com a Marinha: recepção de chamadas de perigo e segurança no **canal 16** (156,8 MHz) e em **4.125 kHz** (HF); transmissão do **Meteoromarinha** e dos **avisos-rádio náuticos** elaborados pelo CHM, em VHF e HF.",
-            "Repasse de informações de socorro aos **SALVAMAR** regionais."
+            "**Tráfego de segurança, gratuito**, em colaboração com a Marinha: recepção de chamadas de perigo e segurança no **canal 16** (156,8 MHz) e em **4.125 kHz** (HF); transmissão do **Meteoromarinha** e dos **avisos-rádio náuticos** elaborados pelo Centro de Hidrografia da Marinha (CHM), em VHF e HF.",
+            "Repasse de informações de socorro aos **SALVAMAR** regionais (centros de busca e salvamento da Marinha)."
           ]
         },
         {
@@ -1133,7 +1133,7 @@
         },
         {
           "type": "p",
-          "text": "Além da RENEC, a DHN lista a **Rede Costeira de Apoio ao Iatismo**: estações-rádio de iates clubes e marinas, em VHF (canais 16, 68, 69, 71) e em HF/SSB (4.125 kHz para socorro no Atlântico Sul; 4.431,8 e 8.291,1 kHz para tráfego e regatas), em geral do nascer ao pôr do sol. Antes de uma travessia, combine com o clube da área o apoio rádio."
+          "text": "Além da RENEC, a DHN lista a **Rede Costeira de Apoio ao Iatismo**: estações-rádio de iates clubes e marinas, em VHF (canais 16, 68, 69, 71) e em HF/SSB (alta frequência, banda lateral única: 4.125 kHz para socorro no Atlântico Sul; 4.431,8 e 8.291,1 kHz, que a NORMAM-211, norma da Autoridade Marítima para esporte e recreio, cita como usadas pelas estações de iates clubes e marinas). Os horários de escuta variam: confira na Lista de Auxílios-Rádio. Antes de uma travessia, combine com o clube da área o apoio rádio."
         },
         {
           "type": "h",
@@ -1142,7 +1142,7 @@
         {
           "type": "figure",
           "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"6\" y=\"80\" width=\"74\" height=\"34\" rx=\"6\" fill=\"var(--fig-water)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><text x=\"43.0\" y=\"95\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">embarcação</text><text x=\"43.0\" y=\"108\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">em perigo</text><rect x=\"110\" y=\"10\" width=\"96\" height=\"34\" rx=\"6\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><text x=\"158.0\" y=\"25\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">VHF 16 / DSC 70</text><text x=\"158.0\" y=\"38\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">navios e costeiras</text><rect x=\"110\" y=\"80\" width=\"96\" height=\"34\" rx=\"6\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><text x=\"158.0\" y=\"95\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">telefone 185</text><text x=\"158.0\" y=\"108\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">Marinha</text><rect x=\"110\" y=\"150\" width=\"96\" height=\"34\" rx=\"6\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><text x=\"158.0\" y=\"165\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">EPIRB 406</text><text x=\"158.0\" y=\"178\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">BRMCC</text><rect x=\"222\" y=\"80\" width=\"94\" height=\"34\" rx=\"6\" fill=\"var(--fig-water)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\"/><text x=\"269.0\" y=\"95\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">SALVAMAR</text><text x=\"269.0\" y=\"108\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">regional/Brasil</text><line x1=\"80\" y1=\"97\" x2=\"110\" y2=\"27\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><polygon points=\"110.0,27.0 110.0,34.0 105.0,31.9\" fill=\"var(--fig-ink)\" stroke=\"none\" stroke-width=\"1\"/><line x1=\"206\" y1=\"27\" x2=\"222\" y2=\"97\" stroke=\"var(--fig-accent)\" stroke-width=\"1.2\" fill=\"none\"/><polygon points=\"222.0,97.0 217.9,91.3 223.2,90.1\" fill=\"var(--fig-accent)\" stroke=\"none\" stroke-width=\"1\"/><line x1=\"80\" y1=\"97\" x2=\"110\" y2=\"97\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><polygon points=\"110.0,97.0 103.6,99.7 103.6,94.3\" fill=\"var(--fig-ink)\" stroke=\"none\" stroke-width=\"1\"/><line x1=\"206\" y1=\"97\" x2=\"222\" y2=\"97\" stroke=\"var(--fig-accent)\" stroke-width=\"1.2\" fill=\"none\"/><polygon points=\"222.0,97.0 215.6,99.7 215.6,94.3\" fill=\"var(--fig-accent)\" stroke=\"none\" stroke-width=\"1\"/><line x1=\"80\" y1=\"97\" x2=\"110\" y2=\"167\" stroke=\"var(--fig-ink)\" stroke-width=\"1.2\" fill=\"none\"/><polygon points=\"110.0,167.0 105.0,162.1 110.0,160.0\" fill=\"var(--fig-ink)\" stroke=\"none\" stroke-width=\"1\"/><line x1=\"206\" y1=\"167\" x2=\"222\" y2=\"97\" stroke=\"var(--fig-accent)\" stroke-width=\"1.2\" fill=\"none\"/><polygon points=\"222.0,97.0 223.2,103.9 217.9,102.7\" fill=\"var(--fig-accent)\" stroke=\"none\" stroke-width=\"1\"/></svg>",
-          "caption": "Caminhos do alerta: rádio (16/DSC 70), telefone 185 ou EPIRB chegam ao SALVAMAR, que coordena o salvamento.",
+          "caption": "Caminhos do alerta: rádio (canal 16 ou chamada digital DSC no 70), telefone 185 ou EPIRB (radiobaliza de emergência) chegam ao SALVAMAR, que coordena o salvamento.",
           "alt": "Diagrama: embarcação em perigo à esquerda, com setas para três caixas, VHF 16/DSC 70, telefone 185 e EPIRB 406/BRMCC, que convergem para a caixa SALVAMAR."
         },
         {
@@ -1161,7 +1161,7 @@
           "type": "callout",
           "variant": "regra",
           "title": "Decore",
-          "text": "Emergência no mar no Brasil: VHF canal 16 (ou DSC 70), telefone **185**, EPIRB 406 MHz. Quem coordena: **SALVAMAR** (Marinha). Registro da EPIRB: **BRMCC**."
+          "text": "Emergência no mar no Brasil: VHF canal 16 (ou DSC 70), telefone **185**, EPIRB 406 MHz. Quem coordena: **SALVAMAR** (Marinha). Registro da EPIRB: **BRMCC** (Centro Brasileiro de Controle de Missão Cospas-Sarsat, o sistema internacional de satélites de busca e salvamento)."
         },
         {
           "type": "h",
@@ -1175,18 +1175,18 @@
           "type": "list",
           "items": [
             "**Avisos-rádio náuticos**: boias apagadas, faróis inoperantes, obstáculos, exercícios, naufrágios. Ficam no site do CHM e são difundidos por rádio.",
-            "**Meteoromarinha**: previsão para a área marítima de responsabilidade do Brasil (METAREA V), emitida **duas vezes por dia**, com avisos de mau tempo, situação sinótica e previsão por área. Transmitido em português e repetido em inglês, pela Estação Rádio da Marinha no Rio de Janeiro (HF) e pelas estações costeiras."
+            "**Meteoromarinha**: previsão para a área marítima de responsabilidade do Brasil (METAREA V), emitida **duas vezes por dia**, com avisos de mau tempo, situação sinótica e previsão por área. Difundido em português e em inglês, por rádio (HF da Marinha e estações costeiras) e pelo SafetyNET (avisos por satélite). Horários e frequências estão na Lista de Auxílios-Rádio."
           ]
         },
         {
           "type": "p",
-          "text": "Na prática, o navegante de recreio consulta o Meteoromarinha e os avisos-rádio pela internet antes de sair e, no mar, ouve as difusões e o canal 16, onde avisos de SÉCURITÉ anunciam as mensagens."
+          "text": "Na prática, o navegante de recreio consulta o Meteoromarinha e os avisos-rádio pela internet antes de sair e, no mar, ouve as difusões e o canal 16, onde avisos de SÉCURITÉ (segurança) anunciam as mensagens."
         },
         {
           "type": "callout",
           "variant": "dica",
           "title": "Plano de navegação",
-          "text": "Antes de uma travessia costeira, deixe com alguém em terra (ou com o seu clube) o plano: rota, horários, pessoas a bordo, equipamentos de salvatagem, MMSI. Se você não chegar, essa pessoa liga para o 185 com informação útil."
+          "text": "Antes de uma travessia costeira, deixe com alguém em terra (ou com o seu clube) o plano: rota, horários, pessoas a bordo, equipamentos de salvatagem (salva-vidas), MMSI (número de identificação do rádio). Se você não chegar, essa pessoa liga para o 185 com informação útil."
         },
         {
           "type": "callout",
@@ -1203,11 +1203,11 @@
         }
       ],
       "keyPoints": [
-        "RENEC: rede de estações costeiras do Serviço Móvel Marítimo, operada pela Embratel segundo a DHN; socorro gratuito no 16 e 4.125 kHz.",
-        "Iates clubes: VHF 68, 69, 71; HF 4.125 kHz no Atlântico Sul.",
-        "SAR: Marinha; SALVAMAR Brasil e SALVAMAR regionais (MRCC).",
+        "RENEC: rede de estações costeiras do Serviço Móvel Marítimo, operada pela Embratel segundo a Diretoria de Hidrografia e Navegação (DHN); socorro gratuito no 16 e 4.125 kHz.",
+        "Iates clubes: VHF 68, 69, 71; HF (alta frequência) 4.125 kHz no Atlântico Sul.",
+        "SAR (busca e salvamento): Marinha; SALVAMAR Brasil e SALVAMAR regionais (MRCC, centros de coordenação de salvamento marítimo).",
         "Telefone 185: emergências marítimas e fluviais, gratuito.",
-        "CHM emite avisos-rádio e Meteoromarinha (2 vezes por dia, METAREA V)."
+        "O Centro de Hidrografia da Marinha (CHM) emite avisos-rádio e Meteoromarinha (2 vezes por dia, para a METAREA V, área marítima do Brasil)."
       ],
       "sources": [
         {

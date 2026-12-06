@@ -24,8 +24,8 @@
     {
      "type": "list",
      "items": [
-      "**Rumo (R)**: ângulo entre a direção de referência e a direção para a qual o navio se desloca (ou deve se deslocar). É o que se traça na carta.",
-      "**Proa**: direção para onde aponta a proa da embarcação num instante. Sem vento nem corrente, proa e rumo coincidem; com abatimento ou caimento, não.",
+      "**Rumo (R)**: ângulo horizontal entre a direção de referência e a direção para a qual aponta a proa do navio (definição do Miguens, o manual de navegação da Marinha). É o que se governa e se traça na carta.",
+      "**Proa**: direção para onde aponta a proa da embarcação num instante; o rumo governado é medido por ela. Com vento (abatimento) ou corrente (caimento), o caminho real sobre o fundo, o **rumo no fundo**, difere do rumo governado.",
       "**Marcação (M)**: ângulo entre a direção de referência e a linha de visada de um objeto (farol, ponta, boia). Gera uma linha de posição."
      ]
     },
@@ -61,23 +61,23 @@
      "rows": [
       [
        "Norte verdadeiro",
-       "Rv",
-       "Mv"
+       "Rv (rumo verdadeiro)",
+       "Mv (marcação verdadeira)"
       ],
       [
        "Norte magnético",
-       "Rmg",
-       "Mmg"
+       "Rmg (rumo magnético)",
+       "Mmg (marcação magnética)"
       ],
       [
        "Norte da agulha",
-       "Rag",
-       "Mag"
+       "Rag (rumo da agulha)",
+       "Mag (marcação da agulha)"
       ],
       [
        "Proa da embarcação",
        "não se aplica",
-       "Mr (relativa)"
+       "Mr (marcação relativa)"
       ]
      ],
      "caption": "Notação usada neste módulo"
@@ -147,9 +147,9 @@
     }
    ],
    "keyPoints": [
-    "Rumo é a direção do deslocamento; proa, para onde aponta o barco; marcação, a direção de um objeto.",
-    "NV (geográfico), NM (meridiano magnético) e Nag (o que a agulha de bordo indica).",
-    "Dmg entre NV e NM; Dag entre NM e Nag; Vt = Dmg + Dag, entre NV e Nag.",
+    "Rumo é o ângulo da direção para onde aponta a proa (Miguens); com vento e corrente, o rumo no fundo difere dele; marcação é a direção de um objeto.",
+    "NV (norte verdadeiro, o geográfico), NM (norte magnético, do meridiano magnético) e Nag (norte da agulha, o que a agulha de bordo indica).",
+    "Dmg (declinação magnética) entre NV e NM; Dag (desvio da agulha) entre NM e Nag; Vt (variação total) = Dmg + Dag, entre NV e Nag.",
     "Direções em três algarismos, de 000° a 360°, sentido horário. Recíproca = ± 180°.",
     "Na carta só se traçam valores verdadeiros."
    ],
@@ -183,7 +183,7 @@
    "blocks": [
     {
      "type": "p",
-     "text": "A Terra se comporta como um grande ímã cujos polos magnéticos **não coincidem** com os polos geográficos. A agulha se alinha com o **meridiano magnético** local, que faz um ângulo com o meridiano verdadeiro. Esse ângulo é a **declinação magnética** (Dmg, ou Dec mg no Miguens)."
+     "text": "A Terra se comporta como um grande ímã cujos polos magnéticos **não coincidem** com os polos geográficos. A agulha se alinha com o **meridiano magnético** local, que faz um ângulo com o meridiano verdadeiro. Esse ângulo é a **declinação magnética** (Dmg, ou Dec mg no Miguens, o manual de navegação da Marinha)."
     },
     {
      "type": "callout",
@@ -298,7 +298,7 @@
     }
    ],
    "keyPoints": [
-    "Declinação = ângulo entre NV e NM; E positiva, W negativa.",
+    "Declinação = ângulo entre o norte verdadeiro (NV) e o norte magnético (NM); E positiva, W negativa.",
     "A rosa informa valor, ano e variação anual: ex. `4° 15' W 2010 (8' E)`.",
     "Atualizar: anos × variação anual; mesmo sentido soma, sentido oposto subtrai; pode trocar de lado.",
     "Isogônicas unem pontos de mesma declinação; agônica, declinação zero.",
@@ -334,7 +334,7 @@
    "blocks": [
     {
      "type": "p",
-     "text": "Em terra, longe de ferros, uma agulha aponta para o norte magnético. A bordo, os **ferros e aços** do casco e do motor e os **equipamentos elétricos** criam campos magnéticos próprios. A agulha passa a apontar para o **norte da agulha**. O ângulo entre o NM e o Nag é o **desvio da agulha (Dag)**, **E (+)** quando o Nag fica a leste do NM e **W (−)** quando fica a oeste."
+     "text": "Em terra, longe de ferros, uma agulha aponta para o norte magnético (NM). A bordo, os **ferros e aços** do casco e do motor e os **equipamentos elétricos** criam campos magnéticos próprios. A agulha passa a apontar para o **norte da agulha** (Nag). O ângulo entre o NM e o Nag é o **desvio da agulha (Dag)**, **E (+)** quando o Nag fica a leste do NM e **W (−)** quando fica a oeste."
     },
     {
      "type": "h",
@@ -364,7 +364,7 @@
     },
     {
      "type": "p",
-     "text": "**Compensar** a agulha é colocar **ímãs corretores** (e, em navios, barras e esferas de ferro doce na bitácula) que criam campos iguais e opostos aos do barco. Depois da compensação sobram os **desvios residuais**, que se medem e registram. Pela norma citada no Miguens, a agulha deve ser compensada quando os desvios **excederem 3°**. Os desvios residuais vão para a **tabela e curva de desvios** e para o **Certificado de Compensação da Agulha** (modelo DHN-0108), que fica a bordo."
+     "text": "**Compensar** a agulha é colocar **ímãs corretores** (e, em navios, barras e esferas de ferro doce na bitácula, o pedestal da agulha) que criam campos iguais e opostos aos do barco. Depois da compensação sobram os **desvios residuais**, que se medem e registram. Pela norma citada no Miguens, a agulha deve ser compensada quando os desvios **excederem 3°**. Os desvios residuais vão para a **tabela e curva de desvios** e para o **Certificado de Compensação da Agulha** (modelo DHN-0108, da Diretoria de Hidrografia e Navegação), que fica a bordo."
     },
     {
      "type": "p",
@@ -424,7 +424,7 @@
     },
     {
      "type": "p",
-     "text": "A tabela dá o desvio em proas equidistantes (aqui de 45 em 45°). Para proas intermediárias, **interpole** ou leia na curva. Na prova e no Miguens, desvios e rumos se arredondam a **0,5°**."
+     "text": "A tabela dá o desvio em proas equidistantes (aqui de 45 em 45°). Para proas intermediárias, **interpole** ou leia na curva. No Miguens, nas conversões, declinação, desvios, rumos e marcações se arredondam a **0,5°**."
     },
     {
      "type": "example",
@@ -454,7 +454,7 @@
      "type": "callout",
      "variant": "regra",
      "title": "Argumento de entrada",
-     "text": "Entra-se na tabela com a **proa da embarcação** (Rag ou Rmg; a diferença entre eles é o próprio desvio, pequeno). **Nunca** com a marcação de um objeto."
+     "text": "Entra-se na tabela com a **proa da embarcação** (rumo da agulha, Rag, ou rumo magnético, Rmg; a diferença entre eles é o próprio desvio, pequeno). **Nunca** com a marcação de um objeto."
     },
     {
      "type": "callout",
@@ -466,7 +466,7 @@
      "type": "callout",
      "variant": "mundo",
      "title": "Deviation card",
-     "text": "Em inglês, *deviation card* é a tabela e *compass adjuster* o compensador. Os livros da RYA usam o mesmo princípio e lembram o *swinging the compass* (girar o barco em proas sucessivas para medir os desvios).",
+     "text": "Em inglês, *deviation card* é a tabela e *compass adjuster* o compensador. Os livros da RYA (Royal Yachting Association, a associação náutica britânica) usam o mesmo princípio e lembram o *swinging the compass* (girar o barco em proas sucessivas para medir os desvios).",
      "country": "UK"
     },
     {
@@ -477,7 +477,7 @@
     }
    ],
    "keyPoints": [
-    "Desvio = ângulo entre NM e Nag, causado pelos ferros e equipamentos de bordo; E +, W −.",
+    "Desvio = ângulo entre o norte magnético (NM) e o norte da agulha (Nag), causado pelos ferros e equipamentos de bordo; E +, W −.",
     "O desvio varia com a proa da embarcação; a declinação, não.",
     "Compensação com ímãs corretores; compensar quando o desvio passar de 3°.",
     "Desvios residuais vão para a tabela/curva de desvios e o certificado de compensação.",
@@ -506,14 +506,14 @@
    "title": "Conversão de rumos",
    "minutes": 12,
    "objectives": [
-    "Converter Rag → Rmg → Rv e o caminho inverso, com E e W",
-    "Usar a variação total (Vt = Dmg + Dag)",
+    "Converter rumo da agulha (Rag) → magnético (Rmg) → verdadeiro (Rv) e o caminho inverso, com E e W",
+    "Usar a variação total (Vt = Dmg + Dag: declinação magnética mais desvio da agulha)",
     "Aplicar mnemônicos nacionais e internacionais sem trocar sinais"
    ],
    "blocks": [
     {
      "type": "p",
-     "text": "Converter rumos é o cálculo mais cobrado do módulo. A regra é uma só, escrita com sinais algébricos (E +, W −):"
+     "text": "Converter rumos é o cálculo mais cobrado do módulo. A regra é uma só, escrita com sinais algébricos (E +, W −), em que Rag é o rumo da agulha, Rmg o rumo magnético, Rv o rumo verdadeiro, Dag o desvio da agulha, Dmg a declinação magnética e Vt a variação total:"
     },
     {
      "type": "formula",
@@ -644,7 +644,7 @@
      "type": "callout",
      "variant": "atencao",
      "title": "Onde se erra",
-     "text": "Três armadilhas: (1) trocar o sinal ao descer a escada; (2) usar a declinação do ano da carta sem atualizar; (3) tirar o desvio da tabela com o rumo verdadeiro em vez da proa da agulha/magnética, quando a declinação é grande (no Rio, uns 20° de diferença)."
+     "text": "Três armadilhas: (1) trocar o sinal ao descer a escada; (2) usar a declinação do ano da carta sem atualizar; (3) tirar o desvio da tabela com o rumo verdadeiro em vez da proa da agulha/magnética, quando a declinação é grande (no Rio, mais de 20° de diferença)."
     },
     {
      "type": "chart",
@@ -659,11 +659,11 @@
     }
    ],
    "keyPoints": [
-    "Rmg = Rag + Dag; Rv = Rmg + Dmg; E +, W −.",
-    "Vt = Dmg + Dag; Rv = Rag + Vt.",
+    "Rmg (rumo magnético) = Rag (rumo da agulha) + Dag (desvio); Rv (rumo verdadeiro) = Rmg + Dmg (declinação); E +, W −.",
+    "Vt (variação total) = Dmg + Dag; Rv = Rag + Vt.",
     "Corrigir (agulha → verdadeiro): E soma, W subtrai. Descorrigir: E subtrai, W soma.",
     "Resultado > 360°: subtraia 360°; < 000°: some 360°.",
-    "CADET, TVMDC e \"error west compass best\" dizem a mesma coisa que a escada brasileira."
+    "Os mnemônicos ingleses CADET, TVMDC e \"error west compass best\" dizem a mesma coisa que a escada brasileira."
    ],
    "sources": [
     {
@@ -695,7 +695,7 @@
    "blocks": [
     {
      "type": "p",
-     "text": "Marcações se convertem **exatamente como rumos**: Mmg = Mag + Dag; Mv = Mmg + Dmg; Mv = Mag + Vt. A diferença está em **qual desvio usar**."
+     "text": "Marcações se convertem **exatamente como rumos**, da marcação da agulha (Mag) para a magnética (Mmg) e a verdadeira (Mv): Mmg = Mag + Dag; Mv = Mmg + Dmg; Mv = Mag + Vt, com Dag o desvio da agulha, Dmg a declinação magnética e Vt a variação total. A diferença está em **qual desvio usar**."
     },
     {
      "type": "callout",
@@ -707,18 +707,18 @@
      "type": "example",
      "title": "Marcação da agulha → verdadeira (Miguens)",
      "given": [
-      "Rag 110°",
+      "Rag (rumo da agulha) 110°",
       "Dag 2° E",
-      "Mag 327°",
+      "Mag 345°",
       "Dmg 20,5° W"
      ],
      "steps": [
       "Rag = 110°. Na curva do exemplo, Dag para essa proa = 2° E.",
-      "Marca-se o farol: Mag = 327°.",
-      "Mmg = 327 + 2 = 329°.",
-      "Dmg (1993) = 20,5° W. Mv = 329 − 20,5 = 308,5°."
+      "Marca-se o farol: Mag = 345°.",
+      "Mmg = 345 + 2 = 347°.",
+      "Dmg (1993) = 20,5° W. Mv = 347 − 20,5 = 326,5°."
      ],
-     "answer": "Mv = 308,5°, que é o que se traça na carta. Errado seria procurar o desvio para 327°."
+     "answer": "Mv = 326,5°, que é o que se traça na carta. Errado seria procurar o desvio para 345°."
     },
     {
      "type": "p",
@@ -730,7 +730,7 @@
     },
     {
      "type": "p",
-     "text": "**Marcação relativa (Mr)** é o ângulo entre a **proa** e a linha de visada do objeto, medido de **000° a 360° no sentido horário** a partir da proa. Um objeto pelo través de boreste está em Mr 090°; pela popa, 180°; pelo través de bombordo, 270°."
+     "text": "**Marcação relativa (Mr)** é o ângulo entre a **proa** e a linha de visada do objeto, medido de **000° a 360° no sentido horário** a partir da proa. Um objeto pelo través (a 90° da proa) de boreste (lado direito) está em Mr 090°; pela popa, 180°; pelo través de bombordo (lado esquerdo), 270°."
     },
     {
      "type": "formula",
@@ -747,7 +747,7 @@
      "type": "example",
      "title": "Relativa → verdadeira",
      "given": [
-      "Rv 040°",
+      "Rv (rumo verdadeiro) 040°",
       "Mr 070°"
      ],
      "steps": [
@@ -807,7 +807,7 @@
     },
     {
      "type": "p",
-     "text": "O **taxímetro** é uma rosa graduada montada num pedestal (**peloro**), com alidade, instalado em pontos de boa visada (como as asas do passadiço). Com o 000° da rosa travado na linha de fé, ele dá **marcações relativas**; com a rosa girada para que a linha de fé indique o rumo da agulha, dá **marcações da agulha** (Mag = Mr + Rag), desde que o barco esteja exatamente nesse rumo no instante do marque."
+     "text": "O **taxímetro** é uma rosa graduada montada num pedestal (**peloro**), com alidade (instrumento de mira), instalado em pontos de boa visada (como as asas do passadiço, as extremidades laterais da ponte de comando). Com o 000° da rosa travado na linha de fé (a marca que indica a proa), ele dá **marcações relativas**; com a rosa girada para que a linha de fé indique o rumo da agulha, dá **marcações da agulha** (Mag = Mr + Rag), desde que o barco esteja exatamente nesse rumo no instante do marque."
     },
     {
      "type": "callout",
@@ -824,10 +824,10 @@
     }
    ],
    "keyPoints": [
-    "Mmg = Mag + Dag; Mv = Mmg + Dmg; Mv = Mag + Vt.",
+    "Mmg (marcação magnética) = Mag (marcação da agulha) + Dag; Mv (marcação verdadeira) = Mmg + Dmg; Mv = Mag + Vt.",
     "O desvio usado é o da proa da embarcação, não o da direção marcada.",
-    "Mr: da proa, 000° a 360° no sentido horário. Mv = Rv + Mr.",
-    "Polar: 0° a 180° por BE ou BB; por BB, Mr = 360° − valor.",
+    "Mr (marcação relativa): da proa, 000° a 360° no sentido horário. Mv = Rv + Mr.",
+    "Polar: 0° a 180° por BE (boreste) ou BB (bombordo); por BB, Mr = 360° − valor.",
     "Taxímetro: com 000° na linha de fé dá Mr; com o Rag na linha de fé dá Mag."
    ],
    "sources": [
@@ -855,12 +855,12 @@
    "objectives": [
     "Determinar o desvio por alinhamento e montar a tabela",
     "Conhecer os outros métodos (comparação com a giro, ponto distante, azimute)",
-    "Saber os cuidados durante a regulação da agulha"
+    "Saber os cuidados durante o regulamento da agulha"
    ],
    "blocks": [
     {
      "type": "p",
-     "text": "A operação de determinar os desvios chama-se **regulação da agulha**. O Miguens lista quatro métodos: **comparação com a agulha giroscópica**, **alinhamentos**, **marcação de um ponto distante** e **azimutes de astros**. Para a embarcação de esporte e recreio, o alinhamento é o mais prático e é o que o programa pede."
+     "text": "A operação de determinar os desvios chama-se, no Miguens, **regulamento da agulha**; quando se conhecem os seus desvios, diz-se que a agulha está regulada. O Miguens lista quatro métodos: **comparação com a agulha giroscópica** (a giro, que indica o norte verdadeiro), **alinhamentos**, **marcação de um ponto distante** e **azimutes de astros**. Para a embarcação de esporte e recreio, o alinhamento é o mais prático e é o que o programa pede."
     },
     {
      "type": "h",
@@ -868,15 +868,15 @@
     },
     {
      "type": "p",
-     "text": "Um **alinhamento** são dois objetos fixos, bem visíveis e cartografados (duas balizas, um farol e uma torre, duas luzes de alinhamento), que, vistos um \"enfiado\" no outro, definem uma linha cuja marcação verdadeira se tira da carta."
+     "text": "Um **alinhamento** são dois objetos fixos, bem visíveis e cartografados (duas balizas, um farol e uma torre, duas luzes de alinhamento), que, vistos um \"enfiado\" no outro (um exatamente atrás do outro), definem uma linha cuja marcação verdadeira se tira da carta."
     },
     {
      "type": "list",
      "items": [
-      "Tire da carta a **Mv do alinhamento** e converta para **Mmg** com a declinação atualizada: Mmg = Mv − Dmg.",
+      "Tire da carta a **marcação verdadeira (Mv) do alinhamento** e converta para **marcação magnética (Mmg)** com a declinação (Dmg) atualizada: Mmg = Mv − Dmg.",
       "Cruze o alinhamento em várias proas da agulha (equidistantes de 15°, 30° ou 45°).",
-      "No instante do enfiamento, leia a **Mag** do alinhamento e anote a proa.",
-      "Desvio para aquela proa: **Dag = Mmg − Mag** (positivo = E, negativo = W).",
+      "No instante do enfiamento, leia a **marcação da agulha (Mag)** do alinhamento e anote a proa.",
+      "Desvio da agulha (Dag) para aquela proa: **Dag = Mmg − Mag** (positivo = E, negativo = W).",
       "Monte a tabela e trace a curva."
      ],
      "ordered": true
@@ -922,7 +922,7 @@
     },
     {
      "type": "p",
-     "text": "Em barcos com agulha de antepara ou esférica, que não permite marcar, **governa-se sobre o alinhamento** e compara-se o **rumo da agulha** lido com a **direção magnética** do alinhamento. Como cada alinhamento dá uma só proa (e sua recíproca), são necessários vários, idealmente próximos de N-S, E-W e dos quadrantais."
+     "text": "Em barcos com agulha de antepara (fixada numa parede interna) ou esférica, que não permite marcar, **governa-se sobre o alinhamento** e compara-se o **rumo da agulha** lido com a **direção magnética** do alinhamento. Como cada alinhamento dá uma só proa (e sua recíproca), são necessários vários, idealmente próximos de N-S, E-W e dos quadrantais (NE, SE, SW e NW)."
     },
     {
      "type": "example",
@@ -930,12 +930,12 @@
      "given": [
       "Mv do alinhamento 095°",
       "Dmg 22° W",
-      "Rag lido 114°"
+      "Rag (rumo da agulha) lido 114°"
      ],
      "steps": [
       "Alinhamento de Mv 095°; Dmg 22° W → Mmg = 117°.",
       "Governando exatamente sobre a linha, a agulha indica Rag = 114°.",
-      "Dag = Rmg − Rag = 117 − 114 = +3 → 3° E."
+      "Dag = Rmg (rumo magnético) − Rag = 117 − 114 = +3 → 3° E."
      ],
      "answer": "Desvio de 3° E na proa de cerca de 115°."
     },
@@ -955,7 +955,7 @@
      "type": "callout",
      "variant": "atencao",
      "title": "Cuidados",
-     "text": "Durante a regulação: ferros de bordo nas posições normais, eletrônicos ligados como de costume, guinadas lentas e **3 a 4 minutos** em cada proa antes de medir. Determine os desvios com precisão de 0,5°."
+     "text": "Durante o regulamento: ferros de bordo nas posições normais, eletrônicos ligados como de costume, guinadas lentas e **3 a 4 minutos** em cada proa antes de medir. Determine os desvios com precisão de 0,5°."
     },
     {
      "type": "chart",
@@ -977,8 +977,8 @@
     }
    ],
    "keyPoints": [
-    "Alinhamento: dois objetos cartografados enfiados; a Mv sai da carta.",
-    "Mmg = Mv − Dmg; Dag = Mmg − Mag (positivo E, negativo W).",
+    "Alinhamento: dois objetos cartografados enfiados; a marcação verdadeira (Mv) sai da carta.",
+    "Mmg (marcação magnética) = Mv − Dmg; Dag (desvio) = Mmg − Mag (marcação da agulha) (positivo E, negativo W).",
     "Agulha lendo menos que o magnético → desvio E; lendo mais → desvio W.",
     "Outros métodos: comparação com a giro, ponto distante (≥ 6 M), azimute de astros.",
     "Proas equidistantes, guinadas lentas, 3 a 4 minutos por proa, precisão de 0,5°."
@@ -1023,7 +1023,7 @@
     },
     {
      "type": "p",
-     "text": "A cuba é montada em **suspensão cardan**, que a mantém nivelada com o balanço, num pedestal chamado **bitácula**, onde ficam os **corretores** da compensação (ímãs, barras e esferas de ferro doce). Navios têm em geral uma **agulha padrão** (no tijupá, longe dos ferros) e uma **agulha de governo** (no passadiço). Em lanchas e veleiros são comuns as **agulhas esféricas** (\"de bolha\"), de antepara, e a **agulha de mão** para tirar marcações."
+     "text": "A cuba é montada em **suspensão cardan**, que a mantém nivelada com o balanço, num pedestal chamado **bitácula**, onde ficam os **corretores** da compensação (ímãs, barras e esferas de ferro doce). Navios têm em geral uma **agulha padrão** (no tijupá, o teto do passadiço, longe dos ferros) e uma **agulha de governo** (no passadiço, a ponte de comando). Em lanchas e veleiros são comuns as **agulhas esféricas** (\"de bolha\"), de antepara (fixadas numa parede interna), e a **agulha de mão** para tirar marcações."
     },
     {
      "type": "table",
@@ -1034,7 +1034,7 @@
      "rows": [
       [
        "simples, não precisa de energia",
-       "aponta para o NM, não para o NV"
+       "aponta para o norte magnético (NM), não para o verdadeiro (NV)"
       ],
       [
        "pouca manutenção, robusta",
@@ -1073,13 +1073,13 @@
      "type": "example",
      "title": "Corrigindo a giro",
      "given": [
-      "Rgi 145°",
+      "Rgi (rumo da giro) 145°",
       "Dgi 1° W"
      ],
      "steps": [
       "Rgi = 145°; Dgi = 1° W (−1).",
-      "Rv = Rgi + Dgi = 145 − 1 = 144°.",
-      "Com o mesmo Dgi, uma marcação da giro de 032° dá Mv = 031°."
+      "Rv (rumo verdadeiro) = Rgi + Dgi = 145 − 1 = 144°.",
+      "Com o mesmo Dgi, uma marcação da giro de 032° dá marcação verdadeira (Mv) = 031°."
      ],
      "answer": "Rv = 144°; Mv = 031°."
     },
@@ -1152,7 +1152,7 @@
       "**Círculo azimutal**: anel com fenda de visada e mira, montado sobre a repetidora; lê-se a marcação por um prisma; também tem espelho para azimute do Sol.",
       "**Alidade telescópica**: como o círculo azimutal, mas com luneta, para objetos distantes.",
       "**Taxímetro**: rosa com alidade num peloro, para marcações relativas ou da agulha onde a agulha não tem visada.",
-      "**Agulha de mão**: agulha magnética portátil com prisma; dá Mag diretamente (cuidado com ferros próximos)."
+      "**Agulha de mão**: agulha magnética portátil com prisma; dá a marcação da agulha (Mag) diretamente (cuidado com ferros próximos)."
      ]
     },
     {
@@ -1177,8 +1177,8 @@
    ],
    "keyPoints": [
     "Agulha magnética: rosa com ímãs, estilete, cuba com líquido, linha de fé, cardan, bitácula com corretores.",
-    "Giro indica o NV; Dgi é igual em todos os rumos; Dag varia com o rumo.",
-    "Rv = Rgi + Dgi (E +, W −).",
+    "A giro indica o norte verdadeiro (NV); o desvio da giro (Dgi) é igual em todos os rumos; o desvio da agulha magnética (Dag) varia com o rumo.",
+    "Rv (rumo verdadeiro) = Rgi (rumo da giro) + Dgi (E +, W −).",
     "Alidade de pínulas, círculo azimutal e alidade telescópica tiram marcações sobre a rosa ou repetidora.",
     "Taxímetro (no peloro) dá marcações relativas ou da agulha.",
     "Giroscópio: a inércia (rigidez no espaço) mantém o eixo; a precessão move o eixo a 90° da força; o pêndulo e o amortecimento assentam o eixo no meridiano."
@@ -1222,8 +1222,8 @@
     {
      "type": "list",
      "items": [
-      "**De superfície** (de reboque): um hélice rebocado por uma linha gira e transmite a rotação a um registrador na popa. Simples e preciso, mas enrosca em algas, sofre com mar grosso, precisa ser recolhido antes de dar máquinas atrás e em portos movimentados. Hoje é equipamento de emergência.",
-      "**De fundo, tipo pressão (tubo de Pitot)**: haste que sai pelo casco com um tubo aberto para vante (pressão total) e outro para ré (pressão estática); a diferença (pressão dinâmica) dá a velocidade. Pouco correto em baixa velocidade; rigor de cerca de meio nó. A haste é recolhida em águas rasas e na entrada de portos.",
+      "**De superfície** (de reboque): um hélice rebocado por uma linha gira e transmite a rotação a um registrador na popa. Simples e preciso, mas enrosca em algas, sofre com mar grosso, precisa ser recolhido antes de dar máquinas atrás (dar ré) e em portos movimentados. Hoje é equipamento de emergência.",
+      "**De fundo, tipo pressão (tubo de Pitot)**: haste que sai pelo casco com um tubo aberto para vante (para a frente; pressão total) e outro para ré (para trás) (pressão estática); a diferença (pressão dinâmica) dá a velocidade. Pouco correto em baixa velocidade; rigor de cerca de meio nó. A haste é recolhida em águas rasas e na entrada de portos.",
       "**De fundo, eletromagnético**: um campo magnético no domo sob o casco induz na água uma força eletromotriz proporcional à velocidade. Mais rigoroso (cerca de 0,1 nó).",
       "**Doppler**: emite ultrassom e mede a mudança de frequência do eco no fundo (ou em partículas na água). Com o fundo como referência (até cerca de 90 m), dá velocidade **no fundo**.",
       "**Velocímetros** de haste ou de pequeno hélice (\"roda de pás\"), muito usados em lanchas e veleiros: também medem velocidade **na água**."
@@ -1259,7 +1259,7 @@
      "type": "callout",
      "variant": "regra",
      "title": "Quem mede o quê",
-     "text": "Odômetro de superfície, de fundo (Pitot ou eletromagnético) e velocímetro: **velocidade na água**. GNSS e Doppler com referência no fundo: **velocidade no fundo**. A diferença entre as duas é a corrente."
+     "text": "Odômetro de superfície, de fundo (Pitot ou eletromagnético) e velocímetro: **velocidade na água**. GNSS (navegação por satélite, como o GPS) e Doppler com referência no fundo: **velocidade no fundo**. A diferença entre as duas é a corrente."
     },
     {
      "type": "h",
@@ -1291,7 +1291,7 @@
     },
     {
      "type": "p",
-     "text": "O **prumo de mão** é o instrumento mais antigo de sondagem: uma **chumbada** de chumbo troncônica, com alça em cima e uma cavidade embaixo (o **cavado**) onde se põe **sebo ou sabão** para trazer amostra do fundo e indicar a tença. Na alça dá volta a **linha de barca**, graduada em **metros**. A linha tem de 25 a 45 m e a chumbada de 2,5 a 7 kg."
+     "text": "O **prumo de mão** é o instrumento mais antigo de sondagem: uma **chumbada** de chumbo troncônica, com alça em cima e uma cavidade embaixo (o **cavado**) onde se põe **sebo ou sabão** para trazer amostra do fundo e indicar a tença (o tipo de fundo). Na alça dá volta a **linha de barca**, graduada em **metros**. A linha tem de 25 a 45 m e a chumbada de 2,5 a 7 kg."
     },
     {
      "type": "figure",
@@ -1312,11 +1312,11 @@
       ],
       [
        "2 / 4 / 6 / 8 m",
-       "1 / 2 / 3 / 4 nós de merlim"
+       "1 / 2 / 3 / 4 nós de merlim (cordão fino)"
       ],
       [
        "10 m",
-       "1 pinha e filele branco"
+       "1 pinha (nó em forma de bola) e filele (tira de pano) branco"
       ],
       [
        "20 m",
@@ -1347,13 +1347,13 @@
      "type": "callout",
      "variant": "atencao",
      "title": "Erro do prumo",
-     "text": "A catenária da linha e a leitura fora do a pique fazem o prumo indicar **mais** fundo do que há. O valor real costuma ser **menor** que o lido."
+     "text": "A catenária (a curva que a linha faz ao pender) e a leitura fora do a pique fazem o prumo indicar **mais** fundo do que há. O valor real costuma ser **menor** que o lido."
     },
     {
      "type": "callout",
      "variant": "dica",
      "title": "Prumo como alarme de garra",
-     "text": "Fundeado, largue a chumbada no fundo com um pouco de seio e amarre a linha na borda: se ela se inclinar e esticar, o barco está garrando."
+     "text": "Fundeado, largue a chumbada no fundo com um pouco de seio (folga) e amarre a linha na borda: se ela se inclinar e esticar, o barco está garrando (arrastando a âncora pelo fundo)."
     },
     {
      "type": "callout",
@@ -1371,7 +1371,7 @@
    ],
    "keyPoints": [
     "Odômetros: de superfície (hélice rebocado), de fundo (Pitot, eletromagnético) e Doppler.",
-    "Superfície, Pitot, eletromagnético e velocímetro medem velocidade na água; Doppler e GNSS, no fundo.",
+    "Superfície, Pitot, eletromagnético e velocímetro medem velocidade na água; Doppler e GNSS (satélite), no fundo.",
     "Corrida da milha: dois sentidos opostos, média anula a corrente.",
     "Prumo de mão: chumbada com sebo, linha graduada em metros; couro nos ímpares, nós de merlim nos pares, pinhas e filele nas dezenas.",
     "Sondar a no máximo 3 nós, ler com a linha a pique; o prumo tende a indicar fundo maior que o real."

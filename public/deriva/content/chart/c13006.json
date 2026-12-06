@@ -597,6 +597,26 @@
     745
    ],
    "notes": "Luz fixa encarnada sobre torre de rádio."
+  },
+  {
+   "id": "fe-iguaba",
+   "name": "Luz de obstrução F.E (torre em Iguaba Grande)",
+   "char": "F.E",
+   "rhythm": "F",
+   "colors": [
+    "E"
+   ],
+   "period": null,
+   "elev": null,
+   "ranges": {},
+   "structure": "torre",
+   "lat": -22.84684,
+   "lon": -42.25162,
+   "px": [
+    2245,
+    557
+   ],
+   "notes": "Luz fixa encarnada sobre torre de rádio, junto a Iguaba Grande, na margem norte da Lagoa de Araruama. Carta 23000: torre com (R Lts) no mesmo lugar."
   }
  ],
  "objects": [
@@ -966,11 +986,11 @@
    "id": "morro-de-buzios",
    "kind": "pico",
    "name": "Ponto cotado em Búzios",
-   "lat": -22.75727,
-   "lon": -41.87938,
+   "lat": -22.7601,
+   "lon": -41.86789,
    "px": [
-    2960,
-    372
+    2982,
+    378
    ],
    "height": 140
   },
@@ -985,6 +1005,30 @@
     737
    ],
    "notes": "Símbolo de igreja na Ponta de Saquarema."
+  },
+  {
+   "id": "ilha-do-pai",
+   "kind": "ilha",
+   "name": "Ilha do Pai",
+   "lat": -22.98794,
+   "lon": -43.08492,
+   "px": [
+    645,
+    847
+   ],
+   "notes": "Ilhota sem cota impressa, ao largo de Itaipu; a Carta 23000 põe o nome no mesmo lugar."
+  },
+  {
+   "id": "ilha-da-mae",
+   "kind": "ilha",
+   "name": "Ilha da Mãe",
+   "lat": -22.9831,
+   "lon": -43.06566,
+   "px": [
+    682,
+    837
+   ],
+   "notes": "Ilhota sem cota impressa, ao largo de Itaipu; a Carta 23000 põe o nome no mesmo lugar."
   }
  ],
  "dangers": [
@@ -1064,23 +1108,24 @@
    "id": "casco-ao-largo-de-itaipu",
    "kind": "casco",
    "name": "Casco soçobrado ao largo de Itaipu",
-   "lat": -23.09444,
-   "lon": -42.98479,
+   "lat": -23.09495,
+   "lon": -42.99417,
    "px": [
-    836,
-    1071
+    818,
+    1072
    ],
-   "symbol": "casco soçobrado perigoso (contorno pontilhado), com a palavra Casco"
+   "symbol": "casco soçobrado perigoso (contorno pontilhado), com a palavra Casco",
+   "notes": "Na 13006 (2007) a profundidade sobre o casco é 38 m; a Carta 23000 atual traz 28 m (28 Wk). Na prova vale a carta entregue."
   },
   {
    "id": "casco-pa-maricas",
    "kind": "casco",
    "name": "Casco soçobrado (PA) ao sul das Ilhas Maricás",
-   "lat": -23.10516,
-   "lon": -42.90967,
+   "lat": -23.10037,
+   "lon": -42.90031,
    "px": [
-    980,
-    1094
+    998,
+    1084
    ],
    "symbol": "casco soçobrado, posição aproximada (PA)"
   },
@@ -3568,7 +3613,7 @@
    ]
   },
   {
-   "d": 137.0,
+   "d": 131.0,
    "lat": -23.63357,
    "lon": -42.72651,
    "px": [
@@ -3755,6 +3800,627 @@
     3575,
     2410
    ]
+  },
+  {
+   "d": 48.0,
+   "lat": -22.67348,
+   "lon": -41.69112,
+   "px": [
+    3322,
+    198
+   ]
+  },
+  {
+   "d": 30.0,
+   "lat": -22.69182,
+   "lon": -41.89275,
+   "px": [
+    2935,
+    235
+   ]
+  },
+  {
+   "d": 53.0,
+   "lat": -22.7092,
+   "lon": -41.64818,
+   "px": [
+    3404,
+    273
+   ]
+  },
+  {
+   "d": 43.0,
+   "lat": -22.71311,
+   "lon": -41.82383,
+   "px": [
+    3067,
+    280
+   ]
+  },
+  {
+   "d": 48.0,
+   "lat": -22.72202,
+   "lon": -41.77009,
+   "px": [
+    3170,
+    299
+   ]
+  },
+  {
+   "d": 15.3,
+   "lat": -22.73252,
+   "lon": -41.91287,
+   "px": [
+    2896,
+    320
+   ]
+  },
+  {
+   "d": 52.0,
+   "lat": -22.74672,
+   "lon": -41.72148,
+   "px": [
+    3263,
+    351
+   ]
+  },
+  {
+   "d": 41.0,
+   "lat": -22.75327,
+   "lon": -41.82414,
+   "px": [
+    3066,
+    364
+   ]
+  },
+  {
+   "d": 6.5,
+   "lat": -22.75982,
+   "lon": -41.93149,
+   "px": [
+    2860,
+    377
+   ]
+  },
+  {
+   "d": 58.0,
+   "lat": -22.76133,
+   "lon": -41.50664,
+   "px": [
+    3675,
+    383
+   ]
+  },
+  {
+   "d": 57.0,
+   "lat": -22.77943,
+   "lon": -41.63634,
+   "px": [
+    3426,
+    420
+   ]
+  },
+  {
+   "d": 16.9,
+   "lat": -22.79464,
+   "lon": -41.91046,
+   "px": [
+    2900,
+    450
+   ]
+  },
+  {
+   "d": 48.0,
+   "lat": -22.80302,
+   "lon": -41.84265,
+   "px": [
+    3030,
+    468
+   ]
+  },
+  {
+   "d": 57.0,
+   "lat": -22.81445,
+   "lon": -41.68255,
+   "px": [
+    3337,
+    493
+   ]
+  },
+  {
+   "d": 52.0,
+   "lat": -22.81534,
+   "lon": -41.81026,
+   "px": [
+    3092,
+    494
+   ]
+  },
+  {
+   "d": 37.0,
+   "lat": -22.82703,
+   "lon": -41.88057,
+   "px": [
+    2957,
+    518
+   ]
+  },
+  {
+   "d": 22.0,
+   "lat": -22.83819,
+   "lon": -41.93525,
+   "px": [
+    2852,
+    541
+   ]
+  },
+  {
+   "d": 52.0,
+   "lat": -22.83866,
+   "lon": -41.78512,
+   "px": [
+    3140,
+    543
+   ]
+  },
+  {
+   "d": 59.0,
+   "lat": -22.84764,
+   "lon": -41.60575,
+   "px": [
+    3484,
+    563
+   ]
+  },
+  {
+   "d": 57.0,
+   "lat": -22.84898,
+   "lon": -41.72668,
+   "px": [
+    3252,
+    565
+   ]
+  },
+  {
+   "d": 45.0,
+   "lat": -22.86752,
+   "lon": -41.84752,
+   "px": [
+    3020,
+    603
+   ]
+  },
+  {
+   "d": 58.0,
+   "lat": -22.87451,
+   "lon": -41.64522,
+   "px": [
+    3408,
+    619
+   ]
+  },
+  {
+   "d": 63.0,
+   "lat": -22.87653,
+   "lon": -41.53053,
+   "px": [
+    3628,
+    624
+   ]
+  },
+  {
+   "d": 52.0,
+   "lat": -22.88602,
+   "lon": -41.81093,
+   "px": [
+    3090,
+    642
+   ]
+  },
+  {
+   "d": 42.0,
+   "lat": -22.88823,
+   "lon": -41.90319,
+   "px": [
+    2913,
+    646
+   ]
+  },
+  {
+   "d": 53.0,
+   "lat": -22.89392,
+   "lon": -41.7426,
+   "px": [
+    3221,
+    659
+   ]
+  },
+  {
+   "d": 23.5,
+   "lat": -22.90719,
+   "lon": -42.01203,
+   "px": [
+    2704,
+    685
+   ]
+  },
+  {
+   "d": 49.0,
+   "lat": -22.91003,
+   "lon": -41.85511,
+   "px": [
+    3005,
+    692
+   ]
+  },
+  {
+   "d": 38.0,
+   "lat": -22.91132,
+   "lon": -41.95988,
+   "px": [
+    2804,
+    694
+   ]
+  },
+  {
+   "d": 64.0,
+   "lat": -22.91256,
+   "lon": -41.60071,
+   "px": [
+    3493,
+    699
+   ]
+  },
+  {
+   "d": 56.0,
+   "lat": -22.92464,
+   "lon": -41.79509,
+   "px": [
+    3120,
+    723
+   ]
+  },
+  {
+   "d": 45.0,
+   "lat": -22.92976,
+   "lon": -41.90349,
+   "px": [
+    2912,
+    733
+   ]
+  },
+  {
+   "d": 63.0,
+   "lat": -22.93097,
+   "lon": -41.68506,
+   "px": [
+    3331,
+    737
+   ]
+  },
+  {
+   "d": 41.0,
+   "lat": -22.93434,
+   "lon": -41.99417,
+   "px": [
+    2738,
+    742
+   ]
+  },
+  {
+   "d": 11.0,
+   "lat": -22.9391,
+   "lon": -42.58475,
+   "px": [
+    1605,
+    748
+   ]
+  },
+  {
+   "d": 9.8,
+   "lat": -22.9475,
+   "lon": -42.22815,
+   "px": [
+    2289,
+    768
+   ]
+  },
+  {
+   "d": 53.0,
+   "lat": -22.9511,
+   "lon": -41.86167,
+   "px": [
+    2992,
+    778
+   ]
+  },
+  {
+   "d": 4.0,
+   "lat": -22.96804,
+   "lon": -42.83168,
+   "px": [
+    1131,
+    807
+   ]
+  },
+  {
+   "d": 61.0,
+   "lat": -22.99453,
+   "lon": -41.86353,
+   "px": [
+    2988,
+    869
+   ]
+  },
+  {
+   "d": 68.0,
+   "lat": -23.17007,
+   "lon": -42.9406,
+   "px": [
+    920,
+    1230
+   ]
+  },
+  {
+   "d": 87.0,
+   "lat": -23.17109,
+   "lon": -42.66119,
+   "px": [
+    1456,
+    1234
+   ]
+  },
+  {
+   "d": 116.0,
+   "lat": -23.17312,
+   "lon": -41.80576,
+   "px": [
+    3097,
+    1244
+   ]
+  },
+  {
+   "d": 92.0,
+   "lat": -23.21694,
+   "lon": -41.5058,
+   "px": [
+    3672,
+    1338
+   ]
+  },
+  {
+   "d": 122.0,
+   "lat": -23.22048,
+   "lon": -41.87015,
+   "px": [
+    2973,
+    1343
+   ]
+  },
+  {
+   "d": 121.0,
+   "lat": -23.26305,
+   "lon": -42.22805,
+   "px": [
+    2286,
+    1430
+   ]
+  },
+  {
+   "d": 103.0,
+   "lat": -23.36057,
+   "lon": -42.9594,
+   "px": [
+    882,
+    1630
+   ]
+  },
+  {
+   "d": 129.0,
+   "lat": -23.39497,
+   "lon": -41.81241,
+   "px": [
+    3082,
+    1710
+   ]
+  },
+  {
+   "d": 107.0,
+   "lat": -23.3994,
+   "lon": -43.05355,
+   "px": [
+    701,
+    1711
+   ]
+  },
+  {
+   "d": 132.0,
+   "lat": -23.39973,
+   "lon": -42.11368,
+   "px": [
+    2504,
+    1718
+   ]
+  },
+  {
+   "d": 145.0,
+   "lat": -23.5332,
+   "lon": -42.2287,
+   "px": [
+    2282,
+    1998
+   ]
+  },
+  {
+   "d": 154.0,
+   "lat": -23.53442,
+   "lon": -41.86536,
+   "px": [
+    2979,
+    2003
+   ]
+  },
+  {
+   "d": 123.0,
+   "lat": -23.62861,
+   "lon": -42.95903,
+   "px": [
+    880,
+    2194
+   ]
+  },
+  {
+   "d": 226.0,
+   "lat": -23.63255,
+   "lon": -42.10723,
+   "px": [
+    2514,
+    2208
+   ]
+  },
+  {
+   "d": 260.0,
+   "lat": -23.70818,
+   "lon": -41.86079,
+   "px": [
+    2986,
+    2369
+   ]
+  },
+  {
+   "d": 151.0,
+   "lat": -23.74501,
+   "lon": -42.85207,
+   "px": [
+    1084,
+    2440
+   ]
+  },
+  {
+   "d": 513.0,
+   "lat": -23.74614,
+   "lon": -42.31306,
+   "px": [
+    2118,
+    2446
+   ]
+  },
+  {
+   "d": 548.0,
+   "lat": -23.7458,
+   "lon": -42.05398,
+   "px": [
+    2615,
+    2447
+   ]
+  },
+  {
+   "d": 142.0,
+   "lat": -23.74501,
+   "lon": -41.65729,
+   "px": [
+    3376,
+    2448
+   ]
+  },
+  {
+   "d": 48.0,
+   "lat": -22.78133,
+   "lon": -41.78438,
+   "px": [
+    3142,
+    423
+   ]
+  },
+  {
+   "d": 47.0,
+   "lat": -23.08346,
+   "lon": -43.27781,
+   "px": [
+    274,
+    1046
+   ]
+  },
+  {
+   "d": 111.0,
+   "lat": -23.40071,
+   "lon": -43.16666,
+   "px": [
+    484,
+    1713
+   ]
+  },
+  {
+   "d": 114.0,
+   "lat": -23.61398,
+   "lon": -43.28542,
+   "px": [
+    254,
+    2161
+   ]
+  },
+  {
+   "d": 45.0,
+   "lat": -23.07933,
+   "lon": -43.32944,
+   "px": [
+    175,
+    1037
+   ]
+  },
+  {
+   "d": 56.0,
+   "lat": -23.1594,
+   "lon": -43.32745,
+   "px": [
+    178,
+    1205
+   ]
+  },
+  {
+   "d": 115.0,
+   "lat": -23.34119,
+   "lon": -41.50827,
+   "px": [
+    3666,
+    1599
+   ]
+  },
+  {
+   "d": 2.8,
+   "lat": -22.68066,
+   "lon": -41.99081,
+   "px": [
+    2747,
+    211
+   ]
+  },
+  {
+   "d": 7.0,
+   "lat": -22.70783,
+   "lon": -41.96617,
+   "px": [
+    2794,
+    268
+   ]
+  },
+  {
+   "d": 12.8,
+   "lat": -22.83876,
+   "lon": -41.96548,
+   "px": [
+    2794,
+    542
+   ]
+  },
+  {
+   "d": 21.0,
+   "lat": -22.86264,
+   "lon": -41.96535,
+   "px": [
+    2794,
+    592
+   ]
   }
  ],
  "seabed": [
@@ -3910,6 +4576,60 @@
     838,
     843
    ]
+  },
+  {
+   "q": "L",
+   "lat": -23.51556,
+   "lon": -43.10454,
+   "px": [
+    602,
+    1955
+   ]
+  },
+  {
+   "q": "L",
+   "lat": -23.46224,
+   "lon": -42.18216,
+   "px": [
+    2372,
+    1849
+   ]
+  },
+  {
+   "q": "L",
+   "lat": -23.31941,
+   "lon": -41.989,
+   "px": [
+    2744,
+    1550
+   ]
+  },
+  {
+   "q": "L",
+   "lat": -23.38912,
+   "lon": -41.77022,
+   "px": [
+    3163,
+    1698
+   ]
+  },
+  {
+   "q": "L",
+   "lat": -23.37806,
+   "lon": -41.58157,
+   "px": [
+    3525,
+    1676
+   ]
+  },
+  {
+   "q": "A",
+   "lat": -23.14549,
+   "lon": -43.14873,
+   "px": [
+    521,
+    1177
+   ]
   }
  ],
  "lines": [
@@ -3919,7 +4639,8 @@
    "name": "Alinhamento Corcovado - Farol da Ilha Rasa",
    "front": "ilha-rasa",
    "rear": "corcovado",
-   "notes": "O texto da carta dá a marcação do alinhamento, mas o algarismo do meio está ilegível no escaneado (lê-se 298° ou 328°); a reta desenhada mede cerca de 332° e as duas marcas, 333°. O valor impresso foi deixado de fora."
+   "notes": "A carta imprime 'Alinhamento Corcovado - Farol da Ilha Rasa aos 298°' (lido de novo em ampliação: 2-9-8). O valor não confere com a reta desenhada: ela mede 331,5° verdadeiros (332,8° entre as duas marcas), cerca de 355° magnéticos com a declinação de 2005. 298° não é a marcação verdadeira nem a magnética da reta; não use este número em exercício.",
+   "printed": "aos 298°"
   }
  ],
  "notes": [
@@ -3929,14 +4650,13 @@
   "A Carta 23000 atual mostra uma boia ODAS em 23°37,8'S 042°12,2'W que não existe na 13006 (2007)."
  ],
  "omitted": [
-  "Ilhas do Pai e da Mãe (Itaipu): não foi possível atribuir com segurança cada nome a cada ilhota.",
-  "Luzes R.B.867m24M e R.B.851m40M das torres da Serra da Carioca: duas torres lado a lado, sem como saber qual luz é de qual torre.",
-  "Luz F.E de uma torre em Iguaba Grande: posição não conferida duas vezes.",
-  "Números entre parênteses junto a pedras (+) como (17₁), (14₂), (5₂), (10₈), (17₈): significado ambíguo no escaneado; ficaram de fora.",
-  "Marcação impressa do alinhamento Corcovado - Ilha Rasa (algarismo ilegível).",
-  "Limites em graus dos setores das luzes das Ilhas Cagarras, Ilha Pontuda e Cabo Frio: desenhados, não impressos.",
-  "Período do farol aeronáutico Aero Lp.Alt.BV.75m22M: não impresso.",
-  "Sondagens parcialmente cobertas por textos, símbolos ou pela rosa (ex.: 226 junto à rosa)."
+  "Luzes R.B.867m24M e R.B.851m40M das torres da Serra da Carioca: duas torres lado a lado, sem como saber qual luz é de qual torre (a Carta 23000 tem a mesma disposição: Q.W.867m24M e Q.W.851m40M).",
+  "Números entre parênteses junto a pedras (+) como (17₁), (14₂), (5₂), (10₈), (17₈), (16), (0₆): legíveis, mas o significado (profundidade sobre a pedra ou altura) não é dado na carta; ficaram de fora das sondagens. A Carta 23000 imprime os mesmos números.",
+  "Limites em graus dos setores das luzes das Ilhas Cagarras, Ilha Pontuda e Cabo Frio: desenhados (B, Obsc), não impressos na 13006.",
+  "Período do farol aeronáutico Aero Lp.Alt.BV.75m22M: não impresso na 13006.",
+  "Sondagens parcialmente cobertas por textos, símbolos ou pela rosa.",
+  "Letras de fundo St (pedra miúda? ao norte de Búzios) e outras letras costeiras dentro das baías: não digitalizadas.",
+  "Casco com 11₃ na entrada da Baía de Guanabara: não digitalizado."
  ],
  "calibration": {
   "imageWidth": 3828,
@@ -4047,5 +4767,70 @@
    "lon23000": -41.88238,
    "diffM": 0.03
   }
- ]
+ ],
+ "review": {
+  "date": "2026-11-29",
+  "method": "Segunda leitura independente, às cegas: recortes na resolução nativa do escaneado, ampliados 3x, a partir só do px de cada item; comparação por script com a primeira leitura; cada divergência e cada item novo conferidos na Carta 23000 (mesma posição por latitude/longitude). Varredura da carta inteira em quadros e por detecção de algarismos para achar sondagens não digitalizadas.",
+  "crops": {
+   "scan13006PerItem": 375,
+   "scan13006Search": 477,
+   "chart23000": 460
+  },
+  "reread": {
+   "soundings": 290,
+   "seabed": 17,
+   "lights": 16,
+   "objects": 33,
+   "dangers": 13,
+   "rose": 1,
+   "titleBlock": 1,
+   "tide": 3
+  },
+  "confirmed": {
+   "soundings": 289,
+   "seabed": 17,
+   "lights": 16,
+   "heights": 23,
+   "dangerLabels": 13,
+   "positionsWithin03M": 59,
+   "rose": 1,
+   "titleBlock": 1,
+   "tide": 3
+  },
+  "corrected": {
+   "soundings": 1,
+   "positions": 3
+  },
+  "added": {
+   "soundings": 69,
+   "seabed": 6,
+   "lights": 1,
+   "objects": 2
+  },
+  "removed": 0,
+  "differences23000": [
+   "Profundidade sobre o casco ao largo de Itaipu: 38 m na 13006, 28 m na 23000.",
+   "Iso.E.2s26m18M na 13006; Iso.R.2s26m14M na 23000.",
+   "Ponta Negra 21 M na 13006 (2007); o gabarito de uma prova usou 13 M da edição anterior."
+  ],
+  "log": {
+   "corrected": [
+    "sondagem [1326,2206]: 137 -> 131",
+    "casco-ao-largo-de-itaipu: px [836, 1071] -> [818, 1072] (centro do contorno pontilhado com 38 (estava no início da palavra Casco))",
+    "casco-pa-maricas: px [980, 1094] -> [998, 1084] (símbolo do casco (estava sobre o rótulo PA))",
+    "morro-de-buzios: px [2960, 372] -> [2982, 378] (ponto cotado (estava no centro do número 140))"
+   ],
+   "added": [
+    "luz fe-iguaba F.E",
+    "objeto ilha-do-pai",
+    "objeto ilha-da-mae",
+    "69 sondagens",
+    "6 letras de fundo"
+   ],
+   "removed": [
+    "nenhum item retirado dos fatos"
+   ]
+  },
+  "residualSoundingErrorEstimate": "abaixo de 0,5% (ver relatório da revisão)"
+ }
 }

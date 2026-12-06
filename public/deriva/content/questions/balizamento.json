@@ -115,7 +115,7 @@
       "alt": "Duas entradas de porto. À esquerda, encarnadas cilíndricas a bombordo e verdes cônicas a boreste. À direita, verdes cilíndricas a bombordo e encarnadas cônicas a boreste."
     },
     "options": [
-      "Na Região B o verde fica a boreste de quem entra",
+      "Na Região B o verde fica a boreste de quem entra no porto vindo do mar",
       "Na Região B a boia cilíndrica fica a boreste",
       "A boia cônica é sempre encarnada, nas duas regiões",
       "Nas duas regiões a boia cônica fica a boreste; só a cor muda",
@@ -434,7 +434,7 @@
     "stem": "Navegando a rumo 090°, você tem à proa um cardinal norte marcando um baixio. Para passar em segurança, você deve:",
     "options": [
       "Passar a leste dele, já que o rumo é 090°",
-      "Deixar o sinal por bombordo, passando ao sul dele",
+      "Deixar o sinal por bombordo, passando pelo lado sul dele",
       "Deixar o sinal por qualquer bordo",
       "Passar entre o sinal e o baixio",
       "Deixar o sinal por boreste, passando ao norte dele"
@@ -456,7 +456,7 @@
     "options": [
       "Indicar que o perigo é um naufrágio recente",
       "Indicar que o sinal tem Racon",
-      "Diferenciá-lo de um sinal especial amarelo",
+      "Diferenciá-lo de um sinal especial amarelo de mesmo ritmo",
       "Marcar o início do período de 10 s do leste",
       "Evitar que o grupo de 6 seja confundido com 3 ou 9"
     ],
@@ -593,7 +593,7 @@
       "Um cardinal norte com luz amarela",
       "Um sinal provisório de novo perigo",
       "Uma boia ODAS, de aquisição de dados oceânicos",
-      "Um sinal de águas seguras de aterragem"
+      "Um sinal de águas seguras de ponto de aterragem"
     ],
     "answer": 3,
     "explanation": "A NORMAM-17 reserva o Lp(5)A 20s às boias ODAS, um tipo de sinal especial. Novo perigo leva luz rápida ou muito rápida de cardinal ou lateral, nunca Lp(5).",
@@ -769,7 +769,7 @@
       "alt": "Tela de radar com um eco seguido de um traço longo e dois curtos em direção à borda."
     },
     "options": [
-      "Um SART de balsa salva-vidas",
+      "Um SART de balsa salva-vidas acionado",
       "Interferência de outro radar",
       "Um Racon respondendo com a letra \"D\"",
       "Um AIS AtoN virtual",
@@ -837,7 +837,7 @@
     "weight": 1,
     "stem": "Na carta, a legenda \"Lp(3).15s\" ao lado de um farol indica uma luz:",
     "options": [
-      "Branca, um lampejo a cada 3 s, alcance 15 M",
+      "Branca, um lampejo simples a cada 3 s, alcance de 15 M",
       "Amarela, grupo de 3 lampejos a cada 15 s",
       "De qualquer cor, 3 ocultações a cada 15 s",
       "Encarnada, 3 lampejos a cada 15 s",
@@ -1033,7 +1033,7 @@
       "Enfiadas, e você está sobre a linha do alinhamento",
       "Cruzadas, e deve guinar",
       "Enfiadas, e você está fora do eixo",
-      "Em setor, e você está no setor branco"
+      "Em setor, e você está no setor branco da luz de setor"
     ],
     "answer": 1,
     "explanation": "Marcas enfiadas = navio sobre o eixo definido pelo alinhamento. Abertas = fora dele. Enfiadas significa sobre o eixo, nunca fora dele.",
@@ -1135,7 +1135,7 @@
     "options": [
       "Uma luz fixa branca em cada pilar",
       "Uma luz rítmica branca de águas seguras no vão",
-      "Duas luzes encarnadas em linha vertical",
+      "Duas luzes encarnadas fixas em linha vertical no vão",
       "Uma luz verde Lp(2+1)",
       "Uma luz fixa amarela no meio do vão"
     ],
