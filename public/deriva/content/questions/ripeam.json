@@ -258,7 +258,7 @@
    "Apenas visual, durante o dia",
    "Visual e auditiva, e por todos os meios disponíveis",
    "Apenas por radar, quando houver",
-   "Visual e por radar, dispensada a auditiva",
+   "Visual e por radar, dispensada a vigilância auditiva",
    "Somente em visibilidade restrita"
   ],
   "answer": 1,
@@ -282,7 +282,7 @@
    "As pequenas guinadas, que não alarmam a outra",
    "As pequenas guinadas, se feitas com antecedência",
    "Nenhuma: só a redução de velocidade é permitida",
-   "Qualquer uma, desde que o rumo final seja o mesmo",
+   "Qualquer uma delas, desde que o rumo final seja o mesmo",
    "A guinada franca, aparente para a outra embarcação"
   ],
   "answer": 4,
@@ -385,7 +385,7 @@
   "weight": 1,
   "stem": "Ao cruzar uma via de tráfego de um esquema de separação de tráfego, a embarcação deve:",
   "figure": {
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"0\" y=\"30\" width=\"320\" height=\"140\" fill=\"var(--fig-shallow)\"/><rect x=\"0\" y=\"88\" width=\"320\" height=\"24\" fill=\"var(--fig-accent)\" fill-opacity=\"0.25\"/><path d=\"M40,60L120,60\" stroke=\"var(--fig-muted)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"120,60 112.6,63.1 112.6,56.9\" fill=\"var(--fig-muted)\"/><path d=\"M280,140L200,140\" stroke=\"var(--fig-muted)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"200,140 207.4,136.9 207.4,143.1\" fill=\"var(--fig-muted)\"/><g transform=\"translate(220,60) rotate(90) scale(0.8)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><g transform=\"translate(90,140) rotate(270) scale(0.8)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><g transform=\"translate(160,184) rotate(0) scale(0.8)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><path d=\"M160,168L160,20\" stroke=\"var(--fig-accent)\" stroke-width=\"2.2\" fill=\"none\"/><polygon points=\"160,20 163.1,27.4 156.9,27.4\" fill=\"var(--fig-accent)\"/></svg>",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"0\" y=\"30\" width=\"320\" height=\"140\" fill=\"var(--fig-shallow)\"/><rect x=\"0\" y=\"88\" width=\"320\" height=\"24\" fill=\"var(--fig-accent)\" fill-opacity=\"0.25\"/><path d=\"M40,140L120,140\" stroke=\"var(--fig-muted)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"120,140 112.6,143.1 112.6,136.9\" fill=\"var(--fig-muted)\"/><path d=\"M280,60L200,60\" stroke=\"var(--fig-muted)\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"200,60 207.4,56.9 207.4,63.1\" fill=\"var(--fig-muted)\"/><g transform=\"translate(220,140) rotate(90) scale(0.8)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><g transform=\"translate(90,60) rotate(270) scale(0.8)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><g transform=\"translate(160,184) rotate(0) scale(0.8)\"><path d=\"M0,-18C6,-10 7,4 6,14H-6C-7,4 -6,-10 0,-18Z\" fill=\"var(--fig-bg)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.3\"/></g><path d=\"M160,168L160,20\" stroke=\"var(--fig-accent)\" stroke-width=\"2.2\" fill=\"none\"/><polygon points=\"160,20 163.1,27.4 156.9,27.4\" fill=\"var(--fig-accent)\"/></svg>",
    "alt": "Esquema de separação com duas vias e uma embarcação cruzando perpendicularmente."
   },
   "options": [
@@ -672,7 +672,7 @@
    "Embarcação sem governo e embarcação com manobra restrita",
    "Embarcação a vela e de propulsão mecânica",
    "Qualquer embarcação maior",
-   "Embarcação a vela, sem governo e manobra restrita"
+   "Embarcação a vela, embarcação sem governo e manobra restrita"
   ],
   "answer": 1,
   "explanation": "Regra 18(c). A vela é que se mantém fora do caminho do pesqueiro (18 b).",
@@ -752,7 +752,7 @@
    "A maior tem preferência",
    "Não há embarcação com preferência; todas agem para evitar a colisão",
    "Vale a regra de rumos cruzados pelo radar",
-   "Tem preferência quem der primeiro o sinal de cerração",
+   "Tem preferência quem der primeiro o sinal de cerração previsto na Regra 35",
    "O veleiro sempre tem preferência"
   ],
   "answer": 1,
@@ -889,7 +889,7 @@
    "Veleiro de menos de 20 m"
   ],
   "answer": 0,
-  "explanation": "Regra 23(d)(I): menos de 12 m pode exibir uma luz circular branca e luzes de bordos. Esse rebocador mostraria duas luzes de mastro em linha vertical, não uma.",
+  "explanation": "Regra 23(d)(I): menos de 12 m pode exibir uma luz circular branca e luzes de bordos. De proa, uma de 12 a 50 m com uma só luz de mastro mostraria o mesmo, mas ela não está entre as alternativas. Esse rebocador mostraria duas luzes de mastro em linha vertical, não uma.",
   "tags": [
    "luzes",
    "pequenas"
@@ -961,7 +961,7 @@
    "Verde sobre branca",
    "Branca sobre encarnada",
    "Encarnada sobre verde, não usadas junto com a tricolor",
-   "Encarnada sobre verde, usadas junto com a tricolor"
+   "Encarnada sobre verde, usadas sempre junto com a tricolor"
   ],
   "answer": 3,
   "explanation": "Regra 25(c). A Regra 25(c) proíbe exibi-las junto com a lanterna tricolor.",
@@ -1172,7 +1172,7 @@
    "alt": "Painel noturno: encarnada, branca, encarnada em linha, duas luzes de mastro e uma luz verde."
   },
   "options": [
-   "Embarcação com capacidade de manobra restrita, fundeada",
+   "Embarcação com capacidade de manobra restrita, fundeada no local",
    "Embarcação com capacidade de manobra restrita, com seguimento",
    "Pesqueiro de arrasto",
    "Embarcação sem governo, com seguimento",
@@ -1221,7 +1221,7 @@
    "alt": "Painel noturno: três encarnadas em linha ao lado de duas luzes de mastro, e luzes de bordos."
   },
   "options": [
-   "Embarcação engajada em remoção de minas",
+   "Embarcação engajada em operação de remoção de minas",
    "Embarcação sem governo",
    "Embarcação encalhada",
    "Embarcação restrita devido ao seu calado",
@@ -1318,7 +1318,7 @@
    "alt": "Embarcação com três esferas: uma no tope do mastro e uma em cada lais da verga."
   },
   "options": [
-   "Em operação de remoção de minas; não se aproxime a menos de 500 m",
+   "Em operação de remoção de minas; não se aproxime a menos de 500 metros",
    "Encalhada",
    "Engajada em dragagem, com obstrução a boreste",
    "Em operação de remoção de minas; não se aproxime a menos de 1.000 m",
@@ -1430,7 +1430,7 @@
    "alt": "Dois apitos longos."
   },
   "options": [
-   "Embarcação de propulsão mecânica com seguimento",
+   "Embarcação de propulsão mecânica em movimento, com seguimento pela água",
    "Embarcação de propulsão mecânica em movimento, parada e sem seguimento",
    "Embarcação fundeada",
    "Embarcação sem governo",
@@ -1478,7 +1478,7 @@
    "alt": "Um apito longo seguido de três curtos."
   },
   "options": [
-   "Uma embarcação sem governo",
+   "Uma embarcação sem governo, com seguimento",
    "A última embarcação rebocada, guarnecida",
    "Um pesqueiro fundeado",
    "Uma embarcação encalhada",
@@ -1602,7 +1602,7 @@
   "options": [
    "Guinando para bombordo; guinando para boreste; parando máquinas",
    "Guinando para boreste; guinando para bombordo; dando máquinas atrás",
-   "Guinando para boreste; guinando para bombordo; parando máquinas",
+   "Guinando para boreste; guinando para bombordo; parando as máquinas",
    "Dando máquinas adiante; dando atrás; em dúvida",
    "Guinando para boreste; dando atrás; guinando para bombordo"
   ],

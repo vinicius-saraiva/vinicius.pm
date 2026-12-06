@@ -28,9 +28,9 @@
   "weight": 1,
   "stem": "O receptor GNSS determina a distância a cada satélite medindo:",
   "options": [
-   "A intensidade do sinal recebido",
-   "A direção de chegada do sinal na antena",
-   "O tempo de trânsito do sinal, multiplicado pela velocidade da luz",
+   "A intensidade do sinal recebido, que cai com a distância",
+   "A direção de chegada do sinal na antena do receptor",
+   "O tempo de trânsito do sinal, vezes a velocidade da luz",
    "O efeito Doppler causado pelo movimento do barco",
    "O ângulo de elevação do satélite acima do horizonte"
   ],
@@ -49,11 +49,11 @@
   "weight": 2,
   "stem": "A distância medida pelo receptor GNSS é chamada de \"pseudodistância\" porque:",
   "options": [
-   "Desconsidera a curvatura da Terra",
-   "É calculada só com dois satélites",
-   "É medida em milhas e não em quilômetros",
-   "Depende da altura da antena acima da água",
-   "Contém o erro do relógio do receptor, que não é sincronizado com os relógios atômicos dos satélites"
+   "Desconsidera a curvatura da Terra entre o satélite e o receptor",
+   "É calculada com apenas dois satélites, em vez dos quatro necessários ao cálculo",
+   "É expressa em milhas náuticas, e não nos metros usados pelo sistema",
+   "Depende da altura da antena do receptor acima da linha-d'água",
+   "Contém o erro do relógio do receptor, que não é atômico como o dos satélites"
   ],
   "answer": 4,
   "explanation": "O relógio de quartzo do receptor tem erro desconhecido; 1 µs vira cerca de 300 m. A distância \"contaminada\" por esse erro é a pseudodistância, e o erro é resolvido como quarta incógnita. As demais alternativas não têm relação com o termo. A altura da antena entra na altitude calculada, mas não explica o termo.",
@@ -77,7 +77,7 @@
    "GLONASS – Estados Unidos"
   ],
   "answer": 1,
-  "explanation": "GPS é dos EUA, GLONASS da Rússia, Galileo da União Europeia e BeiDou da China. O Japão tem o QZSS, sistema regional. O QZSS é o sistema regional japonês; o chinês é o BeiDou.",
+  "explanation": "GPS é dos EUA, GLONASS da Rússia, Galileo da União Europeia e BeiDou da China. O Japão tem o QZSS, sistema regional.",
   "tags": [
    "gnss",
    "constelacoes"
@@ -110,16 +110,16 @@
   "lesson": "eletronica-02-gnss-precisao",
   "difficulty": 2,
   "weight": 2,
-  "stem": "O receptor indica HDOP 4,5. Isso significa que:",
+  "stem": "O receptor indica HDOP 12. Isso significa que:",
   "options": [
-   "O receptor recebe correção diferencial com 4,5 m de precisão",
-   "A geometria dos satélites está ruim e a precisão horizontal da posição está degradada",
+   "O receptor recebe correção diferencial com 12 m de precisão",
+   "A geometria dos satélites está ruim e a precisão horizontal, degradada",
    "A geometria dos satélites está excelente e a precisão é a máxima possível",
-   "A posição tem erro de 4,5 m",
-   "Há 4 satélites e meio em uso"
+   "A posição tem erro horizontal máximo de exatamente 12 m",
+   "Há 12 satélites em uso no cálculo da posição do barco"
   ],
   "answer": 1,
-  "explanation": "HDOP é um fator de diluição da precisão horizontal, sem unidade, que multiplica o erro das medidas. Valores acima de 4 indicam geometria ruim (satélites agrupados). Não é o erro em metros nem o número de satélites. Geometria boa dá HDOP perto de 1; 4,5 indica geometria ruim.",
+  "explanation": "HDOP é um fator de diluição da precisão horizontal, sem unidade, que multiplica o erro das medidas. Geometria boa dá HDOP perto de 1 ou 2; acima de 4 ou 5 já se desconfia; 12 indica satélites agrupados numa parte do céu e posição degradada. Não é o erro em metros, nem o número de satélites, nem tem relação com correção diferencial.",
   "tags": [
    "hdop",
    "precisao"
@@ -154,11 +154,11 @@
   "weight": 2,
   "stem": "No DGNSS, a correção diferencial é obtida por:",
   "options": [
-   "Uma estação de referência em terra, de posição conhecida, que compara a posição calculada com a verdadeira e transmite a diferença",
+   "Uma estação em terra, de posição conhecida, que mede o erro do sistema e transmite a correção",
    "A média das posições calculadas pelo próprio receptor nas últimas horas",
    "Satélites adicionais lançados exclusivamente para navegação costeira",
-   "Um segundo receptor GNSS instalado no mesmo barco",
-   "A comparação da posição GNSS com a estima do navegante"
+   "Um segundo receptor GNSS instalado no mesmo barco e ligado ao primeiro",
+   "A comparação da posição GNSS com a estima mantida pelo navegante"
   ],
   "answer": 0,
   "explanation": "A estação de referência conhece sua posição exata; o erro observado ali é quase igual ao dos usuários próximos e é transmitido como correção. No Brasil, a Marinha usa portadoras de radiofaróis para DGPS (ver Lista de Auxílios-Rádio). Dois receptores no mesmo barco não geram correção. A média de posições do próprio receptor não remove o erro comum; só uma referência de posição conhecida faz isso.",
@@ -174,8 +174,8 @@
   "weight": 2,
   "stem": "O navegante plota na carta a posição do GPS (em WGS-84), mas a carta é antiga e está no datum Córrego Alegre, sem aplicar a correção indicada. A consequência mais provável é:",
   "options": [
-   "Erro de várias milhas na posição",
-   "Erro apenas na altitude, sem efeito na carta",
+   "Erro de várias milhas na posição, evidente ao primeiro olhar",
+   "Erro apenas na altitude da antena, sem efeito na carta",
    "Nenhum erro, pois todos os datums são iguais no mar",
    "Erro apenas na longitude, sem efeito na latitude",
    "Posição deslocada algumas dezenas de metros, aparentemente precisa"
@@ -194,11 +194,11 @@
   "weight": 1,
   "stem": "WAAS e EGNOS são exemplos de:",
   "options": [
-   "Constelações GNSS independentes do GPS",
-   "SBAS: sistemas de correção diferencial transmitida por satélites geoestacionários",
+   "Constelações GNSS completas e independentes do GPS",
+   "SBAS: correção diferencial transmitida por satélites geoestacionários",
    "Redes de radiofaróis em terra que transmitem correção DGPS",
-   "Sistemas de identificação automática",
-   "Padrões de carta eletrônica"
+   "Sistemas de identificação automática de embarcações (AIS)",
+   "Padrões de carta náutica eletrônica vetorial (ENC)"
   ],
   "answer": 1,
   "explanation": "SBAS (Satellite-Based Augmentation System) difunde correções por satélites geoestacionários: WAAS nos EUA, EGNOS na Europa. Não são constelações de posicionamento independentes. No Brasil não há SBAS operacional para o navegante. Radiofaróis transmitem DGPS a partir de terra; WAAS e EGNOS usam satélites geoestacionários.",
@@ -257,11 +257,11 @@
   "weight": 1,
   "stem": "Na tela do receptor GNSS, a sigla XTE indica:",
   "options": [
-   "O rumo no fundo",
-   "A marcação do waypoint",
-   "O tempo para chegar ao waypoint",
+   "O rumo no fundo seguido pelo barco na última hora",
+   "A marcação do próximo waypoint da rota ativa",
+   "O tempo estimado para chegar ao próximo waypoint",
    "A distância lateral entre o barco e a derrota planejada",
-   "A distância que falta para o waypoint"
+   "A distância que falta até o próximo waypoint"
   ],
   "answer": 3,
   "explanation": "XTE (Cross Track Error) é o afastamento lateral da perna traçada. DTG é a distância ao waypoint, TTG o tempo e BRG a marcação. Rumo no fundo é o COG.",
@@ -297,10 +297,10 @@
   "weight": 2,
   "stem": "Sobre o uso do GNSS na navegação costeira, é correto afirmar:",
   "options": [
-   "É um auxílio; a posição deve ser conferida com marcações visuais, radar e profundidade",
-   "Com o barco parado, o COG indica a proa com precisão",
+   "É um auxílio; a posição deve ser conferida por marcações, radar e profundidade",
+   "Com o barco parado, o COG indica a proa com precisão de poucos graus",
    "Indica a proa do barco mesmo sem bússola eletrônica conectada",
-   "Sua posição é sempre mais confiável que qualquer marcação visual",
+   "Sua posição é sempre mais confiável que qualquer marcação visual ou radar",
    "Dispensa agulha magnética e cartas a bordo, conforme a NORMAM-211"
   ],
   "answer": 0,
@@ -440,11 +440,11 @@
   "weight": 1,
   "stem": "No radar, a sigla VRM designa:",
   "options": [
-   "O modo de movimento verdadeiro",
-   "O filtro de interferência",
-   "O círculo de distância variável, usado para medir distância a um eco",
-   "O anel fixo de distância",
-   "A linha eletrônica de marcação"
+   "O modo de apresentação em movimento verdadeiro",
+   "O filtro de interferência de outros radares",
+   "O círculo de distância variável, que mede a distância a um eco",
+   "O anel fixo de distância, de intervalo constante",
+   "A linha eletrônica de marcação, que mede direção"
   ],
   "answer": 2,
   "explanation": "VRM = Variable Range Marker (distância). EBL = Electronic Bearing Line (marcação). Movimento verdadeiro é true motion. Os anéis fixos ficam em intervalos fixos; o VRM é o que se ajusta até o eco.",
@@ -548,7 +548,7 @@
    "Que o barco está fundeado"
   ],
   "answer": 3,
-  "explanation": "Marcação constante com distância diminuindo é o critério clássico de risco de colisão (RIPEAM, Regra 7). A linha de movimento relativo aponta para o centro: CPA próximo de zero. Com marcação constante não há folga: a linha de movimento relativo aponta para o centro.",
+  "explanation": "Marcação constante com distância diminuindo é o critério clássico de risco de colisão (RIPEAM, Regra 7). A linha de movimento relativo aponta para o centro: CPA próximo de zero.",
   "tags": [
    "colisao",
    "cpa"
@@ -562,11 +562,11 @@
   "weight": 1,
   "stem": "CPA, na plotagem radar, significa:",
   "options": [
-   "O ângulo entre a proa e o alvo",
+   "O ângulo entre a proa do próprio navio e a direção do alvo",
    "A menor distância a que o alvo passará do próprio navio",
    "O tempo que falta para o alvo cruzar a proa",
-   "A distância atual ao alvo",
-   "A velocidade relativa do alvo"
+   "A distância atual ao alvo, lida no anel variável",
+   "A velocidade relativa do alvo sobre a tela"
   ],
   "answer": 1,
   "explanation": "CPA = Closest Point of Approach, a distância mínima de passagem. O tempo até ela é o TCPA. A distância atual se lê com o VRM; o CPA é a menor distância futura.",
@@ -664,11 +664,11 @@
   "weight": 2,
   "stem": "Navegando em águas rasas sobre fundo duro, o ecobatímetro mostra um segundo traço exatamente no dobro da profundidade. Trata-se de:",
   "options": [
-   "Fundo falso causado por cardume",
+   "Fundo falso causado por um cardume sob o barco",
    "Interferência de outro ecobatímetro próximo",
-   "Aeração sob o casco",
-   "Eco duplo: o som refletiu no fundo, na superfície e novamente no fundo",
-   "Termoclina"
+   "Aeração sob o casco, causada pela marcha do barco",
+   "Eco duplo: o som foi ao fundo, à superfície e ao fundo outra vez",
+   "Termoclina, camada de água de temperatura diferente"
   ],
   "answer": 3,
   "explanation": "O eco duplo aparece no dobro da profundidade real em fundos duros e águas rasas. Cardume e termoclina dão eco acima do fundo; aeração faz a leitura sumir ou pular. Interferência aparece como traços irregulares, não como uma cópia do fundo no dobro da profundidade.",
@@ -725,11 +725,11 @@
   "weight": 2,
   "stem": "Para usar o ecobatímetro como defesa contra encalhe numa aproximação noturna, a técnica mais simples é:",
   "options": [
-   "Ajustar o alarme de águas profundas para o calado do barco",
-   "Usar a sondagem da carta sem corrigir pela maré",
-   "Escolher uma isobática de segurança na carta e ajustar o alarme de águas rasas para ela, considerando a maré",
-   "Navegar sempre sobre a isobática de 2 m",
-   "Desligar o offset para ler a maior profundidade"
+   "Ajustar o alarme de águas profundas para o calado do barco, sem margem de segurança",
+   "Comparar a leitura com a sondagem da carta, sem corrigir pela altura da maré",
+   "Escolher uma isobática de segurança e ajustar o alarme de águas rasas para ela, com a maré",
+   "Navegar sempre sobre a isobática de 2 m, mantendo a leitura constante na tela",
+   "Desligar o offset do transdutor, para ler sempre a maior profundidade possível"
   ],
   "answer": 2,
   "explanation": "A isobática de segurança, com alarme de rasas ajustado (corrigido pela maré), avisa quando o barco sai da faixa segura. O alarme de profundas avisa o contrário. Desligar o offset não ajuda. A profundidade real muda com a maré; o alarme deve levá-la em conta.",
@@ -767,10 +767,10 @@
   "weight": 2,
   "stem": "Comparando AIS Classe A e Classe B, é correto afirmar:",
   "options": [
-   "O Classe B é obrigatório para navios SOLAS",
-   "O Classe A transmite com mais potência e mais frequência; o Classe B é o usual em recreio",
-   "Ambos transmitem a cada 30 s com 12,5 W",
-   "O Classe B tem prioridade sobre o Classe A nos canais",
+   "O Classe B é obrigatório para todos os navios SOLAS; o Classe A é o usual no recreio",
+   "O Classe A transmite com mais potência e frequência; o Classe B é o usual no recreio",
+   "Ambos transmitem a cada 30 s, com 12,5 W, e têm a mesma prioridade",
+   "O Classe B tem prioridade sobre o Classe A no acesso aos canais de AIS",
    "O Classe B transmite com mais potência e é obrigatório para navios SOLAS"
   ],
   "answer": 1,
@@ -873,10 +873,10 @@
    "Deve ser presa com cabo ao barco para não perder a baliza",
    "Ativa a EPIRB ao detectar respingos de água no convés",
    "Só funciona se a tripulação acionar o botão de teste",
-   "Solta a EPIRB do suporte só quando o barco afunda uns 50 m, e ela se ativa ao flutuar"
+   "Solta a EPIRB do suporte só quando o barco afunda uns 50 m ou mais, e ela se ativa ao flutuar"
   ],
   "answer": 0,
-  "explanation": "A HRU (hydrostatic release unit) se rompe pela pressão da água a poucos metros de profundidade (tipicamente 1,5 a 4 m), a EPIRB sobe e liga ao contato com a água. Prendê-la ao barco a levaria para o fundo. A HRU se rompe a poucos metros, tipicamente 1,5 a 4 m, não a 50 m.",
+  "explanation": "A HRU (hydrostatic release unit) se rompe pela pressão da água a poucos metros de profundidade (tipicamente 1,5 a 4 m), a EPIRB sobe e liga ao contato com a água. Prendê-la ao barco a levaria para o fundo.",
   "tags": [
    "epirb",
    "hru"
@@ -890,10 +890,10 @@
   "weight": 2,
   "stem": "Segundo a NORMAM-211, a EPIRB de uma embarcação brasileira deve ser registrada:",
   "options": [
-   "Na Capitania, no Título de Inscrição",
-   "No fabricante, que repassa ao SALVAMAR",
+   "Na Capitania dos Portos, junto com o Título de Inscrição (TIE) do barco",
+   "No fabricante, que repassa os dados ao SALVAMAR Brasil",
    "Somente na ANATEL, junto com a licença do VHF",
-   "No SALVAMAR, pelo telefone 185",
+   "No SALVAMAR Brasil, pelo telefone 185, a cada viagem",
    "No BRMCC (Centro Brasileiro de Controle de Missão COSPAS-SARSAT)"
   ],
   "answer": 4,
@@ -912,10 +912,10 @@
   "stem": "A EPIRB de bordo disparou por acidente durante a limpeza. O procedimento correto é:",
   "options": [
    "Desligá-la e esperar 24 horas para ver se algum meio de busca aparece",
-   "Retirar a bateria e guardá-la sem avisar ninguém",
-   "Deixá-la ligada até que um meio de busca apareça",
-   "Avisar somente o fabricante",
-   "Desligá-la e avisar imediatamente o SALVAMAR (185) ou a Capitania, informando a identificação e a hora"
+   "Retirar a bateria e guardá-la, sem avisar ninguém, pois o alerta se cancela sozinho",
+   "Deixá-la ligada até que um meio de busca apareça, para então explicar o engano",
+   "Avisar somente o fabricante, que cancela o alerta no sistema COSPAS-SARSAT",
+   "Desligá-la e avisar imediatamente o SALVAMAR (185) ou a Capitania, com identificação e hora"
   ],
   "answer": 4,
   "explanation": "Um alarme falso deve ser cancelado comunicando o centro de salvamento, para não empenhar meios à toa. Esconder o fato não cancela o alerta já recebido pelo satélite. Esperar não cancela o alerta; o SALVAMAR ou a Capitania deve ser avisado na hora.",
@@ -976,10 +976,10 @@
   "weight": 1,
   "stem": "Para medir a distância de um eco com o VRM, o anel deve ser ajustado até tocar:",
   "options": [
-   "O centro do eco",
-   "A borda externa do eco",
+   "O centro do eco, onde o retorno é mais forte",
+   "A borda externa do eco, a mais afastada do centro",
    "A borda interna do eco, a mais próxima do centro da tela",
-   "O anel fixo de distância mais próximo",
+   "O anel fixo de distância mais próximo do eco",
    "A borda do eco mais afastada da linha de proa"
   ],
   "answer": 2,
@@ -1024,11 +1024,11 @@
    "Rumo acima, sem entrada de agulha",
    "Proa acima, não estabilizada",
    "Norte acima, estabilizada pela agulha",
-   "Rumo acima, estabilizada pela agulha",
+   "Rumo acima, também estabilizada pela agulha",
    "Movimento relativo, proa acima"
   ],
   "answer": 2,
-  "explanation": "**Norte acima** (*north-up*) exige agulha giroscópica ou bússola eletrônica conectada: por isso é dita **estabilizada**. A imagem fica parada como a carta e as marcações saem verdadeiras. Proa acima gira com o barco; rumo acima também é estabilizado, mas põe o rumo escolhido no topo. Rumo acima também é estabilizada, mas põe o rumo escolhido no topo, não o norte.",
+  "explanation": "**Norte acima** (*north-up*) exige agulha giroscópica ou bússola eletrônica conectada: por isso é dita **estabilizada**. A imagem fica parada como a carta e as marcações saem verdadeiras. Proa acima gira com o barco; rumo acima também é estabilizado, mas põe o rumo escolhido no topo.",
   "tags": [
    "radar",
    "apresentacao",
@@ -1228,10 +1228,10 @@
   "weight": 2,
   "stem": "Com corrente atravessada, o receptor GNSS mostra COG 052°, e a proa verdadeira (agulha já corrigida de desvio e declinação) é 045°. É correto afirmar que:",
   "options": [
-   "Os 7° de diferença são o efeito da corrente: o COG é o movimento no fundo e a proa é para onde o barco aponta",
-   "O COG é a proa medida por uma bússola interna do receptor",
-   "Os 7° de diferença são a declinação magnética do local",
-   "O receptor está com defeito, pois o COG deve ser igual à proa",
+   "Os 7° de diferença são efeito da corrente: o COG é o movimento no fundo; a proa, para onde se aponta",
+   "O COG é a proa medida por uma bússola magnética interna do receptor, e por isso sempre difere da agulha",
+   "Os 7° de diferença são a declinação magnética do local, que o receptor aplica sozinho",
+   "O receptor está com defeito, pois o COG deve ser sempre igual à proa verdadeira",
    "Os 7° de diferença são o desvio da agulha, a lançar na curva de desvio"
   ],
   "explanation": "O GNSS mede o deslocamento sobre o fundo (COG); a agulha mede para onde a proa aponta. Com corrente de través os dois diferem, e a diferença é o caimento. O receptor não está com defeito e, sem bússola eletrônica, não mede a proa. Desvio e declinação já foram aplicados à proa, então não explicam os 7°.",
@@ -1242,5 +1242,26 @@
    "calibracao"
   ],
   "answer": 0
+ },
+ {
+  "id": "eletronica-q060",
+  "module": "eletronica",
+  "lesson": "eletronica-06-radar-uso",
+  "difficulty": 2,
+  "weight": 1,
+  "stem": "Com um único farol à vista e identificado no radar, a combinação que dá a posição mais precisa é:",
+  "options": [
+   "Marcação radar e distância radar ao farol",
+   "Marcação visual e distância radar ao farol",
+   "Marcação radar ao farol e leitura do ecobatímetro",
+   "Duas marcações radar ao farol, com 1 minuto de intervalo",
+   "Marcação visual ao farol e distância estimada a olho"
+  ],
+  "explanation": "O radar mede bem a distância e mal a marcação, porque o feixe tem alguns graus de largura. A agulha de marcar faz o contrário: marcação precisa, sem distância. Juntar o melhor de cada um (marcação visual + distância radar ao mesmo ponto) dá a melhor posição com um só objeto. Duas marcações com 1 minuto de intervalo quase não mudam de ângulo e não se cruzam bem; distância a olho é palpite.",
+  "tags": [
+   "radar",
+   "posicao"
+  ],
+  "answer": 1
  }
 ]

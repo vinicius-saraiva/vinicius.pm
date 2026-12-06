@@ -9,7 +9,7 @@
   "options": [
    "À pressão atmosférica sobre o convés",
    "Ao peso do volume de água deslocado pelo casco",
-   "Ao peso da embarcação somado ao da água do porão",
+   "Ao peso da água que caberia dentro do porão vazio",
    "Ao volume total do casco, incluindo a parte emersa",
    "Ao peso do casco vazio, sem carga nem tripulação"
   ],
@@ -131,12 +131,12 @@
   "options": [
    "O centro de gravidade (G) está acima do metacentro (M)",
    "O KG é maior que o KM",
-   "O centro de carena (B) está acima de G",
+   "O centro de carena (B) está acima de M",
    "O metacentro (M) está acima do centro de gravidade (G)",
    "G coincide com M"
   ],
   "answer": 3,
-  "explanation": "Com M acima de G (GM positivo), o binário peso-empuxo endireita o barco. G acima de M é equilíbrio instável; G em M é indiferente. A posição de B em relação a G não define a estabilidade: em muitos barcos B fica abaixo de G e eles são estáveis. KG maior que KM põe G acima de M: GM negativo, equilíbrio instável.",
+  "explanation": "Com M acima de G (GM positivo), o binário peso-empuxo endireita o barco. G acima de M é equilíbrio instável; G em M é indiferente. B fica sempre abaixo de M, que é definido a partir dele; o que decide é M em relação a G, e em muitos barcos estáveis B fica abaixo de G. KG maior que KM põe G acima de M: GM negativo, equilíbrio instável.",
   "tags": [
    "equilibrio",
    "gm"
@@ -238,7 +238,7 @@
   "options": [
    "Ângulo de GZ máximo",
    "Ângulo de perda de estabilidade: além dele o barco emborca",
-   "Ângulo de alagamento, em que a água entra pelas aberturas",
+   "Ângulo de alagamento, em que a água entra pelas aberturas do casco",
    "Ângulo de banda permanente",
    "Ângulo em que a estabilidade é máxima"
   ],
@@ -298,7 +298,7 @@
   "stem": "Estabilidade de forma é a que resulta principalmente:",
   "options": [
    "Da boca larga do casco, que desloca muito o centro de carena ao adernar",
-   "Do lastro pesado na quilha, que baixa G",
+   "Do lastro pesado no fundo da quilha, que baixa bastante o centro de gravidade G",
    "Do peso da tripulação sentada a barlavento",
    "Da potência do motor",
    "Da altura do mastro"
@@ -337,7 +337,7 @@
   "weight": 3,
   "stem": "Numa embarcação de deslocamento 4 t, um peso de 0,2 t é deslocado 1,5 m para bombordo. O deslocamento de G (GG') é:",
   "options": [
-   "0,30 m para bombordo",
+   "0,300 m para bombordo",
    "0,13 m para bombordo",
    "0,05 m para bombordo",
    "0,075 m para boreste",
@@ -444,7 +444,7 @@
    "Só afeta a estabilidade longitudinal",
    "Equivale a uma subida virtual de G, reduzindo a estabilidade",
    "Desaparece com mar agitado",
-   "Só ocorre em tanques completamente cheios"
+   "Só ocorre em tanques completamente cheios, sem nenhum espaço de ar"
   ],
   "answer": 2,
   "explanation": "O líquido corre para o bordo baixo e o efeito é como se G subisse: GM diminui. Com mar agitado o efeito é ainda mais sentido. Tanque cheio não tem superfície que se mova; o efeito é dos tanques parcialmente cheios.",
@@ -481,7 +481,7 @@
   "stem": "O que mais influi na perda de estabilidade por superfície livre num tanque?",
   "options": [
    "A distância do tanque à proa",
-   "A quantidade de líquido no tanque",
+   "A quantidade de líquido dentro do tanque",
    "A largura da superfície do líquido",
    "A altura do tanque",
    "A cor do líquido"
@@ -502,7 +502,7 @@
   "options": [
    "Passar a tripulação para a proa para compensar",
    "Esgotar rapidamente, pois a água é peso alto e grande superfície livre",
-   "Fechar os embornais para impedir a entrada de mais água",
+   "Fechar os embornais do cockpit para impedir a entrada de mais água do mar",
    "Acelerar para que a água escoe pela proa",
    "Encher os tanques de água doce para baixar G"
   ],
@@ -560,7 +560,7 @@
   "weight": 1,
   "stem": "O movimento em que a proa e a popa sobem e descem alternadamente chama-se:",
   "options": [
-   "Arfagem (caturro)",
+   "Arfagem",
    "Afundamento",
    "Guinada",
    "Deriva",
@@ -603,7 +603,7 @@
    "A embarcação ficou mais dura, por peso subindo ao tijupá",
    "O motor está perdendo potência",
    "É sincronismo com as ondas, sem relação com a estabilidade",
-   "A estabilidade está aumentando, pelo consumo de combustível",
+   "A estabilidade (GM) está aumentando, pelo consumo do combustível dos tanques do fundo",
    "A estabilidade (GM) está diminuindo, por água a bordo, superfície livre ou peso alto"
   ],
   "answer": 4,
@@ -688,7 +688,7 @@
   "options": [
    "A altura metacêntrica",
    "O ângulo de banda permanente",
-   "O ângulo de equilíbrio estável",
+   "O ângulo de equilíbrio estável do barco",
    "O ângulo de perda de estabilidade",
    "O GZ máximo"
   ],
@@ -729,10 +729,10 @@
   "weight": 1,
   "stem": "Desembarca-se um peso que estava junto ao costado de boreste. O centro de gravidade G se move:",
   "options": [
-   "Para bombordo, e a embarcação tende a adernar para bombordo",
-   "Para boreste, e a embarcação tende a adernar para boreste",
+   "Para bombordo, e a embarcação toma banda para bombordo",
+   "Para boreste, e a embarcação toma banda para boreste",
    "Para cima, sem tendência de banda",
-   "Para bombordo, e a embarcação tende a adernar para boreste",
+   "Para bombordo, mas a embarcação toma banda para boreste",
    "Para baixo, e a embarcação fica mais dura"
   ],
   "answer": 0,

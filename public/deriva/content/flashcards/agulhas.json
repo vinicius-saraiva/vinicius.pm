@@ -4,7 +4,7 @@
   "module": "agulhas",
   "lesson": "agulhas-01-direcoes",
   "front": "O que é rumo?",
-  "back": "Ângulo, de 000° a 360° no sentido horário, entre a direção de referência (norte) e a direção do deslocamento da embarcação."
+  "back": "Ângulo, de 000° a 360° no sentido horário, entre a direção de referência (norte) e a direção para a qual aponta a proa (Miguens). O caminho real sobre o fundo é o rumo no fundo."
  },
  {
   "id": "agulhas-f002",
@@ -299,7 +299,7 @@
   "id": "agulhas-f041",
   "module": "agulhas",
   "lesson": "agulhas-06-alinhamento",
-  "front": "Tempo em cada proa na regulação",
+  "front": "Tempo em cada proa no regulamento da agulha",
   "back": "3 a 4 minutos, com guinadas lentas."
  },
  {

@@ -11,7 +11,7 @@
       "title": "O sistema IALA: regiões A e B e a direção convencional",
       "minutes": 9,
       "objectives": [
-        "Explicar por que existem duas regiões IALA e o que muda entre elas",
+        "Explicar por que existem duas regiões IALA (associação internacional de auxílios à navegação) e o que muda entre elas",
         "Saber a base legal do balizamento no Brasil",
         "Aplicar a direção convencional do balizamento em porto, rio e lago",
         "Reconhecer os cinco formatos padrão de boia"
@@ -41,13 +41,13 @@
         },
         {
           "type": "p",
-          "text": "As regras detalhadas estão na norma da Diretoria de Hidrografia e Navegação. Por muitos anos foi a **NORMAM-17/DHN**; na reorganização das normas de 2023 (Portaria DHN/DGN/MB nº 23, de 21/09/2023) ela passou a se chamar **NORMAM-601/DHN**. Se a sua apostila cita NORMAM-17, o conteúdo é o mesmo assunto."
+          "text": "As regras detalhadas estão na norma da Diretoria de Hidrografia e Navegação (DHN). Por muitos anos foi a **NORMAM-17/DHN** (Normas da Autoridade Marítima para Auxílios à Navegação); na reorganização das normas de 2023 (Portaria DHN/DGN/MB nº 23, de 21/09/2023; DGN é a Diretoria-Geral de Navegação e MB, a Marinha do Brasil) ela passou a se chamar **NORMAM-601/DHN**. Se a sua apostila cita NORMAM-17, o conteúdo é o mesmo assunto."
         },
         {
           "type": "callout",
           "variant": "prova",
           "title": "Pegadinha clássica",
-          "text": "A única diferença entre as regiões A e B está na **cor** dos sinais laterais (e, por consequência, na cor da luz e da marca de tope). O **formato** não muda: cilíndrico continua a bombordo e cônico a boreste nas duas regiões. Questão que diz \"na Região A a boia de boreste é cilíndrica\" está errada."
+          "text": "A única diferença entre as regiões A e B está na **cor** dos sinais laterais (e, por consequência, na cor da luz e da marca de tope, o sinal no alto da boia). O **formato** não muda: cilíndrico continua a bombordo e cônico a boreste nas duas regiões. Questão que diz \"na Região A a boia de boreste é cilíndrica\" está errada."
         },
         {
           "type": "h",
@@ -60,12 +60,12 @@
         {
           "type": "figure",
           "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><g transform=\"translate(32,112) scale(0.95)\"><clipPath id=\"b9\"><path d=\"M-18,4V-34H18V4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#b9)\"><rect x=\"-28\" y=\"-34\" width=\"56\" height=\"38.4\" fill=\"var(--fig-muted)\"/></g><path d=\"M-18,4V-34H18V4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><text x=\"32\" y=\"136.7\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Cilíndrica</text><g transform=\"translate(96,112) scale(0.95)\"><clipPath id=\"ba\"><path d=\"M-21,4L-3,-44H3L21,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#ba)\"><rect x=\"-28\" y=\"-44\" width=\"56\" height=\"48.4\" fill=\"var(--fig-muted)\"/></g><path d=\"M-21,4L-3,-44H3L21,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><text x=\"96\" y=\"136.7\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Cônica</text><g transform=\"translate(160,112) scale(0.95)\"><clipPath id=\"bb\"><path d=\"M-20,-18A20,20 0 1 1 20,-18A20,20 0 1 1 -20,-18Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#bb)\"><rect x=\"-28\" y=\"-38\" width=\"56\" height=\"42.4\" fill=\"var(--fig-muted)\"/></g><path d=\"M-20,-18A20,20 0 1 1 20,-18A20,20 0 1 1 -20,-18Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><text x=\"160\" y=\"136.7\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Esférica</text><g transform=\"translate(224,112) scale(0.95)\"><clipPath id=\"bc\"><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#bc)\"><rect x=\"-28\" y=\"-66\" width=\"56\" height=\"70.4\" fill=\"var(--fig-muted)\"/></g><path d=\"M-24,4L-22,-8L-9,-12L-7,-66H7L9,-12L22,-8L24,4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><text x=\"224\" y=\"136.7\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Pilar</text><g transform=\"translate(288,112) scale(0.95)\"><clipPath id=\"bd\"><path d=\"M-6,4V-68Q-6,-72 0,-72Q6,-72 6,-68V4Z\" fill=\"var(--fig-ink)\"/></clipPath><g clip-path=\"url(#bd)\"><rect x=\"-28\" y=\"-72\" width=\"56\" height=\"76.4\" fill=\"var(--fig-muted)\"/></g><path d=\"M-6,4V-68Q-6,-72 0,-72Q6,-72 6,-68V4Z\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1\"/><rect x=\"-32\" y=\"3\" width=\"64\" height=\"7\" rx=\"2\" fill=\"var(--fig-shallow)\"/></g><text x=\"288\" y=\"136.7\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">Charuto</text></svg>",
-          "caption": "Os cinco formatos padrão de boia do sistema IALA (Carta 12000, Q130): cilíndrica, cônica, esférica, pilar e charuto.",
+          "caption": "Os cinco formatos padrão de boia do sistema IALA (Carta 12000, o dicionário de símbolos da carta náutica; Q130): cilíndrica, cônica, esférica, pilar e charuto.",
           "alt": "Cinco silhuetas de boia em cinza: cilíndrica (lata), cônica, esférica, pilar (base larga e torre) e charuto (haste fina)."
         },
         {
           "type": "p",
-          "text": "Boias **pilar** e **charuto** não têm forma significativa: quem fala por elas é a cor e o tope. Já a boia **cilíndrica** (a \"lata\") e a **cônica** só aparecem como sinais laterais (ou, no caso da cilíndrica, especial a bombordo). A **esférica** é típica do sinal de águas seguras. Em balizas fixas, só o **tope** tem significado para o navegante."
+          "text": "Boias **pilar** e **charuto** não têm forma significativa: quem fala por elas é a cor e o tope. Já a boia **cilíndrica** (a \"lata\") e a **cônica** são as formas dos sinais laterais; o Decreto 92.267 não as admite no sinal especial, e a NORMAM-17 admite a cilíndrica também no de águas seguras. A **esférica** é típica do sinal de águas seguras. Em balizas fixas (hastes fincadas no fundo), o **tope** é obrigatório e é o principal elemento de identificação."
         },
         {
           "type": "table",
@@ -92,19 +92,19 @@
               "Cardinal",
               "Preto e amarelo",
               "Dois cones pretos",
-              "Branca R ou MR"
+              "Branca R (rápida) ou MR (muito rápida)"
             ],
             [
               "Perigo isolado",
               "Preta com faixa(s) encarnada(s)",
               "Duas esferas pretas",
-              "Branca Lp(2)"
+              "Branca Lp(2) (grupo de 2 lampejos)"
             ],
             [
               "Águas seguras",
               "Listras verticais encarnadas e brancas",
               "Uma esfera encarnada",
-              "Branca Iso, Oc, LpL 10s ou Mo(A)"
+              "Branca Iso (isofásica), Oc (ocultação), LpL (lampejo longo) 10s ou Mo(A) (Morse A)"
             ],
             [
               "Especial",
@@ -121,7 +121,7 @@
         },
         {
           "type": "p",
-          "text": "Sinal lateral só faz sentido se soubermos em que sentido o canal é \"percorrido\". Esse sentido é a **direção convencional do balizamento**. Pela NORMAM-17 (item 0205) ela é a direção de quem, **vindo do mar**, demanda uma baía, enseada, porto, estuário, lagoa ou rio. Há dois casos especiais:"
+          "text": "Sinal lateral só faz sentido se soubermos em que sentido o canal é \"percorrido\". Esse sentido é a **direção convencional do balizamento**. Pela NORMAM-17 (item 0205) ela é a direção de quem, **vindo do mar**, demanda (se dirige a) uma baía, enseada, porto, estuário (foz larga de rio), lagoa ou rio. Há dois casos especiais:"
         },
         {
           "type": "list",
@@ -160,11 +160,11 @@
         }
       ],
       "keyPoints": [
-        "O Brasil usa a Região B da IALA (Decreto 92.267/1986), como as Américas, Japão, Coreia do Sul e Filipinas.",
+        "O Brasil usa a Região B da IALA (associação internacional de auxílios à navegação; Decreto 92.267/1986), como as Américas, Japão, Coreia do Sul e Filipinas.",
         "Entre as regiões A e B só muda a cor dos sinais laterais; o formato fica igual.",
         "Direção convencional: vindo do mar. Rio isolado: da foz para a nascente. Lago isolado: de norte para sul.",
         "De dia: cor, forma, tope e numeração. À noite: cor e ritmo da luz.",
-        "A NORMAM-17/DHN foi renumerada em 2023 como NORMAM-601/DHN."
+        "A NORMAM-17/DHN (norma de auxílios à navegação da Diretoria de Hidrografia e Navegação) foi renumerada em 2023 como NORMAM-601/DHN."
       ],
       "sources": [
         {
@@ -205,7 +205,7 @@
       "minutes": 10,
       "objectives": [
         "Descrever cor, forma, tope, luz e numeração dos sinais laterais da Região B",
-        "Interpretar um sinal de canal preferencial e sua luz Lp(2+1)",
+        "Interpretar um sinal de canal preferencial e sua luz Lp(2+1) (grupo composto: 2 lampejos, pausa, 1 lampejo)",
         "Conduzir mentalmente a entrada num canal balizado de dia e à noite"
       ],
       "blocks": [
@@ -249,11 +249,11 @@
             ],
             [
               "Luz",
-              "Verde, qualquer ritmo exceto Lp(2+1)",
+              "Verde, qualquer ritmo exceto Lp(2+1), o grupo 2+1 do canal preferencial",
               "Encarnada, qualquer ritmo exceto Lp(2+1)"
             ],
             [
-              "Numeração (NORMAM-17)",
+              "Numeração (NORMAM-17, norma brasileira de balizamento)",
               "Números **pares**, em branco",
               "Números **ímpares**, em branco"
             ]
@@ -282,7 +282,7 @@
           "type": "callout",
           "variant": "mundo",
           "title": "Nos EUA é o contrário",
-          "text": "A recomendação IALA R1001 e o sistema americano usam \"**even numbers on red, odd numbers on green**\": encarnado par, verde ímpar. A norma brasileira inverte (encarnado ímpar, verde par). Em material estrangeiro a regra é outra; na prova, vale a NORMAM. Como a NORMAM-601 substituiu a NORMAM-17 em 2023, confira a numeração no texto vigente antes da prova.",
+          "text": "A recomendação IALA R1001 (da associação internacional de auxílios à navegação) e o sistema americano usam \"**even numbers on red, odd numbers on green**\": encarnado par, verde ímpar. A norma brasileira inverte (encarnado ímpar, verde par). Em material estrangeiro a regra é outra; na prova, vale a NORMAM. Como a NORMAM-601 substituiu a NORMAM-17 em 2023, confira a numeração no texto vigente antes da prova.",
           "country": "US"
         },
         {
@@ -338,7 +338,7 @@
               "Deixar por boreste"
             ]
           ],
-          "caption": "Canal preferencial, Região B. A NORMAM-17 limita o período a 16 s, com o eclipse após o lampejo simples pelo menos 3 vezes maior que o eclipse após o par."
+          "caption": "Canal preferencial, Região B. A NORMAM-17 limita o período a 16 s, com o eclipse (intervalo apagado) após o lampejo simples pelo menos 3 vezes maior que o eclipse após o par."
         },
         {
           "type": "figure",
@@ -370,7 +370,7 @@
         },
         {
           "type": "p",
-          "text": "A luz tem a cor do sinal e pode ter qualquer ritmo, exceto o (2+1): Lp, Lp(2), Lp(3), Oc, Iso, R e assim por diante. A NORMAM-17 permite ainda **luzes sincronizadas** (todas piscando juntas) ou **sequenciais** (uma após a outra, \"correndo\" ao longo do canal), o que ajuda a ver o desenho do canal contra as luzes da cidade."
+          "text": "A luz tem a cor do sinal e pode ter qualquer ritmo, exceto o (2+1): Lp (lampejo), Lp(2), Lp(3), Oc (ocultação), Iso (isofásica), R (rápida) e assim por diante. A NORMAM-17 permite ainda **luzes sincronizadas** (todas piscando juntas) ou **sequenciais** (uma após a outra, \"correndo\" ao longo do canal), o que ajuda a ver o desenho do canal contra as luzes da cidade."
         },
         {
           "type": "callout",
@@ -381,8 +381,8 @@
       ],
       "keyPoints": [
         "Bombordo: verde, cilíndrica, tope cilindro, luz verde. Boreste: encarnada, cônica, tope cone, luz encarnada.",
-        "Numeração cresce no sentido da direção convencional; NORMAM-17: verde par, encarnado ímpar (o oposto da recomendação IALA e dos EUA).",
-        "Canal preferencial: sinal lateral com faixa larga da outra cor e luz Lp(2+1).",
+        "Numeração cresce no sentido da direção convencional; NORMAM-17 (norma brasileira de balizamento): verde par, encarnado ímpar (o oposto da recomendação IALA e dos EUA).",
+        "Canal preferencial: sinal lateral com faixa larga da outra cor e luz Lp(2+1) (2 lampejos, pausa, 1 lampejo).",
         "A cor predominante diz como deixar o sinal no canal principal.",
         "Verde com faixa encarnada = canal preferencial a boreste."
       ],
@@ -425,11 +425,11 @@
       "blocks": [
         {
           "type": "p",
-          "text": "O sinal cardinal não depende da direção do canal: ele se apoia na **agulha**. Ele indica o **quadrante** onde estão as águas seguras em relação a um ponto de interesse, que pode ser um perigo, o fim de um baixio, uma curva ou uma bifurcação."
+          "text": "O sinal cardinal não depende da direção do canal: ele se apoia na **agulha** (a bússola de bordo). Ele indica o **quadrante** onde estão as águas seguras em relação a um ponto de interesse, que pode ser um perigo, o fim de um baixio (banco raso), uma curva ou uma bifurcação."
         },
         {
           "type": "p",
-          "text": "Os quatro quadrantes são limitados pelas **marcações verdadeiras** NW-NE (Norte), NE-SE (Leste), SE-SW (Sul) e SW-NW (Oeste), tomadas a partir do ponto de interesse. Um cardinal **norte** fica no quadrante norte do perigo, e você deve **passar ao norte dele**. O nome do sinal é o lado seguro."
+          "text": "Os quatro quadrantes são limitados pelas **marcações verdadeiras** (direções medidas a partir do norte verdadeiro) NW-NE (Norte), NE-SE (Leste), SE-SW (Sul) e SW-NW (Oeste), tomadas a partir do ponto de interesse. Um cardinal **norte** fica no quadrante norte do perigo, e você deve **passar ao norte dele**. O nome do sinal é o lado seguro."
         },
         {
           "type": "figure",
@@ -449,7 +449,7 @@
         },
         {
           "type": "p",
-          "text": "Todo cardinal é **preto e amarelo em faixas horizontais**, em boia pilar ou charuto, e leva **dois cones pretos** no tope. Para a NORMAM-17 o tope é obrigatório nos cardinais. As pontas dos cones dizem tudo:"
+          "text": "Todo cardinal é **preto e amarelo em faixas horizontais**, em boia pilar (base larga com torre) ou charuto (haste fina), e leva **dois cones pretos** no tope. Para a NORMAM-17 (norma brasileira de balizamento) o tope é obrigatório nos cardinais. As pontas dos cones dizem tudo:"
         },
         {
           "type": "figure",
@@ -497,7 +497,7 @@
           "type": "callout",
           "variant": "mundo",
           "title": "Wineglass West",
-          "text": "O mnemônico britânico (RYA) para o tope: o Oeste parece uma **taça** (vértices juntos, cintura fina) e o Leste parece um **ovo** ou losango (bases juntas). Funciona igual no Brasil, porque os cardinais são idênticos nas regiões A e B.",
+          "text": "O mnemônico britânico (da RYA, associação britânica de vela) para o tope: o Oeste parece uma **taça** (vértices juntos, cintura fina) e o Leste parece um **ovo** ou losango (bases juntas). Funciona igual no Brasil, porque os cardinais são idênticos nas regiões A e B.",
           "country": "UK"
         },
         {
@@ -534,7 +534,7 @@
             ],
             [
               "Sul",
-              "MR(6) + LpL a cada 10 s",
+              "MR(6) + LpL (lampejo longo) a cada 10 s",
               "R(6) + LpL a cada 15 s"
             ],
             [
@@ -547,19 +547,19 @@
         },
         {
           "type": "figure",
-          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-4 -4 330 172\"><text x=\"80\" y=\"33\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">N</text><rect x=\"88\" y=\"24\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"24\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"102.8\" y=\"24\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M102.8,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"117.6\" y=\"24\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M117.6,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"132.4\" y=\"24\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M132.4,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"147.2\" y=\"24\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M147.2,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"162\" y=\"24\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M162,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"176.8\" y=\"24\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M176.8,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"191.6\" y=\"24\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M191.6,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"206.4\" y=\"24\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M206.4,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"221.2\" y=\"24\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M221.2,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"236\" y=\"24\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M236,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"250.8\" y=\"24\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M250.8,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"265.6\" y=\"24\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M265.6,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"280.4\" y=\"24\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M280.4,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"295.2\" y=\"24\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M295.2,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><text x=\"80\" y=\"63\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">E (3)</text><rect x=\"88\" y=\"54\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"54\" width=\"3.3\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"99.1\" y=\"54\" width=\"3.3\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"110.2\" y=\"54\" width=\"3.3\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,51v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"199\" y=\"54\" width=\"3.3\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"210.1\" y=\"54\" width=\"3.3\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"221.2\" y=\"54\" width=\"3.3\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M199,51v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><text x=\"80\" y=\"93\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">S (6)+LpL</text><rect x=\"88\" y=\"84\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"84\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"102.8\" y=\"84\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"117.6\" y=\"84\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"132.4\" y=\"84\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"147.2\" y=\"84\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"162\" y=\"84\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"176.8\" y=\"84\" width=\"29.6\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><text x=\"80\" y=\"123\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">W (9)</text><rect x=\"88\" y=\"114\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"114\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"102.8\" y=\"114\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"117.6\" y=\"114\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"132.4\" y=\"114\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"147.2\" y=\"114\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"162\" y=\"114\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"176.8\" y=\"114\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"191.6\" y=\"114\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"206.4\" y=\"114\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,140H310\" stroke=\"var(--fig-muted)\" fill=\"none\"/><path d=\"M88,140v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"88\" y=\"156\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">0 s</text><path d=\"M162,140v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"162\" y=\"156\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">5 s</text><path d=\"M236,140v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"236\" y=\"156\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">10 s</text><path d=\"M310,140v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"310\" y=\"156\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">15 s</text></svg>",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-4 -4 330 172\"><text x=\"80\" y=\"33\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">N</text><rect x=\"88\" y=\"24\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"24\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"102.8\" y=\"24\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M102.8,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"117.6\" y=\"24\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M117.6,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"132.4\" y=\"24\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M132.4,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"147.2\" y=\"24\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M147.2,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"162\" y=\"24\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M162,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"176.8\" y=\"24\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M176.8,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"191.6\" y=\"24\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M191.6,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"206.4\" y=\"24\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M206.4,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"221.2\" y=\"24\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M221.2,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"236\" y=\"24\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M236,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"250.8\" y=\"24\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M250.8,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"265.6\" y=\"24\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M265.6,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"280.4\" y=\"24\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M280.4,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"295.2\" y=\"24\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M295.2,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><text x=\"80\" y=\"63\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">E (3)</text><rect x=\"88\" y=\"54\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"54\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"102.8\" y=\"54\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"117.6\" y=\"54\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,51v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"236\" y=\"54\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"250.8\" y=\"54\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"265.6\" y=\"54\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M236,51v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><text x=\"80\" y=\"93\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">S (6)+LpL</text><rect x=\"88\" y=\"84\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"84\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"102.8\" y=\"84\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"117.6\" y=\"84\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"132.4\" y=\"84\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"147.2\" y=\"84\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"162\" y=\"84\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"176.8\" y=\"84\" width=\"29.6\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><text x=\"80\" y=\"123\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">W (9)</text><rect x=\"88\" y=\"114\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"114\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"102.8\" y=\"114\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"117.6\" y=\"114\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"132.4\" y=\"114\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"147.2\" y=\"114\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"162\" y=\"114\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"176.8\" y=\"114\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"191.6\" y=\"114\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"206.4\" y=\"114\" width=\"4.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,140H310\" stroke=\"var(--fig-muted)\" fill=\"none\"/><path d=\"M88,140v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"88\" y=\"156\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">0 s</text><path d=\"M162,140v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"162\" y=\"156\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">5 s</text><path d=\"M236,140v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"236\" y=\"156\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">10 s</text><path d=\"M310,140v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"310\" y=\"156\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">15 s</text></svg>",
           "caption": "Ritmos rápidos dos cardinais em 15 segundos. O sul termina com um lampejo longo.",
           "alt": "Quatro linhas do tempo de 15 segundos com lampejos brancos: norte contínuo; leste grupos de 3 a cada 10 s; sul 6 lampejos seguidos de um longo; oeste 9 lampejos."
         },
         {
           "type": "p",
-          "text": "O **lampejo longo** (pelo menos 2 s) do sul existe só para que um grupo de 6 não seja confundido com 3 ou 9 quando você perde a contagem. Por isso o sul é o único com \"+ LpL\". Quando dois cardinais iguais estão próximos, a IALA recomenda que um use R e o outro MR."
+          "text": "O **lampejo longo** (pelo menos 2 s) do sul existe só para que um grupo de 6 não seja confundido com 3 ou 9 quando você perde a contagem. Por isso o sul é o único com \"+ LpL\". Quando dois cardinais iguais estão próximos, a IALA recomenda ritmos diferentes, por exemplo R num e MR no outro."
         },
         {
           "type": "example",
           "title": "Qual o lado seguro?",
           "given": [
-            "À noite você avista uma luz branca: 9 lampejos rápidos e eclipse, período de 15 s.",
+            "À noite você avista uma luz branca: 9 lampejos rápidos e eclipse (intervalo apagado), período de 15 s.",
             "O perigo está entre você e a luz."
           ],
           "steps": [
@@ -592,7 +592,7 @@
       "keyPoints": [
         "O nome do cardinal é o lado por onde passar, em marcações verdadeiras a partir do ponto de interesse.",
         "Cores preto e amarelo em faixas; tope de dois cones pretos; as pontas apontam para o preto.",
-        "Luz branca R ou MR: N contínua, E 3, S 6 + lampejo longo, W 9 (relógio).",
+        "Luz branca R (rápida) ou MR (muito rápida): N contínua, E 3, S 6 + lampejo longo, W 9 (relógio).",
         "Períodos: E 5 s (MR) ou 10 s (R); S e W 10 s (MR) ou 15 s (R).",
         "Cardinais são iguais nas regiões A e B."
       ],
@@ -643,14 +643,14 @@
         },
         {
           "type": "p",
-          "text": "É erguido ou fundeado **sobre ou junto de um perigo de tamanho limitado** que tem **águas navegáveis em toda a volta**: uma laje isolada, um casco soçobrado. Você pode passar por qualquer lado, desde que a uma distância prudente indicada pela carta."
+          "text": "É erguido ou fundeado **sobre ou junto de um perigo de tamanho limitado** que tem **águas navegáveis em toda a volta**: uma laje (pedra rasa) isolada, um casco soçobrado (naufragado). Você pode passar por qualquer lado, desde que a uma distância prudente indicada pela carta."
         },
         {
           "type": "list",
           "items": [
             "**Cor**: preta com uma ou mais **faixas horizontais encarnadas** largas.",
             "**Formato**: opcional, sem conflitar com os laterais; prefere-se pilar ou charuto.",
-            "**Tope**: **duas esferas pretas**, uma acima da outra (obrigatório na NORMAM-17).",
+            "**Tope**: **duas esferas pretas**, uma acima da outra (obrigatório na NORMAM-17, norma brasileira de balizamento).",
             "**Luz**: branca, **grupo de 2 lampejos**, Lp(2), com período de 5 ou 10 s."
           ]
         },
@@ -677,7 +677,7 @@
           "type": "list",
           "items": [
             "**Cor**: **listras verticais** encarnadas e brancas.",
-            "**Formato**: esférica; ou pilar ou charuto com tope esférico.",
+            "**Formato**: esférica; ou pilar ou charuto com tope esférico (a NORMAM-17 admite também a cilíndrica).",
             "**Tope**: uma **esfera encarnada**.",
             "**Luz**: branca, **isofásica**, **de ocultação**, **lampejo longo a cada 10 s** ou **Morse \"A\"** (· —)."
           ]
@@ -695,7 +695,7 @@
         },
         {
           "type": "figure",
-          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-4 -4 330 192\"><text x=\"80\" y=\"33\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Perigo  Lp(2)</text><rect x=\"88\" y=\"24\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"24\" width=\"5.6\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"110.2\" y=\"24\" width=\"5.6\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"199\" y=\"24\" width=\"5.6\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"221.2\" y=\"24\" width=\"5.6\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M199,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><text x=\"80\" y=\"61\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Iso 4s</text><rect x=\"88\" y=\"52\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"52\" width=\"22.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,49v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"132.4\" y=\"52\" width=\"22.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M132.4,49v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"176.8\" y=\"52\" width=\"22.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M176.8,49v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"221.2\" y=\"52\" width=\"22.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M221.2,49v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"265.6\" y=\"52\" width=\"22.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M265.6,49v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><text x=\"80\" y=\"89\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Oc 5s</text><rect x=\"88\" y=\"80\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"80\" width=\"44.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,77v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"143.5\" y=\"80\" width=\"44.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M143.5,77v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"199\" y=\"80\" width=\"44.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M199,77v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"254.5\" y=\"80\" width=\"44.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M254.5,77v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><text x=\"80\" y=\"117\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">LpL 10s</text><rect x=\"88\" y=\"108\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"108\" width=\"22.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,105v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"199\" y=\"108\" width=\"22.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M199,105v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><text x=\"80\" y=\"145\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Mo(A) 8s</text><rect x=\"88\" y=\"136\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"136\" width=\"6.9\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"101.9\" y=\"136\" width=\"20.8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,133v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"199\" y=\"136\" width=\"6.9\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"212.9\" y=\"136\" width=\"20.8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M199,133v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M88,160H310\" stroke=\"var(--fig-muted)\" fill=\"none\"/><path d=\"M88,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"88\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">0 s</text><path d=\"M143.5,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"143.5\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">5 s</text><path d=\"M199,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"199\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">10 s</text><path d=\"M254.5,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"254.5\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">15 s</text><path d=\"M310,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"310\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">20 s</text></svg>",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-4 -4 330 192\"><text x=\"80\" y=\"33\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Perigo  Lp(2)</text><rect x=\"88\" y=\"24\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"24\" width=\"5.6\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"110.2\" y=\"24\" width=\"5.6\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"199\" y=\"24\" width=\"5.6\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"221.2\" y=\"24\" width=\"5.6\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M199,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><text x=\"80\" y=\"61\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Iso 4s</text><rect x=\"88\" y=\"52\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"52\" width=\"22.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,49v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"132.4\" y=\"52\" width=\"22.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M132.4,49v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"176.8\" y=\"52\" width=\"22.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M176.8,49v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"221.2\" y=\"52\" width=\"22.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M221.2,49v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"265.6\" y=\"52\" width=\"22.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M265.6,49v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><text x=\"80\" y=\"89\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Oc 5s</text><rect x=\"88\" y=\"80\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"80\" width=\"44.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,77v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"143.5\" y=\"80\" width=\"44.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M143.5,77v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"199\" y=\"80\" width=\"44.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M199,77v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"254.5\" y=\"80\" width=\"44.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M254.5,77v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><text x=\"80\" y=\"117\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">LpL 10s</text><rect x=\"88\" y=\"108\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"108\" width=\"22.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,105v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"199\" y=\"108\" width=\"22.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M199,105v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><text x=\"80\" y=\"145\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Mo(A) 10s</text><rect x=\"88\" y=\"136\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"136\" width=\"6.9\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"101.9\" y=\"136\" width=\"20.8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,133v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"199\" y=\"136\" width=\"6.9\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"212.9\" y=\"136\" width=\"20.8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M199,133v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M88,160H310\" stroke=\"var(--fig-muted)\" fill=\"none\"/><path d=\"M88,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"88\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">0 s</text><path d=\"M143.5,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"143.5\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">5 s</text><path d=\"M199,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"199\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">10 s</text><path d=\"M254.5,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"254.5\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">15 s</text><path d=\"M310,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"310\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">20 s</text></svg>",
           "caption": "Luzes brancas que não são de cardinal: Lp(2) do perigo isolado e os quatro ritmos possíveis das águas seguras.",
           "alt": "Linhas do tempo de 20 s: Lp(2) com dois lampejos curtos por período; isofásica com luz e escuro iguais; ocultação com luz longa e eclipse curto; lampejo longo a cada 10 s; Morse A, ponto e traço."
         },
@@ -707,7 +707,7 @@
           ],
           "rows": [
             [
-              "R ou MR (contínua ou em grupos 3, 6+LpL, 9)",
+              "R (rápida) ou MR (muito rápida), contínua ou em grupos 3, 6+LpL, 9",
               "Cardinal"
             ],
             [
@@ -715,7 +715,7 @@
               "Perigo isolado"
             ],
             [
-              "Iso, Oc, LpL 10s ou Mo(A)",
+              "Iso (isofásica), Oc (ocultação), LpL (lampejo longo) 10s ou Mo(A) (Morse A)",
               "Águas seguras"
             ]
           ],
@@ -746,7 +746,7 @@
         },
         {
           "type": "p",
-          "text": "Pela NORMAM-17 a luz amarela pode ter: grupo de ocultações; lampejo simples (exceto LpL a cada 10 s); grupo de 4, 5 ou, excepcionalmente, 6 lampejos; grupo composto; ou Morse, exceto as letras \"A\" e \"U\". As boias ODAS usam **Lp(5)A 20s**. Isso evita que, em visibilidade ruim, o amarelo seja tomado por branco de um cardinal ou de águas seguras."
+          "text": "Pela NORMAM-17 a luz amarela pode ter: grupo de ocultações; lampejo simples (exceto LpL a cada 10 s); grupo de 4, 5 ou, excepcionalmente, 6 lampejos; grupo composto; ou Morse, exceto as letras \"A\" e \"U\". As boias ODAS usam **Lp(5)A 20s** (grupo de 5 lampejos amarelos a cada 20 s). Isso evita que, em visibilidade ruim, o amarelo seja tomado por branco de um cardinal ou de águas seguras."
         },
         {
           "type": "callout",
@@ -756,7 +756,7 @@
         },
         {
           "type": "p",
-          "text": "Na carta, as cores de um sinal aparecem como letras sob o símbolo, começando pela mais escura: **PEP** (preto-encarnado-preto) para o perigo isolado, **EB** para águas seguras, **A** para o especial. Essa leitura ajuda a reconhecer o sinal antes de vê-lo, no planejamento da derrota."
+          "text": "Na carta, as cores de um sinal aparecem como letras sob o símbolo: faixas horizontais de cima para baixo, como **PEP** (preto-encarnado-preto) para o perigo isolado; listras verticais começando pela cor mais escura, como **EB** (encarnado-branco) para águas seguras; **A** (amarelo) para o especial (Carta 12000, o dicionário de símbolos da carta náutica; Q4 e Q5). Essa leitura ajuda a reconhecer o sinal antes de vê-lo, no planejamento da derrota (caminho planejado na carta)."
         },
         {
           "type": "callout",
@@ -766,10 +766,10 @@
         }
       ],
       "keyPoints": [
-        "Perigo isolado: preto com faixa(s) encarnada(s) horizontais, duas esferas pretas, luz branca Lp(2).",
-        "Águas seguras: listras verticais encarnadas e brancas, uma esfera encarnada, luz branca Iso, Oc, LpL 10s ou Mo(A).",
+        "Perigo isolado: preto com faixa(s) encarnada(s) horizontais, duas esferas pretas, luz branca Lp(2) (grupo de 2 lampejos).",
+        "Águas seguras: listras verticais encarnadas e brancas, uma esfera encarnada, luz branca Iso (isofásica), Oc (ocultação), LpL (lampejo longo) 10s ou Mo(A) (Morse A).",
         "Especial: amarelo, \"X\" amarelo, luz amarela com ritmo que não seja de luz branca.",
-        "Boia ODAS: Lp(5)A 20s.",
+        "Boia ODAS (de coleta de dados oceânicos): Lp(5)A 20s (5 lampejos amarelos a cada 20 s).",
         "Luz branca em boia só aparece em cardinal, perigo isolado ou águas seguras."
       ],
       "sources": [
@@ -799,8 +799,8 @@
       "minutes": 8,
       "objectives": [
         "Explicar como um novo perigo é balizado no Brasil",
-        "Reconhecer a marca de naufrágio de emergência da IALA",
-        "Distinguir Racon e AIS AtoN real, sintético e virtual"
+        "Reconhecer a marca de naufrágio de emergência da IALA (associação internacional de auxílios à navegação)",
+        "Distinguir Racon (respondedor radar) e AIS AtoN (auxílio à navegação transmitido pelo sistema de identificação automática) real, sintético e virtual"
       ],
       "blocks": [
         {
@@ -818,7 +818,7 @@
             "Usa os sinais normais do sistema: **cardinais** ou **laterais** (ou perigo isolado).",
             "**Pelo menos um** dos sinais é **duplicado**, e o duplicado é **idêntico** ao original em tudo.",
             "Toda luz usada para novo perigo é **rápida (R) ou muito rápida (MR)**.",
-            "Pode ser usado um **Racon** transmitindo a letra **\"D\"** (— · ·) em Morse, com comprimento de **1 milha** na tela do radar."
+            "Pode ser usado um **Racon** (respondedor radar) transmitindo a letra **\"D\"** (— · ·) em Morse, com comprimento de **1 milha** na tela do radar."
           ]
         },
         {
@@ -837,7 +837,7 @@
         },
         {
           "type": "p",
-          "text": "Desde 2006 a IALA tem uma marca própria para naufrágios recentes, hoje incorporada ao sistema (R1001, ed. 2022) com o nome de **Emergency Wreck Mark**. Ela é usada em todo o mundo nas duas regiões:"
+          "text": "Desde 2006 a IALA (associação internacional de auxílios à navegação) tem uma marca própria para naufrágios recentes, hoje incorporada ao sistema (recomendação R1001, ed. 2022) com o nome de **Emergency Wreck Mark** (marca de naufrágio de emergência). Ela é usada em todo o mundo nas duas regiões:"
         },
         {
           "type": "list",
@@ -845,8 +845,8 @@
             "**Cor**: listras **verticais azuis e amarelas**, em número igual (mínimo 4, máximo 8).",
             "**Formato**: pilar ou charuto.",
             "**Tope**: uma **cruz amarela vertical** (\"+\"), de preferência tridimensional.",
-            "**Luz**: **alternada azul e amarela**: 1 s de azul e 1 s de amarelo, com eclipse de 0,5 s.",
-            "**Complementos**: Racon \"D\" e AIS AtoN."
+            "**Luz**: **alternada azul e amarela**: 1 s de azul e 1 s de amarelo, com eclipse (intervalo apagado) de 0,5 s.",
+            "**Complementos**: Racon \"D\" e AIS AtoN (sinal transmitido pelo sistema de identificação automática)."
           ]
         },
         {
@@ -859,7 +859,7 @@
           "type": "callout",
           "variant": "atencao",
           "title": "O que vale na prova",
-          "text": "A NORMAM-17 (4ª rev.) descreve o novo perigo pela **duplicação** de sinais, luzes **R/MR** e Racon **D**; ela não descreve a marca azul e amarela. Se a questão falar em \"boia azul e amarela com cruz\", ela se refere à marca de naufrágio de emergência da IALA. Confira se a NORMAM-601 já a incorporou."
+          "text": "A NORMAM-17 (4ª rev.; norma brasileira de balizamento) descreve o novo perigo pela **duplicação** de sinais, luzes **R/MR** (rápidas ou muito rápidas) e Racon **D**; ela não descreve a marca azul e amarela. Se a questão falar em \"boia azul e amarela com cruz\", ela se refere à marca de naufrágio de emergência da IALA. Confira se a NORMAM-601 (a nova numeração da NORMAM-17) já a incorporou."
         },
         {
           "type": "callout",
@@ -884,7 +884,7 @@
         },
         {
           "type": "p",
-          "text": "O **AIS AtoN** transmite pelo AIS (VHF marítimo) o nome, o tipo, a posição e o estado de um auxílio. A NORMAM-17 (item 0219) define três formas:"
+          "text": "O **AIS AtoN** transmite pelo AIS, o sistema de identificação automática (via rádio VHF marítimo), o nome, o tipo, a posição e o estado de um auxílio. A NORMAM-17 (item 0219) define três formas:"
         },
         {
           "type": "table",
@@ -914,21 +914,21 @@
         },
         {
           "type": "p",
-          "text": "O AIS AtoN **virtual** é útil para marcar um perigo provisoriamente, até que uma boia real seja instalada. Ele aparece no ECDIS, no plotter ou no radar com AIS, mas **não aparece a olho nu**: quem navega só com a vista não o vê."
+          "text": "O AIS AtoN **virtual** é útil para marcar um perigo provisoriamente, até que uma boia real seja instalada. Ele aparece no ECDIS (sistema de carta eletrônica dos navios), no plotter (tela de carta eletrônica) ou no radar com AIS, mas **não aparece a olho nu**: quem navega só com a vista não o vê."
         },
         {
           "type": "callout",
           "variant": "dica",
           "title": "Marcas móveis",
-          "text": "A IALA criou ainda o **MAtoN**, um sinal especial amarelo preso a um objeto à deriva ou móvel (por exemplo, um equipamento rebocado), com luz própria de lampejos cintilantes. É raro e não costuma cair na prova."
+          "text": "A IALA criou ainda o **MAtoN** (auxílio à navegação móvel, do inglês *Mobile Aid to Navigation*), um sinal especial amarelo preso a um objeto à deriva ou móvel (por exemplo, um equipamento rebocado), com luz própria de lampejos cintilantes. É raro e não costuma cair na prova."
         }
       ],
       "keyPoints": [
         "Novo perigo: balizado com sinais do sistema, pelo menos um duplicado e idêntico.",
-        "Luz de novo perigo: R ou MR. Racon \"D\" (— · ·) com 1 milha na tela.",
+        "Luz de novo perigo: R (rápida) ou MR (muito rápida). Racon \"D\" (— · ·) com 1 milha na tela.",
         "Marca de naufrágio de emergência (IALA): listras verticais azuis e amarelas, cruz amarela, luz alternada azul e amarela.",
         "Racon responde ao radar com uma letra Morse.",
-        "AIS AtoN pode ser real, sintético ou virtual; o virtual não existe fisicamente."
+        "AIS AtoN (auxílio transmitido pelo sistema de identificação automática) pode ser real, sintético ou virtual; o virtual não existe fisicamente."
       ],
       "sources": [
         {
@@ -967,7 +967,7 @@
         },
         {
           "type": "p",
-          "text": "A regra que separa as três famílias é a duração total de luz comparada com a de escuro, dentro do período (Carta 12000, P10):"
+          "text": "A regra que separa as três famílias é a duração total de luz comparada com a de escuro, dentro do período (Carta 12000, o dicionário de símbolos da carta náutica; P10):"
         },
         {
           "type": "list",
@@ -979,7 +979,7 @@
         },
         {
           "type": "figure",
-          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-4 -4 330 192\"><text x=\"80\" y=\"33\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">F</text><rect x=\"88\" y=\"24\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"24\" width=\"222\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><text x=\"80\" y=\"61\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Oc 6s</text><rect x=\"88\" y=\"52\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"52\" width=\"92.5\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,49v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"199\" y=\"52\" width=\"92.5\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M199,49v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><text x=\"80\" y=\"89\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Oc(2) 8s</text><rect x=\"88\" y=\"80\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"80\" width=\"27.8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"134.3\" y=\"80\" width=\"74\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,77v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"236\" y=\"80\" width=\"27.8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"282.3\" y=\"80\" width=\"27.8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M236,77v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><text x=\"80\" y=\"117\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Iso 4s</text><rect x=\"88\" y=\"108\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"108\" width=\"37\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,105v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"162\" y=\"108\" width=\"37\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M162,105v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"236\" y=\"108\" width=\"37\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M236,105v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><text x=\"80\" y=\"145\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Lp 5s</text><rect x=\"88\" y=\"136\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"136\" width=\"11.1\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,133v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"180.5\" y=\"136\" width=\"11.1\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M180.5,133v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M88,160H310\" stroke=\"var(--fig-muted)\" fill=\"none\"/><path d=\"M88,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"88\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">0 s</text><path d=\"M125,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"125\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">2 s</text><path d=\"M162,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"162\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">4 s</text><path d=\"M199,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"199\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">6 s</text><path d=\"M236,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"236\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">8 s</text><path d=\"M273,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"273\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">10 s</text><path d=\"M310,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"310\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">12 s</text></svg>",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-4 -4 330 192\"><text x=\"80\" y=\"33\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">F</text><rect x=\"88\" y=\"24\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"24\" width=\"222\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><text x=\"80\" y=\"61\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Oc 6s</text><rect x=\"88\" y=\"52\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"52\" width=\"92.5\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,49v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"199\" y=\"52\" width=\"92.5\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M199,49v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><text x=\"80\" y=\"89\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Oc(2) 8s</text><rect x=\"88\" y=\"80\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"80\" width=\"27.8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"134.3\" y=\"80\" width=\"83.2\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,77v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"236\" y=\"80\" width=\"27.8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"282.3\" y=\"80\" width=\"27.8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M236,77v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><text x=\"80\" y=\"117\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Iso 4s</text><rect x=\"88\" y=\"108\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"108\" width=\"37\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,105v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"162\" y=\"108\" width=\"37\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M162,105v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"236\" y=\"108\" width=\"37\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M236,105v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><text x=\"80\" y=\"145\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Lp 5s</text><rect x=\"88\" y=\"136\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"136\" width=\"11.1\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,133v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"180.5\" y=\"136\" width=\"11.1\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M180.5,133v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M88,160H310\" stroke=\"var(--fig-muted)\" fill=\"none\"/><path d=\"M88,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"88\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">0 s</text><path d=\"M125,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"125\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">2 s</text><path d=\"M162,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"162\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">4 s</text><path d=\"M199,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"199\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">6 s</text><path d=\"M236,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"236\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">8 s</text><path d=\"M273,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"273\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">10 s</text><path d=\"M310,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"310\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">12 s</text></svg>",
           "caption": "Fixa, ocultação simples e em grupo, isofásica e lampejo simples ao longo de 12 s.",
           "alt": "Linhas do tempo: fixa acesa o tempo todo; Oc 6s com eclipse curto; Oc(2) com dois eclipses curtos; Iso 4s com luz e escuro iguais; Lp 5s com lampejo curto."
         },
@@ -1047,13 +1047,13 @@
               "Alternada: muda de cor (branca e encarnada)"
             ]
           ],
-          "caption": "Abreviaturas da Carta 12000 (INT 1), seção P10."
+          "caption": "Abreviaturas da Carta 12000 (INT 1, o padrão internacional de símbolos), seção P10. A coluna internacional vem do inglês."
         },
         {
           "type": "figure",
-          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-4 -4 330 192\"><text x=\"80\" y=\"33\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Lp(3) 10s</text><rect x=\"88\" y=\"24\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"24\" width=\"7.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"110.2\" y=\"24\" width=\"7.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"132.4\" y=\"24\" width=\"7.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"236\" y=\"24\" width=\"7.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"258.2\" y=\"24\" width=\"7.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"280.4\" y=\"24\" width=\"7.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M236,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><text x=\"80\" y=\"61\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Lp(2+1) 12s</text><rect x=\"88\" y=\"52\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"52\" width=\"7.4\" height=\"12\" fill=\"var(--fig-red)\"/><rect x=\"110.2\" y=\"52\" width=\"7.4\" height=\"12\" fill=\"var(--fig-red)\"/><rect x=\"162\" y=\"52\" width=\"7.4\" height=\"12\" fill=\"var(--fig-red)\"/><text x=\"80\" y=\"89\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">LpL 10s</text><rect x=\"88\" y=\"80\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"80\" width=\"29.6\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,77v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"236\" y=\"80\" width=\"29.6\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M236,77v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><text x=\"80\" y=\"117\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Mo(U) 15s</text><rect x=\"88\" y=\"108\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"108\" width=\"7.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"105.8\" y=\"108\" width=\"7.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"123.5\" y=\"108\" width=\"23.7\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><text x=\"80\" y=\"145\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">FLp</text><rect x=\"88\" y=\"136\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"136\" width=\"74\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,133v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"162\" y=\"136\" width=\"74\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M162,133v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"236\" y=\"136\" width=\"74\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M236,133v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M88,160H310\" stroke=\"var(--fig-muted)\" fill=\"none\"/><path d=\"M88,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"88\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">0 s</text><path d=\"M162,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"162\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">5 s</text><path d=\"M236,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"236\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">10 s</text><path d=\"M310,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"310\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">15 s</text></svg>",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-4 -4 330 192\"><text x=\"80\" y=\"33\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Lp(3) 10s</text><rect x=\"88\" y=\"24\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"24\" width=\"7.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"117.6\" y=\"24\" width=\"7.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"147.2\" y=\"24\" width=\"7.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"236\" y=\"24\" width=\"7.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"265.6\" y=\"24\" width=\"7.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"295.2\" y=\"24\" width=\"7.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M236,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><text x=\"80\" y=\"61\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Lp(2+1) 12s</text><rect x=\"88\" y=\"52\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"52\" width=\"7.4\" height=\"12\" fill=\"var(--fig-red)\"/><rect x=\"110.2\" y=\"52\" width=\"7.4\" height=\"12\" fill=\"var(--fig-red)\"/><rect x=\"147.2\" y=\"52\" width=\"7.4\" height=\"12\" fill=\"var(--fig-red)\"/><rect x=\"265.6\" y=\"52\" width=\"7.4\" height=\"12\" fill=\"var(--fig-red)\"/><rect x=\"287.8\" y=\"52\" width=\"7.4\" height=\"12\" fill=\"var(--fig-red)\"/><text x=\"80\" y=\"89\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">LpL 10s</text><rect x=\"88\" y=\"80\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"80\" width=\"29.6\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,77v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"236\" y=\"80\" width=\"29.6\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M236,77v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><text x=\"80\" y=\"117\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Mo(U) 15s</text><rect x=\"88\" y=\"108\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"108\" width=\"7.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"105.8\" y=\"108\" width=\"7.4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"123.5\" y=\"108\" width=\"23.7\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><text x=\"80\" y=\"145\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">FLp</text><rect x=\"88\" y=\"136\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"136\" width=\"74\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,133v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"162\" y=\"136\" width=\"74\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M162,133v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"236\" y=\"136\" width=\"74\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M236,133v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"88\" y=\"131\" width=\"7.4\" height=\"22\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"162\" y=\"131\" width=\"7.4\" height=\"22\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"236\" y=\"131\" width=\"7.4\" height=\"22\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,160H310\" stroke=\"var(--fig-muted)\" fill=\"none\"/><path d=\"M88,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"88\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">0 s</text><path d=\"M162,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"162\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">5 s</text><path d=\"M236,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"236\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">10 s</text><path d=\"M310,160v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"310\" y=\"176\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">15 s</text></svg>",
           "caption": "Grupo de lampejos, grupo composto (2+1), lampejo longo, Morse e fixa e de lampejos.",
-          "alt": "Linhas do tempo de 15 s: Lp(3) com três lampejos por período; Lp(2+1) encarnada com dois lampejos, pausa e um lampejo; LpL com lampejo de 2 s; Mo(U) ponto ponto traço; FLp contínua."
+          "alt": "Linhas do tempo de 15 s: Lp(3) com três lampejos por período; Lp(2+1) encarnada com dois lampejos, pausa e um lampejo; LpL com lampejo de 2 s; Mo(U) ponto ponto traço; FLp com luz fixa e lampejos mais fortes (barras altas)."
         },
         {
           "type": "h",
@@ -1061,13 +1061,13 @@
         },
         {
           "type": "p",
-          "text": "As luzes **R**, **MR** e **UR** são lampejos tão frequentes que se contam por minuto, não por período. Podem ser **contínuas** (piscam sem parar) ou **em grupo**, como R(3) num cardinal leste. A Carta 12000 registra a \"rápida interrompida\" da INT 1 como **não adotada no Brasil**."
+          "text": "As luzes **R** (rápida), **MR** (muito rápida) e **UR** (ultrarrápida) são lampejos tão frequentes que se contam por minuto, não por período. Podem ser **contínuas** (piscam sem parar) ou **em grupo**, como R(3) num cardinal leste. A Carta 12000 registra a \"rápida interrompida\" da INT 1 como **não adotada no Brasil**."
         },
         {
           "type": "figure",
           "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 164\"><text x=\"80\" y=\"33\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">R</text><rect x=\"88\" y=\"24\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"24\" width=\"13.3\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"132.4\" y=\"24\" width=\"13.3\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M132.4,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"176.8\" y=\"24\" width=\"13.3\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M176.8,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"221.2\" y=\"24\" width=\"13.3\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M221.2,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"265.6\" y=\"24\" width=\"13.3\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M265.6,21v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><text x=\"80\" y=\"63\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">MR</text><rect x=\"88\" y=\"54\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"54\" width=\"8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,51v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"110.2\" y=\"54\" width=\"8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M110.2,51v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"132.4\" y=\"54\" width=\"8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M132.4,51v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"154.6\" y=\"54\" width=\"8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M154.6,51v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"176.8\" y=\"54\" width=\"8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M176.8,51v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"199\" y=\"54\" width=\"8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M199,51v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"221.2\" y=\"54\" width=\"8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M221.2,51v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"243.4\" y=\"54\" width=\"8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M243.4,51v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"265.6\" y=\"54\" width=\"8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M265.6,51v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"287.8\" y=\"54\" width=\"8\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M287.8,51v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><text x=\"80\" y=\"93\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">UR</text><rect x=\"88\" y=\"84\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M88,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"99.1\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M99.1,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"110.2\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M110.2,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"121.3\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M121.3,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"132.4\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M132.4,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"143.5\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M143.5,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"154.6\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M154.6,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"165.7\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M165.7,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"176.8\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M176.8,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"187.9\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M187.9,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"199\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M199,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"210.1\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M210.1,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"221.2\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M221.2,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"232.3\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M232.3,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"243.4\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M243.4,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"254.5\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M254.5,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"265.6\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M265.6,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"276.7\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M276.7,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"287.8\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M287.8,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"298.9\" y=\"84\" width=\"4\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M298.9,81v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><text x=\"80\" y=\"123\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\">Alt.BE</text><rect x=\"88\" y=\"114\" width=\"222\" height=\"12\" fill=\"var(--fig-line)\"/><rect x=\"88\" y=\"114\" width=\"35.5\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"132.4\" y=\"114\" width=\"35.5\" height=\"12\" fill=\"var(--fig-red)\"/><path d=\"M88,111v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"176.8\" y=\"114\" width=\"35.5\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><rect x=\"221.2\" y=\"114\" width=\"35.5\" height=\"12\" fill=\"var(--fig-red)\"/><path d=\"M176.8,111v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"265.6\" y=\"114\" width=\"35.5\" height=\"12\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"0.8\"/><path d=\"M265.6,111v18\" stroke=\"var(--fig-muted)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M88,140H310\" stroke=\"var(--fig-muted)\" fill=\"none\"/><path d=\"M88,140v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"88\" y=\"156\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">0 s</text><path d=\"M132.4,140v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"132.4\" y=\"156\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">1 s</text><path d=\"M176.8,140v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"176.8\" y=\"156\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">2 s</text><path d=\"M221.2,140v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"221.2\" y=\"156\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">3 s</text><path d=\"M265.6,140v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"265.6\" y=\"156\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">4 s</text><path d=\"M310,140v4\" stroke=\"var(--fig-muted)\" fill=\"none\"/><text x=\"310\" y=\"156\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">5 s</text></svg>",
-          "caption": "Rápida, muito rápida e ultrarrápida contínuas, grupo R(3) e alternada branca e encarnada.",
-          "alt": "Linhas do tempo de 10 s: R com um lampejo por segundo; MR com dois por segundo; UR com quatro por segundo; R(3) com três lampejos e eclipse; Alt.BE alternando branco e encarnado."
+          "caption": "Rápida, muito rápida e ultrarrápida contínuas e alternada branca e encarnada, ao longo de 5 s.",
+          "alt": "Linhas do tempo de 5 s: R com um lampejo por segundo; MR com dois por segundo; UR com quatro por segundo; Alt.BE alternando branco e encarnado."
         },
         {
           "type": "h",
@@ -1138,7 +1138,7 @@
           "type": "example",
           "title": "Decifrando \"Lp(2)V.6s 8m 4M\"",
           "given": [
-            "Legenda ao lado de uma boia numa carta da DHN."
+            "Legenda ao lado de uma boia numa carta da DHN (Diretoria de Hidrografia e Navegação)."
           ],
           "steps": [
             "Lp(2): grupo de dois lampejos.",
@@ -1159,7 +1159,7 @@
           "type": "callout",
           "variant": "mundo",
           "title": "Inglês na carta estrangeira",
-          "text": "Cartas do Almirantado e da NOAA usam a coluna internacional: Fl(3)G 10s, Q(6)+LFl 15s, Iso R 4s. Basta trocar Fl por Lp, Q por R, VQ por MR, G por V, R por E e Y por A.",
+          "text": "Cartas do Almirantado britânico e da NOAA (agência oceânica e atmosférica dos EUA) usam a coluna internacional: Fl(3)G 10s, Q(6)+LFl 15s, Iso R 4s. Basta trocar Fl por Lp, Q por R, VQ por MR, G por V, R por E e Y por A.",
           "country": "INT"
         },
         {
@@ -1169,10 +1169,10 @@
         }
       ],
       "keyPoints": [
-        "Oc: luz maior que eclipse. Iso: iguais. Lp: luz menor que eclipse.",
-        "R: 50 a 79 por minuto; MR: 80 a 159; UR: 160 ou mais.",
+        "Oc (ocultação): luz maior que eclipse (intervalo apagado). Iso (isofásica): iguais. Lp (lampejo): luz menor que eclipse.",
+        "R (rápida): 50 a 79 por minuto; MR (muito rápida): 80 a 159; UR (ultrarrápida): 160 ou mais.",
         "LpL: lampejo de 2 s ou mais.",
-        "Cores: B, E, V, A, Az; o branco é omitido nas legendas comuns.",
+        "Cores: B (branca), E (encarnada), V (verde), A (amarela), Az (azul); o branco é omitido nas legendas comuns.",
         "Ordem da legenda: característica, cor, período, altitude, alcance."
       ],
       "sources": [
@@ -1208,13 +1208,13 @@
       "blocks": [
         {
           "type": "p",
-          "text": "O sistema IALA de boias convive com auxílios maiores, que têm regras próprias e aparecem na **Lista de Faróis** da DHN. Para a prova, saiba o que cada um é e como se usa."
+          "text": "O sistema IALA (da associação internacional de auxílios à navegação) de boias convive com auxílios maiores, que têm regras próprias e aparecem na **Lista de Faróis** da DHN (Diretoria de Hidrografia e Navegação). Para a prova, saiba o que cada um é e como se usa."
         },
         {
           "type": "table",
           "head": [
             "Auxílio",
-            "Definição (NORMAM-17)"
+            "Definição (NORMAM-17, norma brasileira de balizamento)"
           ],
           "rows": [
             [
@@ -1227,7 +1227,7 @@
             ],
             [
               "Barca-farol (BF)",
-              "Plataforma flutuante fundeada com luz de alcance superior a 10 milhas"
+              "Plataforma flutuante fundeada (ancorada) com luz de alcance superior a 10 milhas"
             ],
             [
               "Baliza (Bz)",
@@ -1239,14 +1239,14 @@
             ],
             [
               "Boia articulada (BA)",
-              "Estrutura tubular presa à poita por articulação \"Cardan\""
+              "Estrutura tubular presa à poita (bloco pesado no fundo) por articulação \"Cardan\""
             ]
           ],
           "caption": "Tipos de sinais náuticos (NORMAM-17, cap. 2)."
         },
         {
           "type": "p",
-          "text": "Os faróis com pessoal permanente são os **faróis guarnecidos**, marcados com \"G\" na Lista de Faróis. Nas balizas fixas, como dito na lição 1, só o **tope** tem significado de sistema IALA; a cor da estrutura do farol serve para reconhecê-lo de dia e não segue o código das boias."
+          "text": "Os faróis com pessoal permanente são os **faróis guarnecidos**, marcados com \"G\" na Lista de Faróis. Nas balizas fixas, como dito na lição 1, o **tope** é o principal elemento de identificação; a cor da estrutura do farol serve para reconhecê-lo de dia e não segue o código das boias."
         },
         {
           "type": "h",
@@ -1284,7 +1284,7 @@
         },
         {
           "type": "p",
-          "text": "Uma **luz de setor** estreita pode substituir o alinhamento, materializando o rumo com um único sinal. Alinhamentos também servem para verificar o **desvio da agulha** (assunto do módulo de agulhas)."
+          "text": "Uma **luz de setor** estreita pode substituir o alinhamento, materializando o rumo com um único sinal. Alinhamentos também servem para verificar o **desvio da agulha** (erro da bússola causado pelo próprio barco) (assunto do módulo de agulhas)."
         },
         {
           "type": "h",
@@ -1294,10 +1294,10 @@
           "type": "list",
           "items": [
             "**Racon**: respondedor radar que desenha uma letra Morse na tela (lição 5).",
-            "**AIS AtoN**: real, sintético ou virtual (lição 5).",
+            "**AIS AtoN** (auxílio transmitido pelo sistema de identificação automática): real, sintético ou virtual (lição 5).",
             "**Refletor radar**: aumenta o eco do sinal; nas boias normalmente não é cartografado.",
             "**Material retrorrefletivo**: faixas que brilham ao receber o farolete do barco. Segundo a Carta 12000, pela recomendação da IALA as faixas **pretas aparecem azuis** sob o projetor. A carta normalmente não o indica.",
-            "**Radiofarol**: praticamente desativado; desde 2002 navios novos nem precisam de radiogoniômetro."
+            "**Radiofarol**: praticamente desativado; desde 2002 navios novos nem precisam de radiogoniômetro (rádio que indica a direção de uma estação)."
           ]
         },
         {
@@ -1354,7 +1354,7 @@
           "type": "callout",
           "variant": "atencao",
           "title": "Não misture com o RIPEAM",
-          "text": "O sino de uma boia não é o sino de um navio fundeado. Sinais de cerração de **auxílios** estão na carta e na Lista de Faróis; sinais de **embarcações** em visibilidade restrita estão no RIPEAM (Regra 35)."
+          "text": "O sino de uma boia não é o sino de um navio fundeado. Sinais de cerração de **auxílios** estão na carta e na Lista de Faróis; sinais de **embarcações** em visibilidade restrita estão no RIPEAM, o regulamento para evitar abalroamentos no mar (Regra 35)."
         },
         {
           "type": "callout",
@@ -1366,7 +1366,7 @@
       "keyPoints": [
         "Farol: alcance maior que 10 M; farolete: até 10 M; baliza é fixa e cega, com tope obrigatório.",
         "Luz de setor: setores de cores diferentes; limites dados como marcações do mar para a luz.",
-        "Alinhamento: duas marcas, anterior baixa e posterior alta; enfiadas = no eixo.",
+        "Alinhamento: duas marcas, anterior baixa e posterior alta; enfiadas (uma atrás da outra) = no eixo.",
         "Sinais de cerração: explosivo, diafone, sirene, buzina, sino, apito, gongo.",
         "Lista de Faróis + Avisos aos Navegantes trazem as características atualizadas."
       ],
@@ -1409,7 +1409,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "O Decreto 92.267/1986 permite, em **águas interiores**, complementar o sistema IALA com outros sinais, desde que autorizados pela DHN. A NORMAM-17 chama isso de **sinalização náutica complementar**: placas (painéis) em balizas nas margens de rios, lagos e lagoas, e regras para pontes, cais e outras obras."
+          "text": "O Decreto 92.267/1986 permite, em **águas interiores**, complementar o sistema IALA (da associação internacional de auxílios à navegação) com outros sinais, desde que autorizados pela DHN (Diretoria de Hidrografia e Navegação). A NORMAM-17 (norma brasileira de balizamento) chama isso de **sinalização náutica complementar**: placas (painéis) em balizas nas margens de rios, lagos e lagoas, e regras para pontes, cais e outras obras."
         },
         {
           "type": "h",
@@ -1433,7 +1433,7 @@
             "Navegar no meio do rio (seta entre as faixas).",
             "Tráfego intenso entre as margens (cruz).",
             "Alinhamento (painéis em pares com faixa central).",
-            "Quilometragem (\"KM\" e número); redução de velocidade (\"R\"); fundeio proibido (âncora cortada); altura máxima de passagem (triângulo e metros).",
+            "Quilometragem (\"KM\", de quilômetro, e número); redução de velocidade (\"R\"); fundeio proibido (âncora cortada); altura máxima de passagem (triângulo e metros).",
             "Bifurcação de canal (\"Y\" amarelo em painel preto) e perigo (dois \"+\" brancos em círculos pretos)."
           ]
         },
@@ -1488,8 +1488,8 @@
           "items": [
             "Vãos **não navegáveis** não recebem sinal algum.",
             "Vãos navegáveis só para embarcações miúdas podem receber sinais **especiais** (amarelos).",
-            "Refletores radar em dolfins ou boias a **20 m ou mais** da ponte destacam o vão no radar.",
-            "Racon recomendado: letra **T** (—) a boreste e **B** (— · · ·) a bombordo do vão."
+            "Refletores radar em dolfins (estacas isoladas cravadas no fundo) ou boias a **20 m ou mais** da ponte destacam o vão no radar.",
+            "Racon (respondedor radar) recomendado: letra **T** (—) a boreste e **B** (— · · ·) a bombordo do vão."
           ]
         },
         {
@@ -1503,7 +1503,7 @@
         },
         {
           "type": "p",
-          "text": "Extremidades de cais, píeres, molhes, marinas, terminais, dolfins e trapiches que delimitam um canal podem receber **sinais laterais**. Se não estiverem associadas à direção convencional, recebem **luzes fixas amarelas** com alcance mínimo de **2 milhas** (NORMAM-17, item 0317)."
+          "text": "Extremidades de cais, píeres, molhes (muros de pedra mar adentro), marinas, terminais, dolfins e trapiches (pequenos cais) que delimitam um canal podem receber **sinais laterais**. Se não estiverem associadas à direção convencional, recebem **luzes fixas amarelas** com alcance mínimo de **2 milhas** (NORMAM-17, item 0317)."
         },
         {
           "type": "p",
@@ -1521,11 +1521,11 @@
         }
       ],
       "keyPoints": [
-        "Águas interiores podem ter sinalização complementar autorizada pela DHN (painéis nas margens).",
+        "Águas interiores podem ter sinalização complementar autorizada pela DHN, a Diretoria de Hidrografia e Navegação (painéis nas margens).",
         "Ponte: triângulo encarnado e luz encarnada a boreste; quadrado verde e luz verde a bombordo; águas seguras no melhor ponto de passagem.",
         "Vão não navegável não é sinalizado.",
         "Cais e píeres fora do canal: luzes fixas amarelas de 2 M.",
-        "Plataformas: luzes brancas Mo(U), luz fixa encarnada no tope, Racon D se temporária."
+        "Plataformas: luzes brancas Mo(U) (Morse U), luz fixa encarnada no tope, Racon D (respondedor radar) se temporária."
       ],
       "sources": [
         {

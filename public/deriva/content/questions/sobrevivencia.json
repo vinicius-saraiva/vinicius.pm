@@ -27,11 +27,11 @@
   "weight": 2,
   "stem": "Com alagamento lento e o barco ainda flutuando bem, a tripulação já preparou a balsa. Pela boa prática, o abandono deve ocorrer:",
   "options": [
-   "Assim que a balsa estiver inflada ao costado",
-   "Só depois de esgotar todos os pirotécnicos",
-   "Após desligar o VHF para poupar bateria",
+   "Assim que a balsa estiver inflada e amarrada ao costado",
+   "Só depois de esgotar todos os sinais pirotécnicos",
+   "Logo após desligar o VHF, para poupar a bateria",
    "Imediatamente, pois a balsa é sempre mais segura",
-   "Somente quando o barco estiver efetivamente afundando, \"subindo\" para a balsa"
+   "Só quando o barco estiver de fato afundando"
   ],
   "answer": 4,
   "explanation": "O barco é mais fácil de achar e protege melhor; só se abandona quando ele afunda sob os pés (exceto incêndio incontrolável). Desligar o VHF ou gastar sinais à toa contraria a segurança. Balsa pronta não é motivo para sair: o barco ainda flutua e é o melhor abrigo.",
@@ -48,8 +48,8 @@
   "stem": "Antes de abandonar a embarcação, se houver tempo, os tripulantes devem:",
   "options": [
    "Vestir roupa quente e colete, beber água e tomar remédio contra enjoo",
-   "Comer o máximo possível de alimentos proteicos",
-   "Tirar a roupa para nadar melhor",
+   "Comer o máximo possível de alimentos proteicos, como reserva de energia",
+   "Tirar a roupa pesada e os sapatos, para nadar melhor até a balsa",
    "Vestir roupa de banho leve e colete, para nadar sem peso",
    "Retirar os coletes para embarcar na balsa com mais facilidade"
   ],
@@ -68,11 +68,11 @@
   "weight": 1,
   "stem": "Ao ter de pular na água de certa altura, de colete, a técnica correta é:",
   "options": [
-   "Mergulhar de cabeça, com os braços estendidos",
-   "Retirar o colete, jogá-lo na água e pular atrás dele",
+   "Mergulhar de cabeça, com os braços estendidos à frente do corpo, para afundar pouco",
+   "Retirar o colete, jogá-lo na água e pular atrás dele, para não se ferir no impacto",
    "Segurar o colete pela gola, tampar nariz e boca, cruzar as pernas e pular com os pés primeiro",
-   "Segurar o colete pela gola, tampar nariz e boca e pular de cabeça",
-   "Pular de costas, com os braços abertos"
+   "Segurar o colete pela gola, tampar nariz e boca e pular de cabeça, de olhos fechados",
+   "Pular de costas, com os braços abertos, para amortecer a entrada na água"
   ],
   "answer": 2,
   "explanation": "Segurar o colete evita que ele suba e machuque o pescoço; pés primeiro e pernas cruzadas protegem. Mergulhar de cabeça com colete pode lesionar a cervical. Mesmo segurando o colete, cair de cabeça pode lesionar a cervical.",
@@ -88,11 +88,11 @@
   "weight": 1,
   "stem": "A \"bolsa de abandono\" (grab bag) deve conter, prioritariamente:",
   "options": [
-   "Peças sobressalentes da balsa",
+   "Peças sobressalentes, remos e kit de reparo da balsa salva-vidas",
    "VHF portátil, PLB, sinais, água e remédios de uso contínuo",
-   "Documentos do barco e ferramentas do motor",
-   "Roupas de banho e protetor solar apenas",
-   "Carta náutica, compasso e régua paralela"
+   "Documentos do barco, dinheiro e ferramentas do motor",
+   "Roupas de banho, toalhas e protetor solar apenas",
+   "Carta náutica, compasso, régua paralela e Lista de Faróis"
   ],
   "answer": 1,
   "explanation": "A bolsa complementa a balsa com meios de comunicação e localização, água e remédios. Ferramentas do motor e roupas de banho não ajudam a sobreviver. Material de plotagem não ajuda quem está na balsa a ser achado.",
@@ -151,8 +151,8 @@
   "options": [
    "Dois por embarcação, independentemente da lotação",
    "Um por tripulante, excluídos os passageiros",
-   "Igual ao número total de pessoas a bordo, com tamanhos para crianças",
-   "Metade do número de pessoas, pois nem todos ficam no convés",
+   "Igual ao número de pessoas a bordo, com tamanhos para crianças",
+   "Metade do número de pessoas, pois nem todos ficam no convés ao mesmo tempo",
    "Igual à lotação da embarcação, todos em tamanho adulto"
   ],
   "answer": 2,
@@ -253,10 +253,10 @@
   "stem": "A dotação de pirotécnicos para embarcações de esporte e recreio na navegação costeira, segundo a NORMAM-211, é:",
   "options": [
    "2 foguetes com paraquedas, 2 fachos manuais e 2 fumígenos flutuantes",
-   "Dispensada",
-   "1 facho manual",
+   "Dispensada na navegação costeira e exigida apenas na oceânica",
+   "1 facho manual de luz vermelha e 1 fumígeno flutuante",
    "2 foguetes com paraquedas e 2 fachos manuais, sem fumígenos",
-   "4 foguetes, 4 fachos e 4 fumígenos"
+   "4 foguetes com paraquedas, 4 fachos manuais e 4 fumígenos flutuantes"
   ],
   "answer": 0,
   "explanation": "Costeira: 2 de cada. Oceânica: 4 de cada. Interior: apenas grande porte, 1 facho. A costeira também exige 2 fumígenos flutuantes.",
@@ -293,11 +293,11 @@
   "weight": 2,
   "stem": "Um navio aparece à noite no horizonte; a balsa tem 2 foguetes e 2 fachos. A conduta correta é:",
   "options": [
-   "Acender um fumígeno para o navio ver a balsa",
-   "Disparar todos os sinais ao mesmo tempo",
+   "Acender um fumígeno, para que o navio veja a fumaça laranja da balsa",
+   "Disparar todos os sinais ao mesmo tempo, para aumentar a chance de ser visto",
    "Disparar um foguete e observar; usar fachos quando o navio se aproximar",
-   "Esperar o amanhecer para usar fumígeno",
-   "Acender os fachos imediatamente, pois duram mais"
+   "Esperar o amanhecer para usar o fumígeno, guardando os demais sinais",
+   "Acender os dois fachos imediatamente, pois duram mais que o foguete"
   ],
   "answer": 2,
   "explanation": "O foguete, alto e potente, chama atenção de longe; o facho serve para guiar quem já vem. Disparar tudo de uma vez desperdiça sinais. Fumaça não se vê à noite.",
@@ -317,11 +317,11 @@
    "Estão dispensadas de balsas, sendo recomendável um bote inflável",
    "Devem ter baleeira fechada",
    "Devem ter balsas para 100% das pessoas a bordo",
-   "Devem ter balsas para 100% das pessoas, podendo ser classe II",
+   "Devem ter balsas para 100% das pessoas a bordo, podendo ser de classe II",
    "Devem ter balsas para 50% das pessoas"
   ],
   "answer": 0,
-  "explanation": "Costeira: balsa dispensada, bote inflável recomendado. Oceânica: balsas infláveis para 100% das pessoas, podendo ser classe II. Essa é a exigência da navegação oceânica.",
+  "explanation": "Costeira: balsa dispensada, bote inflável recomendado. Oceânica: balsas infláveis para 100% das pessoas, podendo ser classe II. Balsas para 100% das pessoas (classe II ou não) são exigência da oceânica; baleeira fechada e balsas para 50% não constam da norma.",
   "tags": [
    "balsa",
    "normam"
@@ -335,11 +335,11 @@
   "weight": 2,
   "stem": "Para lançar uma balsa salva-vidas inflável do convés, o procedimento correto é:",
   "options": [
-   "Verificar a boça amarrada ao barco, lançar o casulo, puxar a boça até o fim e dar um tranco para inflar",
-   "Abrir o casulo com uma faca para acionar o cilindro",
-   "Soltar a boça antes de lançar o casulo",
-   "Lançar o casulo e esperar que ele infle sozinho ao tocar a água",
-   "Inflar a balsa no convés e depois jogá-la ao mar"
+   "Conferir a boça presa ao barco, lançar o casulo, puxar a boça até o fim e dar um tranco",
+   "Abrir o casulo com uma faca, ainda no convés, para acionar o cilindro de gás",
+   "Soltar a boça do barco antes de lançar o casulo, para a balsa não ser arrastada",
+   "Lançar o casulo com a boça toda recolhida e esperar que ele infle sozinho ao tocar a água",
+   "Inflar a balsa no convés e depois lançá-la ao mar por cima da borda falsa"
   ],
   "answer": 0,
   "explanation": "A boça presa ao barco é o que dispara o cilindro de CO₂ ao ser puxada até o fim; também mantém a balsa junto ao barco para o embarque. Inflar no convés é perigoso e difícil. Lançada à mão, a balsa só infla quando a boça é puxada até o fim; não infla sozinha ao tocar a água.",
@@ -356,11 +356,11 @@
   "weight": 2,
   "stem": "Na balsa lançada por liberação hidrostática, o \"elo fraco\" da boça serve para:",
   "options": [
-   "Prender a âncora flutuante",
-   "Impedir que a balsa infle antes da hora",
+   "Prender a âncora flutuante à balsa depois de inflada, para reduzir a deriva dela",
+   "Impedir que a balsa infle antes da hora, travando a válvula do cilindro",
    "Romper-se antes de a balsa inflar, para soltá-la do barco",
    "Romper-se depois que a balsa inflou, para que o barco que afunda não a arraste",
-   "Disparar a EPIRB"
+   "Disparar a EPIRB automaticamente no momento em que a balsa se solta do berço"
   ],
   "answer": 3,
   "explanation": "O barco afundando puxa a boça e infla a balsa; em seguida o elo fraco se rompe e a balsa fica livre na superfície. Se rompesse antes, a boça não seria puxada e o cilindro não dispararia.",
@@ -380,7 +380,7 @@
    "Medir a profundidade",
    "Coletar água da chuva",
    "Fundear a balsa no fundo do mar",
-   "Aumentar a deriva para a balsa chegar mais rápido à costa",
+   "Aumentar a deriva, para a balsa chegar mais rápido à costa mais próxima",
    "Reduzir a deriva e estabilizar a balsa contra emborcamento"
   ],
   "answer": 4,
@@ -397,11 +397,11 @@
   "weight": 1,
   "stem": "O termo \"palamenta\" da balsa salva-vidas refere-se:",
   "options": [
-   "À cobertura (toldo)",
-   "Aos tubos de flutuação",
-   "Ao cilindro de gás que infla a balsa",
+   "À cobertura (toldo) que protege os náufragos do sol, da chuva e do frio",
+   "Aos tubos de flutuação e ao piso inflável da balsa",
+   "Ao cilindro de gás e à válvula que inflam a balsa",
    "Ao conjunto de equipamentos e suprimentos que acompanham a balsa",
-   "Ao certificado de revisão"
+   "Ao certificado de revisão emitido pela estação de manutenção"
   ],
   "answer": 3,
   "explanation": "Palamenta é o conjunto de equipamentos: âncora flutuante, faca, cuia, remos, sinais, água, ração, kit de reparo, primeiros socorros etc. O cilindro de CO₂ é parte do sistema de inflação, não da palamenta.",
@@ -438,11 +438,11 @@
   "weight": 2,
   "stem": "Na regra 1-10-1 para imersão em água fria, o primeiro \"1\" refere-se a:",
   "options": [
-   "1 km que se consegue nadar",
-   "1 hora de movimento útil",
-   "1 minuto até perder a consciência",
-   "1 dia até a hipotermia",
-   "Cerca de 1 minuto de choque térmico, em que se deve controlar a respiração"
+   "Cerca de 1 km, a distância máxima que ainda se consegue nadar em água fria",
+   "Cerca de 1 hora de movimento útil antes da incapacitação",
+   "Cerca de 1 minuto até a perda de consciência por hipotermia",
+   "Cerca de 1 dia, o tempo até a hipotermia se instalar",
+   "Cerca de 1 minuto de choque térmico, em que se controla a respiração"
   ],
   "answer": 4,
   "explanation": "1 minuto de choque térmico (suspiro e hiperventilação); 10 minutos de movimento útil; cerca de 1 hora até perder a consciência pela hipotermia. A perda de consciência pela hipotermia leva cerca de 1 hora: é o último \"1\".",
@@ -459,9 +459,9 @@
   "stem": "Um náufrago resgatado está consciente, com tremores intensos. O tratamento adequado inclui:",
   "options": [
    "Abrigar do vento, retirar ou cobrir a roupa molhada, aquecer o tronco e dar bebida morna doce",
-   "Colocá-lo em banho muito quente imediatamente",
-   "Dar bebida alcoólica para aquecer",
-   "Esfregar vigorosamente braços e pernas",
+   "Colocá-lo imediatamente em banho muito quente e massagear braços e pernas",
+   "Dar bebida alcoólica para aquecer por dentro e deixá-lo descansar ao sol",
+   "Esfregar vigorosamente braços e pernas para reativar a circulação periférica",
    "Abrigar do vento e fazê-lo caminhar e se exercitar para gerar calor"
   ],
   "answer": 0,
@@ -478,11 +478,11 @@
   "weight": 1,
   "stem": "Várias pessoas de colete na água devem preferencialmente:",
   "options": [
-   "Nadar em fila em direção à costa",
+   "Nadar em fila em direção à costa, com o nadador mais forte à frente",
    "Formar um grupo (huddle), lado a lado e abraçadas, com crianças e feridos no meio",
    "Formar um grupo, lado a lado e abraçadas, com os mais fortes no meio",
-   "Espalhar-se para cobrir maior área de busca",
-   "Ficar imóveis de braços abertos"
+   "Espalhar-se, para cobrir maior área e facilitar a busca aérea",
+   "Ficar imóveis, afastadas umas das outras, de braços e pernas abertos"
   ],
   "answer": 1,
   "explanation": "O grupo reduz a perda de calor, dá apoio moral e forma um alvo maior para a busca. No meio vão as crianças e os feridos, que são os mais vulneráveis.",
@@ -498,11 +498,11 @@
   "weight": 2,
   "stem": "Quanto ao racionamento de água na balsa, a regra clássica é:",
   "options": [
-   "Beber toda a água no primeiro dia, enquanto se está forte",
+   "Beber toda a água no primeiro dia, enquanto se está forte para procurar socorro",
    "Não beber nas primeiras 24 horas (exceto feridos e crianças) e depois cerca de 0,5 L por pessoa por dia",
    "Não beber nos primeiros 3 dias e depois cerca de 0,5 L por pessoa por dia",
-   "Misturar água do mar à água doce para render mais",
-   "Beber 2 L por pessoa por dia desde o início"
+   "Misturar água do mar à água doce, em partes iguais, para a reserva render mais",
+   "Beber 2 L por pessoa por dia desde o início, para evitar a desidratação"
   ],
   "answer": 1,
   "explanation": "O corpo tem reservas no primeiro dia e passa a economizar; depois ~0,5 L/dia em pequenos goles. Água do mar acelera a desidratação, mesmo misturada. A abstenção é só nas primeiras 24 horas; depois o corpo precisa de água.",
@@ -539,10 +539,10 @@
   "weight": 2,
   "stem": "Logo após todos embarcarem na balsa e se afastarem do barco que afunda, uma das primeiras ações é:",
   "options": [
-   "Comer as rações para recuperar energia",
-   "Disparar todos os pirotécnicos",
-   "Remar em direção à costa mais próxima",
-   "Abrir o toldo para ventilar",
+   "Comer as rações para recuperar a energia gasta no abandono",
+   "Disparar todos os pirotécnicos para marcar a posição",
+   "Remar em direção à costa mais próxima, a favor do vento",
+   "Abrir todo o toldo para ventilar e secar a balsa",
    "Lançar a âncora flutuante para reduzir a deriva"
   ],
   "answer": 4,
@@ -559,11 +559,11 @@
   "weight": 2,
   "stem": "Por que o remédio contra enjoo deve ser tomado logo ao embarcar na balsa?",
   "options": [
-   "Porque substitui a água nas primeiras 24 horas",
-   "Porque previne a hipotermia",
-   "Porque é exigido pelo SAR",
-   "Porque o enjoo só aparece depois do primeiro dia",
-   "Porque o vômito causa desidratação e o remédio funciona melhor antes dos sintomas"
+   "Porque substitui a água nas primeiras 24 horas, reduzindo a sensação de sede",
+   "Porque previne a hipotermia, ao dilatar os vasos sanguíneos",
+   "Porque é exigido pelo SAR antes de autorizar o resgate",
+   "Porque o enjoo só aparece depois do primeiro dia na balsa",
+   "Porque o vômito desidrata e o remédio age melhor antes dos sintomas"
   ],
   "answer": 4,
   "explanation": "O enjoo na balsa é quase certo; vomitar perde água e moral. O remédio age melhor como prevenção. O enjoo costuma vir logo nas primeiras horas; por isso a prevenção é imediata.",
@@ -579,11 +579,11 @@
   "weight": 2,
   "stem": "Durante o resgate por helicóptero, o cabo ou gancho do guincho:",
   "options": [
-   "Deve ser cortado se embaraçar, sem avisar o helicóptero",
-   "Não deve ser tocado antes de encostar na água ou no convés e deve ser preso ao barco para não balançar",
-   "Deve ser amarrado a um cunho para estabilizar o barco",
-   "Não deve ser tocado antes de encostar na água ou no convés, por causa da eletricidade estática, e nunca deve ser amarrado ao barco",
-   "Deve ser agarrado no ar para agilizar o resgate"
+   "Deve ser cortado se embaraçar em qualquer parte do barco, sem necessidade de avisar o helicóptero",
+   "Só deve ser tocado depois de encostar na água ou no convés e deve ser preso ao barco para não balançar com o vento",
+   "Deve ser amarrado a um cunho assim que chegar ao convés, para estabilizar o barco sob o helicóptero",
+   "Só deve ser tocado depois de encostar na água ou no convés (eletricidade estática) e nunca amarrado ao barco",
+   "Deve ser agarrado ainda no ar por um tripulante, para agilizar o resgate e orientar o piloto"
   ],
   "answer": 3,
   "explanation": "O cabo acumula estática e dá choque; ao tocar a água ou o convés, descarrega. Amarrá-lo ao barco pode derrubar o helicóptero. Prendê-lo ao barco é o que nunca se faz: pode derrubar o helicóptero.",
@@ -600,7 +600,7 @@
   "stem": "Na curva de Williamson, após o leme todo a um bordo, o leme é passado todo ao outro bordo quando a proa tiver guinado cerca de:",
   "options": [
    "250°",
-   "60° do rumo original",
+   "60°",
    "240°",
    "15°",
    "180°"
@@ -641,11 +641,11 @@
   "weight": 1,
   "stem": "As primeiras ações diante de um homem ao mar são:",
   "options": [
-   "Chamar a marina pelo canal 68 antes de qualquer outra ação",
-   "Parar para consultar a carta",
-   "Esperar a pessoa nadar até o barco",
+   "Chamar a marina pelo canal 68 e pedir instruções antes de qualquer outra ação",
+   "Parar as máquinas e consultar a carta para anotar a posição da queda",
+   "Reduzir a marcha e esperar que a pessoa nade de volta até o barco",
    "Gritar o alarme, lançar a boia e guinar a proa para o bordo oposto ao da queda",
-   "Gritar o alarme e o bordo, apontar sem perder a pessoa de vista, lançar a boia e marcar MOB no GNSS"
+   "Gritar o alarme e o bordo, apontar sem perder a pessoa de vista, lançar a boia e marcar MOB"
   ],
   "answer": 4,
   "explanation": "Alarme, observador apontando, boia lançada e MOB gravado são simultâneos e imediatos; depois o alerta pelo rádio. Guinar a proa para o bordo oposto joga a popa e o hélice em direção à pessoa; o leme vai para o bordo da queda.",

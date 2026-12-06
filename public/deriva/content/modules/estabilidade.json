@@ -32,7 +32,7 @@
     },
     {
      "type": "p",
-     "text": "O casco afunda até deslocar um volume de água cujo peso iguala o peso total da embarcação. Nesse ponto o **empuxo**, aplicado no centro do volume submerso, equilibra o **peso**, aplicado no centro de gravidade. O volume submerso chama-se **carena**, e seu centro geométrico é o **centro de carena (B)**, ponto de aplicação do empuxo."
+     "text": "O casco afunda até deslocar um volume de água cujo peso iguala o peso total da embarcação. Nesse ponto o **empuxo**, aplicado no centro do volume submerso, equilibra o **peso**, aplicado no centro de gravidade (G). O volume submerso chama-se **carena**, e seu centro geométrico é o **centro de carena (B)**, ponto de aplicação do empuxo."
     },
     {
      "type": "figure",
@@ -75,7 +75,7 @@
      "items": [
       "**Calado**: distância vertical da quilha (ou do ponto mais baixo do casco) até a linha d'água. Lido nas escalas de calado na proa e na popa.",
       "**Borda-livre**: distância vertical da linha d'água até o convés, na borda. É a altura que o mar precisa vencer para embarcar.",
-      "**Reserva de flutuabilidade**: o volume **estanque** acima da linha d'água. É o que mantém o barco flutuando quando ele embarca água ou recebe peso a mais. Mais borda-livre estanque, mais reserva."
+      "**Reserva de flutuabilidade**: o volume **estanque** (fechado à água) acima da linha d'água. É o que mantém o barco flutuando quando ele embarca água ou recebe peso a mais. Mais borda-livre estanque, mais reserva."
      ]
     },
     {
@@ -88,7 +88,7 @@
     },
     {
      "type": "p",
-     "text": "Ao subir um rio ou entrar numa lagoa, a embarcação passa para água menos densa e **afunda mais**: o calado aumenta. Ao sair para o mar, ela sobe. Num casco de costado reto, o calado cresce na proporção das densidades."
+     "text": "Ao subir um rio ou entrar numa lagoa, a embarcação passa para água menos densa e **afunda mais**: o calado aumenta. Ao sair para o mar, ela sobe. Num casco de costado (lado do casco) reto, o calado cresce na proporção das densidades."
     },
     {
      "type": "example",
@@ -107,7 +107,7 @@
     {
      "type": "callout",
      "variant": "atencao",
-     "text": "Quem planeja passar numa barra ou canal raso de rio com o calado medido no mar pode tocar o fundo. Os 2 a 3% a mais contam quando a folga é pequena."
+     "text": "Quem planeja passar numa barra (entrada de porto ou rio) ou canal raso de rio com o calado medido no mar pode tocar o fundo. Os 2 a 3% a mais contam quando a folga é pequena."
     },
     {
      "type": "h",
@@ -115,18 +115,18 @@
     },
     {
      "type": "p",
-     "text": "Navios e muitas embarcações maiores são divididos por **anteparas estanques**. Se um compartimento alaga, os outros continuam secos e a reserva de flutuabilidade sustenta o barco. Em barcos pequenos o papel é feito por **tanques de flutuação** e espuma sob o convés: muitos botes e lanchas pequenas são construídos para continuar flutuando mesmo alagados."
+     "text": "Navios e muitas embarcações maiores são divididos por **anteparas estanques** (paredes internas que não deixam a água passar). Se um compartimento alaga, os outros continuam secos e a reserva de flutuabilidade sustenta o barco. Em barcos pequenos o papel é feito por **tanques de flutuação** e espuma sob o convés: muitos botes e lanchas pequenas são construídos para continuar flutuando mesmo alagados."
     },
     {
      "type": "callout",
      "variant": "dica",
-     "text": "Mantenha fechadas as portas e escotilhas estanques no mar. Antepara estanque com porta aberta é só uma parede."
+     "text": "Mantenha fechadas as portas e escotilhas (aberturas no convés) estanques no mar. Antepara estanque com porta aberta é só uma parede."
     },
     {
      "type": "callout",
      "variant": "mundo",
      "title": "Categorias de projeto ISO 12217",
-     "text": "A norma ISO 12217 avalia estabilidade e flutuabilidade de barcos de recreio até 24 m e os classifica em categorias de projeto: A (oceânico), B (ao largo), C (costeiro) e D (águas abrigadas). Barcos pequenos de categorias C e D muitas vezes precisam ter flutuação suficiente para não afundar quando alagados. A categoria está na plaqueta do construtor em barcos vendidos na Europa.",
+     "text": "A norma internacional ISO 12217 avalia estabilidade e flutuabilidade de barcos de recreio até 24 m e os classifica em categorias de projeto: A (oceânico), B (ao largo), C (costeiro) e D (águas abrigadas). Barcos pequenos de categorias C e D muitas vezes precisam ter flutuação suficiente para não afundar quando alagados. A categoria está na plaqueta do construtor em barcos vendidos na Europa.",
      "country": "INT"
     },
     {
@@ -179,7 +179,7 @@
    "blocks": [
     {
      "type": "p",
-     "text": "Estabilidade é a tendência de a embarcação voltar à posição direita depois de inclinada por vento, onda ou peso. Ela depende de quatro pontos, todos no plano diametral do barco quando ele está aprumado."
+     "text": "Estabilidade é a tendência de a embarcação voltar à posição direita depois de inclinada por vento, onda ou peso. Ela depende de quatro pontos, todos no plano diametral (plano vertical que corta o barco de proa a popa) quando ele está aprumado (direito, sem inclinação)."
     },
     {
      "type": "h",
@@ -196,7 +196,7 @@
       [
        "K",
        "Quilha",
-       "Referência no fundo; as alturas se medem a partir dele (KB, KG, KM)"
+       "Referência no fundo; as alturas se medem a partir dele (KB, KG, KM: alturas de B, G e M acima da quilha)"
       ],
       [
        "B",
@@ -218,12 +218,12 @@
     {
      "type": "figure",
      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><path d=\"M24 76 L24 101.9 L26.7 116.8 L34.7 130.2 L47.1 140.8 L62.7 147.6 L80 150 L97.3 147.6 L112.9 140.8 L125.3 130.2 L133.3 116.8 L136 101.9 L136 76 Z\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.8\"/><line x1=\"-10\" y1=\"110\" x2=\"170\" y2=\"110\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.4\"/><line x1=\"80\" y1=\"150\" x2=\"80\" y2=\"56\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"80\" cy=\"150\" r=\"3.2\" fill=\"var(--fig-ink)\"/><text x=\"88\" y=\"162\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">K</text><circle cx=\"80\" cy=\"80\" r=\"3.2\" fill=\"var(--fig-red)\"/><text x=\"70\" y=\"84\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\" font-weight=\"700\">G</text><circle cx=\"80\" cy=\"126\" r=\"3.2\" fill=\"var(--fig-green)\"/><text x=\"88\" y=\"130\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">B</text><circle cx=\"80\" cy=\"54\" r=\"3.2\" fill=\"var(--fig-accent)\"/><text x=\"88\" y=\"54\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">M</text><path d=\"M197.2 60.4 L189.2 85 L187.3 100 L190.7 115.2 L199.2 129.1 L211.9 140.5 L227.6 148 L244.8 151.2 L261.8 149.5 L276.9 143.2 L288.6 132.9 L295.8 119.6 L303.8 95 Z\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.8\"/><line x1=\"150\" y1=\"110\" x2=\"330\" y2=\"110\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.4\"/><line x1=\"227.6\" y1=\"148\" x2=\"256.7\" y2=\"58.6\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"227.6\" cy=\"148\" r=\"3.2\" fill=\"var(--fig-ink)\"/><text x=\"235.6\" y=\"160\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">K</text><circle cx=\"249.3\" cy=\"81.5\" r=\"3.2\" fill=\"var(--fig-red)\"/><text x=\"239.3\" y=\"85.5\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\" font-weight=\"700\">G</text><circle cx=\"257.3\" cy=\"126\" r=\"3.2\" fill=\"var(--fig-green)\"/><text x=\"265.3\" y=\"130\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">B</text><circle cx=\"257.3\" cy=\"56.7\" r=\"3.2\" fill=\"var(--fig-accent)\"/><text x=\"265.3\" y=\"56.7\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">M</text><line x1=\"257.3\" y1=\"126\" x2=\"257.3\" y2=\"56.7\" fill=\"none\" stroke=\"var(--fig-green)\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/><line x1=\"249.3\" y1=\"81.5\" x2=\"257.3\" y2=\"81.5\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"2\"/><circle cx=\"257.3\" cy=\"81.5\" r=\"2.6\" fill=\"var(--fig-ink)\"/><text x=\"263.3\" y=\"95.5\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">Z</text><text x=\"253.3\" y=\"97.5\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">GZ</text><text x=\"80\" y=\"18\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">Aprumado</text><text x=\"240\" y=\"18\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">Adernado</text><text x=\"160\" y=\"190\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">B vai para o bordo que afunda; GZ é o braço</text></svg>",
-     "caption": "Aprumado, todos os pontos estão na linha de centro. Adernado, B se desloca para o bordo que afunda; a vertical por B cruza a linha de centro em M; a distância horizontal de G a essa vertical é o braço GZ.",
+     "caption": "Aprumado, todos os pontos estão na linha de centro. Adernado (inclinado), B se desloca para o bordo (lado) que afunda; a vertical por B cruza a linha de centro em M; a distância horizontal de G a essa vertical é o braço de endireitamento GZ (Z é o pé dessa distância na vertical por B).",
      "alt": "Dois cortes de casco. No aprumado, M, G, B e K alinhados na vertical. No adernado, o casco inclinado, B deslocado para o lado baixo, linha vertical de B até M, e o segmento horizontal de G até Z."
     },
     {
      "type": "p",
-     "text": "Quando o barco aderna, a parte do casco que entra na água fica de um lado e a que sai fica do outro. O centro do volume submerso, **B, corre para o bordo que afundou**. G não se move, porque nenhum peso mudou de lugar. Peso para baixo em G e empuxo para cima em B formam um **binário** que tende a girar o barco."
+     "text": "Quando o barco aderna, a parte do casco que entra na água fica de um lado e a que sai fica do outro. O centro do volume submerso, **B, corre para o bordo que afundou**. G não se move, porque nenhum peso mudou de lugar. Peso para baixo em G e empuxo para cima em B formam um **binário** (par de forças que faz girar) que tende a girar o barco."
     },
     {
      "type": "h",
@@ -277,7 +277,7 @@
        "Instável",
        "M abaixo de G",
        "Negativo",
-       "Continua inclinando até achar outro equilíbrio ou emborcar"
+       "Continua inclinando até achar outro equilíbrio ou emborcar (virar de quilha para cima)"
       ]
      ]
     },
@@ -285,7 +285,7 @@
      "type": "callout",
      "variant": "regra",
      "title": "Condição de estabilidade",
-     "text": "A embarcação é estável enquanto **G estiver abaixo de M** (GM positivo). Tudo o que sobe G (peso alto, gente em pé no tijupá, carga no teto) reduz GM."
+     "text": "A embarcação é estável enquanto **G estiver abaixo de M** (GM positivo). Tudo o que sobe G (peso alto, gente em pé no tijupá (teto do posto de comando), carga no teto) reduz GM."
     },
     {
      "type": "mnemonic",
@@ -318,8 +318,8 @@
     {
      "type": "list",
      "items": [
-      "**De forma**: vem da largura do casco. Um casco largo e chato (balsa, catamarã, lancha de boca grande) desloca muito B ao adernar, e KM é alto. É grande nas pequenas inclinações.",
-      "**De pesos**: vem de ter G baixo, como num veleiro com quilha de lastro pesada. Ela continua trabalhando em grandes inclinações, quando a forma já não ajuda."
+      "**De forma**: vem da largura do casco. Um casco largo e chato (balsa, catamarã, lancha de boca, isto é, largura, grande) desloca muito B ao adernar, e KM é alto. É grande nas pequenas inclinações.",
+      "**De pesos**: vem de ter G baixo, como num veleiro com quilha de lastro (peso no fundo) pesada. Ela continua trabalhando em grandes inclinações, quando a forma já não ajuda."
      ]
     },
     {
@@ -334,7 +334,7 @@
      "type": "callout",
      "variant": "mundo",
      "title": "Mesmas letras em inglês",
-     "text": "O RYA ensina os mesmos pontos com as letras inglesas iguais: G (centre of gravity), B (centre of buoyancy), M (metacentre), GZ (righting lever). Só muda o idioma.",
+     "text": "O RYA (Royal Yachting Association, associação britânica de vela) ensina os mesmos pontos com as letras inglesas iguais: G (centre of gravity), B (centre of buoyancy), M (metacentre), GZ (righting lever). Só muda o idioma.",
      "country": "UK"
     },
     {
@@ -345,7 +345,7 @@
    ],
    "keyPoints": [
     "K quilha, B centro de carena (empuxo), G centro de gravidade (peso), M metacentro.",
-    "GM = KM − KG mede a estabilidade inicial.",
+    "GM (altura metacêntrica) = KM − KG (alturas de M e de G acima da quilha) mede a estabilidade inicial.",
     "Estável: M acima de G. Indiferente: M = G. Instável: M abaixo de G.",
     "Ao adernar, B vai para o bordo que afunda; G só muda se pesos mudarem.",
     "Forma (boca larga) dá estabilidade inicial; peso baixo (lastro) dá estabilidade em grandes ângulos."
@@ -381,7 +381,7 @@
    "blocks": [
     {
      "type": "p",
-     "text": "GM descreve a estabilidade nos primeiros graus. Para saber até onde o barco aguenta, é preciso olhar o **braço de endireitamento GZ** em todos os ângulos. É isso que a curva de estabilidade estática mostra."
+     "text": "GM (altura metacêntrica, distância do centro de gravidade G ao metacentro M) descreve a estabilidade nos primeiros graus. Para saber até onde o barco aguenta, é preciso olhar o **braço de endireitamento GZ** em todos os ângulos. É isso que a curva de estabilidade estática mostra."
     },
     {
      "type": "h",
@@ -389,7 +389,7 @@
     },
     {
      "type": "p",
-     "text": "**GZ** é a distância horizontal entre a linha do peso (vertical por G) e a linha do empuxo (vertical por B). Multiplicado pelo deslocamento, dá o **momento de endireitamento**, a força que traz o barco de volta."
+     "text": "**GZ** é a distância horizontal entre a linha do peso (vertical pelo centro de gravidade, G) e a linha do empuxo (vertical pelo centro de carena, B). Multiplicado pelo deslocamento (o peso do barco), dá o **momento de endireitamento**, a força que traz o barco de volta."
     },
     {
      "type": "formula",
@@ -424,10 +424,10 @@
      "type": "list",
      "items": [
       "**Inclinação inicial**: quanto mais íngreme no começo, maior o GM. A tangente na origem corta a vertical de 57,3° (1 radiano) na altura igual ao GM.",
-      "**GZ máximo** e o ângulo em que ocorre: o maior momento de endireitamento disponível. Em muitos barcos coincide com a borda do convés entrando na água.",
+      "**GZ máximo** e o ângulo em que ocorre: o maior momento de endireitamento disponível. Em muitos barcos ele ocorre pouco depois de a borda do convés entrar na água.",
       "**Ângulo de perda de estabilidade** (de anulação): onde GZ volta a zero. Além dele o barco emborca.",
       "**Faixa de estabilidade**: de 0° até o ângulo de perda.",
-      "**Área sob a curva**: a energia que o barco absorve antes de emborcar (estabilidade dinâmica). Uma onda quebrando de través fornece energia de uma só vez."
+      "**Área sob a curva**: a energia que o barco absorve antes de emborcar (estabilidade dinâmica). Uma onda quebrando de través (de lado) fornece energia de uma só vez."
      ]
     },
     {
@@ -439,7 +439,7 @@
     {
      "type": "callout",
      "variant": "atencao",
-     "text": "Superfície livre, água embarcada, peso alto e borda-livre pequena **encolhem a curva**: menor GZ máximo, ângulo de perda menor. O barco que estava seguro vazio pode não estar carregado."
+     "text": "Superfície livre (líquido solto em tanque ou porão), água embarcada, peso alto e borda-livre pequena **encolhem a curva**: menor GZ máximo, ângulo de perda menor. O barco que estava seguro vazio pode não estar carregado."
     },
     {
      "type": "h",
@@ -462,11 +462,11 @@
       [
        "Veleiro monocasco de quilha",
        "De pesos (lastro baixo); ângulo de perda alto",
-       "Aderna fácil no começo, mas se endireita até de grandes inclinações"
+       "Aderna (inclina) fácil no começo, mas se endireita até de grandes inclinações"
       ],
       [
        "Lancha de planeio",
-       "De forma (boca larga, fundo em V raso)",
+       "De forma (boca, ou largura, grande; fundo em V raso)",
        "Firme parada no plano, mas carga alta, gente de pé e mar de través reduzem a margem"
       ],
       [
@@ -479,13 +479,13 @@
     {
      "type": "callout",
      "variant": "dica",
-     "text": "Num multicasco, a regra é não deixar chegar ao limite: rize cedo e solte a escota na rajada. Ele avisa pouco antes de emborcar e não volta sozinho."
+     "text": "Num multicasco, a regra é não deixar chegar ao limite: rize (reduza a vela) cedo e solte a escota (cabo que regula a vela) na rajada. Ele avisa pouco antes de emborcar e não volta sozinho."
     },
     {
      "type": "callout",
      "variant": "mundo",
      "title": "Critérios de projeto",
-     "text": "A ISO 12217 usa o ângulo de perda de estabilidade e um índice de estabilidade (STIX, para veleiros monocasco) para classificar a categoria de projeto. Veleiros de categoria A costumam ter ângulo de perda bem acima de 100°.",
+     "text": "A norma internacional ISO 12217 usa o ângulo de perda de estabilidade e um índice de estabilidade (STIX, para veleiros monocasco) para classificar a categoria de projeto. Veleiros de categoria A costumam ter ângulo de perda bem acima de 100°.",
      "country": "INT"
     },
     {
@@ -495,8 +495,8 @@
     }
    ],
    "keyPoints": [
-    "GZ é o braço entre as linhas de ação do peso e do empuxo; momento = Δ × GZ.",
-    "Em pequenos ângulos, GZ ≈ GM × sen θ.",
+    "GZ é o braço entre as linhas de ação do peso e do empuxo; momento = Δ (deslocamento) × GZ.",
+    "Em pequenos ângulos, GZ ≈ GM (altura metacêntrica) × sen θ.",
     "A curva mostra GZ máximo, ângulo de perda (GZ = 0) e faixa de estabilidade.",
     "Água embarcada, superfície livre e peso alto encolhem a curva.",
     "Multicasco: enorme estabilidade inicial, estável emborcado. Veleiro de quilha: endireita de grandes ângulos."
@@ -526,14 +526,14 @@
    "title": "Efeito dos pesos: embarcar, retirar e deslocar",
    "minutes": 11,
    "objectives": [
-    "Prever para onde G se move ao embarcar, desembarcar ou deslocar pesos",
-    "Calcular GG' = w × d / Δ e a banda resultante em exemplos simples",
+    "Prever para onde G (o centro de gravidade) se move ao embarcar, desembarcar ou deslocar pesos",
+    "Calcular GG' (quanto G anda) = w × d / Δ e a banda resultante em exemplos simples",
     "Distinguir banda de adernamento e conhecer compasso, alquebramento e contra-alquebramento"
    ],
    "blocks": [
     {
      "type": "p",
-     "text": "G é a média ponderada da posição de todos os pesos de bordo. Qualquer peso que entra, sai ou muda de lugar move G, e o movimento segue uma regra simples."
+     "text": "G (o centro de gravidade) é a média ponderada da posição de todos os pesos de bordo. Qualquer peso que entra, sai ou muda de lugar move G, e o movimento segue uma regra simples."
     },
     {
      "type": "callout",
@@ -553,7 +553,7 @@
     {
      "type": "figure",
      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><path d=\"M30 96 L30 121.9 L32.7 136.8 L40.7 150.2 L53.1 160.8 L68.7 167.6 L86 170 L103.3 167.6 L118.9 160.8 L131.3 150.2 L139.3 136.8 L142 121.9 L142 96 Z\" fill=\"var(--fig-white)\" stroke=\"var(--fig-ink)\" stroke-width=\"1.8\"/><line x1=\"-4\" y1=\"130\" x2=\"176\" y2=\"130\" fill=\"none\" stroke=\"var(--fig-accent)\" stroke-width=\"1.4\"/><line x1=\"86\" y1=\"170\" x2=\"86\" y2=\"76\" fill=\"none\" stroke=\"var(--fig-line)\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"86\" cy=\"170\" r=\"3.2\" fill=\"var(--fig-ink)\"/><text x=\"94\" y=\"182\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">K</text><circle cx=\"86\" cy=\"100\" r=\"3.2\" fill=\"var(--fig-red)\"/><text x=\"76\" y=\"104\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"end\" fill=\"var(--fig-ink)\" font-weight=\"700\">G</text><circle cx=\"86\" cy=\"146\" r=\"3.2\" fill=\"var(--fig-green)\"/><text x=\"94\" y=\"150\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">B</text><circle cx=\"86\" cy=\"74\" r=\"3.2\" fill=\"var(--fig-accent)\"/><text x=\"94\" y=\"74\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">M</text><rect x=\"78\" y=\"112\" width=\"16\" height=\"12\" fill=\"var(--fig-muted)\"/><line x1=\"96\" y1=\"118\" x2=\"122.4\" y2=\"118\" fill=\"none\" stroke=\"var(--fig-ink)\" stroke-width=\"1.4\"/><polygon points=\"126,118 120.8,121 120.8,115\" fill=\"var(--fig-ink)\"/><rect x=\"128\" y=\"112\" width=\"16\" height=\"12\" fill=\"var(--fig-ink)\"/><text x=\"148\" y=\"122\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">w</text><text x=\"111\" y=\"136\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">d</text><circle cx=\"98\" cy=\"100\" r=\"3.2\" fill=\"var(--fig-red)\"/><text x=\"102\" y=\"94\" font-family=\"inherit\" font-size=\"12\" text-anchor=\"start\" fill=\"var(--fig-ink)\" font-weight=\"700\">G'</text><text x=\"240\" y=\"46\" font-family=\"inherit\" font-size=\"13\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">GG' = w × d / Δ</text><text x=\"240\" y=\"68\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">G anda para o lado</text><text x=\"240\" y=\"82\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">do peso, paralelo</text><text x=\"240\" y=\"96\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">ao deslocamento dele</text><text x=\"240\" y=\"126\" font-family=\"inherit\" font-size=\"13\" text-anchor=\"middle\" fill=\"var(--fig-ink)\" font-weight=\"700\">tan θ = GG' / GM</text><text x=\"240\" y=\"144\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-ink)\">banda permanente θ</text><text x=\"160\" y=\"196\" font-family=\"inherit\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--fig-muted)\">deslocar peso transversalmente produz banda</text></svg>",
-     "caption": "Deslocar o peso w de uma distância d para boreste leva G para G', paralelo ao movimento do peso, e produz uma banda θ com tan θ = GG' / GM.",
+     "caption": "Deslocar o peso w de uma distância d para boreste leva G para G', paralelo ao movimento do peso, e produz uma banda (inclinação permanente) θ com tan θ = GG' / GM (altura metacêntrica).",
      "alt": "Corte do casco com M, G, B e K. Um bloco é deslocado lateralmente por uma distância d; G se desloca para G' no mesmo sentido. Ao lado, as fórmulas GG' = w vezes d sobre delta e tangente de teta = GG' sobre GM."
     },
     {
@@ -590,7 +590,7 @@
     },
     {
      "type": "p",
-     "text": "A mesma fórmula vale na vertical: subir um peso sobe G e **diminui GM** na mesma quantidade; descer um peso aumenta GM. Uma balsa salva-vidas pesada estivada no teto, ou a tripulação em pé no tijupá, faz o efeito contrário do lastro."
+     "text": "A mesma fórmula vale na vertical: subir um peso sobe G e **diminui GM** na mesma quantidade; descer um peso aumenta GM. Uma balsa salva-vidas pesada estivada (guardada) no teto, ou a tripulação em pé no tijupá (teto do posto de comando), faz o efeito contrário do lastro (peso no fundo)."
     },
     {
      "type": "example",
@@ -611,7 +611,7 @@
     },
     {
      "type": "p",
-     "text": "Embarcar peso **acima de G** sobe G; **abaixo de G**, desce G. Retirar peso tem o efeito inverso: consumir combustível ou água de tanques baixos **sobe G** ao longo da viagem. O novo KG é a média ponderada:"
+     "text": "Embarcar peso **acima de G** sobe G; **abaixo de G**, desce G. Retirar peso tem o efeito inverso: consumir combustível ou água de tanques baixos **sobe G** ao longo da viagem. O novo KG (altura de G acima da quilha) é a média ponderada:"
     },
     {
      "type": "formula",
@@ -627,7 +627,7 @@
      ],
      "steps": [
       "KG novo = (5,0 × 1,10 + 0,5 × 2,10) / 5,5 = 6,55 / 5,5 = 1,19 m.",
-      "G subiu cerca de 9 cm, e GM diminui na mesma medida, sem contar que KM também muda com o novo calado."
+      "G subiu cerca de 9 cm, e GM diminui na mesma medida, sem contar que KM (altura do metacentro acima da quilha) também muda com o novo calado."
      ],
      "answer": "KG passa de 1,10 m para cerca de 1,19 m."
     },
@@ -637,7 +637,7 @@
     },
     {
      "type": "p",
-     "text": "Um peso pendurado num pau de carga, num turco ou na retranca age como se estivesse **no ponto de suspensão**, não onde está fisicamente, porque balança livre. Içar o bote pela retranca sobe G na hora até a ponta da retranca e, se ela estiver aberta para o bordo, ainda cria banda."
+     "text": "Um peso pendurado num pau de carga (haste de içar), num turco (pequeno guindaste) ou na retranca (haste que segura a base da vela grande) age como se estivesse **no ponto de suspensão**, não onde está fisicamente, porque balança livre. Içar o bote pela retranca sobe G na hora até a ponta da retranca e, se ela estiver aberta para o bordo, ainda cria banda."
     },
     {
      "type": "callout",
@@ -653,14 +653,14 @@
      "items": [
       "**Banda**: inclinação transversal **permanente**, causada por pesos mal distribuídos, água a bordo ou GM negativo.",
       "**Adernamento**: inclinação transversal **temporária**, causada por vento, onda ou guinada; passa quando a causa passa.",
-      "**Compasso (trim)**: diferença entre o calado a ré e o calado a vante. Embarcação **apopada** (calado AR maior) ou **abicada** (calado AV maior).",
+      "**Compasso (trim)**: diferença entre o calado a ré e o calado a vante. Embarcação **apopada** (calado AR, a ré, maior) ou **abicada** (calado AV, a vante, maior).",
       "**Alquebramento**: o casco curva com o meio para cima e as extremidades para baixo (meio apoiado numa crista, ou peso concentrado nas pontas). **Contra-alquebramento**: o contrário, meio para baixo (extremidades em duas cristas, ou peso concentrado no meio). Interessam mais a navios longos."
      ]
     },
     {
      "type": "callout",
      "variant": "dica",
-     "text": "Lancha planando apopada demais 'empina' e perde visibilidade de proa; abicada demais 'enfia' a proa e pode guinar em mar de popa. Distribua peso para o compasso que o fabricante indica e use os flaps."
+     "text": "Lancha planando apopada demais 'empina' e perde visibilidade de proa; abicada demais 'enfia' a proa e pode guinar em mar de popa. Distribua peso para o compasso que o fabricante indica e use os flaps (abas de ajuste na popa)."
     },
     {
      "type": "callout",
@@ -669,11 +669,11 @@
     }
    ],
    "keyPoints": [
-    "G vai em direção ao peso embarcado, afasta-se do retirado e anda paralelo ao peso deslocado.",
-    "GG' = w × d / Δ; banda: tan θ = GG' / GM.",
+    "G (centro de gravidade) vai em direção ao peso embarcado, afasta-se do retirado e anda paralelo ao peso deslocado.",
+    "GG' (quanto G anda) = w × d / Δ; banda: tan θ = GG' / GM (altura metacêntrica).",
     "Subir peso diminui GM; consumir combustível de tanques baixos sobe G.",
     "Peso suspenso age no ponto de suspensão.",
-    "Banda é permanente; adernamento é temporário. Compasso = diferença de calados AR e AV."
+    "Banda é permanente; adernamento é temporário. Compasso = diferença de calados AR (a ré) e AV (a vante)."
    ],
    "sources": [
     {
@@ -720,7 +720,7 @@
     },
     {
      "type": "p",
-     "text": "O efeito equivale a uma **subida virtual de G**: a embarcação se comporta como se G estivesse mais alto, com **GM menor**. O que conta é a **largura** da superfície livre, que entra ao **cubo**, e não a quantidade de líquido. Um palmo d'água espalhado por um porão largo pode ser pior que um tanque estreito quase vazio."
+     "text": "O efeito equivale a uma **subida virtual de G** (centro de gravidade): a embarcação se comporta como se G estivesse mais alto, com **GM menor** (menor altura metacêntrica). O que conta é a **largura** da superfície livre, que entra ao **cubo**, e não a quantidade de líquido. Um palmo d'água espalhado por um porão largo pode ser pior que um tanque estreito quase vazio."
     },
     {
      "type": "formula",
@@ -738,7 +738,7 @@
      "steps": [
       "i = 2,0 × 1,5³ / 12 = 0,5625 m⁴.",
       "Subida virtual de G = 0,85 × 0,5625 / 8 ≈ 0,06 m.",
-      "Com uma antepara longitudinal no meio, cada metade tem b = 0,75 m: i total = 2 × 2,0 × 0,75³ / 12 = 0,14 m⁴, e a perda cai para cerca de 0,015 m."
+      "Com uma antepara (parede interna) longitudinal no meio, cada metade tem b = 0,75 m: i total = 2 × 2,0 × 0,75³ / 12 = 0,14 m⁴, e a perda cai para cerca de 0,015 m."
      ],
      "answer": "Perda de cerca de 6 cm de GM; dividindo o tanque ao meio, a perda cai para um quarto."
     },
@@ -754,12 +754,12 @@
     },
     {
      "type": "p",
-     "text": "Água embarcada é ao mesmo tempo **peso alto** e **superfície livre** enorme. Um cockpit de 2,5 m × 2,0 m cheio de água do mar, numa lancha de 4 t, tira da ordem de 0,4 m de GM pela superfície livre, o que pode zerar a estabilidade de um barco pequeno. Por isso cockpits devem ser **autoesgotáveis**, com embornais desobstruídos, e escotilhas e gaiútas fechadas com mar grosso."
+     "text": "Água embarcada é ao mesmo tempo **peso alto** e **superfície livre** enorme. Um cockpit de 2,5 m × 2,0 m cheio de água do mar, numa lancha de 4 t, tira da ordem de 0,4 m de GM pela superfície livre, o que pode zerar a estabilidade de um barco pequeno. Por isso cockpits devem ser **autoesgotáveis** (devolvem a água ao mar sozinhos), com embornais (furos de escoamento) desobstruídos, e escotilhas e gaiútas (aberturas no convés) fechadas com mar grosso."
     },
     {
      "type": "callout",
      "variant": "atencao",
-     "text": "Lancha que embarcou uma onda pela popa ou pelo través precisa esgotar antes de receber a próxima. Reduza a marcha, aproe ao mar e mantenha os embornais livres: uma segunda onda sobre um cockpit cheio é como os barcos pequenos emborcam."
+     "text": "Lancha que embarcou uma onda pela popa ou pelo través precisa esgotar antes de receber a próxima. Reduza a marcha, aproe ao mar (ponha a proa contra as ondas) e mantenha os embornais livres: uma segunda onda sobre um cockpit cheio é como os barcos pequenos emborcam."
     },
     {
      "type": "h",
@@ -772,10 +772,10 @@
     {
      "type": "list",
      "items": [
-      "**Achar a entrada**: passa-casco, mangueira solta, gaxeta do eixo, fissura, escotilha.",
-      "**Estancar**: fechar a válvula do passa-casco; **tamponar** com bujão cônico de madeira (deixe um amarrado junto a cada passa-casco), panos, colchonetes, cunhas, escoras.",
+      "**Achar a entrada**: passa-casco (furo no casco com válvula), mangueira solta, gaxeta (vedação) do eixo, fissura, escotilha.",
+      "**Estancar**: fechar a válvula do passa-casco; **tamponar** com bujão (tampão) cônico de madeira (deixe um amarrado junto a cada passa-casco), panos, colchonetes, cunhas, escoras.",
       "**Esgotar**: bombas de esgoto elétrica e manual, baldes. A bomba manual não depende da bateria, que pode ficar submersa.",
-      "**Pedir ajuda cedo** pelo VHF (canal 16), antes de perder a energia; preparar coletes e balsa.",
+      "**Pedir ajuda cedo** pelo rádio VHF (canal 16), antes de perder a energia; preparar coletes e balsa.",
       "**Reduzir a entrada**: diminuir a velocidade, mudar o rumo para deixar o rombo do lado alto ou fora d'água."
      ],
      "ordered": true
@@ -789,7 +789,7 @@
      "type": "callout",
      "variant": "mundo",
      "title": "Prática de bordo britânica",
-     "text": "O RYA recomenda manter bujões de madeira de tamanho certo amarrados junto a cada passa-casco abaixo da linha d'água, e conhecer a vazão real das bombas: uma bomba manual comum esgota muito menos do que entra por um passa-casco de 38 mm aberto.",
+     "text": "O RYA (associação britânica de vela) recomenda manter bujões de madeira de tamanho certo amarrados junto a cada passa-casco abaixo da linha d'água, e conhecer a vazão real das bombas: uma bomba manual comum esgota muito menos do que entra por um passa-casco de 38 mm aberto.",
      "country": "UK"
     },
     {
@@ -799,7 +799,7 @@
     }
    ],
    "keyPoints": [
-    "Superfície livre equivale a subir G: reduz GM.",
+    "Superfície livre equivale a subir G (centro de gravidade): reduz GM (altura metacêntrica).",
     "Depende da largura da superfície (ao cubo), não da quantidade de líquido.",
     "Tanques cheios ou vazios; divididos por anteparas; porão seco.",
     "Água no cockpit é peso alto e superfície livre: esgote antes da próxima onda.",
@@ -891,7 +891,7 @@
     },
     {
      "type": "p",
-     "text": "O período de balanço depende do GM. Com **GM grande**, a embarcação é **dura** (rígida): balanço **rápido, curto e seco**, desconfortável e duro com a carga e o mastro, mas com grande resistência a adernar. Com **GM pequeno**, ela é **mole** (branda): balanço **lento e preguiçoso**, confortável, mas com pouca margem; se ficar mole demais, um peso a mais ou água embarcada podem levá-la a GM negativo."
+     "text": "O período de balanço depende do GM (altura metacêntrica). Com **GM grande**, a embarcação é **dura** (rígida): balanço **rápido, curto e seco**, desconfortável e duro com a carga e o mastro, mas com grande resistência a adernar. Com **GM pequeno**, ela é **mole** (branda): balanço **lento e preguiçoso**, confortável, mas com pouca margem; se ficar mole demais, um peso a mais ou água embarcada podem levá-la a GM negativo."
     },
     {
      "type": "callout",
@@ -902,7 +902,7 @@
     {
      "type": "formula",
      "text": "T ≈ 2 × C × B / √GM",
-     "caption": "Período de balanço (IMO): T em s, B = boca em m, C ≈ 0,4 a 0,45 em embarcações pequenas. Quanto menor o GM, maior o período."
+     "caption": "Período de balanço (fórmula da Organização Marítima Internacional, IMO): T em s, B = boca em m, C ≈ 0,4 a 0,45 em embarcações pequenas. Quanto menor o GM, maior o período."
     },
     {
      "type": "example",
@@ -912,7 +912,7 @@
       "Período médio de um balanço completo, medido no cais: 2,6 s"
      ],
      "steps": [
-      "Pelo critério simplificado da MCA britânica para barcos de pesca de menos de 15 m: período em segundos menor ou igual à boca em metros = embarcação 'dura', aprovada.",
+      "Pelo critério simplificado da MCA (Maritime and Coastguard Agency, agência marítima britânica) para barcos de pesca de menos de 15 m: período em segundos menor ou igual à boca em metros = embarcação 'dura', aprovada.",
       "2,6 s ≤ 3,0: aprovada.",
       "Se o período fosse 4 s com 3 m de boca, a embarcação seria 'mole' e precisaria baixar ou retirar pesos altos."
      ],
@@ -922,7 +922,7 @@
      "type": "callout",
      "variant": "mundo",
      "title": "Teste de balanço (Reino Unido)",
-     "text": "A nota MGN 503 da Maritime and Coastguard Agency descreve o teste: balançar o barco no cais, cronometrar ao menos três balanços completos, repetir e tirar a média. Ela avisa que o teste não serve para multicascos nem para cascos com quilhas grandes ou quinas vivas, que amortecem o balanço.",
+     "text": "A nota MGN 503 da Maritime and Coastguard Agency descreve o teste: balançar o barco no cais, cronometrar ao menos três balanços completos, repetir e tirar a média. Ela avisa que o teste não serve para multicascos e que quilhas grandes, bolinas laterais ou quinas vivas amortecem o balanço e distorcem o resultado.",
      "country": "UK"
     },
     {
@@ -935,12 +935,12 @@
     },
     {
      "type": "p",
-     "text": "Com **mar de popa ou de alheta**, a lancha pode surfar na onda, perder governo, guinar e ficar de través à onda: **atravessar** (broaching). De través, a onda seguinte pode emborcá-la. Previna reduzindo a velocidade para não surfar, ou acelerando para ficar no dorso da onda, mantendo a popa a um ângulo pequeno do mar e, em veleiros, reduzindo pano e usando drogue."
+     "text": "Com **mar de popa ou de alheta** (entre a popa e o través), a lancha pode surfar na onda, perder governo, guinar e ficar de través à onda: **atravessar** (broaching). De través, a onda seguinte pode emborcá-la. Previna reduzindo a velocidade para não surfar, ou acelerando para ficar no dorso da onda, mantendo a popa a um ângulo pequeno do mar e, em veleiros, reduzindo pano (vela) e usando drogue (âncora de arrasto pela popa)."
     },
     {
      "type": "callout",
      "variant": "atencao",
-     "text": "Na entrada de barras com ondulação, o mar de popa e a arrebentação são a combinação mais perigosa para lanchas pequenas. Espere a série de ondas passar, entre no dorso de uma onda e nunca tente ultrapassá-la."
+     "text": "Na entrada de barras (entradas de porto ou rio) com ondulação, o mar de popa e a arrebentação (onde as ondas quebram) são a combinação mais perigosa para lanchas pequenas. Espere a série de ondas passar, entre no dorso de uma onda e nunca tente ultrapassá-la."
     },
     {
      "type": "h",
@@ -950,7 +950,7 @@
      "type": "list",
      "items": [
       "**Pesos baixos e centrados**: carga pesada no fundo e no meio, nunca no teto ou nas extremidades.",
-      "**Respeite a lotação e a carga máxima** indicadas pelo fabricante e na documentação da embarcação, conforme a NORMAM-211. Pessoas contam como peso: 80 kg cada é uma referência comum.",
+      "**Respeite a lotação e a carga máxima** indicadas pelo fabricante e na documentação da embarcação, conforme a NORMAM-211 (norma da Autoridade Marítima para esporte e recreio). Pessoas contam como peso: 80 kg cada é uma referência comum.",
       "Tripulação **sentada** com mar; ninguém de pé na proa ou na borda em marcha.",
       "Tanques cheios ou vazios; porão seco; nada solto que possa correr para um bordo.",
       "Potência do motor dentro do máximo do fabricante: motor pesado demais aprofunda a popa e reduz a borda-livre de ré."
@@ -960,7 +960,7 @@
      "type": "callout",
      "variant": "mundo",
      "title": "Plaqueta de capacidade dos EUA",
-     "text": "Nos EUA, lanchas monocasco de menos de 20 pés têm uma plaqueta de capacidade obrigatória (USCG, 33 CFR 183) com o número máximo de pessoas, o peso máximo e a potência máxima. Na falta dela, a Guarda Costeira cita a regra prática: pessoas = comprimento × boca (em pés) ÷ 15. Para 18 × 7 pés: 126 ÷ 15 = 8,4, ou seja, 8 pessoas.",
+     "text": "Nos EUA, lanchas monocasco de menos de 20 pés têm uma plaqueta de capacidade obrigatória (da Guarda Costeira dos EUA, USCG, regulamento 33 CFR 183) com o número máximo de pessoas, o peso máximo e a potência máxima. Na falta dela, a Guarda Costeira cita a regra prática: pessoas = comprimento × boca (em pés) ÷ 15. Para 18 × 7 pés: 126 ÷ 15 = 8,4, ou seja, 8 pessoas.",
      "country": "US"
     },
     {
@@ -984,8 +984,8 @@
    ],
    "keyPoints": [
     "Balanço (roll), arfagem/caturro (pitch), guinada (yaw), afundamento (heave).",
-    "Dura: GM grande, balanço rápido e seco. Mole: GM pequeno, balanço lento.",
-    "Teste MCA para barcos pequenos de pesca: período (s) ≤ boca (m) indica estabilidade satisfatória.",
+    "Dura: GM (altura metacêntrica) grande, balanço rápido e seco. Mole: GM pequeno, balanço lento.",
+    "Teste da MCA (agência marítima britânica) para barcos pequenos de pesca: período (s) ≤ boca (m) indica estabilidade satisfatória.",
     "Balanço sincrônico: mude rumo ou velocidade.",
     "Mar de popa pode fazer a lancha atravessar; controle a velocidade.",
     "Pesos baixos e centrados; respeite lotação e carga máxima."

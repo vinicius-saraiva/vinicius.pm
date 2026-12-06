@@ -336,7 +336,7 @@
   "module": "carta",
   "lesson": "carta-07-luzes",
   "front": "Decodifique `Lp(2)B 10s 28m 17M`",
-  "back": "Grupo de 2 lampejos, branca, período 10 s, foco a 28 m, alcance nominal 17 M."
+  "back": "Grupo de 2 lampejos, branca, período 10 s, foco a 28 m, alcance 17 M (luminoso, nas cartas brasileiras)."
  },
  {
   "id": "carta-f042",
@@ -412,7 +412,7 @@
   "module": "carta",
   "lesson": "carta-07-luzes",
   "front": "Farol × farolete",
-  "back": "Farol: alcance luminoso superior a 10 M (NORMAM-601). Farolete: menor."
+  "back": "Farol: alcance luminoso superior a 10 M (NORMAM-601). Farolete: igual ou menor."
  },
  {
   "id": "carta-f050",

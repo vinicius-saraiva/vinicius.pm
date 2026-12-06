@@ -91,7 +91,7 @@
     "lesson": "agulhas-01-direcoes",
     "difficulty": 2,
     "weight": 1,
-    "stem": "A diferença entre proa e rumo, numa embarcação que governa firme, deve-se principalmente a:",
+    "stem": "A diferença entre o rumo governado (a proa) e o rumo no fundo, numa embarcação que governa firme, deve-se principalmente a:",
     "options": [
       "erro de paralaxe na leitura da rosa",
       "desvio da agulha",
@@ -100,7 +100,7 @@
       "declinação magnética"
     ],
     "answer": 2,
-    "explanation": "Proa é para onde o barco aponta; rumo é a direção do deslocamento. Vento (abatimento) e corrente (caimento) separam os dois. Desvio e declinação mudam a **referência**, não a diferença entre proa e rumo. A variação total é só a soma das duas referências e também não separa proa de rumo.",
+    "explanation": "O rumo governado é medido pela proa; o rumo no fundo é o caminho real. Vento (abatimento) e corrente (caimento) separam os dois. Desvio e declinação mudam a **referência**, não a diferença entre o governado e o feito no fundo. A variação total é só a soma das duas referências e também não os separa.",
     "tags": [
       "conceito"
     ]
@@ -469,7 +469,7 @@
       "embarque de carga de aço no porão"
     ],
     "answer": 0,
-    "explanation": "A declinação é propriedade do **lugar**, não do barco: muda o Rv correspondente, mas não o desvio. Os outros três mudam o campo magnético de bordo e, portanto, os desvios. Carga de aço muda o campo magnético de bordo e, portanto, os desvios.",
+    "explanation": "A declinação é propriedade do **lugar**, não do barco: muda o Rv correspondente, mas não o desvio. Os outros quatro (alto-falante, ferramenta junto à bitácula, choque de encalhe, carga de aço) mudam o campo magnético de bordo e, portanto, os desvios.",
     "tags": [
       "desvio"
     ]
@@ -1076,7 +1076,7 @@
       "1 milha"
     ],
     "answer": 1,
-    "explanation": "Com o objeto a pelo menos **6 milhas**, o navio pode girar num círculo de cerca de 100 m de raio e a marcação do objeto varia menos de 0,5° (Miguens). A 3 milhas, num giro de cerca de 100 m de raio, a marcação do objeto varia cerca de 1°, o dobro do tolerado.",
+    "explanation": "Com o objeto a pelo menos **6 milhas**, o navio pode girar num círculo de cerca de 100 m de raio e a marcação do objeto varia cerca de 0,5° (Miguens). A 3 milhas, num giro de cerca de 100 m de raio, a marcação do objeto varia cerca de 1°, o dobro do tolerado.",
     "tags": [
       "metodos"
     ]

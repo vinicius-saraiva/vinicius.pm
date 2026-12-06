@@ -13,9 +13,9 @@
   "module": "agulhas",
   "lesson": "agulhas-01-direcoes",
   "type": "tf",
-  "statement": "Sem vento nem corrente, a proa e o rumo da embarcação coincidem.",
+  "statement": "Sem vento nem corrente, o rumo no fundo coincide com o rumo governado (a proa).",
   "answer": true,
-  "explanation": "Proa é para onde o barco aponta; rumo é a direção do deslocamento. Só abatimento (vento) ou caimento (corrente) os separam."
+  "explanation": "O rumo governado é medido pela proa; o rumo no fundo é o caminho real. Só abatimento (vento) ou caimento (corrente) os separam."
  },
  {
   "id": "agulhas-d003",
@@ -364,7 +364,7 @@
   "module": "agulhas",
   "lesson": "agulhas-06-alinhamento",
   "type": "order",
-  "prompt": "Ordene a regulação da agulha pelo alinhamento",
+  "prompt": "Ordene o regulamento da agulha pelo alinhamento",
   "items": [
    "Tirar da carta a Mv do alinhamento",
    "Converter para Mmg com a declinação atualizada",
