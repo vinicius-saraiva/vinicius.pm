@@ -303,8 +303,16 @@ const Q=new URLSearchParams(location.search);
 if(Q.get("mudo")){ st.som=false; $("som").textContent="Som: não"; }
 function simular(){
   let s=(parseFloat(Q.get("km"))||0)*1000; const v=(parseFloat(Q.get("sim"))||1)*14; const t0=Date.now(); const fora=Q.get("fora");
+  let trechos=null,k=0;
+  if(Q.get("tour")){
+    trechos=[];
+    for(const p of PASSOS){ const a=Math.max(0,p.at-280), b=Math.min(TOTAL,p.at+110); if(trechos.length&&a<=trechos[trechos.length-1][1]+150) trechos[trechos.length-1][1]=b; else trechos.push([a,b]); }
+    s=trechos[0][0];
+  }
   setInterval(()=>{
-    s=Math.min(TOTAL,s+v); const p=pontoEm(s); let c=ll(p.x,p.y);
+    s=Math.min(TOTAL,s+v);
+    if(trechos&&s>trechos[k][1]){ if(k<trechos.length-1){ k++; s=trechos[k][0]; st.idx=null; } else s=TOTAL; }
+    const p=pontoEm(s); let c=ll(p.x,p.y);
     if(fora&&Date.now()-t0>parseFloat(fora)*1000) c=[c[0]+0.0025,c[1]+0.0012];
     fix(c[1],c[0],8,null,v);
   },1000);
