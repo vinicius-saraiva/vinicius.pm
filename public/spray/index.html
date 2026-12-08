@@ -268,6 +268,7 @@ function anunciar(){
   const lim=[2000,1000,500,200,70]; let novo=null;
   for(const T of lim){ if(d<=T&&!st.falado[k+T]){ st.falado[k+T]=1; novo=T; } }
   if(novo==null) return;
+  for(const T of lim){ if(T<novo&&d<T*1.2) st.falado[k+T]=1; }
   if(passo.tipo==="chegada"){ falar(d<90?"Você chegou. "+passo.fala:"Em "+fmtFala(d)+", "+passo.fala); return; }
   const nx=PASSOS[PASSOS.indexOf(passo)+1];
   let fala=passo.fala;
