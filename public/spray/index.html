@@ -40,11 +40,13 @@ button:active{background:#3a4a59}
 #lista li.prox{color:#7dffa0;font-weight:800}
 #lista small{display:block;opacity:.75;font-size:14px}
 #fechar{position:fixed;right:14px;bottom:calc(env(safe-area-inset-bottom) + 14px);background:#1565c0;font-size:18px;padding:14px 20px}
-#alt{position:absolute;left:8px;z-index:5;display:none;background:#fff;color:#111;border:4px solid #1b8a3a;border-radius:12px;padding:6px 10px;line-height:1.2;box-shadow:0 2px 8px rgba(0,0,0,.4);max-width:62%}
-#alt.nd{border-color:#5a6570}
-#alt b{display:block;font-size:14px}
-#altv{display:block;font-size:20px;font-weight:800}
-#altf{display:block;font-size:12px;color:#444}
+#alt{position:absolute;left:8px;z-index:5;display:none;align-items:center;gap:7px;background:rgba(16,21,26,.9);border-radius:26px;padding:4px 5px 4px 10px;box-shadow:0 2px 8px rgba(0,0,0,.45)}
+#alt svg{display:block}
+#altc{font-size:15px;font-weight:800;color:#fff;letter-spacing:.2px}
+#altv{width:42px;height:42px;border-radius:50%;background:#fff;color:#111;font-size:14px;font-weight:800;display:flex;align-items:center;justify-content:center;border:4px solid #1b8a3a}
+#alt.lim #altv{border-color:#d50000}
+#alt.nd #altv{border:3px dashed #7b8794}
+#altx{position:absolute;left:8px;right:8px;z-index:6;display:none;background:#fff;color:#111;font-size:15px;font-weight:600;line-height:1.3;border-radius:10px;padding:9px 11px;box-shadow:0 2px 10px rgba(0,0,0,.45)}
 .veic{width:30px;height:30px}
 .veic svg{display:block}
 .dest{background:#b00020;color:#fff;font-weight:800;font-size:13px;padding:4px 7px;border-radius:6px;border:2px solid #fff;white-space:nowrap}
@@ -64,7 +66,8 @@ button:active{background:#3a4a59}
 </div>
 <div id="aviso"></div>
 
-<div id="alt"><b>Carga: 4,40 m</b><span id="altv"></span><span id="altf"></span></div>
+<div id="alt"><svg width="44" height="30" viewBox="0 0 44 30" aria-hidden="true"><path d="M4 3v23M4 3l-3 4M4 3l3 4M4 26l-3-4M4 26l3-4" stroke="#ffd400" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M19 3v6" stroke="#fff" stroke-width="2" stroke-linecap="round"/><path d="M10 9h21l-4 8H14z" fill="#fff"/><path d="M32 10h6l4 5v6H32z" fill="#fff"/><rect x="10" y="18" width="32" height="3" rx="1" fill="#fff"/><circle cx="17" cy="24.5" r="3.3" fill="#fff"/><circle cx="36" cy="24.5" r="3.3" fill="#fff"/></svg><span id="altc">4,40</span><span id="altv"></span></div>
+<div id="altx"></div>
 
 <div id="bottom">
   <div id="info">
@@ -104,7 +107,7 @@ const PASSOS=[{"i":2656,"tipo":"manter-esquerda","txt":"Mantenha a esquerda: con
 const RUAS=[[0,"BR-040, descida para o Rio"],[90.84,"Rod. Washington Luís (BR-040)"],[113.41,"Trevo das Missões"],[114.05,"Av. Brasil"],[127.25,"Av. Rodrigues Alves"],[128.41,"Via B4"],[128.54,"Rua Arlindo Rodrigues"],[129.4,"Av. Venezuela"],[129.91,"Av. Barão de Tefé"],[130.13,"Rua Camerino"],[130.75,"Av. Passos"],[131.42,"Rua da Carioca"],[131.48,"Av. República do Paraguai"],[132.29,"Rua Visconde de Maranguape"],[132.4,"Rua Teixeira de Freitas"],[132.6,"Av. Augusto Severo"],[133.34,"Av. Beira-Mar"],[133.98,"Praia do Flamengo"],[135.42,"Av. Oswaldo Cruz"],[135.9,"Praia de Botafogo"],[137.21,"Viaduto Pedro Álvares Cabral"],[137.4,"Av. Pasteur"],[137.7,"Praça Praia Nova"],[137.82,"Av. Repórter Nestor Moreira"]];
 const AVISOS=[{"de":110.94,"ate":112.74,"txt":"NÃO entre na Linha Vermelha: caminhão proibido. Siga para a Av. Brasil.","fala":"Atenção. Não entre na Linha Vermelha. Siga para a Avenida Brasil."},{"de":124.44,"ate":126.04,"txt":"Continue na Av. Brasil. NÃO pegue a Linha Vermelha nem a Ponte Rio-Niterói.","fala":"Atenção. Continue na Avenida Brasil. Não pegue a Linha Vermelha nem a Ponte Rio-Niterói."},{"de":128.74,"ate":129.19,"txt":"Túnel curto à frente (80 m). Passe devagar.","fala":"Atenção. Túnel curto à frente. Passe devagar."},{"de":130.04,"ate":132.54,"txt":"Centro: olho em fios e galhos baixos.","fala":"Atenção. Ruas do Centro. Olho em fios e galhos baixos."},{"de":133.04,"ate":134.44,"txt":"NÃO entre no Aterro do Flamengo: limite 3,85 m. Fique na pista junto aos prédios, à direita.","fala":"Atenção. Não entre no Aterro do Flamengo. O limite lá é três metros e oitenta e cinco. Fique na pista junto aos prédios, à direita."},{"de":136.04,"ate":137.04,"txt":"Praia de Botafogo: galhos de árvore sobre a pista.","fala":"Atenção. Galhos de árvore sobre a pista na Praia de Botafogo."}];
 const DEST_NOME="Clube Guanabara";
-const ALTURAS=[[0,"Livre aqui: 5,5 m ou mais","menor altura da BR-040 na tabela do DNIT","ok"],[114.05,"Limite aqui: 5,0 m","Av. Brasil, limite registrado no mapa","ok"],[122.8,"Nenhum limite abaixo de 4,5 m","rota conferida no mapa; fios e galhos, no olho","nd"]];
+const ALTURAS=[[0,"5,5+","Carga a 4,40 m. BR-040: altura livre de 5,5 m ou mais (tabela do DNIT).","ok"],[114.05,"5,0","Carga a 4,40 m. Av. Brasil: limite de 5,0 m registrado no mapa.","lim"],[122.8,"4,5+","Carga a 4,40 m. Nenhum limite abaixo de 4,5 m registrado no mapa neste trecho. Não é medição: fios e galhos, no olho.","nd"]];
 
 /* ---------- geometria ---------- */
 const D2R=Math.PI/180, KX=111320*Math.cos(-22.85*D2R), KY=110540;
@@ -235,8 +238,8 @@ function desenhar(){
   if(a){ av.textContent="⚠ "+a.txt; av.style.display="block"; av.style.top=top.offsetHeight+"px"; if(!st.falado["av"+a.de]){st.falado["av"+a.de]=1; falar(a.fala||a.txt); vibrar([300,150,300]);} }
   else av.style.display="none";
   const al=$("alt");
-  if(st.naRota){ let h=ALTURAS[0]; for(const x of ALTURAS){ if(x[0]*1000<=st.s) h=x; } $("altv").textContent=h[1]; $("altf").textContent=h[2]; al.className=h[3]; al.style.bottom=($("bottom").offsetHeight+8)+"px"; al.style.display="block"; }
-  else al.style.display="none";
+  if(st.naRota){ let h=ALTURAS[0]; for(const x of ALTURAS){ if(x[0]*1000<=st.s) h=x; } $("altv").textContent=h[1]; al.dataset.x=h[2]; al.className=h[3]; al.style.bottom=($("bottom").offsetHeight+8)+"px"; al.style.display="flex"; }
+  else{ al.style.display="none"; $("altx").style.display="none"; }
   $("falta").textContent=st.naRota?"Faltam "+fmt(TOTAL-st.s):(st.jaEsteve?"Fora da rota":"Fora da linha azul");
   $("rua").textContent=st.naRota?ruaAtual():"";
   // mapa
@@ -307,6 +310,8 @@ function montarLista(){
 $("verlista").onclick=()=>{ montarLista(); $("lista").style.display="block"; };
 $("fechar").onclick=()=>{ $("lista").style.display="none"; };
 $("som").onclick=()=>{ st.som=!st.som; $("som").textContent="Som: "+(st.som?"sim":"não"); if(!st.som&&window.speechSynthesis) speechSynthesis.cancel(); else falar("Som ligado."); };
+let altT=null;
+$("alt").onclick=()=>{ const x=$("altx"); x.textContent=$("alt").dataset.x||""; x.style.bottom=($("bottom").offsetHeight+62)+"px"; x.style.display="block"; clearTimeout(altT); altT=setTimeout(()=>{x.style.display="none";},6000); };
 $("centrar").onclick=()=>{ st.seguir=true; $("centrar").style.display="none"; desenhar(); };
 
 /* ---------- início ---------- */
