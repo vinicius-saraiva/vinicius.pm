@@ -40,6 +40,11 @@ button:active{background:#3a4a59}
 #lista li.prox{color:#7dffa0;font-weight:800}
 #lista small{display:block;opacity:.75;font-size:14px}
 #fechar{position:fixed;right:14px;bottom:calc(env(safe-area-inset-bottom) + 14px);background:#1565c0;font-size:18px;padding:14px 20px}
+#alt{position:absolute;left:8px;z-index:5;display:none;background:#fff;color:#111;border:4px solid #1b8a3a;border-radius:12px;padding:6px 10px;line-height:1.2;box-shadow:0 2px 8px rgba(0,0,0,.4);max-width:62%}
+#alt.nd{border-color:#5a6570}
+#alt b{display:block;font-size:14px}
+#altv{display:block;font-size:20px;font-weight:800}
+#altf{display:block;font-size:12px;color:#444}
 .veic{width:30px;height:30px}
 .veic svg{display:block}
 .dest{background:#b00020;color:#fff;font-weight:800;font-size:13px;padding:4px 7px;border-radius:6px;border:2px solid #fff;white-space:nowrap}
@@ -58,6 +63,8 @@ button:active{background:#3a4a59}
   </div>
 </div>
 <div id="aviso"></div>
+
+<div id="alt"><b>Carga: 4,40 m</b><span id="altv"></span><span id="altf"></span></div>
 
 <div id="bottom">
   <div id="info">
@@ -97,6 +104,7 @@ const PASSOS=[{"i":2656,"tipo":"manter-esquerda","txt":"Mantenha a esquerda: con
 const RUAS=[[0,"BR-040, descida para o Rio"],[90.84,"Rod. Washington Luís (BR-040)"],[113.41,"Trevo das Missões"],[114.05,"Av. Brasil"],[127.25,"Av. Rodrigues Alves"],[128.41,"Via B4"],[128.54,"Rua Arlindo Rodrigues"],[129.4,"Av. Venezuela"],[129.91,"Av. Barão de Tefé"],[130.13,"Rua Camerino"],[130.75,"Av. Passos"],[131.42,"Rua da Carioca"],[131.48,"Av. República do Paraguai"],[132.29,"Rua Visconde de Maranguape"],[132.4,"Rua Teixeira de Freitas"],[132.6,"Av. Augusto Severo"],[133.34,"Av. Beira-Mar"],[133.98,"Praia do Flamengo"],[135.42,"Av. Oswaldo Cruz"],[135.9,"Praia de Botafogo"],[137.21,"Viaduto Pedro Álvares Cabral"],[137.4,"Av. Pasteur"],[137.7,"Praça Praia Nova"],[137.82,"Av. Repórter Nestor Moreira"]];
 const AVISOS=[{"de":110.94,"ate":112.74,"txt":"NÃO entre na Linha Vermelha: caminhão proibido. Siga para a Av. Brasil.","fala":"Atenção. Não entre na Linha Vermelha. Siga para a Avenida Brasil."},{"de":124.44,"ate":126.04,"txt":"Continue na Av. Brasil. NÃO pegue a Linha Vermelha nem a Ponte Rio-Niterói.","fala":"Atenção. Continue na Avenida Brasil. Não pegue a Linha Vermelha nem a Ponte Rio-Niterói."},{"de":128.74,"ate":129.19,"txt":"Túnel curto à frente (80 m). Passe devagar.","fala":"Atenção. Túnel curto à frente. Passe devagar."},{"de":130.04,"ate":132.54,"txt":"Centro: olho em fios e galhos baixos.","fala":"Atenção. Ruas do Centro. Olho em fios e galhos baixos."},{"de":133.04,"ate":134.44,"txt":"NÃO entre no Aterro do Flamengo: limite 3,85 m. Fique na pista junto aos prédios, à direita.","fala":"Atenção. Não entre no Aterro do Flamengo. O limite lá é três metros e oitenta e cinco. Fique na pista junto aos prédios, à direita."},{"de":136.04,"ate":137.04,"txt":"Praia de Botafogo: galhos de árvore sobre a pista.","fala":"Atenção. Galhos de árvore sobre a pista na Praia de Botafogo."}];
 const DEST_NOME="Clube Guanabara";
+const ALTURAS=[[0,"Livre aqui: 5,5 m ou mais","menor altura da BR-040 na tabela do DNIT","ok"],[114.05,"Limite aqui: 5,0 m","Av. Brasil, limite registrado no mapa","ok"],[122.8,"Nenhum limite abaixo de 4,5 m","rota conferida no mapa; fios e galhos, no olho","nd"]];
 
 /* ---------- geometria ---------- */
 const D2R=Math.PI/180, KX=111320*Math.cos(-22.85*D2R), KY=110540;
@@ -226,6 +234,9 @@ function desenhar(){
   if(st.naRota) for(const x of AVISOS){ if(st.s>=x.de*1000&&st.s<=x.ate*1000){a=x;break;} }
   if(a){ av.textContent="⚠ "+a.txt; av.style.display="block"; av.style.top=top.offsetHeight+"px"; if(!st.falado["av"+a.de]){st.falado["av"+a.de]=1; falar(a.fala||a.txt); vibrar([300,150,300]);} }
   else av.style.display="none";
+  const al=$("alt");
+  if(st.naRota){ let h=ALTURAS[0]; for(const x of ALTURAS){ if(x[0]*1000<=st.s) h=x; } $("altv").textContent=h[1]; $("altf").textContent=h[2]; al.className=h[3]; al.style.bottom=($("bottom").offsetHeight+8)+"px"; al.style.display="block"; }
+  else al.style.display="none";
   $("falta").textContent=st.naRota?"Faltam "+fmt(TOTAL-st.s):(st.jaEsteve?"Fora da rota":"Fora da linha azul");
   $("rua").textContent=st.naRota?ruaAtual():"";
   // mapa
